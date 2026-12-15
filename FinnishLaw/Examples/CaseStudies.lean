@@ -1,0 +1,990 @@
+import FinnishLaw.Core.Provenance
+import FinnishLaw.Core.Time
+import FinnishLaw.Core.Money
+import FinnishLaw.Core.Deontic
+import FinnishLaw.Procedural.Maaraaikalaki
+import FinnishLaw.Procedural.Valimiesmenettelylaki
+import FinnishLaw.Procedural.UlosottoJaJulkisuus
+import FinnishLaw.Procedural.Oikeudenkaynti
+import FinnishLaw.Constitutional.Perustuslaki
+import FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+import FinnishLaw.Administrative.Hallintolaki
+import FinnishLaw.Public.HankintaJaKilpailu
+import FinnishLaw.Public.KansalaisuusJaTieliikenne
+import FinnishLaw.Public.KuntaTasaArvoPakkokeino
+import FinnishLaw.Public.VeroAlkoholiJaPerhe
+import FinnishLaw.Public.UlkomaalaisJaKokoontuminen
+import FinnishLaw.Public.TupakkaAseetJaVerotaytantoonpano
+import FinnishLaw.Public.TerveysElintarvikeJaPelastus
+import FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
+import FinnishLaw.Public.OpetusKulttuuriJaKieli
+import FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+import FinnishLaw.Civil.Oikeustoimilaki
+import FinnishLaw.Civil.Kauppalaki
+import FinnishLaw.Civil.Kuluttajansuojalaki
+import FinnishLaw.Civil.ContractCaseLaw
+import FinnishLaw.Civil.Vanhentumislaki
+import FinnishLaw.Civil.Vahingonkorvauslaki
+import FinnishLaw.Civil.TakausJaVelkakirja
+import FinnishLaw.Civil.VuokraJaKiinteisto
+import FinnishLaw.Civil.VakuutusJaPerinta
+import FinnishLaw.Civil.MaksupalveluJaVelkajarjestely
+import FinnishLaw.Civil.TuotevastuuJaTavaramerkki
+import FinnishLaw.Civil.Korkolaki
+import FinnishLaw.Civil.Perintokaari
+import FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
+import FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
+import FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+import FinnishLaw.Family.Avioliittolaki
+import FinnishLaw.Family.PerheLapsiJaValtuutus
+import FinnishLaw.Corporate.Osakeyhtiolaki
+import FinnishLaw.Corporate.YhdistysKirjanpitoTilintarkastus
+import FinnishLaw.Corporate.OsuuskuntaJaSaatio
+import FinnishLaw.Corporate.RahanpesuJaArvopaperi
+import FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
+import FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
+import FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+import FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
+import FinnishLaw.Insolvency.SaneerausJaHolhous
+import FinnishLaw.Property.AsuntoOsakeyhtiolaki
+import FinnishLaw.Property.AsuntokauppaJaLiikevuokra
+import FinnishLaw.Property.RakentaminenJaYmparisto
+import FinnishLaw.Property.MetsaJaLuonnonsuojelu
+import FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+import FinnishLaw.Social.HyvinvointiJaViestinta
+import FinnishLaw.Social.TyottomyysJaElake
+import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
+import FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
+import FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+import FinnishLaw.IP.TekijanoikeusJaTietosuoja
+import FinnishLaw.IP.PatenttiJaLiikesalaisuus
+import FinnishLaw.Labor.Tyosopimuslaki
+import FinnishLaw.Labor.TyoaikaJaVuosiloma
+import FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
+import FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+import FinnishLaw.Criminal.Rikoslaki
+import FinnishLaw.Criminal.RikosprosessiJaPoliisi
+import FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+import FinnishLaw.Tax.Tuloverolaki
+import FinnishLaw.Tax.Arvonlisaverolaki
+import FinnishLaw.Tax.PerintoJaVarainsiirtovero
+import FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+
+/-!
+# Integrated Cross-Statutory Finnish Legal Case Studies
+
+End-to-end formally verified scenarios combining multiple Finnish statutes
+from Finlex (Perustuslaki, Määräaikalaki, Hallintolaki, Oikeustoimilaki,
+Korkolaki, Perintökaari, Työsopimuslaki, Rikoslaki, Tuloverolaki).
+-/
+
+namespace FinnishLaw.Examples.CaseStudies
+
+open FinnishLaw.Core
+open FinnishLaw.Procedural.Maaraaikalaki
+open FinnishLaw.Procedural.Valimiesmenettelylaki
+open FinnishLaw.Procedural.UlosottoJaJulkisuus
+open FinnishLaw.Procedural.Oikeudenkaynti
+open FinnishLaw.Constitutional.Perustuslaki
+open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+open FinnishLaw.Administrative.Hallintolaki
+open FinnishLaw.Public.HankintaJaKilpailu
+open FinnishLaw.Public.KansalaisuusJaTieliikenne
+open FinnishLaw.Public.KuntaTasaArvoPakkokeino
+open FinnishLaw.Public.VeroAlkoholiJaPerhe
+open FinnishLaw.Public.UlkomaalaisJaKokoontuminen
+open FinnishLaw.Public.TupakkaAseetJaVerotaytantoonpano
+open FinnishLaw.Public.TerveysElintarvikeJaPelastus
+open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
+open FinnishLaw.Public.OpetusKulttuuriJaKieli
+open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+open FinnishLaw.Civil.Oikeustoimilaki
+open FinnishLaw.Civil.Kauppalaki
+open FinnishLaw.Civil.Kuluttajansuojalaki
+open FinnishLaw.Civil.ContractCaseLaw
+open FinnishLaw.Civil.Vanhentumislaki
+open FinnishLaw.Civil.Vahingonkorvauslaki
+open FinnishLaw.Civil.TakausJaVelkakirja
+open FinnishLaw.Civil.VuokraJaKiinteisto
+open FinnishLaw.Civil.VakuutusJaPerinta
+open FinnishLaw.Civil.MaksupalveluJaVelkajarjestely
+open FinnishLaw.Civil.TuotevastuuJaTavaramerkki
+open FinnishLaw.Civil.Korkolaki
+open FinnishLaw.Civil.Perintokaari
+open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
+open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
+open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+open FinnishLaw.Family.Avioliittolaki
+open FinnishLaw.Family.PerheLapsiJaValtuutus
+open FinnishLaw.Corporate.Osakeyhtiolaki
+open FinnishLaw.Corporate.YhdistysKirjanpitoTilintarkastus
+open FinnishLaw.Corporate.OsuuskuntaJaSaatio
+open FinnishLaw.Corporate.RahanpesuJaArvopaperi
+open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
+open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
+open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
+open FinnishLaw.Insolvency.SaneerausJaHolhous
+open FinnishLaw.Property.AsuntoOsakeyhtiolaki
+open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
+open FinnishLaw.Property.RakentaminenJaYmparisto
+open FinnishLaw.Property.MetsaJaLuonnonsuojelu
+open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+open FinnishLaw.Social.HyvinvointiJaViestinta
+open FinnishLaw.Social.TyottomyysJaElake
+open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
+open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
+open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+open FinnishLaw.IP.TekijanoikeusJaTietosuoja
+open FinnishLaw.IP.PatenttiJaLiikesalaisuus
+open FinnishLaw.Labor.Tyosopimuslaki
+open FinnishLaw.Labor.TyoaikaJaVuosiloma
+open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
+open FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+open FinnishLaw.Criminal.Rikoslaki
+open FinnishLaw.Criminal.RikosprosessiJaPoliisi
+open FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+open FinnishLaw.Tax.Tuloverolaki
+open FinnishLaw.Tax.Arvonlisaverolaki
+open FinnishLaw.Tax.PerintoJaVarainsiirtovero
+open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+
+/-! ## Case 1: Urgent Constitutional Amendment (PL 73 §) & Constitutional Primacy (PL 106 §) -/
+
+/-- Eduskunta votes 170–25 to declare a constitutional amendment urgent and 165–30 to adopt it.
+    `6 * 170 = 1020 ≥ 975 = 5 * 195` (≥ 5/6) and `3 * 165 = 495 ≥ 390 = 2 * 195` (≥ 2/3). -/
+theorem case1_urgent_constitutional_amendment_passes :
+    isConstitutionalAmendmentValid
+      (.urgent { votesFor := 170, votesAgainst := 25 }
+               { votesFor := 165, votesAgainst := 30 }) = true := by
+  decide
+
+/-- A conflicting Act of Parliament yields to the Constitution under *lex superior* (PL 106 §). -/
+theorem case1_constitutional_primacy :
+    let constNorm : LegalNorm := {
+      id := "PL_12_speech"
+      source := { statute := Statutes.perustuslaki, sectionNum := "12 §" }
+      enactedOn := { year := 1999, month := 6, day := 11 }
+      modality := .permitted
+    }
+    let actNorm : LegalNorm := {
+      id := "Act_restriction"
+      source := { statute := Statutes.hallintolaki, sectionNum := "X §" }
+      enactedOn := { year := 2026, month := 1, day := 1 }
+      specificity := 10
+      modality := .forbidden
+    }
+    resolveNormConflict constNorm actNorm = .firstPrevails "lex superior" := by
+  decide
+
+/-! ## Case 2: Administrative Review Deadline Across Christmas Holidays
+    (Hallintolaki 59 § + 49 c § + Määräaikalaki 2 & 5 §) -/
+
+/-- Decision mailed on 19.11.2026 → presumed received 26.11.2026 (HL 59 §, +7 days) →
+    30-day review limit falls on 26.12.2026 (Boxing Day / Saturday) →
+    extended past Sunday 27.12.2026 to Monday 28.12.2026 (Määräaikalaki 5 §)! -/
+theorem case2_admin_review_across_christmas_2026 :
+    let dispatch : Date := { year := 2026, month := 11, day := 19 }
+    let receipt := serviceDateOrdinary dispatch false none
+    let deadline := reviewDeadlineFromMailDispatch dispatch none
+    receipt = { year := 2026, month := 11, day := 26 } ∧
+    deadline = { year := 2026, month := 12, day := 28 } ∧
+    checkReviewAdmissibility receipt { year := 2026, month := 12, day := 28 } = .admissible ∧
+    checkReviewAdmissibility receipt { year := 2026, month := 12, day := 29 } = .inadmissibleLate := by
+  decide
+
+/-! ## Case 3: B2B Contract Formation (OikTL 1 & 7 §) + Commercial Default Interest (Korkolaki 4 a §) -/
+
+/-- Offer learned on day 10, deadline day 20, revocation arrives late on day 12 (ineffective per 7 §),
+    clean acceptance arrives on day 15 → contract formed!
+    Subsequently, a 50,000 € B2B invoice is 90 days overdue in H2 2026 (ref rate 2.5% → 10.5% B2B) →
+    accrued default interest = `5,000,000 * 1050 * 90 / 3,650,000 = 129,452 cents` (1,294.52 €). -/
+theorem case3_b2b_contract_and_commercial_interest :
+    let offer : Offer := {
+      offerId := 1, offerorId := 100, offereeId := 200, termsHash := 4242,
+      learnedAt := 10, deadline := 20, revocationArrivedAt := some 12
+    }
+    let formed := evaluateFormation offer (.acceptance 15 4242)
+    let rate2026 := applicableDefaultRateBps .commercialB2B 250
+    let interest := accruedInterestCents (euros 50000) rate2026 90 365
+    formed = .contractFormed 4242 ∧
+    rate2026 = 1050 ∧
+    interest = 129452 := by
+  decide
+
+/-! ## Case 4: Estate Distribution, Surviving Spouse Home Protection & Forced Share (Perintökaari) -/
+
+/-- 300,000 € estate; surviving spouse (no own home) + 2 living children + 2 grandchildren of
+    predeceased 3rd child:
+    - Direct descendants take ownership (PK 2 luku 1 §), spouse keeps home possession (3 luku 1 a §)
+    - Living child intestate share = 1/3 (100,000 €), *lakiosa* = 50,000 € (7 luku 1 §)
+    - Grandchild intestate share = 1/6 (50,000 €), *lakiosa* = 25,000 € (7 luku 1 §)
+    - A will giving a living child only 40,000 € infringes their *lakiosa*! -/
+theorem case4_estate_and_lakiosa :
+    let fam : FamilyStructure := {
+      hasDirectDescendants := true, hasSurvivingSpouse := true,
+      spouseHasSuitableOwnHome := false, hasParentsOrSiblings := true,
+      hasGrandparentsOrAuntsUncles := false
+    }
+    let estate := euros 300000
+    let childShare : Share := ⟨1, 3, by decide⟩
+    let grandShare : Share := ⟨1, 6, by decide⟩
+    determineIntestateClass fam = .firstParentelaDirectDescendants ∧
+    spouseHasProtectedHomePossession fam = true ∧
+    lakiosaCents estate childShare = euros 50000 ∧
+    lakiosaCents estate grandShare = euros 25000 ∧
+    infringesLakiosa estate childShare (euros 40000) = true ∧
+    infringesLakiosa estate childShare (euros 50000) = false := by
+  decide
+
+/-! ## Case 5: Employment Notice Asymmetry & Fixed-Term Trial Period (Työsopimuslaki 2026) -/
+
+/-- 6-year employment with asymmetric agreed notice (employer 1 month, employee 3 months):
+    TSL 6 luku 2 § 3 mom. entitles employee to 1 month; statutory employer notice is 2 months.
+    An 8-month (240-day) fixed-term contract caps trial period at 120 days (4 months). -/
+theorem case5_employment_protections :
+    effectiveAgreedNotice (.months 1) (.months 3) = (.months 1, .months 1) ∧
+    employerStatutoryNotice 6 = .months 2 ∧
+    employeeStatutoryNotice 6 = .months 1 ∧
+    maxPermissibleTrialDays (some 240) 0 = 120 ∧
+    isTrialPeriodValid 150 (some 240) = false ∧
+    isTrialPeriodValid 120 (some 240) = true := by
+  decide
+
+/-! ## Case 6: Criminal Liability Age Threshold, Day-Fines & Imprescriptibility (Rikoslaki) -/
+
+/-- Adult driver (32 yrs) vs 14-year-old minor; speeding in motor vehicle with 20 day-fines at
+    low income (1,000 €/mo, 0 deps → unit 12 € → 20 × 12 = 240 € > 200 € floor; vs 10 day-fines
+    at 6 € = 60 € raised to 200 € statutory floor per Decree 609/1999 7 §!). -/
+theorem case6_criminal_dayfine_and_age :
+    let minorCase : CriminalCaseElements := {
+      criminalizedByStatuteAtTime := true, actorAgeAtAct := 14,
+      accountability := .accountable, requiredMensRea := .intentOnly,
+      actorCulpability := .intentional
+    }
+    let adultCase : CriminalCaseElements := { minorCase with actorAgeAtAct := 32 }
+    isCriminallyLiable minorCase = false ∧
+    isCriminallyLiable adultCase = true ∧
+    totalDayFineEuros 10 500 0 .motorVehicle = 200 ∧
+    prosecutionLimitation .over8YearsFixed .completedManslaughter = .imprescriptible := by
+  decide
+
+/-! ## Case 7: 2026 Finnish Income Tax Calculation (SDK 1140/2025 + TVL 124 §) -/
+
+/-- Helsinki resident in 2026 with 60,000 € taxable earned income (municipal rate 5.30% = 530 bps)
+    and 45,000 € taxable capital income:
+    - State earned-income tax: `11,053.55 + (60,000 - 52,100) * 37.5% = 11,053.55 + 2,962.50 = 14,016.05 €`
+    - Municipal tax (5.3%): `3,180.00 €`
+    - Capital income tax: `9,000.00 + 15,000 * 34% = 14,100.00 €`
+    - Total direct income tax: `31,296.05 €`. -/
+theorem case7_tax_2026_helsinki :
+    stateEarnedIncomeTax2026Cents (euros 60000) = 1401605 ∧
+    municipalTaxCents (euros 60000) 530 = 318000 ∧
+    capitalIncomeTaxCents (euros 45000) = 1410000 ∧
+    totalIncomeTax2026Cents (euros 60000) (euros 60000) 530 (euros 45000) = 3129605 := by
+  decide
+
+/-! ## Case 8: Commercial Sale of Goods, Agency & KKO 2025:3 Gross Negligence Cap Override
+    (OikTL 10–11 § + Kauppalaki 38 & 40 § + KKO 2025:3 + KKO 2009:45) -/
+
+/-- Store manager (*asemavaltuutus*, OikTL 10 § 2 mom.) buys industrial machinery for 100,000 €
+    exceeding an undisclosed internal 50,000 € spending cap against a good-faith seller:
+    - Contract BINDS the company (OikTL 10 § & 11 § 1 mom.)!
+    - Machine arrives defective: market value as conforming = 120,000 €, defective = 90,000 € →
+      proportional price reduction (KL 38 §) = `100,000 - (100,000 * 90,000 / 120,000) = 25,000 €`!
+    - Contractor's manifest departure from professional standard causes 180,000 € water damage
+      despite a 20,000 € liability cap → KKO 2025:3 pierces the cap → full 180,000 € recoverable! -/
+theorem case8_agency_kauppalaki_and_kko_2025_3 :
+    let agencyTx : AgencyTransaction := {
+      authorityKind := .externalOrPosition
+      withinExternalAuthority := true
+      withinInternalInstructions := false
+      thirdPartyInGoodFaith := true
+    }
+    let grossFault : GrossNegligenceAssessment := {
+      manifestSubstantialDepartureFromProStandard := true
+    }
+    evaluateAgency agencyTx = .bindsPrincipal ∧
+    priceReductionCents (euros 100000) (euros 120000) (euros 90000) = euros 25000 ∧
+    damagesWithLiabilityCapCents (euros 180000) (euros 20000) grossFault = euros 180000 := by
+  decide
+
+/-! ## Case 9: Consumer Distance Sale, Surprising Standard Term & B2B Payment Cap
+    (Kuluttajansuojalaki 4:3, 5:15, 6:14 + Maksuehtolaki 4 & 8 § + KKO 1991:75 & KKO 2022:62) -/
+
+/-- - Consumer buys laptop online on 10.6.2026 without withdrawal info → withdrawal right extends
+      to 24.6.2027 (KSL 6:14 §); battery defect appearing at day 200 is presumed pre-existing (5:15 §).
+    - Unhighlighted all-monies pledge in bank standard form does NOT bind (KKO 1991:75).
+    - Ambiguous insurance standard clause construed against insurer (KKO 2022:62).
+    - Municipality insisting on 90-day invoice payment term violates Maksuehtolaki 4 § (strict 60-day max)! -/
+theorem case9_consumer_standard_terms_and_payment_caps :
+    defectPresumedExistingAtDelivery 200 = true ∧
+    isStandardTermIncorporated {
+      termsMadeAvailableBeforeContract := true
+      isSurprisingAndOnerous := true
+      expresslyHighlightedOrNegotiated := false
+    } = false ∧
+    interpretContractClause false false true = .againstDrafter ∧
+    isCommercialPaymentTermLawful .publicContractingAuthority 90 true true = false := by
+  decide
+
+/-! ## Case 10: Debt Limitation (VanhL 4, 13 a, 15 §) & Tort Boundary (VahL 4:1, 5:1 §) -/
+
+/-- - Consumer bank loan due 10.1.2006: even if creditor interrupted ordinary 3-year limitation
+      in 2025, by 15.1.2026 (> 20 years!) it is permanently extinguished under VanhL 13 a §!
+    - Pure economic loss in non-contractual tort (no crime, no public authority, no weighty reason)
+      is NOT compensable under VahL 5:1 §, and employee slight negligence pays 0 under VahL 4:1 §! -/
+theorem case10_limitation_and_tort_boundary :
+    let oldLoan : DebtLimitationRecord := {
+      basis := .generalContractOrDamages
+      originalDueDate := { year := 2006, month := 1, day := 10 }
+      lastStartOrInterruption := { year := 2025, month := 6, day := 1 }
+      naturalPersonContractMoneyDebt := true
+      creditorIsNaturalPerson := false
+    }
+    isDebtTimeBarred oldLoan { year := 2026, month := 1, day := 15 } = true ∧
+    maySetOffTimeBarredClaim false true = true ∧
+    isHarmCompensableInTort .pureEconomicLoss {} = false ∧
+    allocateWorkplaceTort .slightNegligence .propertyDamage {} = .employerOnly_EmployeeExempt := by
+  decide
+
+/-! ## Case 11: Home-Loan Guarantee (Takauslaki), Negotiable Note (VKL) & Real Estate (Maakaari) -/
+
+/-- - Parent guarantees child's bank home loan secured by the apartment → mandatory *täytetakaus*
+      (Takauslaki 3 § 2 mom.); uncapped general guarantee excludes future debts (5 §).
+    - Forgery on a negotiable promissory note still binds nobody even against a good-faith holder
+      (VKL 17 §), whereas unnoted prior payment IS cut off (VKL 15 §)!
+    - Real estate deed signed on paper WITHOUT a public purchase witness (*kaupanvahvistaja*)
+      is void (Maakaari 2 luku 1 §); valid deed with 300k € stated price + 20k € secret side price
+      only enforces 300k €! -/
+theorem case11_guarantee_note_and_real_estate :
+    let validDeed : RealEstateSaleDeed := {
+      method := .electronicPropertySystem9aLuku true
+      statesConveyanceIntent := true, identifiesProperty := true
+      identifiesParties := true, statesPrice := true
+      deedPriceCents := euros 300000, secretSidePriceCents := euros 20000
+    }
+    effectiveGuaranteeKind true true true = .deficiencyHome ∧
+    debtorMayRaiseDefenceAgainstAssignee .negotiable .priorPaymentOrSetOff true false = false ∧
+    debtorMayRaiseDefenceAgainstAssignee .negotiable .strongInvalidity true false = true ∧
+    enforceableRealEstatePriceCents validDeed = euros 300000 ∧
+    mayInvokeRealEstateQualityDefect
+      { year := 2020, month := 5, day := 1 }
+      { year := 2026, month := 5, day := 2 } true true false = false := by
+  decide
+
+/-! ## Case 12: 2026 Residential Lease Reform (AHVL 8 & 52 §) & Commercial Arbitration (VML 3, 5, 41 §) -/
+
+/-- - 3-year residential lease (rent 1,000 €/mo): 3,500 € deposit is void (> 3× rent, AHVL 8 §);
+      under 2026 AHVL 52 §, landlord notice = 4 months (≥ 2 yrs tenure), tenant notice = 1 month.
+    - Written arbitration clause in B2B contract bars district court upon timely objection (VML 5 §),
+      while interim protective measures remain available in court (5 § 2 mom.); set-aside action for
+      award received 15.1.2026 must be filed by 15.4.2026 (41 § 3 mom.)! -/
+theorem case12_lease_2026_and_arbitration :
+    isDepositClauseValid (euros 1000) (euros 3500) = false ∧
+    landlordNoticeMonths2026 36 = 4 ∧
+    landlordNoticeMonths2026 18 = 3 ∧
+    evaluateCourtAction true false true = .dismissToArbitration ∧
+    evaluateCourtAction true true true = .mayGrantInterimMeasuresOnly ∧
+    setAsideDeadline { year := 2026, month := 1, day := 15 } =
+      { year := 2026, month := 4, day := 15 } := by
+  decide
+
+/-! ## Case 13: Corporate Dividend Solvency Test (OYL Ch. 13, 18) & Bankruptcy Clawback (TakSL) -/
+
+/-- - Finnish Oy has 500,000 € unrestricted equity, proposes 100,000 € dividend, but paying it
+      would cause insolvency → unlawful under OYL 13 luku 2 §!
+    - Majority owner holding 901/1000 shares AND 901/1000 votes triggers OYL 18 luku 1 § squeeze-out!
+    - When the Oy enters bankruptcy on 15.10.2026, an unusual loan repayment to a related party
+      18 months earlier falls inside TakSL 10 §'s 2-year close-party clawback window! -/
+theorem case13_corporate_and_insolvency :
+    isDistributionLawful {
+      unrestrictedEquityCents := Int.ofNat (euros 500000)
+      proposedDistributionCents := euros 100000
+      wouldBeInsolvent := true
+    } = false ∧
+    triggersSqueezeOut {
+      heldShares := 901, totalShares := 1000,
+      heldVotes := 901, totalVotes := 1000
+    } = true ∧
+    isWithinRecoveryWindow
+      { year := 2025, month := 4, day := 15 }
+      { year := 2026, month := 10, day := 15 }
+      .preferentialDebtPayment true = true := by
+  decide
+
+/-! ## Case 14: Insurance Payout (VakSL), Collection Caps (Perintälaki) & Housing Co. (AOYL 2026) -/
+
+/-- - Insurer receives claim docs 15.5.2026 → 1-month payout deadline = 15.6.2026 (VakSL 70 §).
+    - Consumer debt of 250 € has max demand fee 24 € and total collection cap 120 € (Perintälaki
+      10 a & 10 d §), whereas delayed B2B invoice triggers ≥ 40 € statutory recovery fee (10 i §)!
+    - Under AOYL 8 luku 2–3 § (2026 reform L 535/2026), disruptive short-term rental justifies
+      24-month apartment possession ONLY after board's written warning and failure to cure! -/
+theorem case14_insurance_collection_and_housing_company :
+    insurerPayoutDeadline { year := 2026, month := 5, day := 15 } =
+      { year := 2026, month := 6, day := 15 } ∧
+    consumerDemandCapCents (euros 250) = euros 24 ∧
+    consumerTotalCollectionCapCents (euros 250) = euros 120 ∧
+    commercialTotalRecoveryCents (euros 25) = euros 40 ∧
+    isTakePossessionLawful {
+      grounds := { disruptiveShortTermRental := true }
+      breachIsMinor := false, durationMonths := 24
+      writtenWarningServed := true, remediedPromptlyAfterWarning := false
+      approvedByGeneralMeeting := true
+    } = true := by
+  decide
+
+/-! ## Case 15: Software Copyright (TekijäL 40 b & 43 §) & GDPR in Finland (Tietosuojalaki 5 & 24 §) -/
+
+/-- - Software written by commercial employee transfers automatically to employer (TekijäL 40 b §),
+      while independent university researcher retains copyright (40 b § 2 mom.); author dying in
+      1955 enters Finnish public domain in 2026 (43 §).
+    - 14-year-old can consent to online services in Finland (Tietosuojalaki 5 §, ≥ 13), while
+      Finnish municipalities are exempt from GDPR administrative fines (24 § 4 mom.)! -/
+theorem case15_ip_and_data_protection :
+    defaultEmployeeWorkOwnership .computerProgram true false false = .transfersToEmployerByStatute ∧
+    defaultEmployeeWorkOwnership .computerProgram true true false = .remainsWithAuthorByDefault ∧
+    isCopyrightInForce 1955 2025 = true ∧
+    isCopyrightInForce 1955 2026 = false ∧
+    canChildConsentToOnlineService 14 = true ∧
+    canChildConsentToOnlineService 12 = false ∧
+    mayImposeGDPRAdminFine .stateOrMunicipalAuthority = false ∧
+    mayImposeGDPRAdminFine .privateCompanyOrOrg = true := by
+  decide
+
+/-! ## Case 16: Marital *Ositus* & Surviving Spouse Privilege (AL 103 §) + Working Time & Holidays -/
+
+/-- - Divorce *ositus* (Spouse A 400k €, Spouse B 200k €) → A pays 100k € *tasinko*, both end at 300k €!
+    - Same estates upon B's death → AL 103 § 2 mom. surviving spouse privilege → A pays 0 € *tasinko*!
+    - 12-hour weekday shift at 20 €/h: 8×20 + 2×30 + 2×40 = 160 + 60 + 80 = 300 € (TAL 20 §);
+      5 holiday months with ≥ 1 yr tenure → `⌈12.5⌉ = 13` weekdays (VLL 5 § 3 mom.)! -/
+theorem case16_ositus_overtime_and_holidays :
+    let divRes := computeOsitus (euros 400000) (euros 200000) .divorce false
+    let deathRes := computeOsitus (euros 400000) (euros 200000) .deathOfSpouseB_SpouseASurvives false
+    divRes.tasinkoFromAToB = euros 100000 ∧
+    divRes.finalNetA = euros 300000 ∧
+    deathRes.tasinkoFromAToB = 0 ∧
+    dailyWageWithOvertimeCents (euros 20) 12 false = euros 300 ∧
+    accruedHolidayWeekdays 5 true = 13 := by
+  decide
+
+/-! ## Case 17: 2026 Finnish VAT (AVL 84–85 § L 1358/2025) + Procurement & Competition Law -/
+
+/-- - 2026 restaurant meal 200 € net at 13.5% reduced VAT (L 1358/2025) → 227.00 € gross;
+      consulting invoice 1,000 € net at 25.5% standard VAT → 1,255.00 € gross!
+    - Municipal IT procurement of 85,000 € (ex-VAT) ≥ 60,000 € national threshold → Hankintalaki applies!
+    - Merger of 90 M€ + 25 M€ Finnish-turnover firms → combined 115 M€ > 100 M€, both > 10 M€ → KKV filing! -/
+theorem case17_vat2026_procurement_and_competition :
+    grossFromNetCents (euros 200) .reduced13_5 = euros 227 ∧
+    grossFromNetCents (euros 1000) .standard25_5 = euros 1255 ∧
+    requiresPublicTendering .goodsOrServices (euros 85000) = true ∧
+    requiresKKVMergerNotification { party1FinlandMEur := 90, party2FinlandMEur := 25 } = true ∧
+    isDominantInFinnishGroceryMarket 3500 = true := by
+  decide
+
+/-! ## Case 18: Wage Garnishment (Ulosottokaari 4:49 §) & Freedom of Information (Julkisuuslaki) -/
+
+/-- - Debtor with 3,000 € net monthly wage and 1,000 € protected portion (`2*1000 < 3000 ≤ 4*1000`) →
+      statutory garnishment = `1/3` = 1,000 € (leaves 2,000 € ≥ 1,000 € protected!).
+    - Debtor with 1,600 € net wage (`1000 < 1600 ≤ 2000`) → `2/3 * 600` = 400 € (leaves 1,200 €!).
+    - Ordinary JulkL 14 § document request received 1.10.2026 → 2-week deadline = 15.10.2026;
+      1999 general secret official document expires in 2024 (25 yrs, JulkL 31 §) → public in 2026! -/
+theorem case18_enforcement_and_openness :
+    maxGarnishableWageCents (euros 3000) (euros 1000) = euros 1000 ∧
+    maxGarnishableWageCents (euros 1600) (euros 1000) = euros 400 ∧
+    documentRequestDeadline { year := 2026, month := 10, day := 1 } false =
+      { year := 2026, month := 10, day := 15 } ∧
+    isSecrecyExpired .generalOfficial 1999 2026 = true := by
+  decide
+
+/-! ## Case 19: Judicial Appeals (OK 25 & 30 luku, HOL 13 §) & Audit / Enterprise Size (KPL, TTL) -/
+
+/-- - District Court judgment 1.10.2026: dissatisfaction notice on 7.10.2026 + appeal brief on
+      2.11.2026 (Mon after Sat 31.10!) is ADMISSIBLE (OK 25:5, 25:12).
+    - Finnish startup with 150k € balance sheet, 350k € turnover, 5 staff in both 2025 & 2026:
+      exceeds all 3 TTL 2:2 § audit thresholds (audit REQUIRED!) yet remains a KPL 1:4 b § micro-enterprise! -/
+theorem case19_appeals_and_audit_thresholds :
+    let yr : FinancialYearMetrics :=
+      { balanceSheetTotalEuros := 150000, turnoverEuros := 350000, avgEmployees := 5 }
+    isDistrictCourtAppealAdmissible
+      { year := 2026, month := 10, day := 1 }
+      (some { year := 2026, month := 10, day := 7 })
+      { year := 2026, month := 11, day := 2 } = true ∧
+    isExemptFromStatutoryAudit yr yr = false ∧
+    classifyEnterpriseSize yr yr = .micro ∧
+    isAssociationFoundingValid true [16, 22, 30] = true ∧
+    passesAssociationThreeFourths 75 25 = true := by
+  decide
+
+/-! ## Case 20: Patents & Trade Secrets (PatL 1–2, 40 § & Liikesalaisuuslaki 2–3 §) -/
+
+/-- - Technical battery invention filed 10.3.2015 expires 10.3.2035 (PatL 40 §); pure software *as such*
+      is not patentable (1 § 2 mom.).
+    - Reverse engineering a commercially sold public device (without contractual bar) is lawful under
+      Liikesalaisuuslaki 3 § 4 mom., whereas copying confidential files without permission is unlawful! -/
+theorem case20_patents_and_trade_secrets :
+    let ts : TradeSecretQualifiers := {
+      notGenerallyKnownOrAccessible := true
+      hasCommercialValueBecauseSecret := true
+      reasonableProtectiveStepsTaken := true
+    }
+    maxPatentExpiryDate { year := 2015, month := 3, day := 10 } =
+      { year := 2035, month := 3, day := 10 } ∧
+    isTradeSecretAcquisitionLawful ts .reverseEngineeringPublicProduct = true ∧
+    isTradeSecretAcquisitionLawful ts .theftOrUnauthorizedCopying = false := by
+  decide
+
+/-! ## Case 21: 2026 Citizenship Reform (KansL 13 & 22 §) & Speeding Escalation (TLL 165 §) -/
+
+/-- - Applicant with 6 years residence, no Finnish spouse, no 18 a § strong ties → NOT eligible under
+      2026 KansL 13 § (requires 8 years!), whereas spouse of Finnish citizen cohabiting 4 years IS eligible (5 yrs)!
+    - Driving 74 km/h in a 60 km/h zone (+14 km/h) → 170 € traffic fee (TLL 165 § 1 mom.);
+      driving 85 km/h in a 60 km/h zone (+25 km/h) → escalates to criminal day-fines! -/
+theorem case21_citizenship_2026_and_road_traffic :
+    let baseApp : NaturalizationApplication := {
+      ageYears := 30, uninterruptedResidenceYears := 6,
+      integritySatisfied := true, paymentObligationsFulfilled := true,
+      livelihoodSecured := true, languageSkillSatisfied := true
+    }
+    isEligibleForNaturalization baseApp = false ∧
+    isEligibleForNaturalization { baseApp with finnishSpouseCohabitationYears := 4 } = true ∧
+    evaluateMotorVehicleSpeeding 60 14 = .adminTrafficFeeEuros 170 ∧
+    evaluateMotorVehicleSpeeding 100 14 = .adminTrafficFeeEuros 140 ∧
+    evaluateMotorVehicleSpeeding 60 25 = .criminalDayFinesRequired := by
+  decide
+
+/-! ## Case 22: 2026 Inheritance & Gift Tax (PerVL 14, 19 a §) & Transfer Tax (VSVL 6, 20 §) -/
+
+/-- - 2026 Class I inheritance of 100,000 € → `2,800 + 40,000 * 13% = 8,000 €`;
+      29,000 € inheritance → 0 € (below 2026 30,000 € threshold!); 7,000 € gift → 0 € (< 7,500 €)!
+    - Buying a housing-company apartment (200k € cash + 100k € company loan = 300k € debt-free):
+      1.5% transfer tax on full 300k € = 4,500 € (VSVL 20 § 3 mom.); 300k € real estate = 9,000 € (3%)! -/
+theorem case22_inheritance_gift_and_transfer_tax_2026 :
+    inheritanceTax2026Euros .classI 100000 = 8000 ∧
+    inheritanceTax2026Euros .classI 29000 = 0 ∧
+    giftTax2026Euros .classI 7000 = 0 ∧
+    transferTaxCents .housingCompanyShares (euros 200000) (euros 100000) = euros 4500 ∧
+    transferTaxCents .realEstate (euros 300000) = euros 9000 := by
+  decide
+
+/-! ## Case 23: Used Apartment 2-Yr Cutoff (AsKL), Unauthorized Card Payment (MPL) & Debt Adjustment -/
+
+/-- - Used apartment bought from private seller on 1.6.2024: defect noticed 15.6.2026 (> 2 yrs) is barred
+      under AsKL 6:14 § 2 mom., whereas same sale by a real-estate dealer is NOT barred!
+    - Unauthorized 4,000 € card charge with ordinary negligence → consumer pays at most 50 € (MPL 62 §)!
+    - Standard debt adjustment without home retention = 3 years (VJL 30 §)! -/
+theorem case23_housing_payment_and_debt_adjustment :
+    mayInvokeUsedHousingDefect { year := 2024, month := 6, day := 1 }
+      { year := 2026, month := 6, day := 15 } true false false = false ∧
+    mayInvokeUsedHousingDefect { year := 2024, month := 6, day := 1 }
+      { year := 2026, month := 6, day := 15 } true true false = true ∧
+    consumerUnauthorizedLiabilityCents (euros 4000) .ordinaryNegligence false = euros 50 ∧
+    debtAdjustmentProgramYears false = 3 := by
+  decide
+
+/-! ## Case 24: Municipal Council & Review (KuntaL), Equality (Tasa-arvolaki) & Detention (PKL) -/
+
+/-- - Helsinki (pop ~680,000 > 500,000) minimum council size = 79 (odd!, KuntaL 16 §);
+      municipal review deadline from 1.10.2026 = 15.10.2026 (+14 days, KuntaL 138 §).
+    - Gender-discrimination award of 5,000 € satisfies Tasa-arvolaki 11 § bounds (3,240..16,210 €).
+    - Remand hearing at 95 hours is timely, at 97 hours violates PKL 3:5 § (96h hard ceiling)! -/
+theorem case24_municipality_equality_and_detention :
+    minMunicipalCouncilSize 680000 = 79 ∧
+    municipalReviewDeadline { year := 2026, month := 10, day := 1 } =
+      { year := 2026, month := 10, day := 15 } ∧
+    isWithinEqualityCompensationBounds 5000 true = true ∧
+    isRemandHearingTimely 95 = true ∧
+    isRemandHearingTimely 97 = false := by
+  decide
+
+/-! ## Case 25: Corporate Restructuring, Guardianship & Foundations (YSL-san, HolhTL, Säätiölaki) -/
+
+/-- - Restructuring class vote: 4 of 6 creditors holding 700k € of 1M € approve → passes (YSL-san 52 §);
+      2 of 6 creditors holding 700k € fails headcount!
+    - 16-year-old buying a 1,500 € laptop from own summer-job wages binds (HolhTL 25 §), whereas
+      guardian selling ward's real estate requires DVV permit (34 §).
+    - Foundation with 50,000 € capital and useful non-insider purpose is lawful (Säätiölaki 1:2–3 §)! -/
+theorem case25_restructuring_guardianship_and_foundations :
+    let vPass : CreditorClassVote := {
+      creditorsFor := 4, creditorsAgainst := 2
+      claimsForCents := euros 700000, claimsAgainstCents := euros 300000
+    }
+    let vFail : CreditorClassVote := {
+      creditorsFor := 2, creditorsAgainst := 4
+      claimsForCents := euros 700000, claimsAgainstCents := euros 300000
+    }
+    vPass.approves = true ∧
+    vFail.approves = false ∧
+    isWardContractBinding { isLegallyIncompetentOrMinor := true, usesOwnWorkEarningsOrAllowance := true } = true ∧
+    isFoundationFoundingLawful { hasUsefulPurpose := true, foundationalCapitalCents := euros 50000 } = true := by
+  decide
+
+/-! ## Case 26: 2025/2026 Building Act Permit Thresholds (RakL 42 §) & Environmental Permits (YSL 27 §) -/
+
+/-- - 25 m² (80 m³) courtyard sauna is permit-free under RakL 42 §, whereas a 30 m² outbuilding,
+      a 50 m² carport canopy, or any 20 m² residential cabin REQUIRES a building permit! -/
+theorem case26_building_act_and_environment :
+    requiresBuildingPermit (.nonResidentialBuilding 25 80) false = false ∧
+    requiresBuildingPermit (.nonResidentialBuilding 30 80) false = true ∧
+    requiresBuildingPermit (.canopy 45) false = false ∧
+    requiresBuildingPermit (.canopy 50) false = true ∧
+    requiresBuildingPermit .residentialBuilding false = true := by
+  decide
+
+/-! ## Case 27: Patient Advance Directive (PotL 8 §), Free Education (OVL), Kela Leave (SVL) & Telecom (SVPL) -/
+
+/-- - Binding advance directive (*hoitotahto*) bars treatment even in emergency (PotL 8 § 2 mom.).
+    - 17-year-old without upper secondary degree is under compulsory AND free education (OVL 2, 16 §).
+    - Parents of twins receive 404 parental allowance weekdays (SVL 9:6 §); max 63 transferable (9:7 §).
+    - 18-month consumer mobile contract is unlawful (> 12-month cap, SVPL 109 §)! -/
+theorem case27_health_education_kela_and_telecom :
+    isMedicalTreatmentLawful .unconsciousWithPriorRefusalDirective true = false ∧
+    isUnderCompulsoryEducation true 17 17 false = true ∧
+    isEntitledToFreeUpperSecondary 19 false = true ∧
+    totalParentalAllowanceWeekdays 2 = 404 ∧
+    isParentalDayTransferValid 63 = true ∧
+    isConsumerTelecomTermLawful true 18 = false := by
+  decide
+
+/-! ## Case 28: 2026 Product Liability (TuoteVL), Trademarks (TMerkkiL) & Securities/AML -/
+
+/-- - Personal data corruption by defective software is compensable (TuoteVL 8 §, 2026 reform).
+    - Trademark filed 1.4.2026 expires 1.4.2036 (TMerkkiL 30 §); 5 yrs continuous non-use allows revocation.
+    - 25.0% stake is NOT an AML beneficial owner (ResL 1:5 § requires > 25%), whereas crossing 30%
+      in a listed company triggers BOTH flagging (AML-sec 9:5 §) AND a mandatory takeover bid (11:19 §)! -/
+theorem case28_product_trademark_aml_and_securities :
+    isCompensableUnderProductLiability .personalDataDestructionOrCorruption = true ∧
+    trademarkExpiryDate { year := 2026, month := 4, day := 1 } =
+      { year := 2036, month := 4, day := 1 } ∧
+    isBeneficialOwner 2500 2500 false = false ∧
+    triggersFlaggingNotification 295 305 1000 = true ∧
+    triggersMandatoryTakeoverBid 295 305 1000 = true := by
+  decide
+
+/-! ## Case 29: Tax Appeal (VML 64 §), 2026 Alcohol Reform (AlkL) & Child Maintenance (ElatL) -/
+
+/-- - 2026 tax year adjustment claim deadline = 31.12.2029 (VML 64 §).
+    - 7.5% fermented cider allowed in grocery stores, 7.5% distilled long drink restricted to Alko (AlkL 17 §);
+      2.5% beverage exempt from 21:00 curfew (42 § 3 mom.).
+    - 19-year-old university student may qualify for reasonable education support (ElatL 3 § 2 mom.)! -/
+theorem case29_tax_procedure_alcohol_and_child_maintenance :
+    taxAdjustmentDeadline 2026 = { year := 2029, month := 12, day := 31 } ∧
+    maySellInGroceryStore .fermented 75 = true ∧
+    maySellInGroceryStore .distilledOrOther 75 = false ∧
+    isAlcoholRetailHourAllowed 25 23 = true ∧
+    childMaintenanceStatus 19 true = .educationSupportIfReasonable := by
+  decide
+
+/-! ## Case 30: 2026 Reserve Age 65 (AsevelvL 2 §) & Parliamentary D'Hondt Election (VaaliL 89 §) -/
+
+/-- - 64-year-old male Finnish citizen remains in reserve under 2026 AsevelvL 2 § (limit raised to 65!).
+    - Vaalilaki 89 § D'Hondt allocation in a 5-seat district (Party 1: 50k, Party 2: 35k, Party 3: 15k)
+      awards exact seats: Party 1 = 3, Party 2 = 2, Party 3 = 0 (sum = 5)! -/
+theorem case30_conscription_2026_and_dhondt_election :
+    let seats := allocateDHondtSeats
+      [{ partyId := 1, totalVotes := 50000 },
+       { partyId := 2, totalVotes := 35000 },
+       { partyId := 3, totalVotes := 15000 }] 5
+    isLiableForMilitaryService2026 true 64 = true ∧
+    serviceDurationDays .officerOrNCOOrTech = 347 ∧
+    seatsWonBy seats 1 = 3 ∧
+    seatsWonBy seats 2 = 2 ∧
+    seatsWonBy seats 3 = 0 := by
+  decide
+
+/-! ## Case 31: 2026 Co-operation Act (YTL 2, 23 §), Workplace Safety (TTurvL 23 §), Unemployment (TTL-unemp) & TyEL -/
+
+/-- - 45-employee firm falls in the 2026 YTL light regime (20–49); negotiating 12 layoffs requires
+      21 days (3 weeks), whereas a ≤ 90-day lay-off requires 7 days; unremoved serious danger
+      entitles employee to refrain from work (TTurvL 23 §).
+    - Earnings-related allowance of 100 €/day (floor 37.21 €/day) drops to 80 €/day on day 41 and
+      75 €/day on day 171 (TTL-unemp 6:3 a §); 40,000 €/yr salary at age 35 accrues 600 €/yr TyEL pension! -/
+theorem case31_cooperation_safety_unemployment_and_tyel :
+    cooperationScopeTier 45 = .lightRegime20To49 ∧
+    minChangeNegotiationDays2026 12 false = 21 ∧
+    minChangeNegotiationDays2026 12 true = 7 ∧
+    mayLawfullyRefrainFromWork true false = true ∧
+    staggeredDailyAllowanceCents (euros 100) 3721 41 = euros 80 ∧
+    staggeredDailyAllowanceCents (euros 100) 3721 171 = euros 75 ∧
+    annualTyELAccrualCents 35 (euros 40000) = euros 600 := by
+  decide
+
+/-! ## Case 32: 2026 6-Year Permanent Residence (UlkL 56 a, 58 §) & Assembly Act (KokL 7, 14 §) -/
+
+/-- - 32-year-old with 5 years residence fails 2026 UlkL 56 a § (6 years needed!), whereas 6 years +
+      satisfactory Finnish + 2 years work qualifies; 24-month absence abroad triggers revocation (58 §).
+    - Peaceful outdoor demonstration with 2h notice is STILL lawful under KokL 7 §! -/
+theorem case32_aliens_2026_and_assembly :
+    isEligibleForPermanentResidence2026 {
+      continuousResidenceYears := 5, ageYears := 32,
+      satisfactoryLanguageSkill := true, workHistoryYears := 3
+    } = false ∧
+    isEligibleForPermanentResidence2026 {
+      continuousResidenceYears := 6, ageYears := 32,
+      satisfactoryLanguageSkill := true, workHistoryYears := 2
+    } = true ∧
+    triggersAbsenceRevocation 24 = true ∧
+    isDemonstrationNoticeValid 2 false = true ∧
+    isPublicEventNoticeTimely 5 false = true := by
+  decide
+
+/-! ## Case 33: Motor Liability Cap (LVL 38 §), Animal Welfare (EHL 21 §), Fishing Fee (KalL 79 §) & eID -/
+
+/-- - 7,000,000 € motor property claim is capped at 5,000,000 € (LVL 38 §), whereas a 7,000,000 €
+      personal injury claim is paid in FULL (uncapped!).
+    - 35-year-old lure fisher owes the fisheries fee (KalL 79 §), while ice fishing and age 70 are FREE!
+    - Permanent bird/mammal housing without continuous water violates EHL 21 §; BankID (PIN + mobile app)
+      satisfies strong electronic identification (Tunnistuslaki)! -/
+theorem case33_motor_insurance_welfare_fishing_and_eid :
+    motorInsurancePayoutCents false (euros 7000000) = euros 5000000 ∧
+    motorInsurancePayoutCents true (euros 7000000) = euros 7000000 ∧
+    requiresFisheriesManagementFee 35 .lureOrOtherFishing = true ∧
+    requiresFisheriesManagementFee 35 .iceFishing = false ∧
+    requiresFisheriesManagementFee 70 .lureOrOtherFishing = false ∧
+    compliesWithContinuousWaterRule true false false = false ∧
+    meetsStrongAuthFactorRequirement { hasKnowledgeFactor := true, hasPossessionFactor := true } = true := by
+  decide
+
+/-! ## Case 34: Criminal Procedure (ROL 5:13, 8:11 §), Pre-Trial Holding (ETL 6:5 §) & Police Act (PolL 2:10 §) -/
+
+/-- - Detained defendant hearing ceiling = 14 days (without oral prep); 15-month prison sentence CANNOT
+      be imposed in absentia under 2026 ROL 8:11 § (max 12 months!).
+    - Witness holding max = 6h, ordinary suspect = 12h (ETL 6:5 §); police preventive detention at 25h
+      is unlawful (PolL 2:10 §)! -/
+theorem case34_criminal_procedure_pretrial_and_police :
+    detainedMainHearingMaxDays false = 14 ∧
+    isInAbsentiaSentencePermitted 12 (euros 10000) = true ∧
+    isInAbsentiaSentencePermitted 15 (euros 0) = false ∧
+    maxInvestigationHoldingHours .nonSuspect = 6 ∧
+    maxInvestigationHoldingHours .suspectOrdinary = 12 ∧
+    isPolicePreventiveDetentionLawful true 25 = false := by
+  decide
+
+/-! ## Case 35: Child Welfare (LSL 38, 75 §), Social Aid (TTTL 10 §), Housing Allowance (2026) & KEL 20 § -/
+
+/-- - Extended emergency placement max = 60 days; 23-year-old is past mandatory after-care (LSL 75 §, 2026).
+    - 50% TTTL 10 § reduction is overridden to 0% if it endangers indispensable subsistence!
+    - Single adult earning 1,033 €/mo (`thresh = 555+78 = 633 €`, `ded = 200 €`) with 500 € rent (cap 492 €)
+      and 5,000 € assets gets `70% * (492 - 200) = 204 €/mo`, whereas 50,000 € assets → 0 €!
+    - KEL 20 §: 8,000 €/yr national pension with 2,536 €/yr TyEL pension → `8000 - (2536-536)/2 = 7,000 €/yr`! -/
+theorem case35_child_welfare_social_aid_housing_and_kel :
+    maxEmergencyPlacementDays true = 60 ∧
+    isEntitledToMandatoryAfterCare 23 1 = false ∧
+    effectiveBasicAmountCents (euros 500) .refusalPrimaryBenefit50 true = euros 500 ∧
+    monthlyHousingAllowanceEuros 500 492 1033 5000 1 0 = 204 ∧
+    monthlyHousingAllowanceEuros 500 492 1033 50000 1 0 = 0 ∧
+    effectiveNationalPensionEurosYr 8000 2536 = 7000 := by
+  decide
+
+/-! ## Case 36: Forestry (Metsälaki 8, 14 §) & Nature Conservation (Luonnonsuojelulaki 35, 70 §) -/
+
+/-- - Household firewood logging in a 10 § special habitat STILL requires a forest use declaration;
+      filing 9 days before logging is untimely (< 10 days), 14 days is timely!
+    - Sapling stand at 60 cm height (uniform, unthreatened) fulfills Metsälaki 8 § regeneration.
+    - Cumulative significant impact triggers mandatory Natura 2000 assessment (LSL-luonto 35 §)! -/
+theorem case36_forestry_and_nature_conservation :
+    requiresForestUseDeclaration true true = true ∧
+    isForestDeclarationTimely 9 false = false ∧
+    isForestDeclarationTimely 14 false = true ∧
+    isRegenerationFulfilled 60 true true = true ∧
+    requiresNatura2000Assessment false true = true := by
+  decide
+
+/-! ## Case 37: Tobacco Act (53, 74 §), Firearms Act (45 §) & 5-Year Final Tax Limitation (VerotäytL 20 §) -/
+
+/-- - Smoking on a public beach in June (month 6) is prohibited (Tupakkalaki 74 §); age 17 barred from nicotine.
+    - 20-year-old with 18 mo club hobby + 12 mo armed service (`18+6=24 mo`) qualifies for sport handgun (Ampuma-aselaki 45 §)!
+    - 2026 tax claim expires absolutely on 31.12.2031 and is barred on 1.1.2032 (VerotäytL 20 §)! -/
+theorem case37_tobacco_firearms_and_tax_enforcement :
+    mayPurchaseTobaccoOrNicotine 17 = false ∧
+    isSmokingProhibited (.publicBeach 6) = true ∧
+    meetsFirearmAgeAndHobbyRules .sportHandgun 20 18 12 true = true ∧
+    taxFinalLimitationDate 2026 = { year := 2031, month := 12, day := 31 } ∧
+    isPublicTaxClaimEnforceable 2026 { year := 2032, month := 1, day := 1 } false = false := by
+  decide
+
+/-! ## Case 38: Road Haulage (TKSL 32 §), Maritime Cargo (Merilaki 13:30 §) & Aviation Strict Liability (136 §) -/
+
+/-- - 100 kg lost domestic freight worth 5,000 € is capped at `100 × 20 € = 2,000 €` (TKSL 32 §),
+      unless gross negligence pierces the cap to 5,000 €!
+    - 1 heavy 500 kg container at sea: Hague-Visby cap = `max(667, 1000) = 1,000 SDR` (Merilaki 13:30 §)!
+    - Aircraft operator is strictly liable for third-party ground damage, while a registered lessor is exempt! -/
+theorem case38_road_maritime_and_aviation_liability :
+    domesticRoadCarrierLiabilityCents (euros 5000) 100 false = euros 2000 ∧
+    domesticRoadCarrierLiabilityCents (euros 5000) 100 true = euros 5000 ∧
+    maritimeCargoCapSDR 1 500 = 1000 ∧
+    isStrictlyLiableForAviationGroundDamage true false true = true ∧
+    isStrictlyLiableForAviationGroundDamage true true true = false := by
+  decide
+
+/-! ## Case 39: Quarantine (Tartuntatautilaki 60/63 §), 2026 Smoke Alarms (Pelastuslaki 17 §) & Generic Drugs (57 b §) -/
+
+/-- - Quarantine max = 1 mo, isolation max = 2 mo; FMI wildfire warning bars open fire even on own land!
+    - Under 2026 Pelastuslaki 17 §, apartment smoke-alarm maintenance belongs to the building owner!
+    - Prescribed drug at 12.60 € vs cheapest interchangeable at 12.00 € (> 0.50 € corridor) → substitution REQUIRED! -/
+theorem case39_health_rescue_2026_and_medicines :
+    maxInitialDiseaseOrderMonths .quarantine = 1 ∧
+    maxInitialDiseaseOrderMonths .isolation = 2 ∧
+    isOpenFireLawful true false true = false ∧
+    smokeAlarmMaintenanceParty false = .buildingOwner ∧
+    requiresPharmacyGenericSubstitution 1260 1200 false = true ∧
+    requiresPharmacyGenericSubstitution 1250 1200 false = false := by
+  decide
+
+/-! ## Case 40: 2026 Student Income Limit (Opintotukilaki 17 §), ECEC Right (540/2018) & University Study Time -/
+
+/-- - 9 aided study months in 2026 → exact 18,720 € annual free income; cancelling 1 month → 20,800 € (+2,080 €)!
+    - 10-month-old child not receiving full parental allowance has subjective right to municipal ECEC (12 §)!
+    - Combined Bachelor + Master track grants 7 years statutory right to study (Yliopistolaki 40–41 §)! -/
+theorem case40_student_aid_ecec_and_universities :
+    studentAnnualFreeIncomeEuros2026 9 = 18720 ∧
+    studentAnnualFreeIncomeEuros2026 8 = 20800 ∧
+    maxHigherEdAidMonths 360 = 57 ∧
+    hasSubjectiveRightToECEC 10 false false = true ∧
+    statutoryMaxStudyYears .combinedBachelorMaster = 7 := by
+  decide
+
+/-! ## Case 41: Mortgage LTV Cap (LLL 15:11 §), Electricity Outage Compensation (SML 100 §) & Gambling (Arpajaislaki) -/
+
+/-- - First-home buyer buying a 300,000 € apartment (0 pp tightening) may borrow up to 95% = 285,000 €;
+      non-first-home buyer with 5 pp FIN-FSA tightening (85%) may borrow up to 255,000 € (LLL 15:11 §)!
+    - 80-hour power outage (72–119h = 100% tier) with 600 €/yr network fee → 600 € automatic compensation;
+      300-hour outage (200% tier) with 1,500 €/yr network fee → capped at 2,000 € (SML 100 §)!
+    - Unidentified adult cannot gamble legally under Arpajaislaki 14 §! -/
+theorem case41_mortgage_ltv_outage_and_gambling :
+    maxLawfulHousingLoanCents (euros 300000) true 0 = euros 285000 ∧
+    maxLawfulHousingLoanCents (euros 300000) false 5 = euros 255000 ∧
+    electricityOutageCompensationCents (euros 600) 80 = euros 600 ∧
+    electricityOutageCompensationCents (euros 1500) 300 = euros 2000 ∧
+    mayPlayGamblingGame 25 false = false := by
+  decide
+
+/-! ## Case 42: Adoption (AdoptioL), Names (NimiL), Cohabitation (AvopL) & Continuing Power of Attorney -/
+
+theorem case42_family_adoption_names_cohabitation_and_poa :
+    isStandardMinorAdoptionEligible 35 12 false = false ∧
+    isStandardMinorAdoptionEligible 35 12 true = true ∧
+    isForenameCountValid 4 = true ∧
+    qualifiesUnderCohabitationAct true 5 false = true ∧
+    isContinuingPowerOfAttorneyFormallyValid 40 true true 2 = true ∧
+    mustAscertainChildViews 12 false = true := by
+  decide
+
+/-! ## Case 43: Passports (PassiL), Driving Licences (AjokorttiL), Guards (1085/2015) & Maritime SAR -/
+
+theorem case43_passports_licences_guards_and_sar :
+    passportExpiryDate { year := 2026, month := 5, day := 10 } = { year := 2031, month := 5, day := 10 } ∧
+    minDrivingLicenceAge .B = 18 ∧
+    minDrivingLicenceAge .A true = 20 ∧
+    meetsSecurityGuardAgeRange 25 = true ∧
+    meetsSecurityGuardAgeRange 68 = false ∧
+    hasMaritimeRescueDuty true false = true := by
+  decide
+
+/-! ## Case 44: Land Use (AlueidenkäyttöL), Water (VesiL), Mining (KaivosL), Hunting (MetsästysL) & Waste -/
+
+theorem case44_land_water_mining_hunting_and_waste :
+    mayBuildInShorelineZone false false = false ∧
+    requiresWaterActPermit true true = true ∧
+    isSurfaceProspectingPermitted .residentialOrWork 140 = false ∧
+    isHuntingShotLawfulNearBuilding 150 false = true ∧
+    WasteTreatmentTier.preferredOver .recycling .energyRecovery = true := by
+  decide
+
+/-! ## Case 45: Collective Bargaining (TESL 9 §), Workers' Comp (TyTAL 3 §), Young Workers & Workplace Privacy -/
+
+theorem case45_collective_workers_comp_youth_and_privacy :
+    isWithinIndustrialPeaceFineBounds 150000 = true ∧
+    requiresWorkersCompInsurance false (euros 1500) = true ∧
+    mayEmployYoungWorker 14 false true = true ∧
+    capCivilServantNoticeMonths 12 = 6 ∧
+    isWorkplaceDataProcessingLawful false true = false := by
+  decide
+
+/-! ## Case 46: Real Estate Tax (KiintVL 12 §), EV Tax (AutoVL 10 §), Diesel Tax, EU Excise & Prepayment Register -/
+
+theorem case46_property_auto_vehicle_excise_and_prepayment :
+    isLawfulPermanentResidenceTaxRateBps 50 = true ∧
+    qualifiesAsPermanentResidentialBuilding 60 100 = true ∧
+    isZeroEmissionCarTaxExempt 0 = true ∧
+    dieselDailyDrivingPowerTaxTenthsCent false 1850 = 1045 ∧
+    isExciseFreeEUTravellerImport true true false = false ∧
+    mustWithholdOnWorkCompensation true = false := by
+  decide
+
+/-! ## Case 47: Trade Register Late Fee (KRL 25 §), Business Names, FIN-FSA, Food Act & Healthcare Cap -/
+
+theorem case47_trade_register_fiva_food_and_client_fees :
+    tradeRegisterLateFilingFeeEuros 3 false = 300 ∧
+    tradeRegisterLateFilingFeeEuros 3 true = 600 ∧
+    isBusinessNameRevocableForNonUse 5 false = true ∧
+    maxFivaProfitBasedPenaltyCents (euros 500000) = euros 1000000 ∧
+    isFoodBusinessRegistrationTimely 28 = true ∧
+    effectiveHealthcareClientFeeCents 40 (euros 670) (euros 683) (euros 45) = euros 13 := by
+  decide
+
+/-! ## Case 48: Education Transport, Lukio, Language Hysteresis, Free Library & Media Reply -/
+
+theorem case48_education_language_library_and_media :
+    isEntitledToFreeSchoolTransport 5200 = true ∧
+    isBilingualMunicipality true 700 10000 = true ∧
+    isBilingualMunicipality false 700 10000 = false ∧
+    mayChargeLibraryFee .ownCollectionLoanOrReservation = false ∧
+    mustPublishFreeReply true true = true := by
+  decide
+
+/-! ## Case 49: Commercial Agents, Ky Silent Partner Cap, Unfair Business, Consumer Board & Netting -/
+
+theorem case49_commercial_agent_partnership_and_collateral :
+    commercialAgentNoticeMonths 4 = 4 ∧
+    commercialAgentNoticeMonths 9 = 6 ∧
+    partnerMaxDebtLiabilityCents .silentPartner (euros 500000) (euros 10000) = euros 10000 ∧
+    violatesUnfairBusinessPracticesAct true true = true ∧
+    statutoryConsumerBoardProperties.isEnforceableJudgment = false ∧
+    isCloseOutNettingProtectedInInsolvency true = true := by
+  decide
+
+/-! ## Case 50: Investor Compensation (20k €), Deposit Guarantee (100k €), UCITS 10%/20% & Solvency II -/
+
+theorem case50_financial_guarantees_ucits_and_solvency :
+    investorCompensationPayoutCents (euros 30000) false = euros 20000 ∧
+    investorCompensationPayoutCents (euros 10000) false = euros 9000 ∧
+    depositGuaranteePayoutCents (euros 150000) = euros 100000 ∧
+    meetsUCITSSingleCounterpartyLimits (euros 100000) (euros 200000) (euros 1000000) = true ∧
+    meetsSolvencyCapitalRequirement (euros 1200000) (euros 1000000) = true := by
+  decide
+
+/-! ## Case 51: E-Service (3d), Accessibility (14d), Technical API, EIA & Wellbeing County Council -/
+
+theorem case51_digital_admin_eia_and_wellbeing_counties :
+    ordinaryElectronicServiceDate { year := 2026, month := 10, day := 1 } =
+      { year := 2026, month := 10, day := 4 } ∧
+    accessibilityFeedbackDeadline { year := 2026, month := 10, day := 1 } =
+      { year := 2026, month := 10, day := 15 } ∧
+    requiresInterAgencyTechnicalAPI true true = true ∧
+    requiresEnvironmentalImpactAssessment true false = true ∧
+    minWellbeingCountyCouncilSize 450000 = 79 := by
+  decide
+
+/-! ## Case 52: Guarantee Pension Floor, Child Benefit Progression & 0.60 Elderly Care Staffing -/
+
+theorem case52_guarantee_pension_child_benefit_and_sote :
+    monthlyGuaranteePensionCents (euros 986) (euros 700) = euros 286 ∧
+    totalMonthlyChildBenefitCents 2 true = 34632 ∧
+    meetsElderlyCareStaffingRatio 12 20 = true ∧
+    meetsElderlyCareStaffingRatio 11 20 = false ∧
+    mayUsePersonalAssistanceEmployerModel true true true = true := by
+  decide
+
+/-! ## Case 53: Prison Solitary (10d), Restraining Orders (3/6/12m), Crime Damage (200 €) & Delay Remedy -/
+
+theorem case53_prison_restraining_crime_damage_and_delay :
+    maxPrisonDisciplineDays .solitaryConfinement = 10 ∧
+    maxRestrainingOrderMonths .insideFamilyHome = 3 ∧
+    maxRestrainingOrderMonths .electronicallyMonitored = 6 ∧
+    crimeDamagePainSufferingNetCents (euros 1200) = euros 1000 ∧
+    isNarcoticsActivityLawful false = false ∧
+    trialDelayCompensationEuros 3 true = 6500 := by
+  decide
+
+end FinnishLaw.Examples.CaseStudies

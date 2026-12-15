@@ -1,0 +1,803 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1325/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1325"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1325/ajantasa"/>
+                    <FRBRdate date="2014-12-30" name="dateIssued"/>
+                    <FRBRdate date="2014-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1325"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1325/fin@20260804/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1325/fin@20260804"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1325/ajantasa/2026-09-04/fin"/>
+                    <FRBRdate date="2014-12-30" name="dateIssued"/>
+                    <FRBRdate date="2026-09-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260804"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1325/fin@20260804/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1325/fin@20260804.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1325/ajantasa/2026-09-04/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Yhdenvertaisuus" value="/akn/ontology/concept/statute-keyword.5429"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-01-01"/>
+                    <finlex:noteEditorial>ks. L 1347/2014</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/907">907/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-01-01">1.1.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/516">516/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-06-19">19.6.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 26 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/804">804/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-10-01">1.10.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/643">643/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-07-01">1.7.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/1192">1192/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-06-01">1.6.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4, 5, 6, 7, 14, 15, 19, 20, 22, 23 ja 26 §:ää sekä 18 ja 21 §; lis. 6 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/907/swe@">
+                        <finlex:datePublished date="2025-02-27">27.2.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20240907-1.pdf">907/2024</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1325/2014</docNumber>
+                <docTitle>Yhdenvertaisuuslaki</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Lain tarkoitus</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tämän lain tarkoituksena on edistää yhdenvertaisuutta ja ehkäistä syrjintää sekä tehostaa syrjinnän kohteeksi joutuneen oikeusturvaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Tätä lakia sovelletaan julkisessa ja yksityisessä toiminnassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>Lakia ei kuitenkaan sovelleta yksityis- eikä perhe-elämän piiriin kuuluvaan toimintaan eikä uskonnonharjoitukseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Suhde muuhun lainsäädäntöön</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>
+                                    Sukupuoleen perustuvan syrjinnän kiellosta ja sukupuolten välisen tasa-arvon edistämisestä säädetään naisten ja miesten välisestä tasa-arvosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1986/609">(609/1986)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2v20260804" finlex:originalVersion="@20260804" finlex:originalVersionLabel="4.9.2026/804">
+                            <content>
+                                <p>
+                                    Rangaistus syrjinnästä, työsyrjinnästä, kiihottamisesta kansanryhmää vastaan ja törkeästä kiihottamisesta kansanryhmää vastaan säädetään rikoslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001">(39/1889)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_3">
+                            <content>
+                                <p>
+                                    Hyvän tavan vastaisen markkinoinnin kiellosta säädetään kuluttajansuojalaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1978/38">(38/1978)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Määritelmät</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1v20210643" finlex:originalVersion="@20210643" finlex:originalVersionLabel="29.6.2021/643">
+                            <content>
+                                <p>
+                                    <i>Viranomaisella</i>
+                                     tarkoitetaan tässä laissa valtion viranomaisia, hyvinvointialueiden ja hyvinvointiyhtymien viranomaisia, kunnallisia viranomaisia, itsenäisiä julkisoikeudellisia laitoksia ja eduskunnan virastoja sekä Ahvenanmaan maakunnan viranomaisia niiden soveltaessa valtakunnan lainsäädäntöön kuuluvia säädöksiä. Mitä viranomaisesta säädetään, sovelletaan myös muuhun julkista hallintotehtävää hoitavaan.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_2">
+                            <content>
+                                <p>
+                                    <i>Koulutuksen järjestäjällä</i>
+                                     tarkoitetaan tässä laissa sitä, joka järjestää lakiin perustuvaa opetusta tai koulutusta.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_3">
+                            <content>
+                                <p>
+                                    <i>Työnantajalla</i>
+                                     tarkoitetaan tässä laissa sitä, jonka palveluksessa on henkilöitä työsuhteessa tai julkisoikeudellisessa palvelussuhteessa. Mitä tässä laissa säädetään työnantajasta, sovelletaan myös työsopimuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/55#chp_1__sec_7">(55/2001) 1 luvun 7 §:ssä</ref>
+                                     ja merityösopimuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/756#chp_1__sec_8">(756/2011) 1 luvun 8 §:ssä</ref>
+                                     tarkoitettuun käyttäjäyritykseen tämän käyttäessä vuokratyöntekijöihin työnjohto- ja valvontaoikeutta samoin kuin työharjoittelun ja muun vastaavan toiminnan järjestäjään siltä osin kuin tämä käyttää työnjohto- ja valvontaoikeutta.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_4">
+                            <content>
+                                <p>
+                                    <i>Tavaroiden tai palvelujen tarjoajalla</i>
+                                     tarkoitetaan tässä laissa sitä, joka ammattimaisesti tarjoaa tavaroita tai palveluja yleisesti saataville.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_5v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>
+                                    <i>Varhaiskasvatuksen järjestäjällä</i>
+                                     tarkoitetaan tässä laissa sitä, joka järjestää lakiin perustuvaa varhaiskasvatusta.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Yhdenvertaisuuden edistäminen</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Viranomaisen velvollisuus edistää yhdenvertaisuutta</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Viranomaisen on arvioitava, miten sen toiminta vaikuttaa eri väestöryhmiin ja miten yhdenvertaisuus muutoin toteutuu sen toiminnassa, ja ryhdyttävä tarvittaviin toimenpiteisiin yhdenvertaisuuden toteutumisen edistämiseksi. Edistämistoimenpiteiden on oltava viranomaisen toimintaympäristö, voimavarat ja muut olosuhteet huomioon ottaen tehokkaita, tarkoituksenmukaisia ja oikeasuhtaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Viranomaisella on oltava suunnitelma tarvittavista toimenpiteistä yhdenvertaisuuden edistämiseksi. Velvollisuus suunnitelman laatimiseen ei koske evankelis-luterilaista kirkkoa, ortodoksista kirkkoa eikä julkista hallintotehtävää hoitavaa sellaista yksityistä, jonka palveluksessa on säännöllisesti vähemmän kuin 30 henkilöä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Koulutuksen järjestäjän velvollisuus edistää yhdenvertaisuutta</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Koulutuksen järjestäjän ja tämän ylläpitämän oppilaitoksen on arvioitava, miten sen toiminta vaikuttaa eri väestöryhmiin ja miten yhdenvertaisuus muutoin toteutuu sen toiminnassa, ja ryhdyttävä tarvittaviin toimenpiteisiin yhdenvertaisuuden toteutumisen edistämiseksi. Edistämistoimenpiteiden on oltava oppilaitoksen toimintaympäristö, voimavarat ja muut olosuhteet huomioon ottaen tehokkaita, tarkoituksenmukaisia ja oikeasuhtaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Koulutuksen järjestäjän on huolehdittava siitä, että oppilaitoksella on suunnitelma tarvittavista toimenpiteistä yhdenvertaisuuden edistämiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_3">
+                            <content>
+                                <p>Koulutuksen järjestäjän ja tämän ylläpitämän oppilaitoksen on varattava oppilaille ja heidän huoltajilleen sekä opiskelijoille tai heidän edustajilleen mahdollisuus tulla kuulluiksi edistämistoimenpiteistä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6av20240907" finlex:originalVersion="@20240907" finlex:originalVersionLabel="19.12.2024/907">
+                        <num>6 a §</num>
+                        <heading eId="chp_2__sec_6av20240907__headingv20240907">Velvollisuus edistää yhdenvertaisuutta varhaiskasvatuksessa</heading>
+                        <subsection eId="chp_2__sec_6av20240907__subsec_1v20240907">
+                            <content>
+                                <p>Varhaiskasvatuksen järjestäjän ja palveluntuottajan on arvioitava, miten sen toiminta vaikuttaa eri väestöryhmiin ja miten yhdenvertaisuus muutoin toteutuu sen toiminnassa, ja ryhdyttävä tarvittaviin toimenpiteisiin yhdenvertaisuuden toteutumisen edistämiseksi. Edistämistoimenpiteiden on oltava varhaiskasvatuksen toimintaympäristö, voimavarat ja muut olosuhteet huomioon ottaen tehokkaita, tarkoituksenmukaisia ja oikeasuhtaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6av20240907__subsec_2v20240907">
+                            <content>
+                                <p>Varhaiskasvatuksen järjestäjällä ja palveluntuottajalla on oltava suunnitelma tarvittavista toimenpiteistä yhdenvertaisuuden edistämiseksi. Velvoite koskee myös julkista hallintotehtävää hoitavaa sellaista yksityistä, jonka palveluksessa on säännöllisesti vähemmän kuin 30 henkilöä. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6av20240907__subsec_3v20240907">
+                            <content>
+                                <p>Edellä 2 momentissa säädetystä poiketen kunta vastaa siitä, että toimet yhdenvertaisuuden edistämiseksi sen alueella toimivassa perhepäivähoidossa ja kunnallisessa avoimessa varhaiskasvatustoiminnassa sisältyvät kunnan varhaiskasvatusta koskevaan yhdenvertaisuussuunnitelmaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Työnantajan velvollisuus edistää yhdenvertaisuutta</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Työnantajan on eri syrjintäperusteet huomioon ottaen arvioitava yhdenvertaisuuden toteutumista työhönotossa ja työpaikalla. Työnantajan on työpaikan tarpeet huomioon ottaen kehitettävä työoloja sekä niitä toimintatapoja, joita noudatetaan henkilöstöä valittaessa ja henkilöstöä koskevia ratkaisuja tehtäessä. Edistämistoimenpiteiden on oltava toimintaympäristö, voimavarat ja muut olosuhteet huomioon ottaen tehokkaita, tarkoituksenmukaisia ja oikeasuhtaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Työnantajalla, jonka palveluksessa on säännöllisesti vähintään 30 henkilöä, on oltava suunnitelma tarvittavista toimenpiteistä yhdenvertaisuuden edistämiseksi. Lisäksi suunnitelman tulee sisältää selvitys 1 momentissa tarkoitetun arvioinnin johtopäätöksistä. Edistämistoimia ja niiden vaikuttavuutta on käsiteltävä henkilöstön tai heidän edustajiensa kanssa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Työ- tai virkaehtosopimuksen perusteella valitulla luottamusmiehellä tai, jos tällaista ei ole valittu, työsopimuslaissa tarkoitetulla luottamusvaltuutetulla tai muulla sellaisella henkilöstön edustajalla, joka on osallistunut yhdenvertaisuustoimien suunnitteluun, on oikeus pyynnöstä saada tietää, mihin toimiin työnantaja on ryhtynyt yhdenvertaisuuden edistämiseksi työpaikalla. Sama oikeus on myös työsuojeluvaltuutetulla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Syrjinnän ja vastatoimien kiellot</heading>
+                    <section eId="chp_3__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_3__sec_8__heading">Syrjinnän kielto</heading>
+                        <subsection eId="chp_3__sec_8__subsec_1">
+                            <content>
+                                <p>Ketään ei saa syrjiä iän, alkuperän, kansalaisuuden, kielen, uskonnon, vakaumuksen, mielipiteen, poliittisen toiminnan, ammattiyhdistystoiminnan, perhesuhteiden, terveydentilan, vammaisuuden, seksuaalisen suuntautumisen tai muun henkilöön liittyvän syyn perusteella. Syrjintä on kielletty riippumatta siitä, perustuuko se henkilöä itseään vai jotakuta toista koskevaan tosiseikkaan tai oletukseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_2">
+                            <content>
+                                <p>Välittömän ja välillisen syrjinnän lisäksi tässä laissa tarkoitettua syrjintää on häirintä, kohtuullisten mukautusten epääminen sekä ohje tai käsky syrjiä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Positiivinen erityiskohtelu</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>Sellainen oikeasuhtainen erilainen kohtelu, jonka tarkoituksena on tosiasiallisen yhdenvertaisuuden edistäminen taikka syrjinnästä johtuvien haittojen ehkäiseminen tai poistaminen, ei ole syrjintää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Välitön syrjintä</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Syrjintä on välitöntä, jos jotakuta kohdellaan henkilöön liittyvän syyn perusteella epäsuotuisammin kuin jotakuta muuta on kohdeltu, kohdellaan tai kohdeltaisiin vertailukelpoisessa tilanteessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Erilaisen kohtelun oikeuttamisperusteet</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <content>
+                                <p>Erilainen kohtelu ei ole syrjintää, jos kohtelu perustuu lakiin ja sillä muutoin on hyväksyttävä tavoite ja keinot tavoitteen saavuttamiseksi ovat oikeasuhtaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <intro eId="chp_3__sec_11__subsec_2__intro">
+                                <p>Erilainen kohtelu on kuitenkin oikeutettua siinäkin tapauksessa, että kohtelun oikeuttamisperusteista ei ole säädetty, jos kohtelulla on perus- ja ihmisoikeuksien kannalta hyväksyttävä tavoite ja keinot tavoitteen saavuttamiseksi ovat oikeasuhtaisia. Tätä säännöstä ei kuitenkaan sovelleta, kun kyse on:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>julkisen vallan käytöstä tai julkisen hallintotehtävän hoidosta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>itsenäisen ammatin tai elinkeinon harjoittamisen edellytyksistä taikka elinkeinotoiminnan tukemisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>koulutuksen, mukaan lukien erikoistumis- ja uudelleenkoulutuksen, tai ammatillisen ohjauksen saamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>jäsenyydestä tai toiminnasta työntekijä- tai työnantajajärjestössä tai muussa järjestössä, jonka jäsenillä on tietty ammatti, taikka järjestön antamista etuuksista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>erilaisesta kohtelusta etnisen alkuperän perusteella.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Erilaisen kohtelun oikeuttamisperusteet työssä ja työhön otettaessa</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Erilainen kohtelu työsuhteessa ja julkisoikeudellisessa palvelussuhteessa sekä työharjoittelussa ja muussa vastaavassa toiminnassa samoin kuin työhön tai palvelukseen otettaessa on oikeutettua, jos kohtelu perustuu työtehtävien laatua ja niiden suorittamista koskeviin todellisiin ja ratkaiseviin vaatimuksiin ja kohtelu on oikeasuhtaista oikeutettuun tavoitteeseen pääsemiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>Ikään tai asuinpaikkaan perustuva erilainen kohtelu on lisäksi oikeutettua, jos kohtelulla on objektiivisesti ja asianmukaisesti perusteltu työllisyyspoliittinen tai työmarkkinoita koskeva tavoite taikka jos erilainen kohtelu johtuu eläke- tai työkyvyttömyysetuuksien saamisedellytykseksi vahvistetuista ikärajoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Välillinen syrjintä</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Syrjintä on välillistä, jos näennäisesti yhdenvertainen sääntö, peruste tai käytäntö saattaa jonkun muita epäedullisempaan asemaan henkilöön liittyvän syyn perusteella, paitsi jos säännöllä, perusteella tai käytännöllä on hyväksyttävä tavoite ja tavoitteen saavuttamiseksi käytetyt keinot ovat asianmukaisia ja tarpeellisia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Häirintä</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Henkilön tai ihmisryhmän ihmisarvoa tarkoituksellisesti tai tosiasiallisesti loukkaava käyttäytyminen on häirintää, jos loukkaava käyttäytyminen liittyy 8 §:n 1 momentissa tarkoitettuun syyhyn ja käyttäytymisellä luodaan mainitun syyn vuoksi henkilöä tai ihmisryhmää halventava tai nöyryyttävä taikka niitä kohtaan uhkaava, vihamielinen tai hyökkäävä ilmapiiri.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_2">
+                            <content>
+                                <p>Työnantajan menettelyä on pidettävä syrjintänä, jos työnantaja saatuaan tiedon siitä, että työntekijä on joutunut työssään 1 momentissa tarkoitetun häirinnän kohteeksi, laiminlyö ryhtyä käytettävissään oleviin toimiin häirinnän poistamiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_3v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Varhaiskasvatuksen järjestäjän tai palveluntuottajan tai koulutuksen järjestäjän menettelyä on pidettävä syrjintänä, jos varhaiskasvatuksen järjestäjä, palveluntuottaja tai koulutuksen järjestäjä saatuaan tiedon siitä, että lapsi, oppilas tai opiskelija on joutunut toimipaikassa, koulussa tai oppilaitoksessa tai muualla varhaiskasvatuksen järjestäjän, palveluntuottajan tai koulutuksen järjestäjän järjestämässä tilaisuudessa tai toiminnassa 1 momentissa tarkoitetun häirinnän kohteeksi, laiminlyö ryhtyä käytettävissään oleviin toimiin häirinnän poistamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Kohtuulliset mukautukset vammaisten ihmisten yhdenvertaisuuden toteuttamiseksi</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Viranomaisen, koulutuksen järjestäjän, työnantajan sekä tavaroiden tai palvelujen tarjoajan on tehtävä asianmukaiset ja kulloisessakin tilanteessa tarvittavat kohtuulliset mukautukset, jotta vammainen henkilö voi yhdenvertaisesti muiden kanssa käyttää viranomaisen palveluita sekä saada koulutusta, työtä ja yleisesti tarjolla olevia tavaroita ja palveluita samoin kuin suoriutua työtehtävistä ja edetä työuralla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_2v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Mukautusten kohtuullisuutta arvioitaessa otetaan ensisijaisesti huomioon vammaisen ihmisen tarpeet ja lisäksi 1 momentissa tarkoitetun toimijan koko, taloudellinen asema, toiminnan luonne ja laajuus sekä mukautusten arvioidut kustannukset ja mukautuksia varten saatavissa oleva tuki.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_3">
+                            <content>
+                                <p>Työnantajan on pyynnöstä viipymättä annettava kirjallinen selvitys menettelynsä perusteista vammaiselle, joka katsoo kohtuullisten mukautusten epäämisen vuoksi tulleensa syrjityksi työtä tai virkaa hakiessaan taikka työ- tai virkasuhteessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Vastatoimien kielto</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Henkilöä ei saa kohdella epäsuotuisasti eikä hänelle kielteisiä seurauksia aiheuttavalla tavalla sen vuoksi, että hän on vedonnut tässä laissa säädettyihin oikeuksiin tai velvollisuuksiin, osallistunut syrjintää koskevan asian selvittämiseen taikka ryhtynyt muihin toimenpiteisiin yhdenvertaisuuden turvaamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Syrjivän työpaikkailmoittelun kielto</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Työnantaja ei saa avoimesta työpaikasta, virasta tai tehtävästä ilmoittaessaan oikeudettomasti edellyttää hakijoilta tässä laissa tarkoitettuja henkilöön liittyviä ominaisuuksia tai seikkoja.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Valvonta</heading>
+                    <section eId="chp_4__sec_18v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                        <num>18 §</num>
+                        <heading eId="chp_4__sec_18v20221192__headingv20221192">Valvontaviranomaiset</heading>
+                        <subsection eId="chp_4__sec_18v20221192__subsec_1v20221192">
+                            <content>
+                                <p>Tämän lain noudattamista valvovat yhdenvertaisuusvaltuutettu, yhdenvertaisuus- ja tasa-arvolautakunta sekä työsuojeluviranomaiset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18v20221192__subsec_2v20221192">
+                            <content>
+                                <p>
+                                    Tämän lain noudattamista työelämässä valvovat yhdenvertaisuusvaltuutettu ja työsuojeluviranomaiset. Mainittujen viranomaisten tehtävistä ja toimivaltuuksista säädetään lisäksi yhdenvertaisuusvaltuutetusta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/1326">(1326/2014)</ref>
+                                     ja työsuojelun valvonnasta ja työpaikan työsuojeluyhteistoiminnasta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2006/44">(44/2006)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18v20221192__subsec_3v20221192">
+                            <content>
+                                <p>Eduskuntaan ja eduskunnan toimielimiin tämän lain säännöksiä valvonnasta sovelletaan vain, jos kysymys on eduskunnan tai sen toimielimen toiminnasta viranomaisena tai työnantajana.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18v20221192__subsec_4v20221192">
+                            <content>
+                                <p>Tämän lain säännöksiä valvonnasta ei sovelleta tasavallan presidentin, valtioneuvoston yleisistunnon, valtioneuvoston oikeuskanslerin eikä eduskunnan oikeusasiamiehen toimintaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18v20221192__subsec_5v20221192">
+                            <content>
+                                <p>Tämän lain säännöksiä valvonnasta ei sovelleta tuomioistuinten ja muiden lainkäyttöelinten toimintaan, jos kysymys on niiden lainkäyttötoiminnasta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_4__sec_19__heading">Yhdenvertaisuusvaltuutetun tehtävät ja toimivalta</heading>
+                        <subsection eId="chp_4__sec_19__subsec_1">
+                            <intro eId="chp_4__sec_19__subsec_1__intro">
+                                <p>Yhdenvertaisuusvaltuutettu voi tämän lain soveltamisalalla:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_19__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>avustaa syrjinnän uhriksi joutuneita henkilöitä näiden tekemiä syrjintävalituksia tutkittaessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_19__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>avustaa 5–7 §:ssä tarkoitettujen edistämistoimenpiteiden suunnittelussa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_19__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>antaa yleisiä suosituksia syrjinnän ehkäisemiseksi ja yhdenvertaisuuden edistämiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_19__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>ryhtyä toimenpiteisiin sovinnon aikaansaamiseksi tämän lain noudattamista koskevassa asiassa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_19__subsec_2v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Valtuutettu voi antaa yksittäistapauksessa perustellun kannanoton tämän lain vastaisen menettelyn ennaltaehkäisemiseksi taikka sellaisen jatkamisen tai uusimisen estämiseksi, jollei kyse ole työ- tai virkaehtosopimuksen tulkinnasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_19__subsec_3v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Yhdenvertaisuusvaltuutetun muista yhdenvertaisuuden edistämiseen ja syrjinnän ehkäisemiseen liittyvistä tehtävistä säädetään yhdenvertaisuusvaltuutetusta annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20__heading">Yhdenvertaisuus- ja tasa-arvolautakunnan tehtävät ja toimivalta</heading>
+                        <subsection eId="chp_4__sec_20__subsec_1">
+                            <content>
+                                <p>Yhdenvertaisuus- ja tasa-arvolautakunta vahvistaa osapuolten välisen sovinnon syrjintää tai vastatoimia koskevassa asiassa, jollei sovinto ole lain vastainen tai selvästi kohtuuton taikka loukkaa sivullisen oikeutta. Sovinto, jonka lautakunta on vahvistanut, pannaan täytäntöön kuten lainvoimainen tuomio.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_2v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Yhdenvertaisuus- ja tasa-arvolautakunta voi yhdenvertaisuusvaltuutetun pyynnöstä antaa lausunnon tämän lain tulkinnan tai tavoitteiden kannalta merkittävästä asiasta, jollei asia koske työ- tai virkaehtosopimuksen tulkintaa. Lautakunta voi tuomioistuimen tai muun viranomaisen taikka yhdenvertaisuutta edistävän yhteisön pyynnöstä antaa lausunnon tämän lain tulkinnan tai tavoitteiden kannalta merkittävästä asiasta, jollei asia koske lain soveltamista työelämässä taikka työ- tai virkaehtosopimuksen tulkintaa. Työsuojeluviranomaisen oikeudesta pyytää lautakunnalta lausuntoa säädetään 22 §:n 3 momentissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_3v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Yhdenvertaisuus- ja tasa-arvolautakunta voi muissa kuin työelämää koskevissa asioissa kieltää asianomaista jatkamasta tai uusimasta syrjintää tai vastatoimia, määrätä tämän ryhtymään kohtuullisessa määräajassa toimenpiteisiin tässä laissa säädettyjen velvollisuuksien täyttämiseksi taikka suosittaa hyvityksen maksamista syrjinnän tai vastatoimien kohteeksi joutuneelle. Lautakunta voi asettaa antamansa kiellon tai määräyksen tehosteeksi uhkasakon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21v20221192__headingv20221192">Asian saattaminen yhdenvertaisuus- ja tasa-arvolautakunnan käsiteltäväksi</heading>
+                        <subsection eId="chp_4__sec_21v20221192__subsec_1v20221192">
+                            <content>
+                                <p>Sovinnon osapuolet yhdessä tai yhdenvertaisuusvaltuutettu osapuolten suostumuksella voivat hakea yhdenvertaisuus- ja tasa-arvolautakunnalta sovinnon vahvistamista syrjinnän tai vastatoimien kiellon vastaista menettelyä koskevassa asiassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20221192__subsec_2v20221192">
+                            <content>
+                                <p>Se, joka katsoo joutuneensa syrjityksi tai vastatoimien kohteeksi, yhdenvertaisuusvaltuutettu tai yhdenvertaisuutta edistävä yhteisö voi saattaa syrjintää tai vastatoimia koskevan asian yhdenvertaisuus- ja tasa-arvolautakunnan käsiteltäväksi 20 §:n 3 momentissa tarkoitettuja toimenpiteitä varten. Jos asiassa on edellä tarkoitettu asianomistaja, asian voi viedä lautakunnan käsittelyyn vain hänen suostumuksellaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20221192__subsec_3v20221192">
+                            <content>
+                                <p>Yhdenvertaisuusvaltuutettu voi saattaa 5, 6 ja 6 a §:ssä säädettyjen suunnitteluvelvoitteiden laiminlyöntiä koskevan asian yhdenvertaisuus- ja tasa-arvolautakunnan käsiteltäväksi 20 §:n 3 momentissa tarkoitettuja toimenpiteitä varten.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20221192__subsec_4v20221192">
+                            <content>
+                                <p>Yhdenvertaisuusvaltuutettu tai se, joka katsoo joutuneensa syrjityksi tai vastatoimien kohteeksi, voi saattaa 5 §:n 1 momentissa, 6 §:n 1 momentissa ja 6 a §:n 1 momentissa säädettyjen velvoitteiden laiminlyöntiä koskevan asian yhdenvertaisuus- ja tasa-arvolautakunnan käsiteltäväksi 20 §:n 3 momentissa tarkoitettuja toimenpiteitä varten.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20221192__subsec_5v20221192">
+                            <content>
+                                <p>
+                                    Asian käsittelystä yhdenvertaisuus- ja tasa-arvolautakunnassa säädetään yhdenvertaisuus- ja tasa-arvolautakunnasta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/1327">(1327/2014)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22__heading">Työsuojeluviranomaisen tehtävät ja toimivalta</heading>
+                        <subsection eId="chp_4__sec_22__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Työsuojeluviranomainen valvoo tämän lain noudattamista työelämässä. Valvonnasta säädetään tämän lain lisäksi työsuojelun valvonnasta ja työpaikan työsuojeluyhteistoiminnasta annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22__subsec_2v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Työsuojeluviranomainen ryhtyy työsuojelun valvonnasta ja työpaikan työsuojeluyhteistyöstä annetussa laissa säädettyihin sellaisiin toimenpiteisiin, joihin sille yksittäistapauksessa tehty syrjintäilmoitus antaa aihetta, ja tiedottaa ilmoituksen tehneelle yhdenvertaisuusvaltuutetun tehtävästä edistää sovintoa ja avustaa syrjinnän uhriksi joutuneita. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22__subsec_3">
+                            <content>
+                                <p>Työsuojeluviranomainen voi pyytää yhdenvertaisuusvaltuutetulta tai yhdenvertaisuus- ja tasa-arvolautakunnalta lausunnon tämän lain tulkinnasta ja soveltamisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Oikeusturva ja seuraamukset</heading>
+                    <section eId="chp_5__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_5__sec_23__heading">Hyvitys</heading>
+                        <subsection eId="chp_5__sec_23__subsec_1v20221192" finlex:originalVersion="@20221192" finlex:originalVersionLabel="20.12.2022/1192">
+                            <content>
+                                <p>Syrjinnän tai vastatoimien kohteeksi joutuneella on oikeus saada hyvitys siltä viranomaiselta, työnantajalta, varhaiskasvatuksen järjestäjältä tai palveluntuottajalta, koulutuksen järjestäjältä taikka tavaroiden tai palveluiden tarjoajalta, joka on tämän lain vastaisesti syrjinyt häntä tai kohdistanut häneen vastatoimia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_23__subsec_2">
+                            <content>
+                                <p>
+                                    Hyvityksen saaminen ei estä saamasta korvausta vahingonkorvauslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>
+                                     tai muun lain mukaan.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_5__sec_24__heading">Hyvityksen määrä</heading>
+                        <subsection eId="chp_5__sec_24__subsec_1">
+                            <content>
+                                <p>Hyvityksen tulee olla oikeudenmukaisessa suhteessa teon vakavuuteen. Teon vakavuutta arvioidaan ottamalla huomioon rikkomuksen laatu, laajuus ja kesto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_24__subsec_2">
+                            <content>
+                                <p>Hyvitystä määrättäessä on otettava huomioon mahdollinen samasta teosta muun lain nojalla henkilöön kohdistuvan loukkauksen vuoksi tuomittu tai maksettavaksi määrätty korvaus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_24__subsec_3">
+                            <content>
+                                <p>Hyvitystä voidaan kohtuullistaa tai se voidaan jättää määräämättä, jos hyvitys muodostuisi kohtuuttomaksi ottaen erityisesti huomioon kieltoa rikkoneen pyrkimykset estää tai poistaa menettelyn vaikutukset ja kiellon rikkojan taloudellinen asema.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_5__sec_25__heading">Syrjivät ehdot</heading>
+                        <subsection eId="chp_5__sec_25__subsec_1">
+                            <content>
+                                <p>Syrjivä tai vastatoimien kiellon vastainen sopimusehto sekä yrityksen, yhdistyksen ja säätiön sääntöjen syrjivä tai vastatoimen kiellon vastainen määräys on mitätön.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_2">
+                            <content>
+                                <p>Tuomioistuin voi muuttaa sopimusta tai määrätä sen raukeamaan, jos 1 momentissa tarkoitettu sopimusehto on sellainen, että sopimuksen jääminen voimaan muilta osin muuttumattomana ei ole ehdon huomioon ottamatta jättämisen vuoksi kohtuullista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_26">
+                        <num>26 §</num>
+                        <heading eId="chp_5__sec_26__heading">Hyvitystä tai syrjiviä ehtoja koskeva vaatimus</heading>
+                        <subsection eId="chp_5__sec_26__subsec_1">
+                            <content>
+                                <p>Hyvitystä sekä syrjivien ehtojen mitättömäksi julistamista voi käräjäoikeudessa vaatia se, joka katsoo joutuneensa syrjityksi tai vastatoimien kohteeksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_26__subsec_2">
+                            <content>
+                                <p>Hyvitystä ja syrjivien ehtojen mitättömäksi julistamista on vaadittava kahden vuoden kuluessa syrjivästä tai vastatoimien kiellon vastaisesta menettelystä. Työhönottotilanteissa vaatimus on kuitenkin esitettävä vuoden kuluessa siitä, kun syrjäytetty työnhakija on saanut tiedon valintapäätöksestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_26__subsec_3v20260516" finlex:originalVersion="@20260516" finlex:originalVersionLabel="16.6.2026/516">
+                            <content>
+                                <p>Asian vireilletulo yhdenvertaisuus- ja tasa-arvolautakunnassa keskeyttää 2 momentissa säädetyn määräajan kulumisen. Määräaika alkaa kulua uudelleen, kun asia on ratkaistu lainvoimaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_26__subsec_4v20260516" finlex:originalVersion="@20260516" finlex:originalVersionLabel="16.6.2026/516">
+                            <content>
+                                <p>Lisäksi 2 momentissa säädetyn määräajan kuluminen keskeytyy yhdenvertaisuusvaltuutetun johdolla käytävän sovintomenettelyn ajaksi. Yhdenvertaisuusvaltuutetun tulee antaa sovintomenettelyn aloittamisesta ja päättymisestä ilmoitus osapuolille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_6__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_6__sec_27__heading">Yhdenvertaisuusvaltuutetun kuuleminen</heading>
+                        <subsection eId="chp_6__sec_27__subsec_1">
+                            <content>
+                                <p>
+                                    Tuomioistuimen on sen käsiteltävänä olevassa, tämän lain soveltamista koskevassa asiassa varattava yhdenvertaisuusvaltuutetulle mahdollisuus tulla kuulluksi siltä osin kuin asia kuuluu valtuutetun toimivaltaan. Syyttäjän on ennen syytteen nostamista 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_11__sec_11">rikoslain 11 luvun 11 §:ssä</ref>
+                                     tarkoitetusta rikoksesta varattava valtuutetulle mahdollisuus tulla kuulluksi.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_6__sec_28__heading">Todistustaakka</heading>
+                        <subsection eId="chp_6__sec_28__subsec_1">
+                            <content>
+                                <p>Vireillepanijan on syrjintää tai vastatoimia koskevaa asiaa tuomioistuimessa tai muussa viranomaisessa käsiteltäessä esitettävä selvitystä seikoista, joihin vaatimus perustuu. Jos asiaa käsiteltäessä esitettyjen selvitysten perusteella voidaan olettaa syrjinnän tai vastatoimien kieltoa rikotun, vastapuolen on kumotakseen oletuksen osoitettava, että kieltoa ei ole rikottu. Mitä tässä pykälässä säädetään, ei sovelleta rikosasian käsittelyssä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_29" finlex:entryIntoForce="true" finlex:vsId="1325/2014">
+                        <num>29 §</num>
+                        <heading eId="chp_6__sec_29__heading">Voimaantulo</heading>
+                        <subsection eId="chp_6__sec_29__subsec_1">
+                            <content>
+                                <p>Tämän lain voimaantulosta säädetään erikseen lailla.</p>
+                            </content>
+                        </subsection>
+                        <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            <content>
+                                <p>
+                                    Tämä laki on voimassa L:n 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/1347">1347/2014</ref>
+                                     mukaisesti 1.1.2015 alkaen.
+                                </p>
+                            </content>
+                        </hcontainer>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/19">HE 19/2014</ref>
+                        </p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/111">HE 111/2014</ref>
+                        </p>
+                        <p>TyVM 11/2014</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+223/2014">EV 223/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20210643" name="entryIntoForce">
+                    <heading>29.6.2021/643:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 2021.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/241">HE 241/2020</ref>, StVM 16/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+111/2021">EV 111/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20221192" name="entryIntoForce">
+                    <heading>20.12.2022/1192:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 2023.</p>
+                        <p>Jos asia on tämän lain voimaan tullessa vireillä yhdenvertaisuus- ja tasa-arvolautakunnassa, 26 §:n 2 momentissa säädetyn määräajan kuluminen keskeytyy 26 §:n 3 momentissa tarkoitetulla tavalla, kun laki tulee voimaan.</p>
+                        <p>Lain 6 a §:n 2 momentissa tarkoitettujen suunnitelmien tulee olla laadittuina kahden vuoden kuluessa tämän lain voimaantulosta.</p>
+                        <p>Lain 7 §:n 2 momentissa tarkoitettuun suunnitelmaan tulee kirjata selvitys 1 momentissa tarkoitetun arvioinnin johtopäätöksistä kahden vuoden kuluessa tämän lain voimaantulosta.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/148">HE 148/2022</ref>, TyVM 14/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+189/2022">EV 189/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20240907" name="entryIntoForce">
+                    <heading>19.12.2024/907:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                        <p>Lain 6 a §:ssä mainittujen suunnitelmien tulee olla laadittuina vuoden kuluessa tämän lain voimaantulosta.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/105">HE 105/2024</ref>, TyVM 10/2024, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+108/2024">EV 108/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260516" name="entryIntoForce">
+                    <heading>16.6.2026/516:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 19 päivänä kesäkuuta 2026.</p>
+                        <p>Tämän lain voimaan tullessa vireillä olleeseen asiaan sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/45">HE 45/2026</ref>, TyVM 2/2026, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+74/2026">EV 74/2026</a>, Neuvoston direktiivi 2024/1499/EU  (32024L1499); EUVL L, 29.5.2024
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260804" name="entryIntoForce">
+                    <heading>4.9.2026/804:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä lokakuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/21">HE 21/2026</ref>, LaVM 13/2026, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+88/2026">EV 88/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

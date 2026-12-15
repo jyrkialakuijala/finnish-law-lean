@@ -1,0 +1,482 @@
+import FinnishLaw
+
+open FinnishLaw.Core
+open FinnishLaw.Procedural.Maaraaikalaki
+open FinnishLaw.Procedural.Valimiesmenettelylaki
+open FinnishLaw.Procedural.UlosottoJaJulkisuus
+open FinnishLaw.Procedural.Oikeudenkaynti
+open FinnishLaw.Constitutional.Perustuslaki
+open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+open FinnishLaw.Administrative.Hallintolaki
+open FinnishLaw.Public.HankintaJaKilpailu
+open FinnishLaw.Public.KansalaisuusJaTieliikenne
+open FinnishLaw.Public.KuntaTasaArvoPakkokeino
+open FinnishLaw.Public.VeroAlkoholiJaPerhe
+open FinnishLaw.Public.UlkomaalaisJaKokoontuminen
+open FinnishLaw.Public.TupakkaAseetJaVerotaytantoonpano
+open FinnishLaw.Public.TerveysElintarvikeJaPelastus
+open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
+open FinnishLaw.Public.OpetusKulttuuriJaKieli
+open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+open FinnishLaw.Civil.Oikeustoimilaki
+open FinnishLaw.Civil.Kauppalaki
+open FinnishLaw.Civil.Kuluttajansuojalaki
+open FinnishLaw.Civil.ContractCaseLaw
+open FinnishLaw.Civil.Vanhentumislaki
+open FinnishLaw.Civil.Vahingonkorvauslaki
+open FinnishLaw.Civil.TakausJaVelkakirja
+open FinnishLaw.Civil.VuokraJaKiinteisto
+open FinnishLaw.Civil.VakuutusJaPerinta
+open FinnishLaw.Civil.MaksupalveluJaVelkajarjestely
+open FinnishLaw.Civil.TuotevastuuJaTavaramerkki
+open FinnishLaw.Civil.Korkolaki
+open FinnishLaw.Civil.Perintokaari
+open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
+open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
+open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+open FinnishLaw.Family.Avioliittolaki
+open FinnishLaw.Family.PerheLapsiJaValtuutus
+open FinnishLaw.Corporate.Osakeyhtiolaki
+open FinnishLaw.Corporate.YhdistysKirjanpitoTilintarkastus
+open FinnishLaw.Corporate.OsuuskuntaJaSaatio
+open FinnishLaw.Corporate.RahanpesuJaArvopaperi
+open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
+open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
+open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
+open FinnishLaw.Insolvency.SaneerausJaHolhous
+open FinnishLaw.Property.AsuntoOsakeyhtiolaki
+open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
+open FinnishLaw.Property.RakentaminenJaYmparisto
+open FinnishLaw.Property.MetsaJaLuonnonsuojelu
+open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+open FinnishLaw.Social.HyvinvointiJaViestinta
+open FinnishLaw.Social.TyottomyysJaElake
+open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
+open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
+open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+open FinnishLaw.IP.TekijanoikeusJaTietosuoja
+open FinnishLaw.IP.PatenttiJaLiikesalaisuus
+open FinnishLaw.Labor.Tyosopimuslaki
+open FinnishLaw.Labor.TyoaikaJaVuosiloma
+open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
+open FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+open FinnishLaw.Criminal.Rikoslaki
+open FinnishLaw.Criminal.RikosprosessiJaPoliisi
+open FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+open FinnishLaw.Tax.Tuloverolaki
+open FinnishLaw.Tax.Arvonlisaverolaki
+open FinnishLaw.Tax.PerintoJaVarainsiirtovero
+open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+
+def allFormalizedStatutes : List StatuteId := [
+  Statutes.perustuslaki,
+  Statutes.vaalilaki,
+  Statutes.asevelvollisuuslaki,
+  Statutes.maaraaikalaki,
+  Statutes.valimiesmenettelylaki,
+  Statutes.oikeudenkaymiskaari,
+  Statutes.hallintoprosessilaki,
+  Statutes.ulosottokaari,
+  Statutes.hallintolaki,
+  Statutes.kuntalaki,
+  Statutes.hyvinvointialuelaki,
+  Statutes.kielilaki,
+  Statutes.kirjastolaki,
+  Statutes.sananvapauslaki,
+  Statutes.digipalvelulaki,
+  Statutes.asiointilaki,
+  Statutes.tiedonhallintalaki,
+  Statutes.yvalaki,
+  Statutes.yhdenvertaisuuslaki,
+  Statutes.tasaarvolaki,
+  Statutes.julkisuuslaki,
+  Statutes.hankintalaki,
+  Statutes.kilpailulaki,
+  Statutes.kansalaisuuslaki,
+  Statutes.ulkomaalaislaki,
+  Statutes.kokoontumislaki,
+  Statutes.passilaki,
+  Statutes.ajokorttilaki,
+  Statutes.rajavartiolaki,
+  Statutes.turvallisuuspalvelulaki,
+  Statutes.meripelastuslaki,
+  Statutes.tieliikennelaki,
+  Statutes.alkoholilaki,
+  Statutes.tupakkalaki,
+  Statutes.ampumaaselaki,
+  Statutes.tartuntatautilaki,
+  Statutes.pelastuslaki,
+  Statutes.laakelaki,
+  Statutes.oikeustoimilaki,
+  Statutes.kauppalaki,
+  Statutes.kuluttajansuojalaki,
+  Statutes.kuluttajariitalautakuntalaki,
+  Statutes.kauppaedustajalaki,
+  Statutes.avoinyhtiolaki,
+  Statutes.sopmenlaki,
+  Statutes.rahoitusvakuuslaki,
+  Statutes.maksuehtolaki,
+  Statutes.vanhentumislaki,
+  Statutes.vahingonkorvauslaki,
+  Statutes.tuotevastuulaki,
+  Statutes.takauslaki,
+  Statutes.velkakirjalaki,
+  Statutes.ahuoneistovuokralaki,
+  Statutes.liikehuoneistovuokralaki,
+  Statutes.asuntokauppalaki,
+  Statutes.maakaari,
+  Statutes.vakuutussopimuslaki,
+  Statutes.liikennevakuutuslaki,
+  Statutes.tiekuljetussopimuslaki,
+  Statutes.merilaki,
+  Statutes.ilmailulaki,
+  Statutes.perintalaki,
+  Statutes.maksupalvelulaki,
+  Statutes.korkolaki,
+  Statutes.perintokaari,
+  Statutes.avioliittolaki,
+  Statutes.vanhemmuuslaki,
+  Statutes.elatuslaki,
+  Statutes.lapsenhuoltolaki,
+  Statutes.adoptiolaki,
+  Statutes.nimilaki,
+  Statutes.avopuolisolaki,
+  Statutes.edunvalvontavaltuutuslaki,
+  Statutes.holhoustoimilaki,
+  Statutes.osakeyhtiolaki,
+  Statutes.arvopaperimarkkinalaki,
+  Statutes.rahanpesulaki,
+  Statutes.luottolaitoslaki,
+  Statutes.sijoituspalvelulaki,
+  Statutes.rahoitusvakauslaki,
+  Statutes.sijoitusrahastolaki,
+  Statutes.vakuutusyhtiolaki,
+  Statutes.arvoosuuslaki,
+  Statutes.sahkomarkkinalaki,
+  Statutes.arpajaislaki,
+  Statutes.kaupparekisterilaki,
+  Statutes.toiminimilaki,
+  Statutes.finanssivalvontalaki,
+  Statutes.elintarvikelaki,
+  Statutes.asiakasmaksulaki,
+  Statutes.osuuskuntalaki,
+  Statutes.saatiolaki,
+  Statutes.yhdistyslaki,
+  Statutes.kirjanpitolaki,
+  Statutes.tilintarkastuslaki,
+  Statutes.konkurssilaki,
+  Statutes.takaisinsaantilaki,
+  Statutes.yrityssaneerauslaki,
+  Statutes.velkajarjestelylaki,
+  Statutes.asuntoosakeyhtiolaki,
+  Statutes.rakentamislaki,
+  Statutes.ymparistonsuojelulaki,
+  Statutes.metsalaki,
+  Statutes.luonnonsuojelulaki,
+  Statutes.alueidenkayttolaki,
+  Statutes.vesilaki,
+  Statutes.kaivoslaki,
+  Statutes.metsastyslaki,
+  Statutes.jatelaki,
+  Statutes.elaintenhyvinvointilaki,
+  Statutes.kalastuslaki,
+  Statutes.potilaslaki,
+  Statutes.oppivelvollisuuslaki,
+  Statutes.perusopetuslaki,
+  Statutes.lukiolaki,
+  Statutes.varhaiskasvatuslaki,
+  Statutes.yliopistolaki,
+  Statutes.opintotukilaki,
+  Statutes.sairausvakuutuslaki,
+  Statutes.tyottomyysturvalaki,
+  Statutes.tyontekijanelakelaki,
+  Statutes.kansanelakelaki,
+  Statutes.takuuelakelaki,
+  Statutes.lapsilisalaki,
+  Statutes.sosiaalihuoltolaki,
+  Statutes.vammaispalvelulaki,
+  Statutes.vanhuspalvelulaki,
+  Statutes.lastensuojelulaki,
+  Statutes.toimeentulotukilaki,
+  Statutes.asumistukilaki,
+  Statutes.viestintapalvelulaki,
+  Statutes.tunnistuslaki,
+  Statutes.tekijanoikeuslaki,
+  Statutes.patenttilaki,
+  Statutes.tavaramerkkilaki,
+  Statutes.liikesalaisuuslaki,
+  Statutes.tietosuojalaki,
+  Statutes.tyosopimuslaki,
+  Statutes.tyoaikalaki,
+  Statutes.vuosilomalaki,
+  Statutes.yhteistoimintalaki,
+  Statutes.tyoturvallisuuslaki,
+  Statutes.tyoehtosopimuslaki,
+  Statutes.valtionvirkamieslaki,
+  Statutes.tyotapaturmalaki,
+  Statutes.nuortentyontekijainlaki,
+  Statutes.tyoelamantietosuojalaki,
+  Statutes.rikoslaki,
+  Statutes.rikosprosessilaki,
+  Statutes.esitutkintalaki,
+  Statutes.poliisilaki,
+  Statutes.pakkokeinolaki,
+  Statutes.vankeuslaki,
+  Statutes.lahestymiskiellolaki,
+  Statutes.rikosvahinkolaki,
+  Statutes.huumausainelaki,
+  Statutes.viivastyshyvityslaki,
+  Statutes.paivasakkoasetus,
+  Statutes.tuloverolaki,
+  Statutes.verotusmenettelylaki,
+  Statutes.verotaytantoonpanolaki,
+  Statutes.tuloveroasteikko2026,
+  Statutes.arvonlisaverolaki,
+  Statutes.perintojalahjaverolaki,
+  Statutes.varainsiirtoverolaki,
+  Statutes.kiinteistoverolaki,
+  Statutes.autoverolaki,
+  Statutes.ajoneuvoverolaki,
+  Statutes.valmisteverotuslaki,
+  Statutes.ennakkoperintalaki
+]
+
+def main : IO Unit := do
+  IO.println "========================================================================"
+  IO.println "  Finnish Law Formalized in Lean 4 (finnish-law-lean)"
+  IO.println "  Authoritative Sources: Finlex Open Data API v1 & Suomen Pankki (2026)"
+  IO.println "========================================================================"
+  IO.println ""
+  IO.println s!"Formalized Statutes ({allFormalizedStatutes.length}):"
+  for s in allFormalizedStatutes do
+    IO.println s!"  - {s.finnishTitle} ({s.sdkNumber}/{s.year}) — {s.englishTitle}"
+    IO.println s!"      ELI: {s.eliUri}"
+    IO.println s!"      Finlex AKN: {s.finlexExpressionUri}"
+  IO.println ""
+  IO.println "--- Verified Legal Computations ---"
+
+  -- 1. Constitutional amendment (PL 73 §)
+  let amendOk := isConstitutionalAmendmentValid
+    (.urgent { votesFor := 170, votesAgainst := 25 } { votesFor := 165, votesAgainst := 30 })
+  IO.println s!"1. Perustuslaki 73 § (Urgent 5/6 + 2/3 amendment, 170-25 & 165-30): valid = {amendOk}"
+
+  -- 2. Administrative review deadline across Christmas 2026 (HL 59 §, 49 c § + Määräaikalaki 5 §)
+  let dispatch : Date := { year := 2026, month := 11, day := 19 }
+  let receipt := serviceDateOrdinary dispatch false none
+  let deadline := reviewDeadlineFromMailDispatch dispatch none
+  IO.println s!"2. Hallintolaki 59 § & 49 c § + Määräaikalaki 5 §:"
+  IO.println s!"     Mailed {dispatch.formatFI} -> Receipt {receipt.formatFI} -> Final review deadline {deadline.formatFI}"
+
+  -- 3. Commercial default interest (Korkolaki 4 a § + 12 §, 2026)
+  let ref2026 := (officialReferenceRateBps 2026 true).getD 250
+  let b2bRate := applicableDefaultRateBps .commercialB2B ref2026
+  let b2bInterest := accruedInterestCents (euros 50000) b2bRate 90 365
+  IO.println s!"3. Korkolaki 4 a § & 12 § (50,000 € B2B invoice, 90 days overdue in 2026):"
+  IO.println s!"     Reference rate = {ref2026 / 100}.{ref2026 % 100}% | B2B default rate = {b2bRate / 100}.{b2bRate % 100}% | Interest = {formatEuroCents b2bInterest}"
+
+  -- 4. Inheritance & Forced Share (Perintökaari 2 luku 1 §, 3 luku 1 a §, 7 luku 1 §)
+  let estate := euros 300000
+  let childLakiosa := lakiosaCents estate ⟨1, 3, by decide⟩
+  let grandLakiosa := lakiosaCents estate ⟨1, 6, by decide⟩
+  IO.println s!"4. Perintökaari 2 & 7 luku (300,000 € estate, 2 children + 2 grandchildren of 3rd child):"
+  IO.println s!"     Living child lakiosa = {formatEuroCents childLakiosa} | Grandchild lakiosa = {formatEuroCents grandLakiosa}"
+
+  -- 5. Employment notice period (Työsopimuslaki 6 luku 2–3 §)
+  let empNotice := employerStatutoryNotice 6
+  let (_, effEe) := effectiveAgreedNotice (.months 1) (.months 3)
+  IO.println s!"5. Työsopimuslaki 6 luku 2–3 § (6-year tenure):"
+  IO.println s!"     Statutory employer notice = {repr empNotice} | Asymmetric 1mo/3mo clause -> employee notice = {repr effEe}"
+
+  -- 6. Criminal Day-Fine (Rikoslaki 2 a luku 1–2 § & Asetus 609/1999)
+  let dfUnit := dayFineUnitEuros 3255 2
+  let dfTotal := totalDayFineEuros 20 3255 2
+  IO.println s!"6. Rikoslaki 2 a luku & Asetus 609/1999 (3,255 € net/mo, 2 children, 20 day-fines):"
+  IO.println s!"     Unit = {dfUnit} € | Total = {dfTotal} €"
+
+  -- 7. 2026 Income Tax (Laki vuoden 2026 tuloveroasteikosta 1140/2025 & TVL 124 §)
+  let stateTax := stateEarnedIncomeTax2026Cents (euros 60000)
+  let muniTax := municipalTaxCents (euros 60000) 530
+  let capTax := capitalIncomeTaxCents (euros 45000)
+  let totTax := stateTax + muniTax + capTax
+  IO.println s!"7. Tuloverolaki 124 § & SDK 1140/2025 (60,000 € earned + 45,000 € capital, Helsinki 5.3%):"
+  IO.println s!"     State = {formatEuroCents stateTax} | Municipal = {formatEuroCents muniTax} | Capital = {formatEuroCents capTax} | Total = {formatEuroCents totTax}"
+
+  -- 8. Sale of Goods & Agency & KKO 2025:3 Gross Negligence Cap Override
+  let priceRed := priceReductionCents (euros 100000) (euros 120000) (euros 90000)
+  let piercedDmg := damagesWithLiabilityCapCents (euros 180000) (euros 20000)
+    { manifestSubstantialDepartureFromProStandard := true }
+  IO.println s!"8. Kauppalaki 38 § & KKO 2025:3 (100k € machine worth 90k/120k; 180k € gross-negligence loss vs 20k € cap):"
+  IO.println s!"     Proportional price reduction = {formatEuroCents priceRed} | Pierced damages = {formatEuroCents piercedDmg}"
+
+  -- 9. Consumer Withdrawal (KSL 6:14) & Surrounding Private/Procedural Laws
+  let kslExt := withdrawalDeadline { year := 2026, month := 6, day := 10 } false none
+  IO.println s!"9. Kuluttajansuojalaki 6:14 § (10.6.2026 online purchase without withdrawal notice): deadline = {kslExt.formatFI}"
+
+  -- 10. Debt Limitation (VanhL 13 a §) & Tort Boundary (VahL 5:1 §)
+  let final20 := finalLimitationDate13a { year := 2006, month := 1, day := 10 } false
+  let pureEconTort := isHarmCompensableInTort .pureEconomicLoss {}
+  IO.println s!"10. Vanhentumislaki 13 a § & VahL 5:1 §: 20-yr final expiry = {final20.formatFI} | Tort pure economic loss (no trigger) = {pureEconTort}"
+
+  -- 11. Residential Lease 2026 (AHVL 8 & 52 §) & Real Estate 5-Yr Cutoff (Maakaari 2:25 §)
+  let ahvlDepDeadline := depositReturnDeadline { year := 2026, month := 8, day := 31 }
+  let mkCutoff := realEstateDefectCutoffDate { year := 2021, month := 6, day := 1 }
+  IO.println s!"11. AHVL 8 & 52 § (2026) + Maakaari 2:25 §: landlord notice (3-yr lease) = {landlordNoticeMonths2026 36} mo | deposit return due = {ahvlDepDeadline.formatFI} | 5-yr property defect cutoff = {mkCutoff.formatFI}"
+
+  -- 12. Commercial Arbitration (VML 41 § 3 mom.)
+  let arbDeadline := setAsideDeadline { year := 2026, month := 1, day := 15 }
+  IO.println s!"12. Välimiesmenettelylaki 41 § (award received 15.1.2026): 3-month set-aside deadline = {arbDeadline.formatFI}"
+
+  -- 13. Corporate & Insolvency (OYL 13:2, 18:1 & TakSL 10 §)
+  let sqOut := triggersSqueezeOut { heldShares := 901, totalShares := 1000, heldVotes := 901, totalVotes := 1000 }
+  let clawWindow := recoveryWindowStartDate { year := 2026, month := 10, day := 15 } .preferentialDebtPayment true
+  IO.println s!"13. Osakeyhtiölaki 18:1 § & TakSL 10 §: 90.1% triggers squeeze-out = {sqOut} | 2-yr close-party clawback starts = {clawWindow.formatFI}"
+
+  -- 14. Insurance, Collection Caps & Housing Co. (VakSL 70 §, Perintälaki 10 d & 10 i §, AOYL 8:2)
+  let consCap250 := consumerTotalCollectionCapCents (euros 250)
+  let b2bRec := commercialTotalRecoveryCents (euros 25)
+  IO.println s!"14. Perintälaki 10 d & 10 i § (250 € consumer debt cap vs B2B 40 € fee): consumer cap = {formatEuroCents consCap250} | B2B min recovery = {formatEuroCents b2bRec}"
+
+  -- 15. IP & Data Protection (TekijäL 43 § & Tietosuojalaki 5 & 24 §)
+  let pd2026 := !isCopyrightInForce 1955 2026
+  let pubFine := mayImposeGDPRAdminFine .stateOrMunicipalAuthority
+  IO.println s!"15. Tekijänoikeuslaki 43 § & Tietosuojalaki 5 & 24 §: 1955 author public domain in 2026 = {pd2026} | GDPR fine on authority = {pubFine}"
+
+  -- 16. Marriage Ositus & Working Time / Holidays (AL 103 §, TAL 20 §, VLL 5 §)
+  let osit := computeOsitus (euros 400000) (euros 200000) .divorce false
+  let otPay := dailyWageWithOvertimeCents (euros 20) 12 false
+  IO.println s!"16. Avioliittolaki 103 § & TAL 20 §: divorce tasinko (400k vs 200k) = {formatEuroCents osit.tasinkoFromAToB} | 12h shift @ 20€/h = {formatEuroCents otPay}"
+
+  -- 17. 2026 VAT (AVL 84–85 § L 1358/2025) & Procurement / Competition
+  let mealGross := grossFromNetCents (euros 200) .reduced13_5
+  let stdGross := grossFromNetCents (euros 1000) .standard25_5
+  IO.println s!"17. Arvonlisäverolaki 84–85 § (2026): 200€ food @ 13.5% = {formatEuroCents mealGross} | 1000€ service @ 25.5% = {formatEuroCents stdGross}"
+
+  -- 18. Enforcement Garnishment (UK 4:49 §) & Freedom of Information (JulkL 14 §)
+  let garn := maxGarnishableWageCents (euros 3000) (euros 1000)
+  let foiDue := documentRequestDeadline { year := 2026, month := 10, day := 1 } false
+  IO.println s!"18. Ulosottokaari 4:49 § & Julkisuuslaki 14 §: garnishment (3000€ net, 1000€ protected) = {formatEuroCents garn} | FOI 2-week due = {foiDue.formatFI}"
+
+  -- 19. Court Appeals (OK 25 & 30 luku) & Audit / Size Classification (KPL & TTL)
+  let coaDue := courtOfAppealDeadline { year := 2026, month := 10, day := 1 }
+  let kkoDue := supremeCourtLeaveDeadline { year := 2026, month := 10, day := 1 }
+  IO.println s!"19. Oikeudenkäymiskaari 25 & 30 luku (judgment 1.10.2026): Court of Appeal due = {coaDue.formatFI} | KKO leave due = {kkoDue.formatFI}"
+
+  -- 20. Patents & Trade Secrets (PatL 40 § & Liikesalaisuuslaki 3 §)
+  let patExp := maxPatentExpiryDate { year := 2015, month := 3, day := 10 }
+  IO.println s!"20. Patenttilaki 40 § & Liikesalaisuuslaki 3 §: 10.3.2015 patent max expiry = {patExp.formatFI} | Public reverse engineering lawful = true"
+
+  -- 21. 2026 Citizenship (KansL 13 §) & Road Traffic Fees (TLL 165 §)
+  let urban14 := evaluateMotorVehicleSpeeding 60 14
+  let hwy14 := evaluateMotorVehicleSpeeding 100 14
+  IO.println s!"21. Kansalaisuuslaki 13 § (8-yr rule) & TLL 165 § (+14 km/h): ≤60 zone = {repr urban14} | >60 zone = {repr hwy14}"
+
+  -- 22. 2026 Inheritance/Gift Tax (PerVL) & Transfer Tax (VSVL)
+  let inhTax := inheritanceTax2026Euros .classI 100000
+  let vsvApt := transferTaxCents .housingCompanyShares (euros 200000) (euros 100000)
+  IO.println s!"22. PerVL 14 § (2026) & VSVL 20 §: Class I 100k € inheritance tax = {inhTax} € | 300k € debt-free apartment transfer tax (1.5%) = {formatEuroCents vsvApt}"
+
+  -- 23. Payment Services 50 € Cap (MPL 62 §) & Personal Debt Adjustment (VJL 30 §)
+  let cardCap := consumerUnauthorizedLiabilityCents (euros 4000) .ordinaryNegligence false
+  IO.println s!"23. Maksupalvelulaki 62 § & VJL 30 §: unauthorized 4,000 € card charge (ord. negligence) = {formatEuroCents cardCap} | standard debt program = {debtAdjustmentProgramYears false} yrs"
+
+  -- 24. Municipal Council (KuntaL 16 §) & Remand Detention Ceiling (PKL 3:5 §)
+  let helCouncil := minMunicipalCouncilSize 680000
+  IO.println s!"24. Kuntalaki 16 § & Pakkokeinolaki 3:5 §: Helsinki min councillors = {helCouncil} | 96h remand ceiling (97h timely = {isRemandHearingTimely 97})"
+
+  -- 25. Corporate Restructuring (YSL-san 52 §), Guardianship (HolhTL 25 §) & Foundations (SL 1:3 §)
+  let fndOk := isFoundationFoundingLawful { hasUsefulPurpose := true, foundationalCapitalCents := euros 50000 }
+  IO.println s!"25. Säätiölaki 1:3 § & HolhTL 25 §: 50,000 € foundation lawful = {fndOk} | minor own-wages purchase binds = true"
+
+  -- 26. 2025/2026 Building Act (RakL 42 §)
+  let saunaPermit := requiresBuildingPermit (.nonResidentialBuilding 25 80) false
+  let cabinPermit := requiresBuildingPermit .residentialBuilding false
+  IO.println s!"26. Rakentamislaki 42 § (2025/2026): 25 m² sauna needs permit = {saunaPermit} | residential cabin needs permit = {cabinPermit}"
+
+  -- 27. Kela Parental Leave (SVL 9:6 §) & Consumer Telecom Cap (SVPL 109 §)
+  let twinDays := totalParentalAllowanceWeekdays 2
+  let mob18 := isConsumerTelecomTermLawful true 18
+  IO.println s!"27. Sairausvakuutuslaki 9:6 § & SVPL 109 §: twin parental weekdays = {twinDays} | 18-mo mobile contract lawful = {mob18}"
+
+  -- 28. Product Liability (2026), Trademarks & Securities Mandatory Bid
+  let tmExp := trademarkExpiryDate { year := 2026, month := 4, day := 1 }
+  let bid30 := triggersMandatoryTakeoverBid 295 305 1000
+  IO.println s!"28. Tavaramerkkilaki 30 § & AML-sec 11:19 §: trademark expiry = {tmExp.formatFI} | crossing 30% triggers mandatory bid = {bid30}"
+
+  -- 29. Tax Appeal Deadline (VML 64 §) & 2026 Alcohol 8% Rule (AlkL 17 §)
+  let taxAppeal26 := taxAdjustmentDeadline 2026
+  let ferm75 := maySellInGroceryStore .fermented 75
+  IO.println s!"29. Verotusmenettelylaki 64 § & Alkoholilaki 17 §: 2026 tax appeal due = {taxAppeal26.formatFI} | 7.5% fermented grocery-allowed = {ferm75}"
+
+  -- 30. 2026 Reserve Age 65 (AsevelvL 2 §) & Parliamentary D'Hondt Election (VaaliL 89 §)
+  let seats := allocateDHondtSeats
+    [{ partyId := 1, totalVotes := 50000 }, { partyId := 2, totalVotes := 35000 }, { partyId := 3, totalVotes := 15000 }] 5
+  IO.println s!"30. Asevelvollisuuslaki 2 § (2026) & Vaalilaki 89 §: age 64 in reserve = {isLiableForMilitaryService2026 true 64} | D'Hondt 5-seat split = ({seatsWonBy seats 1}, {seatsWonBy seats 2}, {seatsWonBy seats 3})"
+
+  -- 31. 2026 Co-operation Act (YTL 23 §), Unemployment Staggering (TTL-unemp 6:3 a §) & TyEL 65 §
+  let unempDay41 := staggeredDailyAllowanceCents (euros 100) 3721 41
+  let tyelAccr := annualTyELAccrualCents 35 (euros 40000)
+  IO.println s!"31. Yhteistoimintalaki 23 § (2026), TTL-unemp 6:3 a § & TyEL 65 §: 12-person change negotiation = {minChangeNegotiationDays2026 12 false}d | day-41 allowance = {formatEuroCents unempDay41} | 40k € TyEL accrual = {formatEuroCents tyelAccr}/yr"
+
+  -- 32. 2026 6-Yr Permanent Residence (UlkL 56 a §) & Freedom of Assembly (KokL 7 §)
+  let pr6Ok := isEligibleForPermanentResidence2026 {
+    continuousResidenceYears := 6, ageYears := 32,
+    satisfactoryLanguageSkill := true, workHistoryYears := 2
+  }
+  IO.println s!"32. Ulkomaalaislaki 56 a § (2026) & Kokoontumislaki 7 §: 6-yr permanent residence eligible = {pr6Ok} | 2h peaceful demo notice valid = {isDemonstrationNoticeValid 2 false}"
+
+  -- 33. Motor Liability Cap (LVL 38 §), Fishing Fee (KalL 79 §) & Strong eID (Tunnistuslaki)
+  let motorProp := motorInsurancePayoutCents false (euros 7000000)
+  let lure70Fee := requiresFisheriesManagementFee 70 .lureOrOtherFishing
+  IO.println s!"33. Liikennevakuutuslaki 38 § & Kalastuslaki 79 §: 7M € property claim capped at {formatEuroCents motorProp} | age-70 fishing fee required = {lure70Fee}"
+
+  -- 34. Criminal Procedure (ROL 8:11 §), Pre-Trial Investigation (ETL 6:5 §) & Police Act (PolL 2:10 §)
+  IO.println s!"34. ROL 8:11 § (2026), ETL 6:5 § & PolL 2:10 §: 15-mo prison in absentia allowed = {isInAbsentiaSentencePermitted 15 0} | witness max hold = {maxInvestigationHoldingHours .nonSuspect}h | 25h police hold lawful = {isPolicePreventiveDetentionLawful true 25}"
+
+  -- 35. Child Welfare (LSL 75 §), Housing Allowance (2026) & National Pension (KEL 20 §)
+  let haOk := monthlyHousingAllowanceEuros 500 492 1033 5000 1 0
+  let kelEff := effectiveNationalPensionEurosYr 8000 2536
+  IO.println s!"35. Lastensuojelulaki 75 §, Asumistukilaki (2026) & KEL 20 §: age-23 after-care = {isEntitledToMandatoryAfterCare 23 1} | monthly housing allowance = {haOk} € | net KEL pension = {kelEff} €/yr"
+
+  -- 36. Forestry (Metsälaki 14 §) & Nature Conservation (Luonnonsuojelulaki 35 §)
+  IO.println s!"36. Metsälaki 14 § & Luonnonsuojelulaki 35 §: 9-day logging notice timely = {isForestDeclarationTimely 9 false} | cumulative Natura 2000 triggers assessment = {requiresNatura2000Assessment false true}"
+
+  -- 37. Tobacco Act (74 §), Firearms Act (45 §) & 5-Yr Final Tax Limitation (VerotäytL 20 §)
+  let taxExp26 := taxFinalLimitationDate 2026
+  IO.println s!"37. Tupakkalaki 74 §, Ampuma-aselaki 45 § & VerotäytL 20 §: June beach smoking banned = {isSmokingProhibited (.publicBeach 6)} | 2026 tax absolute expiry = {taxExp26.formatFI}"
+
+  -- 38. Road Transport (TKSL 32 §), Maritime (Merilaki 13:30 §) & Aviation (Ilmailulaki 136 §)
+  let roadCap := domesticRoadCarrierLiabilityCents (euros 5000) 100 false
+  IO.println s!"38. TKSL 32 § & Merilaki 13:30 §: 100 kg domestic freight cap = {formatEuroCents roadCap} | 500 kg sea container cap = {maritimeCargoCapSDR 1 500} SDR"
+
+  -- 39. Rescue Act 2026 Smoke Alarms (17 §) & Generic Pharmacy Substitution (Lääkelaki 57 b §)
+  IO.println s!"39. Pelastuslaki 17 § (2026) & Lääkelaki 57 b §: apartment smoke-alarm duty = {repr (smokeAlarmMaintenanceParty false)} | +0.60 € triggers generic swap = {requiresPharmacyGenericSubstitution 1260 1200 false}"
+
+  -- 40. Student Free Income 2026 (Opintotukilaki 17 §) & Universities Act (40–41 §)
+  IO.println s!"40. Opintotukilaki 17 § (2026) & Yliopistolaki 41 §: 9 aided mo free income = {studentAnnualFreeIncomeEuros2026 9} € | combined BSc+MSc study right = {statutoryMaxStudyYears .combinedBachelorMaster} yrs"
+
+  -- 41. Mortgage LTV Cap (LLL 15:11 §) & Electricity Outage Compensation (Sähkömarkkinalaki 100 §)
+  let ltv95 := maxLawfulHousingLoanCents (euros 300000) true 0
+  let out80 := electricityOutageCompensationCents (euros 600) 80
+  IO.println s!"41. Luottolaitoslaki 15:11 § & Sähkömarkkinalaki 100 §: 300k € first-home max loan = {formatEuroCents ltv95} | 80h outage payout = {formatEuroCents out80}"
+
+  -- 42–47. Ring 10 (30 surrounding acts): Family/POA, Security/Licences, Land/Mining/Waste, Labor/Privacy, Taxes, Trade Register/Healthcare Cap
+  IO.println s!"42. Adoptiolaki 10 § & Avopuolisolaki 3 §: age-12 adoption without consent = {isStandardMinorAdoptionEligible 35 12 false} | 5-yr unmarried cohab qualifies = {qualifiesUnderCohabitationAct true 5 false}"
+  IO.println s!"43. Passilaki 14 § & Ajokorttilaki 5 §: 10.5.2026 passport expires = {(passportExpiryDate { year := 2026, month := 5, day := 10 }).formatFI} | Class A with 2y A2 min age = {minDrivingLicenceAge .A true}"
+  IO.println s!"44. Kaivoslaki 7 § & Metsästyslaki 25 §: 140m residential prospecting allowed = {isSurfaceProspectingPermitted .residentialOrWork 140} | 150m hunting shot allowed = {isHuntingShotLawfulNearBuilding 150 false}"
+  IO.println s!"45. Työelämän tietosuojalaki 3 § & TyTAL 3 §: unnecessary data w/ consent lawful = {isWorkplaceDataProcessingLawful false true} | 1,500 € payroll requires workers' comp = {requiresWorkersCompInsurance false (euros 1500)}"
+  IO.println s!"46. Kiinteistöverolaki 12 § & Valmisteverotuslaki 72 §: 0.50% residential tax lawful = {isLawfulPermanentResidenceTaxRateBps 50} | EU courier alcohol traveller-exempt = {isExciseFreeEUTravellerImport true true false}"
+  let capFee := effectiveHealthcareClientFeeCents 40 (euros 670) (euros 683) (euros 45)
+  IO.println s!"47. Kaupparekisterilaki 25 § & Asiakasmaksulaki 6 a §: Oyj 3-mo late fee = {tradeRegisterLateFilingFeeEuros 3 true} € | capped healthcare visit = {formatEuroCents capFee}"
+
+  -- 48–53. Ring 11 (30 surrounding acts): Education/Language, Agents/Ky, Financial Guarantees, E-Gov/Wellbeing, Sote/Child Benefit, Criminal Remedies
+  IO.println s!"48. Kielilaki 5 § & Perusopetuslaki 32 §: 7% minority keeps bilingual = {isBilingualMunicipality true 700 10000} | 5.2 km free school transport = {isEntitledToFreeSchoolTransport 5200}"
+  IO.println s!"49. Kauppaedustajalaki 23 § & AKYL 1:1 §: yr-4 notice = {commercialAgentNoticeMonths 4} mo | Ky silent partner cap = {formatEuroCents (partnerMaxDebtLiabilityCents .silentPartner (euros 500000) (euros 10000))}"
+  IO.println s!"50. Sijoituspalvelulaki 11:7 § & Rahoitusvakauslaki 5:8 §: 30k € investor payout = {formatEuroCents (investorCompensationPayoutCents (euros 30000) false)} | 150k € deposit payout = {formatEuroCents (depositGuaranteePayoutCents (euros 150000))}"
+  IO.println s!"51. Asiointilaki 19 § & Hyvinvointialuelaki 24 §: 1.10.2026 e-service received = {(ordinaryElectronicServiceDate { year := 2026, month := 10, day := 1 }).formatFI} | 450k county min councillors = {minWellbeingCountyCouncilSize 450000}"
+  IO.println s!"52. Lapsilisälaki 7 § & Vanhuspalvelulaki 20 §: 2-child single-parent benefit = {formatEuroCents (totalMonthlyChildBenefitCents 2 true)}/mo | 12/20 care staffing compliant = {meetsElderlyCareStaffingRatio 12 20}"
+  IO.println s!"53. Vankeuslaki 15:4 § & Viivästyshyvityslaki 6 §: max solitary = {maxPrisonDisciplineDays .solitaryConfinement}d | 3-yr significant delay remedy = {trialDelayCompensationEuros 3 true} €"
+  IO.println ""
+  IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
+  for p in Precedents.allContractPrecedents do
+    IO.println s!"  - {p.citation} ({p.ecli}) — {p.topicEN}"

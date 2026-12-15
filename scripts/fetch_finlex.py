@@ -1,0 +1,368 @@
+#!/usr/bin/env python3
+"""
+Fetch authoritative consolidated Finnish statutes (Akoma Ntoso 3.0 XML)
+from the Finlex Open Data API v1 and extract structured JSON summaries
+for traceability and verification of Lean 4 formalizations.
+"""
+
+import gzip
+import json
+import os
+import sys
+import time
+import urllib.request
+import urllib.error
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+BASE_URL = "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated"
+USER_AGENT = "finnish-law-lean/0.1 (Lean 4 formalization of Finnish legislation)"
+
+AKN_NS = {"akn": "http://docs.oasis-open.org/legaldocml/ns/akn/3.0"}
+
+# Core Finnish statutes to fetch (year, number, short_name, english_name)
+STATUTES = [
+    (1999, "731", "perustuslaki", "Constitution of Finland"),
+    (1930, "150", "maaraaikalaki", "Act on the Calculation of Statutory Time Limits"),
+    (2003, "434", "hallintolaki", "Administrative Procedure Act"),
+    (1929, "228", "oikeustoimilaki", "Contracts Act"),
+    (1987, "355", "kauppalaki", "Sale of Goods Act"),
+    (1978, "38", "kuluttajansuojalaki", "Consumer Protection Act"),
+    (2013, "30", "maksuehtolaki", "Act on Payment Terms in Commercial Contracts"),
+    (2003, "728", "vanhentumislaki", "Act on the Limitation of Debts"),
+    (1974, "412", "vahingonkorvauslaki", "Tort Liability Act"),
+    (1999, "361", "takauslaki", "Act on Guarantees and Third-Party Pledges"),
+    (1947, "622", "velkakirjalaki", "Promissory Notes Act"),
+    (1995, "481", "ahuoneistovuokralaki", "Act on Residential Leases"),
+    (1995, "540", "maakaari", "Code of Real Estate"),
+    (1992, "967", "valimiesmenettelylaki", "Arbitration Act"),
+    (2006, "624", "osakeyhtiolaki", "Limited Liability Companies Act"),
+    (2004, "120", "konkurssilaki", "Bankruptcy Act"),
+    (1991, "758", "takaisinsaantilaki", "Act on Recovery to a Bankruptcy Estate"),
+    (1994, "543", "vakuutussopimuslaki", "Insurance Contracts Act"),
+    (1999, "513", "perintalaki", "Debt Collection Act"),
+    (2009, "1599", "asuntoosakeyhtiolaki", "Housing Companies Act"),
+    (1961, "404", "tekijanoikeuslaki", "Copyright Act"),
+    (2018, "1050", "tietosuojalaki", "Data Protection Act"),
+    (1929, "234", "avioliittolaki", "Marriage Act"),
+    (2019, "872", "tyoaikalaki", "Working Time Act"),
+    (2005, "162", "vuosilomalaki", "Annual Holidays Act"),
+    (1993, "1501", "arvonlisaverolaki", "Value Added Tax Act"),
+    (2016, "1397", "hankintalaki", "Public Procurement Act"),
+    (2011, "948", "kilpailulaki", "Competition Act"),
+    (2007, "705", "ulosottokaari", "Enforcement Code"),
+    (1999, "621", "julkisuuslaki", "Act on the Openness of Government Activities"),
+    (1734, "4-000", "oikeudenkaymiskaari", "Code of Judicial Procedure"),
+    (2019, "808", "hallintoprosessilaki", "Administrative Judicial Procedure Act"),
+    (1989, "503", "yhdistyslaki", "Associations Act"),
+    (1997, "1336", "kirjanpitolaki", "Accounting Act"),
+    (2015, "1141", "tilintarkastuslaki", "Auditing Act"),
+    (1967, "550", "patenttilaki", "Patents Act"),
+    (2018, "595", "liikesalaisuuslaki", "Trade Secrets Act"),
+    (2003, "359", "kansalaisuuslaki", "Nationality Act"),
+    (2018, "729", "tieliikennelaki", "Road Traffic Act"),
+    (1940, "378", "perintojalahjaverolaki", "Inheritance and Gift Tax Act"),
+    (1996, "931", "varainsiirtoverolaki", "Transfer Tax Act"),
+    (1994, "843", "asuntokauppalaki", "Housing Transactions Act"),
+    (1995, "482", "liikehuoneistovuokralaki", "Act on Commercial Leases"),
+    (2014, "1325", "yhdenvertaisuuslaki", "Non-Discrimination Act"),
+    (1986, "609", "tasaarvolaki", "Act on Equality between Women and Men"),
+    (2015, "410", "kuntalaki", "Local Government Act"),
+    (2010, "290", "maksupalvelulaki", "Payment Services Act"),
+    (1993, "57", "velkajarjestelylaki", "Act on the Adjustment of the Debts of a Private Individual"),
+    (2011, "806", "pakkokeinolaki", "Coercive Measures Act"),
+    (1993, "47", "yrityssaneerauslaki", "Restructuring of Enterprises Act"),
+    (1999, "442", "holhoustoimilaki", "Guardianship Services Act"),
+    (2013, "421", "osuuskuntalaki", "Cooperatives Act"),
+    (2015, "487", "saatiolaki", "Foundations Act"),
+    (2023, "751", "rakentamislaki", "Building Act"),
+    (2014, "527", "ymparistonsuojelulaki", "Environmental Protection Act"),
+    (1992, "785", "potilaslaki", "Act on the Status and Rights of Patients"),
+    (2020, "1214", "oppivelvollisuuslaki", "Compulsory Education Act"),
+    (2004, "1224", "sairausvakuutuslaki", "Health Insurance Act"),
+    (2014, "917", "viestintapalvelulaki", "Act on Electronic Communications Services"),
+    (1990, "694", "tuotevastuulaki", "Product Liability Act"),
+    (2019, "544", "tavaramerkkilaki", "Trademarks Act"),
+    (2017, "444", "rahanpesulaki", "Anti-Money Laundering Act"),
+    (2012, "746", "arvopaperimarkkinalaki", "Securities Markets Act"),
+    (1995, "1558", "verotusmenettelylaki", "Act on Assessment Procedure"),
+    (2017, "1102", "alkoholilaki", "Alcohol Act"),
+    (2022, "775", "vanhemmuuslaki", "Parentage Act"),
+    (1975, "704", "elatuslaki", "Child Maintenance Act"),
+    (2007, "1438", "asevelvollisuuslaki", "Conscription Act"),
+    (1998, "714", "vaalilaki", "Election Act"),
+    (2021, "1333", "yhteistoimintalaki", "Co-operation Act"),
+    (2002, "738", "tyoturvallisuuslaki", "Occupational Safety and Health Act"),
+    (2002, "1290", "tyottomyysturvalaki", "Unemployment Security Act"),
+    (2006, "395", "tyontekijanelakelaki", "Employees Pensions Act (TyEL)"),
+    (2004, "301", "ulkomaalaislaki", "Aliens Act"),
+    (1999, "530", "kokoontumislaki", "Assembly Act"),
+    (2016, "460", "liikennevakuutuslaki", "Motor Liability Insurance Act"),
+    (2023, "693", "elaintenhyvinvointilaki", "Animal Welfare Act"),
+    (2015, "379", "kalastuslaki", "Fishing Act"),
+    (2009, "617", "tunnistuslaki", "Act on Strong Electronic Identification and Electronic Trust Services"),
+    (1997, "689", "rikosprosessilaki", "Criminal Procedure Act"),
+    (2011, "805", "esitutkintalaki", "Criminal Investigation Act"),
+    (2011, "872", "poliisilaki", "Police Act"),
+    (2007, "417", "lastensuojelulaki", "Child Welfare Act"),
+    (1997, "1412", "toimeentulotukilaki", "Act on Social Assistance"),
+    (2014, "938", "asumistukilaki", "Act on General Housing Allowance"),
+    (2007, "568", "kansanelakelaki", "National Pensions Act"),
+    (1996, "1093", "metsalaki", "Forest Act"),
+    (2023, "9", "luonnonsuojelulaki", "Nature Conservation Act"),
+    (2016, "549", "tupakkalaki", "Tobacco Act"),
+    (1998, "1", "ampumaaselaki", "Firearms Act"),
+    (2007, "706", "verotaytantoonpanolaki", "Act on the Enforcement of Taxes and Public Payments"),
+    (1979, "345", "tiekuljetussopimuslaki", "Road Transport Contracts Act"),
+    (1994, "674", "merilaki", "Maritime Act"),
+    (2014, "864", "ilmailulaki", "Aviation Act"),
+    (2016, "1227", "tartuntatautilaki", "Communicable Diseases Act"),
+    (2011, "379", "pelastuslaki", "Rescue Act"),
+    (1987, "395", "laakelaki", "Medicines Act"),
+    (1994, "65", "opintotukilaki", "Student Financial Aid Act"),
+    (2018, "540", "varhaiskasvatuslaki", "Act on Early Childhood Education and Care"),
+    (2009, "558", "yliopistolaki", "Universities Act"),
+    (2014, "610", "luottolaitoslaki", "Act on Credit Institutions"),
+    (2013, "588", "sahkomarkkinalaki", "Electricity Market Act"),
+    (2001, "1047", "arpajaislaki", "Lotteries Act"),
+    (1983, "361", "lapsenhuoltolaki", "Child Custody and Right of Access Act"),
+    (2012, "22", "adoptiolaki", "Adoption Act"),
+    (2017, "946", "nimilaki", "Forenames and Surnames Act"),
+    (2011, "26", "avopuolisolaki", "Act on the Dissolution of the Household of Cohabiting Partners"),
+    (2007, "648", "edunvalvontavaltuutuslaki", "Act on Continuing Powers of Attorney"),
+    (2006, "671", "passilaki", "Passport Act"),
+    (2011, "386", "ajokorttilaki", "Driving Licence Act"),
+    (2005, "578", "rajavartiolaki", "Border Guard Act"),
+    (2015, "1085", "turvallisuuspalvelulaki", "Private Security Services Act"),
+    (2001, "1145", "meripelastuslaki", "Maritime Search and Rescue Act"),
+    (1999, "132", "alueidenkayttolaki", "Land Use Act"),
+    (2011, "587", "vesilaki", "Water Act"),
+    (2011, "621", "kaivoslaki", "Mining Act"),
+    (1993, "615", "metsastyslaki", "Hunting Act"),
+    (2011, "646", "jatelaki", "Waste Act"),
+    (1946, "436", "tyoehtosopimuslaki", "Collective Agreements Act"),
+    (1994, "750", "valtionvirkamieslaki", "State Civil Servants Act"),
+    (2015, "459", "tyotapaturmalaki", "Workers' Compensation Act"),
+    (1993, "998", "nuortentyontekijainlaki", "Young Workers' Act"),
+    (2004, "759", "tyoelamantietosuojalaki", "Act on the Protection of Privacy in Working Life"),
+    (1992, "654", "kiinteistoverolaki", "Real Estate Tax Act"),
+    (2020, "777", "autoverolaki", "Car Tax Act"),
+    (2003, "1281", "ajoneuvoverolaki", "Vehicle Tax Act"),
+    (2010, "182", "valmisteverotuslaki", "Excise Taxation Act"),
+    (1996, "1118", "ennakkoperintalaki", "Tax Prepayment Act"),
+    (2023, "564", "kaupparekisterilaki", "Trade Register Act"),
+    (1979, "128", "toiminimilaki", "Business Names Act"),
+    (2008, "878", "finanssivalvontalaki", "Act on the Financial Supervisory Authority"),
+    (2021, "297", "elintarvikelaki", "Food Act"),
+    (1992, "734", "asiakasmaksulaki", "Act on Client Fees in Healthcare and Social Welfare"),
+    (1998, "628", "perusopetuslaki", "Basic Education Act"),
+    (2018, "714", "lukiolaki", "Act on General Upper Secondary Education"),
+    (2003, "423", "kielilaki", "Language Act"),
+    (2016, "1492", "kirjastolaki", "Public Libraries Act"),
+    (2003, "460", "sananvapauslaki", "Act on the Exercise of Freedom of Expression in Mass Media"),
+    (1992, "417", "kauppaedustajalaki", "Act on Commercial Representatives and Salesmen"),
+    (1988, "389", "avoinyhtiolaki", "Partnerships Act"),
+    (1978, "1061", "sopmenlaki", "Unfair Business Practices Act"),
+    (2007, "8", "kuluttajariitalautakuntalaki", "Act on the Consumer Disputes Board"),
+    (2004, "11", "rahoitusvakuuslaki", "Financial Collateral Act"),
+    (2012, "747", "sijoituspalvelulaki", "Investment Services Act"),
+    (2014, "1195", "rahoitusvakauslaki", "Act on the Financial Stability Authority"),
+    (2019, "213", "sijoitusrahastolaki", "Act on Common Funds"),
+    (2008, "521", "vakuutusyhtiolaki", "Insurance Companies Act"),
+    (2017, "348", "arvoosuuslaki", "Act on the Book-Entry System and Clearing Operations"),
+    (2019, "306", "digipalvelulaki", "Act on the Provision of Digital Services"),
+    (2003, "13", "asiointilaki", "Act on Electronic Services and Communication in the Public Sector"),
+    (2019, "906", "tiedonhallintalaki", "Act on Information Management in Public Administration"),
+    (2017, "252", "yvalaki", "Act on Environmental Impact Assessment Procedure"),
+    (2021, "611", "hyvinvointialuelaki", "Act on Wellbeing Services Counties"),
+    (2010, "703", "takuuelakelaki", "Act on Guarantee Pension"),
+    (1992, "796", "lapsilisalaki", "Child Benefit Act"),
+    (2014, "1301", "sosiaalihuoltolaki", "Social Welfare Act"),
+    (2023, "675", "vammaispalvelulaki", "Disability Services Act"),
+    (2012, "980", "vanhuspalvelulaki", "Act on Supporting the Functional Capacity of the Older Population"),
+    (2005, "767", "vankeuslaki", "Imprisonment Act"),
+    (1998, "898", "lahestymiskiellolaki", "Act on Restraining Orders"),
+    (2005, "1204", "rikosvahinkolaki", "Act on Compensation for Crime Damage"),
+    (2008, "373", "huumausainelaki", "Narcotics Act"),
+    (2009, "362", "viivastyshyvityslaki", "Act on Compensation for Excessive Duration of Judicial Proceedings"),
+    (1982, "633", "korkolaki", "Interest Act"),
+    (1965, "40", "perintokaari", "Code of Inheritance"),
+    (2001, "55", "tyosopimuslaki", "Employment Contracts Act"),
+    (1889, "39-001", "rikoslaki", "Criminal Code of Finland"),
+    (1992, "1535", "tuloverolaki", "Income Tax Act"),
+    (2025, "1140", "tuloveroasteikko_2026", "Act on the Income Tax Scale for 2026"),
+    (1999, "609", "paivasakkoasetus", "Government Decree on Calculation of Day-Fines"),
+]
+
+
+def fetch_xml(year: int, number: str, lang: str = "fin") -> bytes:
+    url = f"{BASE_URL}/{year}/{number}/{lang}@latest"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, identity"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        raw = resp.read()
+        if raw[:2] == b"\x1f\x8b":
+            return gzip.decompress(raw)
+        return raw
+
+
+def text_content(elem: ET.Element | None) -> str:
+    if elem is None:
+        return ""
+    return " ".join("".join(elem.itertext()).split())
+
+
+def parse_akn(xml_bytes: bytes, year: int, number: str) -> dict:
+    root = ET.fromstring(xml_bytes)
+
+    def find_val(path: str) -> str:
+        el = root.find(path, AKN_NS)
+        return el.attrib.get("value", "") if el is not None else ""
+
+    def find_date(name: str) -> str:
+        for el in root.findall(".//akn:FRBRWork/akn:FRBRdate", AKN_NS):
+            if el.attrib.get("name") == name:
+                return el.attrib.get("date", "")
+        return ""
+
+    work_uri = find_val(".//akn:FRBRWork/akn:FRBRuri")
+    expr_uri = find_val(".//akn:FRBRExpression/akn:FRBRuri")
+    eli = ""
+    for alias in root.findall(".//akn:FRBRWork/akn:FRBRalias", AKN_NS):
+        if alias.attrib.get("name") == "eli":
+            eli = alias.attrib.get("value", "")
+            break
+
+    title = text_content(root.find(".//akn:docTitle", AKN_NS))
+    date_issued = find_date("dateIssued")
+
+    # Extract chapters and sections
+    sections = []
+    body = root.find(".//akn:body", AKN_NS)
+    if body is not None:
+        # Handle both chaptered and non-chaptered statutes
+        chapters = body.findall(".//akn:chapter", AKN_NS)
+        if chapters:
+            for ch in chapters:
+                ch_num = text_content(ch.find("akn:num", AKN_NS))
+                ch_head = text_content(ch.find("akn:heading", AKN_NS))
+                for sec in ch.findall("akn:section", AKN_NS):
+                    sec_num = text_content(sec.find("akn:num", AKN_NS))
+                    sec_head = text_content(sec.find("akn:heading", AKN_NS))
+                    sec_text = text_content(sec)
+                    sections.append({
+                        "chapter_num": ch_num,
+                        "chapter_heading": ch_head,
+                        "section_num": sec_num,
+                        "section_heading": sec_head,
+                        "text": sec_text,
+                    })
+        else:
+            for sec in body.findall(".//akn:section", AKN_NS):
+                sec_num = text_content(sec.find("akn:num", AKN_NS))
+                sec_head = text_content(sec.find("akn:heading", AKN_NS))
+                sec_text = text_content(sec)
+                sections.append({
+                    "chapter_num": "",
+                    "chapter_heading": "",
+                    "section_num": sec_num,
+                    "section_heading": sec_head,
+                    "text": sec_text,
+                })
+
+    return {
+        "year": year,
+        "number": number,
+        "title": title,
+        "date_issued": date_issued,
+        "work_uri": work_uri,
+        "expression_uri": expr_uri,
+        "eli": eli,
+        "section_count": len(sections),
+        "sections": sections,
+    }
+
+
+def main():
+    out_dir = Path("sources/finlex")
+    xml_dir = out_dir / "xml"
+    json_dir = out_dir / "json"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    json_dir.mkdir(parents=True, exist_ok=True)
+
+    force = "--force" in sys.argv
+    manifest = []
+    for year, number, slug, en_name in STATUTES:
+        # Try exact number, and fallback to plain number if hyphenated fails
+        candidates = [number]
+        if "-" in number:
+            candidates.append(number.split("-")[0])
+        elif number == "39":
+            candidates.append("39-001")
+
+        xml_bytes = None
+        used_num = number
+
+        # Reuse cached XML unless --force
+        if not force:
+            for cand in candidates:
+                cached = xml_dir / f"{slug}_{year}_{cand}.xml"
+                if cached.exists() and cached.stat().st_size > 100:
+                    xml_bytes = cached.read_bytes()
+                    used_num = cand
+                    break
+
+        if xml_bytes is None:
+            for cand in candidates:
+                for attempt in range(3):
+                    try:
+                        time.sleep(0.25)
+                        raw = fetch_xml(year, cand)
+                        if raw.lstrip().startswith(b"<"):
+                            xml_bytes = raw
+                            used_num = cand
+                            break
+                        else:
+                            print(f"  [warn] {year}/{cand} non-XML response, retrying...", file=sys.stderr)
+                            time.sleep(1.0)
+                    except urllib.error.HTTPError as e:
+                        print(f"  [warn] {year}/{cand} returned HTTP {e.code}", file=sys.stderr)
+                        if e.code == 404:
+                            break
+                        time.sleep(1.0)
+                    except Exception as e:
+                        print(f"  [warn] {year}/{cand} error: {e}", file=sys.stderr)
+                        time.sleep(1.0)
+                if xml_bytes is not None:
+                    break
+
+        if xml_bytes is None:
+            print(f"[FAIL] Could not fetch {slug} ({year}/{number})", file=sys.stderr)
+            continue
+
+        xml_path = xml_dir / f"{slug}_{year}_{used_num}.xml"
+        xml_path.write_bytes(xml_bytes)
+
+        parsed = parse_akn(xml_bytes, year, used_num)
+        parsed["slug"] = slug
+        parsed["english_name"] = en_name
+        json_path = json_dir / f"{slug}_{year}_{used_num}.json"
+        json_path.write_text(json.dumps(parsed, ensure_ascii=False, indent=2), encoding="utf-8")
+
+        manifest.append({
+            "slug": slug,
+            "english_name": en_name,
+            "title": parsed["title"],
+            "year": year,
+            "number": used_num,
+            "date_issued": parsed["date_issued"],
+            "eli": parsed["eli"],
+            "expression_uri": parsed["expression_uri"],
+            "section_count": parsed["section_count"],
+        })
+        print(f"[OK] {slug:18s} | {parsed['title']} ({used_num}/{year}) | expr={parsed['expression_uri']} | sections={parsed['section_count']}")
+
+    (out_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

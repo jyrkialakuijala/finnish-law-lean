@@ -1,0 +1,957 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/530/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/530"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/530/ajantasa"/>
+                    <FRBRdate date="1999-04-22" name="dateIssued"/>
+                    <FRBRdate date="1999-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="530"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/530/fin@20211159/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/530/fin@20211159"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/530/ajantasa/2021-12-16/fin"/>
+                    <FRBRdate date="1999-04-22" name="dateIssued"/>
+                    <FRBRdate date="2021-12-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20211159"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/530/fin@20211159/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/530/fin@20211159.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/530/ajantasa/2021-12-16/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1999-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kokoontumisvapaus" value="/akn/ontology/concept/statute-keyword.2068"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Yleinen kokous" value="/akn/ontology/concept/statute-keyword.4595"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1999</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1999-09-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1907/6-001">6/1907</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1968/492">492/1968</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1907/6">6/1907</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/1090">1090/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 § ja 23 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/106">106/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2007-03-01">1.3.2007</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/871">871/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-12-01">1.12.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 28 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/893">893/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-01-01">1.1.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 27 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/214">214/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-05-01">1.5.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 25 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/664">664/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2012-05-01">1.5.2012</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 24 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/435">435/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-08-01">1.8.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/1257">1257/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2000-03-01">1.3.2000</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2004/1007">1007/2004</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2004-12-01">1.12.2004</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 25 §:ää ja 26 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/824">824/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-11-01">1.11.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 12 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/902">902/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 28 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/1159">1159/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-03-01">1.3.2022</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 12 ja 20 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderAmendmentsOfThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/125">125/2022</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderAmendmentsOfThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>530/1999</docNumber>
+                <docTitle>Kokoontumislaki</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1v19991257" finlex:originalVersion="@19991257" finlex:originalVersionLabel="23.12.1999/1257">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v19991257__headingv19991257">Lain tarkoitus</heading>
+                        <subsection eId="chp_1__sec_1v19991257__subsec_1v19991257">
+                            <content>
+                                <p>Tämän lain tarkoituksena on turvata perustuslaissa säädetyn kokoontumisvapauden käyttämistä sekä ohjata yleisten kokousten ja yleisötilaisuuksien järjestämistä tarpeellisilla järjestysluonteisilla säännöksillä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Tätä lakia sovelletaan yleisiin kokouksiin ja yleisötilaisuuksiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>
+                                    <i>Yleisellä kokouksella</i>
+                                     tarkoitetaan tässä laissa mielenosoitusta tai muuta kokoontumisvapauden käyttämiseksi järjestettyä tilaisuutta, johon muutkin kuin nimenomaisesti kutsutut voivat osallistua tai jota he voivat seurata. Yleisenä kokouksena ei kuitenkaan pidetä sellaista mielenosoitusta, joka on tarkoitettu ainoastaan yksittäisten henkilöiden mielipiteen ilmaisemista varten.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_3">
+                            <content>
+                                <p>
+                                    <i>Yleisötilaisuudella</i>
+                                     tarkoitetaan tässä laissa yleisölle avoimia huvitilaisuuksia, kilpailuja, näytöksiä ja muita niihin rinnastettavia tilaisuuksia, joita ei ole pidettävä yleisinä kokouksina. Jos tilaisuuteen osallistuminen edellyttää kutsua tai määrätyn yhteisön jäsenyyttä, sovelletaan siihen tämän lain säännöksiä yleisötilaisuudesta, jollei tilaisuutta osanottajien lukumäärän, tilaisuuden laadun tai muiden erityisten syiden perusteella voida pitää luonteeltaan yksityisenä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_4">
+                            <content>
+                                <p>Tätä lakia ei sovelleta julkisyhteisöjen järjestämiin virallisiin tilaisuuksiin eikä uskonnollisten yhdyskuntien tunnusomaiseen toimintaan kuuluviin tilaisuuksiin, jotka järjestetään julkista uskonnonharjoitusta varten yhdyskunnan omissa tai niitä vastaavissa tiloissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Tilaisuuden järjestämisen yleiset periaatteet</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Yleinen kokous ja yleisötilaisuus on järjestettävä rauhanomaisesti sekä osanottajien tai sivullisten turvallisuutta vaarantamatta ja heidän oikeuksiaan loukkaamatta. Tällaista tilaisuutta järjestettäessä on huolehdittava siitä, ettei kokoontumisesta aiheudu huomattavaa haittaa ympäristölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Ketään ei saa yleistä kokousta tai yleisötilaisuutta järjestettäessä asettaa ilman hyväksyttävää syytä eri asemaan henkilöön liittyvän syyn perusteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Turvaamis- ja edistämisvelvollisuus</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Julkisen vallan on edistettävä kokoontumisvapauden käyttämistä turvaamalla oikeus kokoontua ilman ulkopuolista häiriötä ja luomalla edellytyksiä yleisten kokousten järjestämiselle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Yleiset kokoukset</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Yleisen kokouksen järjestämisoikeus</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Yleisen kokouksen saa järjestää täysivaltainen henkilö, yhteisö ja säätiö. Vajaavaltainen, joka on täyttänyt 15 vuotta, saa järjestää yleisen kokouksen, jollei ole ilmeistä, että hän ei kykene vastaamaan järjestäjälle lain mukaan kuuluvista velvoitteista. Muu vajaavaltainen saa järjestää yleisen kokouksen yhdessä täysivaltaisen henkilön kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Osallistumisoikeus yleiseen kokoukseen</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Jokaisella on oikeus osallistua yleiseen kokoukseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Ilmoitusvelvollisuus</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1v20190435" finlex:originalVersion="@20190435" finlex:originalVersionLabel="29.3.2019/435">
+                            <content>
+                                <p>Järjestäjän on tehtävä ulkona yleisellä paikalla järjestettävästä yleisestä kokouksesta suullisesti tai kirjallisesti ilmoitus kokouspaikan poliisille vähintään 24 tuntia ennen kokouksen alkamista. Myöhemminkin tehtyä ilmoitusta voidaan pitää pätevänä, jos kokouksen järjestämisestä ei aiheudu kohtuutonta haittaa yleiselle järjestykselle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Ilmoitus voidaan tehdä myös sellaisesta ulkona yleisellä paikalla järjestettävästä mielenosoituksesta, joka on tarkoitettu ainoastaan yksittäisten henkilöiden mielipiteen ilmaisemista varten. Tällöin mielenosoitukseen sovelletaan tämän lain säännöksiä yleisestä kokouksesta 5 §:ää lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Ilmoituksen sisältö</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <intro eId="chp_2__sec_8__subsec_1__intro">
+                                <p>Yleistä kokousta koskevan ilmoituksen tulee sisältää seuraavat tiedot:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kokouksen järjestäjä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kokouksen tarkoitus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kokouspaikka tai kulkueen reitti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kokouksen alkamisaika ja arvioitu päättymisaika;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>järjestäjän asettamat järjestyksenvalvojat; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>kokouksessa käytettävät rakennelmat ja muut erityisvälineet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>
+                                    Kokouksen järjestäjän on lisäksi nimettävä ilmoituksessa yhteydenpitoa varten henkilö, jonka on oltava poliisin tavoitettavissa kokouksen järjestämistä koskevissa asioissa (<i>yhteyshenkilö</i>).
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Yleiset kokouspaikat</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Yleisen kokouksen saa järjestää ulkona yleisellä torilla, aukiolla, katualueella tai muussa sellaisessa kokoustarkoitukseen soveltuvassa yleisessä paikassa ilman omistajan tai haltijan lupaa. Omistaja tai haltija voi rajoittaa tällaisen paikan käyttämistä kokoustarkoitukseen, jos kokouksen järjestämisestä on odotettavissa kohtuutonta haittaa omistajalle, haltijalle tai ympäristölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Kokouspaikkaa koskevat rajoitukset</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Jos samassa paikassa ilmoitetaan järjestettäväksi samanaikaisesti useita yleisiä kokouksia eikä niiden samanaikainen järjestäminen ole mahdollista, etusija on kokousilmoituksen ensimmäisenä tehneellä järjestäjällä, jollei kokouspaikan perinteisestä tai sopimukseen perustuvasta käytöstä muuta johdu. Poliisi voi tällöin osoittaa yhteyshenkilöiden kanssa neuvoteltuaan muut kokoukset siirrettäviksi toiseen ajankohtaan tai toiseen, kokouksen tarkoituksen kannalta sopivaan paikkaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Jos yleisen kokouksen järjestäminen ilmoitetussa paikassa vaarantaa ihmisten turvallisuutta, aiheuttaa huomattavaa haittaa ympäristölle tai vahinkoa omaisuudelle, häiritsee kohtuuttomasti sivullisia tai liikennettä taikka valtiovierailuun tai julkisyhteisön järjestämään kansainväliseen kokoukseen kuuluvaa tai suojelun tarpeeltaan niihin rinnastettavaa tilaisuutta, poliisi voi yhteyshenkilön kanssa neuvoteltuaan osoittaa kokouksen siirrettäväksi toiseen, kokouksen tarkoituksen kannalta sopivaan paikkaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_3">
+                            <content>
+                                <p>Poliisi voi lisäksi liikenteen sujuvuuden sitä vaatiessa ja yhteyshenkilön kanssa neuvoteltuaan määrätä kulkueen reittiä muutettavaksi ottaen kuitenkin huomioon, ettei reitin muutoksella vaaranneta kulkueen tarkoitusta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_4">
+                            <content>
+                                <p>Poliisi voi ryhtyä tässä pykälässä mainittuihin toimenpiteisiin ilman neuvottelua yhteyshenkilön kanssa, jos yhteyshenkilö ei ole tavoitettavissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Kokousvälineet</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Yleisessä kokouksessa saa käyttää julisteita, tunnuksia, äänenvahvistimia ja muita tavanomaisia kokousvälineitä sekä tilapäisiä rakennelmia. Järjestäjän on tällöin huolehdittava siitä, etteivät ne aiheuta vaaraa tai kohtuutonta haittaa osanottajille, sivullisille tai ympäristölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Yleisötilaisuudet</heading>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Yleisötilaisuuden järjestäminen</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Yleisötilaisuuden saa järjestää täysivaltainen henkilö, yhteisö ja säätiö. Vajaavaltainen saa järjestää yleisötilaisuuden yhdessä täysivaltaisen henkilön kanssa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2v20211159" finlex:originalVersion="@20211159" finlex:originalVersionLabel="16.12.2021/1159">
+                            <content>
+                                <p>Turvallisuutta, turvatoimia ja palveluja koskevasta yhdennetystä lähestymistavasta jalkapallo-otteluissa ja muissa urheilutilaisuuksissa tehdyssä Euroopan neuvoston yleissopimuksessa (CETS No. 218) tarkoitettujen yleisötilaisuuksien järjestämiseen osallistuvien tahojen on laadittava monitoimijaisia turvallisuus- ja pelastussuunnitelmia, joita tulee testata ja parannella säännöllisissä yhteisissä harjoituksissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Omistajan tai haltijan suostumus</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Yleisötilaisuuden järjestäjän on hankittava järjestämispaikan omistajan tai haltijan suostumus paikan käyttämiseen tilaisuutta varten.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>
+                                    Velvollisuudesta hankkia tekijänoikeudenhaltijan suostumus tekijänoikeuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1961/404">(404/1961)</ref>
+                                     suojaaman teoksen esittämiseen tilaisuudessa säädetään erikseen.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Ilmoitus</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <content>
+                                <p>Järjestäjän on tehtävä yleisötilaisuuden järjestämisestä kirjallinen ilmoitus järjestämispaikan poliisille vähintään viisi vuorokautta ennen tilaisuuden alkamista. Poliisi voi hyväksyä myöhemminkin tehdyn ilmoituksen, jos tilaisuuden järjestämisestä ei aiheudu haittaa yleiselle järjestykselle eikä määräajan laiminlyönti vaikeuta kohtuuttomasti poliisille lain mukaan kuuluvien tehtävien täyttämistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_2">
+                            <content>
+                                <p>Ilmoitusta ei tarvitse kuitenkaan tehdä sellaisesta yleisötilaisuudesta, joka osanottajien vähäisen määrän, tilaisuuden luonteen tai järjestämispaikan vuoksi ei edellytä toimenpiteitä järjestyksen ja turvallisuuden ylläpitämiseksi tai sivullisille ja ympäristölle aiheutuvan haitan estämiseksi taikka erityisiä liikennejärjestelyjä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_3">
+                            <content>
+                                <p>Ilmoituksen sisällöstä on voimassa, mitä 8 §:ssä säädetään yleistä kokousta koskevasta ilmoituksesta. Poliisi voi vaatia tarvittaessa selvityksiä myös muista yleisötilaisuuden järjestämiseen liittyvistä seikoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Yleisötilaisuuden kieltäminen</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <intro eId="chp_3__sec_15__subsec_1__intro">
+                                <p>Poliisilla on oikeus kieltää yleisötilaisuuden järjestäminen, jos muut toimenpiteet eivät ole riittäviä ja jos on ilmeistä, että:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tilaisuuden järjestäminen on lainvastaista tai sen järjestämisessä rikotaan olennaisesti tätä lakia tai sen nojalla annettuja määräyksiä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>järjestystä ja turvallisuutta ei voida ylläpitää;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>tilaisuuden järjestäminen aiheuttaa vaaraa terveydelle tai vahinkoa omaisuudelle; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tilaisuuden järjestäminen aiheuttaa huomattavaa haittaa sivullisille tai ympäristölle.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Vastuuvakuutus</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Jos tilaisuuden järjestämisestä voi aiheutua vahinkoa henkilölle tai omaisuudelle, poliisi voi määrätä yleisötilaisuuden järjestämisen edellytykseksi, että järjestäjällä on riittävä vastuuvakuutus mahdollisen korvausvelvollisuutensa varalta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Järjestyksenpito</heading>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Järjestäjän ja puheenjohtajan yleiset velvollisuudet</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <content>
+                                <p>Yleisen kokouksen ja yleisötilaisuuden järjestäjän on huolehdittava järjestyksen ja turvallisuuden säilymisestä sekä lain noudattamisesta tilaisuudessa. Samat velvollisuudet kuuluvat myös yleisen kokouksen puheenjohtajalle, jos sellainen valitaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_18v20151090" finlex:originalVersion="@20151090" finlex:originalVersionLabel="21.8.2015/1090">
+                        <num>18 §</num>
+                        <heading eId="chp_4__sec_18v20151090__headingv20151090">Järjestyksenvalvojat</heading>
+                        <subsection eId="chp_4__sec_18v20151090__subsec_1v20151090">
+                            <content>
+                                <p>
+                                    Yleisen kokouksen tai yleisötilaisuuden järjestäjän oikeudesta asettaa järjestyksenvalvojia yleiseen kokoukseen tai yleisötilaisuuteen säädetään yksityisistä turvallisuuspalveluista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/1085">(1085/2015)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_4__sec_19__heading">Poliisin tehtävät</heading>
+                        <subsection eId="chp_4__sec_19__subsec_1">
+                            <content>
+                                <p>Poliisin tehtävänä on turvata kokoontumisvapauden käyttämistä. Poliisin tulee myös valvoa, että järjestäjä ja puheenjohtaja täyttävät tämän lain mukaiset velvollisuutensa, sekä ryhtyä tarvittaessa toimenpiteisiin järjestyksen ja turvallisuuden ylläpitämiseksi yleisessä kokouksessa ja yleisötilaisuudessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_19__subsec_2">
+                            <content>
+                                <p>Poliisilla ja pelastusviranomaisella on virkatehtävässään vapaa pääsy yleiseen kokoukseen ja yleisötilaisuuteen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20__heading">Poliisin antamat ohjeet ja määräykset</heading>
+                        <subsection eId="chp_4__sec_20__subsec_1">
+                            <intro eId="chp_4__sec_20__subsec_1__intro">
+                                <p>Poliisi voi tarvittaessa antaa yleisen kokouksen tai yleisötilaisuuden järjestämisestä ennakolta tai tilaisuuden aikana ohjeita ja määräyksiä:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_20__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>yleisen järjestyksen ja turvallisuuden ylläpitämiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_20__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>terveyden, omaisuuden tai ympäristön vahingoittumisen estämiseksi taikka ympäristölle aiheutuvan haitan rajoittamiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_20__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>sivullisten oikeuksien turvaamiseksi; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_20__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>liikenteen sujuvuuden turvaamiseksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_2v20211159" finlex:originalVersion="@20211159" finlex:originalVersionLabel="16.12.2021/1159">
+                            <content>
+                                <p>Poliisi voi lisäksi antaa ohjeita ja määräyksiä 12 §:n 2 momentissa tarkoitettujen harjoitusten käynnistämisestä, valvonnasta ja hyväksymisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21__heading">Yleisen kokouksen keskeyttäminen ja päättäminen</heading>
+                        <subsection eId="chp_4__sec_21__subsec_1">
+                            <content>
+                                <p>Yleisen kokouksen puheenjohtajan tai järjestäjän on keskeytettävä kokous tai määrättävä se päättymään, jos kokouksen jatkamisesta aiheutuu välitöntä vaaraa ihmisten turvallisuudelle, omaisuudelle tai ympäristölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21__subsec_2">
+                            <content>
+                                <p>Päällystöön kuuluvalla poliisilla on oikeus keskeyttää yleinen kokous tai määrätä se päättymään, jolleivät muut toimenpiteet ole osoittautuneet riittäviksi, 1 momentissa tarkoitetuissa tilanteissa sekä silloin, kun yleistä kokousta järjestettäessä muutoin toimitaan olennaisesti lainvastaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22__heading">Yleisötilaisuuden estäminen, keskeyttäminen ja päättäminen</heading>
+                        <subsection eId="chp_4__sec_22__subsec_1">
+                            <content>
+                                <p>Yleisötilaisuuden järjestäjän on peruutettava tai keskeytettävä tilaisuus taikka määrättävä se päättymään 15 §:ssä mainituilla perusteilla. Poliisilla ja järjestyksenvalvojalla on vastaavilla perusteilla oikeus estää tai keskeyttää yleisötilaisuus tai määrätä se päättymään, jos muut toimenpiteet eivät ole osoittautuneet riittäviksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22__subsec_2">
+                            <content>
+                                <p>Mitä 1 momentissa säädetään yleisötilaisuudesta, koskee vastaavasti tällaiseen tilaisuuteen kuuluvaa ohjelmanumeroa tai muuta tapahtumaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_4__sec_23__heading">Kielletyt esineet ja aineet</heading>
+                        <subsection eId="chp_4__sec_23__subsec_1">
+                            <content>
+                                <p>Yleisessä kokouksessa tai yleisötilaisuudessa taikka niiden välittömässä läheisyydessä ei saa pitää hallussa ampuma-asetta, räjähdysainetta, teräasetta tai muuta sellaista esinettä tai ainetta, jota on perusteltua aihetta epäillä voitavan käyttää henkeen tai terveyteen kohdistuvan rikoksen tekemiseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23__subsec_2">
+                            <content>
+                                <p>Mitä 1 momentissa säädetään, ei koske viran tai tehtävän vuoksi tarpeellista tai virkapukuun kuuluvaa aseistusta eikä tilaisuuden ohjelmassa tai urheilukilpailuissa tarvittavia esineitä tai aineita.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23__subsec_3">
+                            <content>
+                                <p>Järjestäjällä ja poliisilla on oikeus kieltää päihdyttävien aineiden hallussapito yleisessä kokouksessa tai yleisötilaisuudessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23__subsec_4v20151090" finlex:originalVersion="@20151090" finlex:originalVersionLabel="21.8.2015/1090">
+                            <content>
+                                <p>Järjestyksen ja turvallisuuden ylläpitämiseksi järjestäjällä ja poliisilla on myös oikeus määrätä järjestyksenvalvoja tarkastamaan tilaisuuden osanottajat ja näiden mukana olevat tavarat, jos tämä on tarpeen tilaisuuden erityisluonteen vuoksi tai on perusteltua aihetta epäillä, että tilaisuuteen osallistuvilla on hallussaan 1 momentissa tai 3 momentin nojalla kiellettyjä esineitä tai aineita. Järjestyksenvalvojan tekemästä tarkastuksesta säädetään yksityisistä turvallisuuspalveluista annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_24v20110664" finlex:originalVersion="@20110664" finlex:originalVersionLabel="17.6.2011/664">
+                        <num>24 §</num>
+                        <heading eId="chp_4__sec_24v20110664__headingv20110664">Kokousvälineiden ja rakennelmien poistaminen sekä alueen puhdistaminen</heading>
+                        <subsection eId="chp_4__sec_24v20110664__subsec_1v20110664">
+                            <content>
+                                <p>
+                                    Yleisen kokouksen ja yleisötilaisuuden järjestäjän on huolehdittava siitä, että kokousvälineet ja tilaisuudessa käytetyt rakennelmat poistetaan tilaisuuden päätyttyä ilman aiheetonta viivytystä, jollei paikan omistajan tai haltijan kanssa ole toisin sovittu. Roskaantuneen paikan siivoamisesta säädetään jätelaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/646">(646/2011)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Seuraamukset</heading>
+                    <section eId="chp_5__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_5__sec_25__heading">Rikoslain rangaistussäännökset</heading>
+                        <subsection eId="chp_5__sec_25__subsec_1v20080214" finlex:originalVersion="@20080214" finlex:originalVersionLabel="11.4.2008/214">
+                            <content>
+                                <p>
+                                    Rangaistus syrjinnästä yleistä kokousta tai yleisötilaisuutta järjestettäessä säädetään rikoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_11__sec_11">(39/1889) 11 luvun 11 §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_2">
+                            <content>
+                                <p>
+                                    Rangaistus poliittisten toimintavapauksien loukkaamisesta säädetään 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_14__sec_5">rikoslain 14 luvun 5 §:ssä</ref>
+                                     ja rangaistus kokouksen estämisestä 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_14__sec_6">rikoslain 14 luvun 6 §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_3v20041007" finlex:originalVersion="@20041007" finlex:originalVersionLabel="26.11.2004/1007">
+                            <content>
+                                <p>
+                                    Rangaistus laittomasta naamioitumisesta säädetään 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_17__sec_13a">rikoslain 17 luvun 13 a §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_26v20041007" finlex:originalVersion="@20041007" finlex:originalVersionLabel="26.11.2004/1007">
+                        <num>26 §</num>
+                        <heading eId="chp_5__sec_26v20041007__headingv20041007">Kokoontumisrikkomus</heading>
+                        <subsection eId="chp_5__sec_26v20041007__subsec_1v20041007">
+                            <intro eId="chp_5__sec_26v20041007__subsec_1v20041007__introv20041007">
+                                <p>Joka tahallaan tai törkeästä huolimattomuudesta</p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_26v20041007__subsec_1v20041007__para_1v20041007">
+                                <num>1)</num>
+                                <content>
+                                    <p>laiminlyö 7 §:n 1 momentissa tai 14 §:n 1 momentissa säädetyn ilmoitusvelvollisuuden aiheuttaen huomattavaa vaaraa yleiselle järjestykselle ja turvallisuudelle,</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26v20041007__subsec_1v20041007__para_2v20041007">
+                                <num>2)</num>
+                                <content>
+                                    <p>järjestää yleisötilaisuuden vastoin poliisin 15 §:n nojalla antamaa kieltoa,</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26v20041007__subsec_1v20041007__para_3v20041007">
+                                <num>3)</num>
+                                <content>
+                                    <p>rikkoo olennaisesti poliisin 10, 16 tai 20 §:n nojalla antamia määräyksiä,</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26v20041007__subsec_1v20041007__para_4v20041007">
+                                <num>4)</num>
+                                <content>
+                                    <p>laiminlyö olennaisesti 17 §:ssä, 21 §:n 1 momentissa tai 22 §:ssä säädetyn järjestäjän tai puheenjohtajan velvollisuuden tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26v20041007__subsec_1v20041007__para_5v20041007">
+                                <num>5)</num>
+                                <content>
+                                    <p>rikkoo 23 §:n 1 momentissa säädetyn tai 3 momentin nojalla annetun kiellon,</p>
+                                </content>
+                            </paragraph>
+                            <wrapUp eId="chp_5__sec_26v20041007__subsec_1v20041007__wrapUpv20041007">
+                                <p>
+                                    on tuomittava, jollei teosta ole muualla laissa säädetty ankarampaa rangaistusta, 
+                                    <i>kokoontumisrikkomuksesta</i>
+                                     sakkoon.
+                                </p>
+                            </wrapUp>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_27v20010893" finlex:originalVersion="@20010893" finlex:originalVersionLabel="26.10.2001/893">
+                        <num>27 §</num>
+                        <content>
+                            <p>
+                                27 § on kumottu L:lla 
+                                <ref href="#entryIntoForce_20010893">26.10.2001/893</ref>.
+                            </p>
+                        </content>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_6__sec_28v20150902" finlex:originalVersion="@20150902" finlex:originalVersionLabel="7.8.2015/902">
+                        <num>28 §</num>
+                        <heading eId="chp_6__sec_28v20150902__headingv20200871" finlex:originalVersion="@20200871" finlex:originalVersionLabel="27.11.2020/871">
+                            Muutoksenhaku poliisin päätökseen 
+                            <ref href="#entryIntoForce_20200871">(27.11.2020/871)</ref>
+                        </heading>
+                        <subsection eId="chp_6__sec_28v20150902__subsec_1v20200871" finlex:originalVersion="@20200871" finlex:originalVersionLabel="27.11.2020/871">
+                            <content>
+                                <p>
+                                    Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_28v20150902__subsec_2v20200871" finlex:originalVersion="@20200871" finlex:originalVersionLabel="27.11.2020/871">
+                            <content>
+                                <p>
+                                    <i>
+                                        2 momentti on kumottu L:lla 
+                                        <ref href="#entryIntoForce_20200871">27.11.2020/871</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_28v20150902__subsec_3v20150902">
+                            <content>
+                                <p>Tämän lain nojalla tehtyä päätöstä on noudatettava muutoksenhausta huolimatta, jollei valitusviranomainen toisin määrää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_29">
+                        <num>29 §</num>
+                        <heading eId="chp_6__sec_29__heading">Tarkemmat säännökset</heading>
+                        <subsection eId="chp_6__sec_29__subsec_1">
+                            <content>
+                                <p>Tarkempia säännöksiä yleisötilaisuuksien järjestämisestä voidaan antaa asetuksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_29__subsec_2">
+                            <content>
+                                <p>Sisäisestä turvallisuudesta vastaava ministeriö voi antaa tarkempia säännöksiä ja ohjeita 16 §:ssä säädetyn vastuuvakuutuksen vähimmäisehdoista sekä 20 §:n nojalla annettavista yleisötilaisuuksien järjestämistä koskevista poliisin määräyksistä ja ohjeista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7" finlex:entryIntoForce="true" finlex:vsId="530/1999">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Voimaantulo- ja siirtymäsäännökset</heading>
+                    <section eId="chp_7__sec_30">
+                        <num>30 §</num>
+                        <heading eId="chp_7__sec_30__heading">Voimaantulo</heading>
+                        <subsection eId="chp_7__sec_30__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä syyskuuta 1999.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_30__subsec_2">
+                            <intro eId="chp_7__sec_30__subsec_2__intro">
+                                <p>Tällä lailla kumotaan seuraavat lait niihin myöhemmin tehtyine muutoksineen:</p>
+                            </intro>
+                            <paragraph eId="chp_7__sec_30__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        yleisistä kokouksista 20 päivänä helmikuuta 1907 annettu laki 
+                                        <ref href="/akn/fi/act/statute/1907/6-001">(6/1907)</ref>
+                                         sekä
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_7__sec_30__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        julkisista huvitilaisuuksista 9 päivänä elokuuta 1968 annettu laki 
+                                        <ref href="/akn/fi/act/statute/1968/492">(492/1968)</ref>.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_7__sec_30__subsec_3">
+                            <content>
+                                <p>Ennen tämän lain voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_31">
+                        <num>31 §</num>
+                        <heading eId="chp_7__sec_31__heading">Siirtymäsäännös</heading>
+                        <subsection eId="chp_7__sec_31__subsec_1">
+                            <content>
+                                <p>Ennen tämän lain voimaantuloa tehdyt lupahakemukset julkisen huvitilaisuuden järjestämiseksi käsitellään tämän lain mukaisina yleisötilaisuuksia koskevina ilmoituksina.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_31__subsec_2">
+                            <content>
+                                <p>Yleisötilaisuudet, joiden järjestämiseen on ennen tämän lain voimaantuloa myönnetty julkisista huvitilaisuuksista annetussa laissa tarkoitettu lupa, voidaan järjestää voimassaolevien lupaehtojen mukaisesti ilman uutta ilmoitusta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_31__subsec_3">
+                            <content>
+                                <p>Edellä 30 §:n 2 momentin 2 kohdassa kumotun lain nojalla annettuun asetukseen perustuvan järjestysmieheksi hyväksymisen pysymisestä voimassa tämän lain voimaantulon jälkeen säädetään erikseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1998/145">HE 145/1998</ref>
+                        </p>
+                        <p>PeVM 13/1998</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+299/1998">EV 299/1998</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19991257" name="entryIntoForce">
+                    <heading>23.12.1999/1257:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 2000.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1999/148">HE 148/1999</ref>, PeVM 7/1999, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+103/1999">EV 103/1999</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20010893" name="entryIntoForce">
+                    <heading>26.10.2001/893:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2000/80">HE 80/2000</ref>, LaVM 14/2001, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+94/2001">EV 94/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20020824" name="entryIntoForce">
+                    <heading>4.10.2002/824:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä marraskuuta 2002.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/249">HE 249/2001</ref>, PeVM 5/2002, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+108/2002">EV 108/2002</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20041007" name="entryIntoForce">
+                    <heading>26.11.2004/1007:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 2004.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2004/81">HE 81/2004</ref>, LaVM 8/2004, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+150/2004">EV 150/2004</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20070106" name="entryIntoForce">
+                    <heading>2.2.2007/106:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 2007.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2004/265">HE 265/2004</ref>, HaVM 22/2006, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+182/2006">EV 182/2006</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080214" name="entryIntoForce">
+                    <heading>11.4.2008/214:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 2008.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2007/55">HE 55/2007</ref>, LaVM 1/2008, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+3/2008">EV 3/2008</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20110664" name="entryIntoForce">
+                    <heading>17.6.2011/664:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 2012.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/199">HE 199/2010</ref>, YmVM 23/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PeVL+58/2010">PeVL 58/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/HaVL+35/2010">HaVL 35/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/TaVL+30/2010">TaVL 30/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+360/2010">EV 360/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150902" name="entryIntoForce">
+                    <heading>7.8.2015/902:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>Muutoksenhaussa ennen tämän lain voimaantuloa annettuun hallintopäätökseen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/230">HE 230/2014</ref>, LaVM 26/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+319/2014">EV 319/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20151090" name="entryIntoForce">
+                    <heading>21.8.2015/1090:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/22">HE 22/2014</ref>, HaVM 57/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+351/2014">EV 351/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190435" name="entryIntoForce">
+                    <heading>29.3.2019/435:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2019.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/302">HE 302/2018</ref>, PeVM 14/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+285/2018">EV 285/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200871" name="entryIntoForce">
+                    <heading>27.11.2020/871:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/109">HE 109/2020</ref>, LaVM 10/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+136/2020">EV 136/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20211159" name="entryIntoForce">
+                    <heading>16.12.2021/1159:</heading>
+                    <content>
+                        <p>Tämän lain voimaantulosta säädetään valtioneuvoston asetuksella.</p>
+                        <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            L 
+                            <ref href="/akn/fi/act/statute/2021/1159">1159/2021</ref>
+                             tulee voimaan A:n 
+                            <ref href="/akn/fi/act/statute-consolidated/2022/125">125/2022</ref>
+                             mukaisesti 1.3.2022.
+                        </block>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2021/45">HE 45/2021</ref>, HaVM 12/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+129/2021">EV 129/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
