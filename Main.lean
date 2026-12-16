@@ -7,6 +7,7 @@ open FinnishLaw.Procedural.UlosottoJaJulkisuus
 open FinnishLaw.Procedural.Oikeudenkaynti
 open FinnishLaw.Constitutional.Perustuslaki
 open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+open FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Public.HankintaJaKilpailu
 open FinnishLaw.Public.KansalaisuusJaTieliikenne
@@ -21,6 +22,7 @@ open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 open FinnishLaw.Public.LiikenneVeneilyJaPosti
 open FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
 open FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
+open FinnishLaw.Public.SiviilipalvelusLippuJaVaestotieto
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -38,6 +40,7 @@ open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
 open FinnishLaw.Civil.MatkaValitysJaMajoitus
+open FinnishLaw.Civil.PotilasYmparistoYdinJaLoyto
 open FinnishLaw.Family.Avioliittolaki
 open FinnishLaw.Family.PerheLapsiJaValtuutus
 open FinnishLaw.Corporate.Osakeyhtiolaki
@@ -48,6 +51,7 @@ open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
 open FinnishLaw.Corporate.RahastoKryptoJaVakuus
+open FinnishLaw.Corporate.SuomenPankkiLuottoJaErityishankinta
 open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 open FinnishLaw.Insolvency.SaneerausJaHolhous
 open FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
@@ -57,12 +61,14 @@ open FinnishLaw.Property.RakentaminenJaYmparisto
 open FinnishLaw.Property.MetsaJaLuonnonsuojelu
 open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
 open FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
+open FinnishLaw.Property.MaanvuokraMuinaismuistoEnergiaJaHuoneisto
 open FinnishLaw.Social.HyvinvointiJaViestinta
 open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
 open FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
+open FinnishLaw.Social.AMKAmmatillinenNuorisoJaLiikunta
 open FinnishLaw.IP.TekijanoikeusJaTietosuoja
 open FinnishLaw.IP.PatenttiJaLiikesalaisuus
 open FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
@@ -85,12 +91,22 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
   Statutes.vaalilaki,
   Statutes.kansalaisaloitelaki,
+  Statutes.oikeusasiamieslaki,
+  Statutes.oikeuskanslerilaki,
+  Statutes.puoluelaki,
+  Statutes.vaalirahoituslaki,
+  Statutes.ahvenanmaanitsehallintolaki,
   Statutes.asevelvollisuuslaki,
   Statutes.valmiuslaki,
   Statutes.puolustustilalaki,
   Statutes.sotilastiedustelulaki,
   Statutes.hatakeskuslaki,
   Statutes.kirkkolaki,
+  Statutes.siviilipalveluslaki,
+  Statutes.uskonnonvapauslaki,
+  Statutes.lippulaki,
+  Statutes.arkistolaki,
+  Statutes.vaestotietolaki,
   Statutes.maaraaikalaki,
   Statutes.valimiesmenettelylaki,
   Statutes.oikeudenkaymiskaari,
@@ -114,6 +130,7 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.tasaarvolaki,
   Statutes.julkisuuslaki,
   Statutes.hankintalaki,
+  Statutes.erityisalojenhankintalaki,
   Statutes.kilpailulaki,
   Statutes.kansalaisuuslaki,
   Statutes.ulkomaalaislaki,
@@ -156,6 +173,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.maksuehtolaki,
   Statutes.vanhentumislaki,
   Statutes.vahingonkorvauslaki,
+  Statutes.potilasvakuutuslaki,
+  Statutes.ymparistovahinkolaki,
+  Statutes.ydinvastuulaki,
+  Statutes.loytotavaralaki,
+  Statutes.hautaustoimilaki,
   Statutes.tuotevastuulaki,
   Statutes.takauslaki,
   Statutes.velkakirjalaki,
@@ -195,6 +217,10 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.joukkorahoituslaki,
   Statutes.kryptovaralaki,
   Statutes.yrityskiinnityslaki,
+  Statutes.suomenpankkilaki,
+  Statutes.kiinnitysluottopankkilaki,
+  Statutes.luottotietolaki,
+  Statutes.positiivinenluottorekisterilaki,
   Statutes.sahkomarkkinalaki,
   Statutes.arpajaislaki,
   Statutes.kaupparekisterilaki,
@@ -227,6 +253,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.yksityistielaki,
   Statutes.naapuruussuhdelaki,
   Statutes.yhteisomistuslaki,
+  Statutes.maanvuokralaki,
+  Statutes.muinaismuistolaki,
+  Statutes.energiatodistuslaki,
+  Statutes.kiinteistonmuodostamislaki,
+  Statutes.huoneistotietolaki,
   Statutes.elaintenhyvinvointilaki,
   Statutes.kalastuslaki,
   Statutes.potilaslaki,
@@ -239,6 +270,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.varhaiskasvatusmaksulaki,
   Statutes.kotihoidontukilaki,
   Statutes.yliopistolaki,
+  Statutes.ammattikorkeakoululaki,
+  Statutes.ammatillinenkoulutuslaki,
+  Statutes.kelakuntoutuslaki,
+  Statutes.nuorisolaki,
+  Statutes.liikuntalaki,
   Statutes.opintotukilaki,
   Statutes.sairausvakuutuslaki,
   Statutes.tyottomyysturvalaki,
@@ -564,6 +600,14 @@ def main : IO Unit := do
   IO.println s!"63. Palkkaturvalaki 9 § & Työsuojeluvalvontalaki 29/38 §: 25k € wage claim payout = {formatEuroCents (paySecurityPayoutCents (euros 25000) 2)} | 20-staff OSH committee required = {requiresOSHCommittee 20}"
   IO.println s!"64. Biopankkilaki 12 § & Säteilylaki 7 §: withdrawn consent lawful = {isBiobankSampleCollectionLawful true true} | dose 1500 > 1000 limit compliant = {compliesWithRadiationPrinciples 100 20 true 1500 1000}"
   IO.println s!"65. Rikosrekisterilaki 10 § & Luovuttamislaki 2 §: ≤2y prison expungement = {criminalRecordExpungementYears .unconditionalUpTo2Years} yrs | general extradition of Finnish citizen = {isGeneralExtraditionPermitted true false 24}"
+
+  -- 66–71. Ring 14 (30 surrounding acts → 260 Finlex statutes!): Parties/Åland, Flag/Civilian Service, Nuclear/Patient, BoF/Covered Bonds, AMK/Youth, Land Lease/Antiquities
+  IO.println s!"66. Puoluelaki 8 b § & Ahvenanmaan itsehallintolaki 7 §: 30k € donor lawful = {isPartyDonationLawful true 30000} | 5-yr Åland domicile eligible = {qualifiesForAlandRightOfDomicile true 5 true}"
+  IO.println s!"67. Laki Suomen lipusta 2 § & Siviilipalveluslaki 4 §: flag ratio = {flagHeightUnits}:{flagLengthUnits} (cross {flagCrossAreaUnits}/{flagTotalAreaUnits}) | civilian service = {civilianServiceDays}d"
+  IO.println s!"68. Ydinvastuulaki 18 § & Löytötavaralaki 14 §: 5B € domestic nuclear payout = {nuclearOperatorLiabilityCapEuros true 5000000000} € (foreign capped at {nuclearOperatorLiabilityCapEuros false 5000000000} €)"
+  IO.println s!"69. Kiinnitysluottopankkilaki 24 § & Erityisalojen hankintalaki 13 §: 2% buffer ok = {meetsCoveredBondOvercollateralization (euros 102) (euros 100) true} | utilities goods cap = {utilitiesProcurementThresholdEuros .goodsAndServices} €"
+  IO.println s!"70. Nuorisolaki 3 § & Ammatillinen koulutuslaki 10 §: age 28 is youth = {isStatutoryYouth 28} | standard vocational scope = {standardVocationalQualificationPoints} pts"
+  IO.println s!"71. Maanvuokralaki 52 § & Muinaismuistolaki 16 §: 25-yr building plot lease lawful = {isResidentialLandLeaseTermLawful 25 true} | 100-yr find reported = {mustDeliverFindToHeritageAgency true 100}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

@@ -2092,6 +2092,276 @@ def sakontaytantoonpanolaki : StatuteId := {
   finlexExpressionUri := "/akn/fi/act/statute-consolidated/2002/672/fin@20261169"
 }
 
+def oikeusasiamieslaki : StatuteId := {
+  sdkNumber := "197", year := 2002
+  finnishTitle := "Laki eduskunnan oikeusasiamiehestä"
+  englishTitle := "Parliamentary Ombudsman Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2002/197/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2002/197/fin@20150374"
+}
+
+def oikeuskanslerilaki : StatuteId := {
+  sdkNumber := "193", year := 2000
+  finnishTitle := "Laki valtioneuvoston oikeuskanslerista"
+  englishTitle := "Chancellor of Justice Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2000/193/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2000/193/fin@20221173"
+}
+
+def puoluelaki : StatuteId := {
+  sdkNumber := "10", year := 1969
+  finnishTitle := "Puoluelaki"
+  englishTitle := "Act on Political Parties"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1969/10/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1969/10/fin@20260824"
+}
+
+def vaalirahoituslaki : StatuteId := {
+  sdkNumber := "273", year := 2009
+  finnishTitle := "Laki ehdokkaan vaalirahoituksesta"
+  englishTitle := "Act on a Candidate's Election Funding"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2009/273/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2009/273/fin@20251076"
+}
+
+def ahvenanmaanitsehallintolaki : StatuteId := {
+  sdkNumber := "1144", year := 1991
+  finnishTitle := "Ahvenanmaan itsehallintolaki"
+  englishTitle := "Act on the Autonomy of Åland"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1991/1144/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1991/1144/fin@20200911"
+}
+
+def siviilipalveluslaki : StatuteId := {
+  sdkNumber := "1446", year := 2007
+  finnishTitle := "Siviilipalveluslaki"
+  englishTitle := "Non-Military Service Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2007/1446/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2007/1446/fin@20261180"
+}
+
+def uskonnonvapauslaki : StatuteId := {
+  sdkNumber := "453", year := 2003
+  finnishTitle := "Uskonnonvapauslaki"
+  englishTitle := "Freedom of Religion Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2003/453/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2003/453/fin@20191182"
+}
+
+def lippulaki : StatuteId := {
+  sdkNumber := "380", year := 1978
+  finnishTitle := "Laki Suomen lipusta"
+  englishTitle := "Act on the Flag of Finland"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1978/380/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1978/380/fin@20250578"
+}
+
+def arkistolaki : StatuteId := {
+  sdkNumber := "831", year := 1994
+  finnishTitle := "Arkistolaki"
+  englishTitle := "Archives Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1994/831/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1994/831/fin@20210658"
+}
+
+def vaestotietolaki : StatuteId := {
+  sdkNumber := "661", year := 2009
+  finnishTitle := "Laki väestötietojärjestelmästä ja Digi- ja väestötietoviraston varmennepalveluista"
+  englishTitle := "Act on the Population Information System"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2009/661/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2009/661/fin@20260816"
+}
+
+def potilasvakuutuslaki : StatuteId := {
+  sdkNumber := "948", year := 2019
+  finnishTitle := "Potilasvakuutuslaki"
+  englishTitle := "Patient Insurance Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2019/948/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2019/948/fin@20250783"
+}
+
+def ymparistovahinkolaki : StatuteId := {
+  sdkNumber := "737", year := 1994
+  finnishTitle := "Laki ympäristövahinkojen korvaamisesta"
+  englishTitle := "Environmental Damages Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1994/737/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1994/737/fin@20180566"
+}
+
+def ydinvastuulaki : StatuteId := {
+  sdkNumber := "484", year := 1972
+  finnishTitle := "Ydinvastuulaki"
+  englishTitle := "Nuclear Liability Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1972/484/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1972/484/fin@20211061"
+}
+
+def loytotavaralaki : StatuteId := {
+  sdkNumber := "778", year := 1988
+  finnishTitle := "Löytötavaralaki"
+  englishTitle := "Lost Property Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1988/778/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1988/778/fin@20250559"
+}
+
+def hautaustoimilaki : StatuteId := {
+  sdkNumber := "457", year := 2003
+  finnishTitle := "Hautaustoimilaki"
+  englishTitle := "Burial Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2003/457/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2003/457/fin@20250605"
+}
+
+def suomenpankkilaki : StatuteId := {
+  sdkNumber := "214", year := 1998
+  finnishTitle := "Laki Suomen Pankista"
+  englishTitle := "Act on the Bank of Finland"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1998/214/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1998/214/fin@20220435"
+}
+
+def kiinnitysluottopankkilaki : StatuteId := {
+  sdkNumber := "151", year := 2022
+  finnishTitle := "Laki kiinnitysluottopankeista ja katetuista joukkolainoista"
+  englishTitle := "Act on Mortgage Credit Banks and Covered Bonds"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2022/151/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2022/151/fin@20240995"
+}
+
+def luottotietolaki : StatuteId := {
+  sdkNumber := "527", year := 2007
+  finnishTitle := "Luottotietolaki"
+  englishTitle := "Credit Information Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2007/527/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2007/527/fin@20260041"
+}
+
+def positiivinenluottorekisterilaki : StatuteId := {
+  sdkNumber := "739", year := 2022
+  finnishTitle := "Laki positiivisesta luottotietorekisteristä"
+  englishTitle := "Act on the Positive Credit Register"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2022/739/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2022/739/fin@20260290"
+}
+
+def erityisalojenhankintalaki : StatuteId := {
+  sdkNumber := "1398", year := 2016
+  finnishTitle := "Laki vesi- ja energiahuollon, liikenteen ja postipalvelujen alalla toimivien yksiköiden hankinnoista ja käyttöoikeussopimuksista"
+  englishTitle := "Utilities Procurement Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2016/1398/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2016/1398/fin@20260799"
+}
+
+def ammattikorkeakoululaki : StatuteId := {
+  sdkNumber := "932", year := 2014
+  finnishTitle := "Ammattikorkeakoululaki"
+  englishTitle := "Universities of Applied Sciences Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2014/932/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2014/932/fin@20260596"
+}
+
+def ammatillinenkoulutuslaki : StatuteId := {
+  sdkNumber := "531", year := 2017
+  finnishTitle := "Laki ammatillisesta koulutuksesta"
+  englishTitle := "Act on Vocational Education and Training"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2017/531/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2017/531/fin@20251453"
+}
+
+def kelakuntoutuslaki : StatuteId := {
+  sdkNumber := "566", year := 2005
+  finnishTitle := "Laki Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista"
+  englishTitle := "Kela Rehabilitation Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2005/566/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2005/566/fin@20260620"
+}
+
+def nuorisolaki : StatuteId := {
+  sdkNumber := "1285", year := 2016
+  finnishTitle := "Nuorisolaki"
+  englishTitle := "Youth Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2016/1285/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2016/1285/fin@20250621"
+}
+
+def liikuntalaki : StatuteId := {
+  sdkNumber := "390", year := 2015
+  finnishTitle := "Liikuntalaki"
+  englishTitle := "Act on the Promotion of Sports and Physical Activity"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2015/390/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2015/390/fin@20260452"
+}
+
+def maanvuokralaki : StatuteId := {
+  sdkNumber := "258", year := 1966
+  finnishTitle := "Maanvuokralaki"
+  englishTitle := "Land Lease Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1966/258/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1966/258/fin@20241051"
+}
+
+def muinaismuistolaki : StatuteId := {
+  sdkNumber := "295", year := 1963
+  finnishTitle := "Muinaismuistolaki"
+  englishTitle := "Antiquities Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1963/295/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1963/295/fin@20250620"
+}
+
+def energiatodistuslaki : StatuteId := {
+  sdkNumber := "50", year := 2013
+  finnishTitle := "Laki rakennuksen energiatodistuksesta"
+  englishTitle := "Act on Energy Performance Certificates for Buildings"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2013/50/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2013/50/fin@20241010"
+}
+
+def kiinteistonmuodostamislaki : StatuteId := {
+  sdkNumber := "554", year := 1995
+  finnishTitle := "Kiinteistönmuodostamislaki"
+  englishTitle := "Real Estate Formation Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1995/554/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1995/554/fin@20261109"
+}
+
+def huoneistotietolaki : StatuteId := {
+  sdkNumber := "1328", year := 2018
+  finnishTitle := "Laki huoneistotietojärjestelmästä"
+  englishTitle := "Act on the Residential and Commercial Property Information System"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2018/1328/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2018/1328/fin@20260645"
+}
+
 def korkolaki : StatuteId := {
   sdkNumber := "633", year := 1982
   finnishTitle := "Korkolaki"

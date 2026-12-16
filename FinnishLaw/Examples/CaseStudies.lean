@@ -8,6 +8,7 @@ import FinnishLaw.Procedural.UlosottoJaJulkisuus
 import FinnishLaw.Procedural.Oikeudenkaynti
 import FinnishLaw.Constitutional.Perustuslaki
 import FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+import FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
 import FinnishLaw.Administrative.Hallintolaki
 import FinnishLaw.Public.HankintaJaKilpailu
 import FinnishLaw.Public.KansalaisuusJaTieliikenne
@@ -22,6 +23,7 @@ import FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 import FinnishLaw.Public.LiikenneVeneilyJaPosti
 import FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
 import FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
+import FinnishLaw.Public.SiviilipalvelusLippuJaVaestotieto
 import FinnishLaw.Civil.Oikeustoimilaki
 import FinnishLaw.Civil.Kauppalaki
 import FinnishLaw.Civil.Kuluttajansuojalaki
@@ -39,6 +41,7 @@ import FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 import FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 import FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
 import FinnishLaw.Civil.MatkaValitysJaMajoitus
+import FinnishLaw.Civil.PotilasYmparistoYdinJaLoyto
 import FinnishLaw.Family.Avioliittolaki
 import FinnishLaw.Family.PerheLapsiJaValtuutus
 import FinnishLaw.Corporate.Osakeyhtiolaki
@@ -49,6 +52,7 @@ import FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 import FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 import FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
 import FinnishLaw.Corporate.RahastoKryptoJaVakuus
+import FinnishLaw.Corporate.SuomenPankkiLuottoJaErityishankinta
 import FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 import FinnishLaw.Insolvency.SaneerausJaHolhous
 import FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
@@ -58,12 +62,14 @@ import FinnishLaw.Property.RakentaminenJaYmparisto
 import FinnishLaw.Property.MetsaJaLuonnonsuojelu
 import FinnishLaw.Property.MaankayttoVesilakiJaKaivos
 import FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
+import FinnishLaw.Property.MaanvuokraMuinaismuistoEnergiaJaHuoneisto
 import FinnishLaw.Social.HyvinvointiJaViestinta
 import FinnishLaw.Social.TyottomyysJaElake
 import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 import FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 import FinnishLaw.Social.TakuuelakeLapsilisaJaSote
 import FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
+import FinnishLaw.Social.AMKAmmatillinenNuorisoJaLiikunta
 import FinnishLaw.IP.TekijanoikeusJaTietosuoja
 import FinnishLaw.IP.PatenttiJaLiikesalaisuus
 import FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
@@ -99,6 +105,7 @@ open FinnishLaw.Procedural.UlosottoJaJulkisuus
 open FinnishLaw.Procedural.Oikeudenkaynti
 open FinnishLaw.Constitutional.Perustuslaki
 open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
+open FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Public.HankintaJaKilpailu
 open FinnishLaw.Public.KansalaisuusJaTieliikenne
@@ -113,6 +120,7 @@ open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 open FinnishLaw.Public.LiikenneVeneilyJaPosti
 open FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
 open FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
+open FinnishLaw.Public.SiviilipalvelusLippuJaVaestotieto
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -130,6 +138,7 @@ open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
 open FinnishLaw.Civil.MatkaValitysJaMajoitus
+open FinnishLaw.Civil.PotilasYmparistoYdinJaLoyto
 open FinnishLaw.Family.Avioliittolaki
 open FinnishLaw.Family.PerheLapsiJaValtuutus
 open FinnishLaw.Corporate.Osakeyhtiolaki
@@ -140,6 +149,7 @@ open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
 open FinnishLaw.Corporate.RahastoKryptoJaVakuus
+open FinnishLaw.Corporate.SuomenPankkiLuottoJaErityishankinta
 open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 open FinnishLaw.Insolvency.SaneerausJaHolhous
 open FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
@@ -149,12 +159,14 @@ open FinnishLaw.Property.RakentaminenJaYmparisto
 open FinnishLaw.Property.MetsaJaLuonnonsuojelu
 open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
 open FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
+open FinnishLaw.Property.MaanvuokraMuinaismuistoEnergiaJaHuoneisto
 open FinnishLaw.Social.HyvinvointiJaViestinta
 open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
 open FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
+open FinnishLaw.Social.AMKAmmatillinenNuorisoJaLiikunta
 open FinnishLaw.IP.TekijanoikeusJaTietosuoja
 open FinnishLaw.IP.PatenttiJaLiikesalaisuus
 open FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
@@ -1142,6 +1154,72 @@ theorem case65_criminal_records_community_service_and_extradition :
     isGeneralExtraditionPermitted true false 24 = false ∧
     isGeneralExtraditionPermitted false false 24 = true ∧
     mayProsecutorWaiveFineConversion true = true := by
+  decide
+
+/-! ## Case 66: Political Parties (5,000 / 30k €), Election Funding Caps & Åland Right of Domicile -/
+
+theorem case66_parties_election_funding_and_aland :
+    qualifiesForPartyRegistration 5000 true = true ∧
+    isPartyDonationLawful true 30000 = true ∧
+    isCandidateDonationLawful .parliamentary true 6000 = true ∧
+    isCandidateDonationLawful .municipal true 3500 = false ∧
+    qualifiesForAlandRightOfDomicile true 5 true = true ∧
+    triggersSupremeLegalityInvestigation true true = true := by
+  decide
+
+/-! ## Case 67: Civilian Service (347d), Finnish Flag 11:18 Geometry, Freedom of Religion & Hetu -/
+
+theorem case67_civilian_service_flag_geometry_and_religion :
+    civilianServiceDays = 347 ∧
+    flagHeightUnits = 11 ∧
+    flagLengthUnits = 18 ∧
+    flagCrossAreaUnits = 78 ∧
+    isReligiousMembershipChangeLawful 14 false true = false ∧
+    mayReassignChangedPersonalIdCode = false := by
+  decide
+
+/-! ## Case 68: Nuclear Unlimited Liability (484/1972), Patient Insurance, Environmental Strict Liability & Lost Property -/
+
+theorem case68_nuclear_patient_environmental_and_lost_property :
+    nuclearOperatorLiabilityCapEuros true 5000000000 = 5000000000 ∧
+    nuclearOperatorLiabilityCapEuros false 5000000000 = 1200000000 ∧
+    mayReducePatientCompensationForOwnConduct false = false ∧
+    isStrictlyLiableForEnvironmentalDamage true false = true ∧
+    transfersLostPropertyToFinder 90 false = true ∧
+    mayReleaseCremationAshes true false = true := by
+  decide
+
+/-! ## Case 69: Bank of Finland, Covered Bond 2%/5% Buffer, Credit Register & Utilities Procurement -/
+
+theorem case69_bank_of_finland_covered_bonds_and_utilities :
+    isBankOfFinlandSupportActionLawful false = true ∧
+    meetsCoveredBondOvercollateralization (euros 102) (euros 100) true = true ∧
+    meetsCoveredBondOvercollateralization (euros 102) (euros 100) false = false ∧
+    mustDeleteBankruptcyCreditEntry 1 12 = true ∧
+    mayAccessPositiveCreditRegister true = true ∧
+    requiresUtilitiesPublicTendering .goodsAndServices 414000 = true := by
+  decide
+
+/-! ## Case 70: AMK Study Right, Vocational 180 Points, Kela Rehab, Youth (< 29) & Sports Act -/
+
+theorem case70_amk_vocational_rehab_youth_and_sports :
+    amkMaxStudyHalfYears 7 = 9 ∧
+    hasCompletedStandardVocationalScope 180 = true ∧
+    qualifiesForStatutoryRehabAllowance true true = true ∧
+    isStatutoryYouth 28 = true ∧
+    isStatutoryYouth 29 = false ∧
+    municipalityHasSportsDuty = true := by
+  decide
+
+/-! ## Case 71: Land Lease (30–100y), Antiquities (≥ 100y), Energy Cert (> 250 m²) & Apartment System -/
+
+theorem case71_land_lease_antiquities_energy_and_apartments :
+    isResidentialLandLeaseTermLawful 50 true = true ∧
+    isResidentialLandLeaseTermLawful 25 true = false ∧
+    mustDeliverFindToHeritageAgency true 100 = true ∧
+    mustPubliclyDisplayEnergyCertificate true 251 = true ∧
+    mayParcelIntoIndependentProperty true = true ∧
+    effectiveApartmentRegistrationDay 10 25 true = some 10 := by
   decide
 
 end FinnishLaw.Examples.CaseStudies
