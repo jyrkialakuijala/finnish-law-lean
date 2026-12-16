@@ -1,0 +1,750 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/185/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/185"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/185/ajantasa"/>
+                    <FRBRdate date="2025-04-25" name="dateIssued"/>
+                    <FRBRdate date="2025-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="185"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/185/fin@20250496/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/185/fin@20250496"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/185/ajantasa/2025-06-27/fin"/>
+                    <FRBRdate date="2025-04-25" name="dateIssued"/>
+                    <FRBRdate date="2025-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250496"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/185/fin@20250496/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/185/fin@20250496.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/185/ajantasa/2025-06-27/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-05-05"/>
+                </finlex:inForce>
+                <finlex:commonName>Kulutuspalvelulaki</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/496">496/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 27 §:ää sekä 30 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>185/2025</docNumber>
+                <docTitle>Laki kulutuspalvelujen turvallisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>
+                                    Tätä lakia sovelletaan kulutuspalveluihin. 
+                                    <i>Kulutuspalvelulla</i>
+                                     tarkoitetaan sellaista palvelua, joka on tarkoitettu käytettäväksi tai jota olennaisessa määrin käytetään yksityiseen tai siihen rinnastettavaan kulutukseen.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>
+                                    Tämän lain säännöksiä sovellettaessa 
+                                    <i>palveluntarjoajalla</i>
+                                     tarkoitetaan luonnollista henkilöä taikka yksityistä tai julkista oikeushenkilöä, joka tarjoaa kulutuspalvelua.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_3">
+                            <content>
+                                <p>Tämän lain säännöksiä ei sovelleta palveluntarjoajaan, joka on luonnollinen henkilö, siltä osin kuin tämä tarjoaa kulutuspalvelua muussa kuin elinkeinotoiminnassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_4">
+                            <content>
+                                <p>Tämän lain säännöksiä ei sovelleta myöskään palveluntarjoajaan, joka on yhdistys tai muu yhteisö, siltä osin kuin tämä tarjoaa kulutuspalvelua jäsenilleen muussa kuin elinkeinotoiminnassa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Suhde muuhun lainsäädäntöön</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Tätä lakia sovelletaan kulutuspalveluihin siltä osin kuin niiden turvallisuudesta ei muualla laissa ole säännöksiä, joissa edellytetään vähintään samaa turvallisuustasoa kuin tässä laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Turvallinen kulutuspalvelu ja turvallisuuden arviointi</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Turvallisena pidetään kulutuspalvelua, joka suunnitellaan ja toteutetaan tässä laissa säädettyjen vaatimusten mukaisesti ja josta ei aiheudu kulutuspalvelun käyttäjien tai sen välittömässä vaikutuspiirissä olevien terveydelle vaaraa, joka ei ole hyväksyttävissä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <intro eId="chp_1__sec_3__subsec_2__intro">
+                                <p>Kulutuspalvelun turvallisuutta arvioitaessa kiinnitetään huomiota seuraaviin seikkoihin:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kulutuspalvelun turvallisuutta koskeva muu lainsäädäntö; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kulutuspalvelun turvallisuutta koskevat kansainväliset ja kansalliset standardit;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>valvontaviranomaisen ohjeet ja suositukset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kulutuspalvelun turvallisuutta koskevat käytännesäännöt;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>arviointihetkellä olemassa oleva tieto ja tekniikka;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>kulutuspalvelun käyttäjien ja sen välittömässä vaikutuspiirissä olevien kohtuulliset odotukset.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Palveluntarjoajan velvollisuudet</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Huolellisuusvelvollisuus</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Palveluntarjoajan on huolehdittava siitä, että kulutuspalvelu on turvallinen sen käyttäjille ja muille sen välittömässä vaikutuspiirissä oleville.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Tiedot kulutuspalvelusta</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Palveluntarjoajalla on oltava kulutuspalvelusta sellaiset tämän lain noudattamiseksi riittävät ja oikeat tiedot, jotka ovat kohtuudella saatavissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Vaarojen tunnistaminen ja riskien arviointi</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Palveluntarjoajan on tunnistettava kulutuspalveluun liittyvät vaaratekijät ja vaaratilanteet. Palveluntarjoajan on arvioitava niihin liittyvät riskit.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Tässä pykälässä tarkoitettujen velvollisuuksiensa täyttämiseksi palveluntarjoajan on pidettävä kirjaa, josta 1 momentissa tarkoitetut seikat käyvät ilmi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Suunnittelu ja toteutus</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <intro eId="chp_2__sec_7__subsec_1__intro">
+                                <p>Palveluntarjoajan on suunniteltava ja toteutettava kulutuspalvelu siten, että se on turvallinen. Palveluntarjoajan on tätä tarkoitusta varten ainakin:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>huolehdittava palvelun suunnitteluun ja toteutukseen osallistuvan henkilöstön osaamisesta, riittävästä määrästä ja selkeästä vastuunjaosta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>käytettävä kulutuspalvelun turvalliseen toteuttamiseen soveltuvia menetelmiä, tuotteita ja ympäristöä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>varauduttava erityis-, onnettomuus- ja hätätilanteisiin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>annettava kulutuspalvelun käyttäjille ja muille sen välittömässä vaikutuspiirissä oleville selkeällä ja ymmärrettävällä tavalla heidän turvallisuutensa varmistamiseksi tarvittavat tiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>varmistettava kulutuspalvelun riittävä käytönaikainen valvonta; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>lopettaessaan kulutuspalvelun tarjoamisen poistettava siihen liittyvät vaarat.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Tässä pykälässä tarkoitettujen velvoitteidensa täyttämiseksi palveluntarjoajan on pidettävä kirjaa, josta 1 momentissa tarkoitetut seikat käyvät ilmi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä kulutuspalvelujen suunnittelulle ja toteutukselle asetettavista vaatimuksista terveyden suojaamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Turvallisuuden jatkuva seuranta ja parantaminen</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Palveluntarjoajan on seurattava kulutuspalvelun turvallisuutta, turvallisuuden puutteita ja kulutuspalvelusta aiheutuvia onnettomuuksia, arvioitava turvallisuustoimenpiteiden toteutumista ja vaikutusta sekä ryhdyttävä tarvittaessa korjaaviin toimenpiteisiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Tässä pykälässä tarkoitettujen velvoitteidensa täyttämiseksi palveluntarjoajan on pidettävä kirjaa, josta 1 momentissa tarkoitetut seikat käyvät ilmi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Palveluntarjoajien eräiden velvollisuuksien riskiperusteinen soveltaminen</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <intro eId="chp_2__sec_9__subsec_1__intro">
+                                <p>Palveluntarjoajan on täytettävä 7 ja 8 §:ssä säädetyt velvollisuutensa niin, että se toteuttaa 6 §:n 1 momentissa tarkoitetun riskien arvioinnin tulokseen nähden vähintään siltä kohtuudella vaadittavat ja riittävät toimet, kun otetaan huomioon erityisesti:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kulutuspalvelun tyyppi ja luonne;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kulutuspalvelun laajuus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kulutuspalvelun toteuttamisen olosuhteet; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kulutuspalvelua käyttävien ja muiden sen välittömässä vaikutuspiirissä olevien henkilöryhmien erityispiirteet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Onnettomuudesta ilmoittaminen valvontaviranomaiselle</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Jos kulutuspalvelusta aiheutuu tai on aiheutua vakava tai 6 §:n 1 momentissa tarkoitetun riskien arvioinnin tulokseen nähden ennakoimaton onnettomuus, palveluntarjoajan on ilmoitettava siitä viipymättä Turvallisuus- ja kemikaalivirastolle. Palveluntarjoajan on ilmoitettava samalla, mihin toimenpiteisiin se on ryhtynyt tapahtuneen vuoksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä 1 momentissa tarkoitetun ilmoituksen sisällöstä ja muodosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Valvonta</heading>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Valvonta</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto valvoo tämän lain ja sen nojalla annettujen säännösten ja päätösten noudattamista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto laatii valvontaansa koskevan valvontasuunnitelman. Suunnitelmassa on otettava huomioon riskiperusteisuus sekä valvonnan toteuttamisen eri muodot siten, että valvonta on vaikuttavuudeltaan mahdollisimman kattavaa. Valvontasuunnitelma on tarkistettava vuosittain, ja sen toteutuminen on arvioitava.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_3">
+                            <content>
+                                <p>Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä valvontasuunnitelmasta ja sen sisällöstä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Valvonnan ohjaus</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Tämä lain säännösten noudattamista koskevan valvonnan ohjaus kuuluu työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Tarkastusoikeus</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirastolla on oikeus päästä alueelle, huoneistoon ja muuhun sellaiseen tilaan, jonne pääsy on tässä laissa tarkoitetun valvonnan kannalta tarpeen, tehdä siellä tarkastuksia ja ryhtyä muihin valvonnan edellyttämiin toimenpiteisiin. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>
+                                    Tarkastus voidaan ulottaa pysyväisluonteiseen asumiseen käytettyihin tiloihin vain, jos tarkastus on välttämätön tarkastuksen kohteena olevien seikkojen selvittämiseksi ja on syytä epäillä, että on tehty rikoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_44__sec_1">(39/1889) 44 luvun 1 §:ssä</ref>
+                                     tarkoitettu terveysrikos.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_3">
+                            <content>
+                                <p>
+                                    Tarkastuksissa on noudatettava, mitä hallintolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:ssä</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Onnettomuuden tutkinta</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <content>
+                                <p>Jos Turvallisuus- ja kemikaalivirasto arvioi onnettomuuden syyn selvittämisen tai onnettomuuksien ehkäisyn kannalta tarpeelliseksi, se voi tutkia tietoonsa tulleen kulutuspalvelusta aiheutuneen onnettomuuden. Tutkimuksessa on selvitettävä tapahtumien kulku ja tapahtumaan johtaneet syyt sekä mahdollisuudet ennaltaehkäistä samankaltaisten onnettomuuksien toistuminen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Näytteet ja palvelun käyttö</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirastolla on oikeus ottaa kulutuspalvelun yhteydessä käytettävästä tuotteesta näytteitä ja käyttää kulutuspalvelua, jos se on tämän lain tai sen nojalla annettujen säännösten noudattamisen valvonnan kannalta tarpeellista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitettu näyte tai kulutuspalvelun käyttö on, jos palveluntarjoaja sitä vaatii, korvattava käyvän hinnan mukaan, jollei havaita, että kulutuspalvelu on tämän lain tai sen nojalla annettujen säännösten vastainen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_3">
+                            <content>
+                                <p>Jos kulutuspalvelu ei täytä tässä laissa tai sen nojalla säädettyjä vaatimuksia, Turvallisuus- ja kemikaalivirasto voi velvoittaa palveluntarjoajan korvaamaan kulutuspalvelun hankinnasta, testauksesta ja tutkimisesta aiheutuneet kustannukset. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Ulkopuoliset asiantuntijat</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto voi valvonnassa käyttää apunaan ulkopuolisia asiantuntijoita. Ulkopuolisilla asiantuntijoilla on oltava tehtävän edellyttämä asiantuntemus ja pätevyys.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_2">
+                            <content>
+                                <p>
+                                    Ulkopuoliseen asiantuntijaan sovelletaan rikosoikeudellista virkavastuuta koskevia säännöksiä silloin, kun hän hoitaa tässä pykälässä tarkoitettuja tehtäviä. Vahingonkorvausvastuusta säädetään vahingonkorvauslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Oikeus saada tietoja</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirastolla on oikeus salassapitosäännösten ja muiden tiedonsaantia koskevien rajoitusten estämättä saada valvonnan suorittamiseksi välttämättömät tiedot palveluntarjoajilta, Verohallinnolta, poliisilta, pelastusviranomaisilta, työsuojeluviranomaisilta, elintarvikeviranomaisilta, sosiaali- ja terveydenhuollon valvontaviranomaisilta, lääkevalvontaviranomaiselta, eläinsuojeluviranomaisilta, säteilyturvallisuuden valvontaviranomaiselta, liikenteen turvallisuusviranomaiselta, markkinavalvonta- ja tuoteturvallisuusviranomaisilta sekä terveydenhuollon viranomaisilta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_3__sec_18__heading">Oikeus luovuttaa tietoja oma-aloitteisesti</heading>
+                        <subsection eId="chp_3__sec_18__subsec_1">
+                            <intro eId="chp_3__sec_18__subsec_1__intro">
+                                <p>Turvallisuus- ja kemikaalivirastolla on oikeus salassapitosäännösten ja muiden tiedon luovutusta koskevien rajoitusten estämättä omasta aloitteestaan luovuttaa tämän lain mukaisia tehtäviä suorittaessaan saamiaan tietoja:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_18__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>poliisille siltä osin kuin se on välttämätöntä rikosten estämistä tai selvittämistä varten;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_18__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>toimivaltaiselle viranomaiselle epäilemästään terveyden tai hengen suojaamiseksi säädetyn lain noudattamista koskevasta laiminlyönnistä tai epäkohdasta siltä osin kuin se on välttämätöntä epäilyn saattamiseksi kyseisen viranomaisen tietoon.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Palveluntarjoajan toimintaan kohdistuvat valvonta- ja pakkokeinot</heading>
+                    <section eId="chp_4__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_4__sec_19__heading">Valvontapäätös</heading>
+                        <subsection eId="chp_4__sec_19__subsec_1">
+                            <content>
+                                <p>Jos palveluntarjoaja rikkoo tai laiminlyö tässä laissa säädettyjä velvollisuuksiaan, Turvallisuus- ja kemikaalivirasto voi velvoittaa sen korjaamaan kulutuspalvelun tai toiminnan lainvastaisuuden asettamassaan määräajassa ja määräämällään tavalla. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20__heading">Kieltopäätös</heading>
+                        <subsection eId="chp_4__sec_20__subsec_1">
+                            <content>
+                                <p>Jos kulutuspalvelusta aiheutuu palvelun käyttäjälle tai sen vaikutuspiirissä olevalle hengen tai terveyden menettämisen vaara eikä vaaraa voida muilla tavoin estää, Turvallisuus- ja kemikaalivirasto voi kieltää kulutuspalvelun tarjoamisen, kunnes hengen tai terveyden menettämisen vaaraa aiheuttava lainvastaisuus on poistettu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_2">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto voi kieltopäätöksessä määrätä tavan, jolla palveluntarjoajan on poistettava lainvastaisuus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21__heading">Toiminnan keskeyttäminen</heading>
+                        <subsection eId="chp_4__sec_21__subsec_1">
+                            <content>
+                                <p>Jos on ilmeistä, että kulutuspalvelusta aiheutuu välitön hengen tai terveyden menettämisen vaara eikä sitä voida muuten estää, Turvallisuus- ja kemikaalivirastolla on oikeus heti keskeyttää toiminta siltä osin kuin se on välttämätöntä vaaran torjumiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22__heading">Toimenpiteen teettäminen</heading>
+                        <subsection eId="chp_4__sec_22__subsec_1">
+                            <content>
+                                <p>Jos on ilmeistä, että kulutuspalvelusta aiheutuu välitön hengen tai terveyden menettämisen vaara eikä sitä voida muuten estää, Turvallisuus- ja kemikaalivirastolla on oikeus teettää vaaran poistamiseksi välttämättömät toimenpiteet palveluntarjoajan kustannuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_4__sec_23__heading">Määräys tiedottamisesta</heading>
+                        <subsection eId="chp_4__sec_23__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto voi velvoittaa palveluntarjoajan tiedottamaan määräajassa ja määräämällään tavalla antamastaan päätöksestä tai kiellosta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23__subsec_2">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto voi palveluntarjoajan kustannuksella tiedottaa 1 momentissa tarkoitetuista asioista, jos palveluntarjoaja ei ole noudattanut viranomaisen antamaa määräystä tai jos kiireellisyyden vuoksi tällaiseen tiedottamiseen on painavia syitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_4__sec_24__heading">Uhkasakko sekä teettämis- ja keskeyttämisuhka</heading>
+                        <subsection eId="chp_4__sec_24__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaalivirasto voi määrätä 17 §:ssä tarkoitetun palveluntarjoajan tietojenantovelvollisuuden tehosteeksi uhkasakon sekä 19 ja 20 §:ssä ja 23 §:n 1 momentissa tarkoitetussa päätöksessä asetetun velvollisuuden tehosteeksi uhkasakon taikka teettämis- tai keskeyttämisuhan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Seuraamukset</heading>
+                    <section eId="chp_5__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_5__sec_25__heading">Seuraamusmaksu</heading>
+                        <subsection eId="chp_5__sec_25__subsec_1">
+                            <intro eId="chp_5__sec_25__subsec_1__intro">
+                                <p>Seuraamusmaksu voidaan määrätä palveluntarjoajalle, joka tahallaan tai huolimattomuudesta laiminlyö noudattaa:</p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_25__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>6 §:n 1 ja 2 momentissa säädettyä velvollisuuttaan tunnistaa kulutuspalveluun liittyvät vaarat ja arvioida niihin liittyvät riskit;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_25__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>10 §:ssä säädettyä velvollisuuttaan tehdä valvontaviranomaiselle mainitussa säännöksessä tarkoitettu ilmoitus.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_26">
+                        <num>26 §</num>
+                        <heading eId="chp_5__sec_26__heading">Seuraamusmaksun suuruus</heading>
+                        <subsection eId="chp_5__sec_26__subsec_1">
+                            <intro eId="chp_5__sec_26__subsec_1__intro">
+                                <p>Seuraamusmaksun suuruus perustuu kokonaisarviointiin, ja sitä määrättäessä otetaan huomioon: </p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_26__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>rikkomuksen laatu, laajuus, vakavuus ja kestoaika; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>rikkomuksella saavutettu hyöty, jos tämä tieto on saatavilla; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>palveluntarjoajan toimet rikkomuksen korjaamiseksi; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>palveluntarjoajan mahdolliset aiemmat tämän lain säännösten noudattamiseen liittyvät rikkomukset; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_26__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>mahdolliset muut kuin 1–4 kohdassa tarkoitetut tapaukseen vaikuttaneet tekijät.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_5__sec_26__subsec_2">
+                            <content>
+                                <p>Jos seuraamusmaksu määrätään oikeushenkilölle, seuraamusmaksu saa olla enintään yhden prosentin kyseisen rikkomuksen päättymistä edeltäneen vuoden liikevaihdosta tai vastaavasta tuotosta, kuitenkin enintään 100 000 euroa. Jos tilinpäätös ei ole seuraamusmaksua määrättäessä vielä valmistunut tai jos toiminta on vasta aloitettu eikä tilinpäätöstä ole saatavissa, liikevaihto tai vastaava tuotto voidaan arvioida muun saatavan selvityksen perusteella. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_26__subsec_3">
+                            <content>
+                                <p>Luonnolliselle henkilölle määrättävä seuraamusmaksu saa olla enintään yhden prosentin hänen rikkomuksen päättymistä edeltäneenä vuonna toimitetun verotuksen mukaisista tuloistaan, kuitenkin enintään 10 000 euroa. Jos tuloja ei voida luotettavasti selvittää, ne voidaan arvioida muun saatavan selvityksen perusteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_5__sec_27__heading">Seuraamusmaksun määrääminen</heading>
+                        <subsection eId="chp_5__sec_27__subsec_1v20250496" finlex:originalVersion="@20250496" finlex:originalVersionLabel="27.6.2025/496">
+                            <content>
+                                <p>Seuraamusmaksun määrää Turvallisuus- ja kemikaalivirasto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_27__subsec_2">
+                            <content>
+                                <p>Seuraamusmaksua ei saa määrätä, jos teosta on kulunut yli kaksi vuotta. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_27__subsec_3">
+                            <content>
+                                <p>Seuraamusmaksua koskevassa asiassa ei saa seuraamusmaksun määräämiseksi luonnolliselle henkilölle käyttää hänen 17 §:ssä säädetyn tietojenantovelvollisuuden perusteella antamiaan tietoja, jotka on saatu asettamalla hänelle 24 §:n nojalla sakon uhka tietojenantovelvollisuuden täyttämiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_5__sec_28__heading">Seuraamusmaksun määräämättä jättäminen</heading>
+                        <subsection eId="chp_5__sec_28__subsec_1">
+                            <content>
+                                <p>Seuraamusmaksua ei määrätä, jos rikkomus on vähäinen tai seuraamusmaksun määräämistä on pidettävä ilmeisen kohtuuttomana.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_28__subsec_2">
+                            <content>
+                                <p>Seuraamusmaksua ei määrätä sille, jonka samasta teosta on vireillä tai lainvoimaisesti ratkaistu seuraamusmaksun määräämistä koskeva asia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_28__subsec_3">
+                            <content>
+                                <p>Seuraamusmaksu voidaan jättää määräämättä, jos palveluntarjoaja on ryhtynyt riittäviin toimenpiteisiin rikkomuksen korjaamiseksi välittömästi sen havaitsemisen jälkeen eikä rikkomus ole vakava tai toistuva.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_28__subsec_4">
+                            <content>
+                                <p>Seuraamusmaksu voidaan jättää määräämättä myös sillä perusteella, että rikkomus on tullut valvontaviranomaisen tietoon 10 §:ssä tarkoitetulla ilmoituksella edellyttäen, että ilmoitus tehdään mainitussa säännöksessä tarkoitetulla tavalla välittömästi ja se täyttää mainitun säännöksen mukaiset vaatimukset eikä rikkomus ole vakava tai toistuva.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_29">
+                        <num>29 §</num>
+                        <heading eId="chp_5__sec_29__heading">Seuraamusmaksun suhde rikosoikeudelliseen sääntelyyn</heading>
+                        <subsection eId="chp_5__sec_29__subsec_1">
+                            <content>
+                                <p>Seuraamusmaksua ei saa määrätä sille, joka on epäiltynä samasta teosta esitutkinnassa, jonka osalta on vireillä samaa tekoa koskeva syyteharkinta tai joka on vastaajana tuomioistuimessa samaa tekoa koskevassa rikosasiassa. Seuraamusmaksua ei saa määrätä myöskään sille, jolle on samasta teosta annettu rikosasiassa lainvoimainen tuomio. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_29__subsec_2">
+                            <content>
+                                <p>Jos seuraamusmaksu on määrätty luonnolliselle henkilölle, samasta teosta ei saa nostaa tätä vastaan syytettä eikä antaa tälle siitä tuomiota rikosasiassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_29__subsec_3">
+                            <content>
+                                <p>
+                                    Rangaistus terveysrikoksesta säädetään 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_44__sec_1">rikoslain 44 luvun 1 §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_30v20250496" finlex:originalVersion="@20250496" finlex:originalVersionLabel="27.6.2025/496">
+                        <num>30 §</num>
+                        <heading eId="chp_5__sec_30v20250496__headingv20250496">Seuraamusmaksun täytäntöönpano</heading>
+                        <subsection eId="chp_5__sec_30v20250496__subsec_1v20250496">
+                            <content>
+                                <p>
+                                    Tämän lain nojalla maksettavaksi määrätyn seuraamusmaksun täytäntöönpanosta säädetään sakon täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2002/672">(672/2002)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_6__sec_31">
+                        <num>31 §</num>
+                        <heading eId="chp_6__sec_31__heading">Muutoksenhaku</heading>
+                        <subsection eId="chp_6__sec_31__subsec_1">
+                            <content>
+                                <p>
+                                    Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_32">
+                        <num>32 §</num>
+                        <heading eId="chp_6__sec_32__heading">Täytäntöönpano</heading>
+                        <subsection eId="chp_6__sec_32__subsec_1">
+                            <content>
+                                <p>Turvallisuus- ja kemikaaliviraston 19–22 §:n tai 23 §:n 1 momentin nojalla tekemää päätöstä on muutoksenhausta huolimatta noudatettava, jollei muutoksenhakuviranomainen toisin määrää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_33" finlex:entryIntoForce="true" finlex:vsId="185/2025">
+                        <num>33 §</num>
+                        <heading eId="chp_6__sec_33__heading">Voimaantulosäännökset</heading>
+                        <subsection eId="chp_6__sec_33__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 5 päivänä toukokuuta 2025.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_33__subsec_2">
+                            <content>
+                                <p>
+                                    Tämän lain 6 §:n 2 momenttia, 7 §:n 2 momenttia ja 8 §:n 2 momenttia aletaan soveltaa kuuden kuukauden kuluttua tämän lain voimaantulosta sellaisiin palveluntarjoajiin, joiden ei tämän lain tullessa voimaan ole tullut laatia kuluttajaturvallisuuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/920#sec_7">(920/2011) 7 §:ssä</ref>
+                                     tarkoitettua turvallisuusasiakirjaa.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/213">HE 213/2024</ref>
+                        </p>
+                        <p>TaVM 3/2025</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+25/2025">EV 25/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20250496" name="entryIntoForce">
+                    <heading>27.6.2025/496:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/5">HE 5/2025</ref>, LaVM 6/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+52/2025">EV 52/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

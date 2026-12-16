@@ -1,0 +1,482 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/897/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/897"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/897/ajantasa"/>
+                    <FRBRdate date="2013-12-13" name="dateIssued"/>
+                    <FRBRdate date="2013-12-17" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="897"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/897/fin@20260642/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/897/fin@20260642"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/897/ajantasa/2026-06-26/fin"/>
+                    <FRBRdate date="2013-12-13" name="dateIssued"/>
+                    <FRBRdate date="2026-06-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260642"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/897/fin@20260642/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/897/fin@20260642.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/897/ajantasa/2026-06-26/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2013-12-17" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Puutavara" value="/akn/ontology/concept/statute-keyword.3220"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2013</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/491">491/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-06-15">15.6.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2, 4-11, 14 ja 15 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/642">642/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2028-03-01">1.3.2028</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 13 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>897/2013</docNumber>
+                <docTitle>Laki puutavaran ja puutuotteiden markkinoille saattamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tällä lailla pannaan Suomessa täytäntöön puutavaraa ja puutuotteita markkinoille saattavien toimijoiden velvollisuuksien vahvistamisesta annettu Euroopan parlamentin ja neuvoston asetus (EU) N:o 995/2010, jäljempänä 
+                                <i>puutavara-asetus</i>, ja mainitun asetuksen nojalla annetut Euroopan unionin säädökset.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20210491__headingv20210491">Toimivaltainen viranomainen</heading>
+                    <subsection eId="sec_2v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Puutavara-asetuksessa tarkoitettu toimivaltainen viranomainen on Ruokavirasto. Lisäksi Suomen metsäkeskus, Tulli ja Suomen ympäristökeskus hoitavat tämän lain täytäntöönpanoon liittyvät niille säädetyt tehtävät.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Määritelmät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>puutavaralla ja puutuotteilla</i>
+                                     puutavara-asetuksen 2 artiklan a kohdassa tarkoitettua puutavaraa ja puutuotteita;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>toimijalla</i>
+                                     puutavara-asetuksen 2 artiklan c kohdassa tarkoitettua luonnollista henkilöä tai oikeushenkilöä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>kauppaa käyvällä</i>
+                                     puutavara-asetuksen 2 artiklan d kohdassa tarkoitettua luonnollista tai oikeushenkilöä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>laittomasti korjatulla</i>
+                                    <i>puutavaralla</i>
+                                     puutavara-asetuksen 2 artiklan g kohdassa tarkoitettua puutavaraa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>asianmukaisen huolellisuuden järjestelmällä</i>
+                                     puutavara-asetuksen 4 artiklan 2 kohdassa tarkoitettua järjestelmää;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>jäljitettävyydellä</i>
+                                     puutavara-asetuksen 5 artiklassa tarkoitettuja puutavaran tai puutuotteiden toimitusketjun tietoja.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20210491__headingv20210491">Valvonta</heading>
+                    <subsection eId="sec_4v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Ruokavirasto vastaa puutavara-asetuksen toimeenpanoon liittyvästä valvonnasta ja sen järjestämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20210491__headingv20210491">Tarkastukset</heading>
+                    <subsection eId="sec_5v20210491__subsec_1v20210491">
+                        <content>
+                            <p>
+                                Ruokavirastolla on oikeus tehdä tarkastuksia 1 §:ssä tarkoitettujen Euroopan unionin säädösten noudattamisen valvonnan edellyttämässä laajuudessa niissä kulkuneuvoissa sekä liike-, varasto- ja muissa vastaavissa ammatin tai elinkeinon harjoittamiseen käytettävissä tiloissa ja muilla alueilla, joissa on asianmukaisen huolellisuuden järjestelmää tai jäljitettävyyttä koskevia asiakirjoja taikka puutavaroita tai puutuotteita. Tarkastuksessa on noudatettava, mitä hallintolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:ssä</ref>
+                                 säädetään. Tarkastusta ei saa tehdä pysyväisluonteiseen asumiseen käytettävässä tilassa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5v20210491__subsec_2v20210491">
+                        <content>
+                            <p>
+                                Ulkopuolinen asiantuntija voi Ruokaviraston pyynnöstä avustaa tarkastuksessa. Ulkopuoliseen asiantuntijaan sovelletaan hallintolakia, kielilakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/423">(423/2003)</ref>, saamen kielilakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/1086">(1086/2003)</ref>, viranomaisten toiminnan julkisuudesta annettua lakia 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>, julkisen hallinnon tiedonhallinnasta annettua lakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/906">(906/2019)</ref>
+                                 sekä valtion virkamieslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/750#sec_14">(750/1994) 14 ja 15 §:ää</ref>. Asiantuntijaan sovelletaan rikosoikeudellista virkavastuuta koskevia säännöksiä hänen toimiessaan tämän lain mukaisissa tehtävissä. Vahingonkorvausvastuusta säädetään vahingonkorvauslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5v20210491__subsec_3v20210491">
+                        <content>
+                            <p>Toimijan, kauppaa käyvän ja muun tarkastuksen kohteena olevan on avustettava Ruokavirastoa tarkastuksen tekemisessä. Ruokavirastolla on tarkastusta suorittaessaan oikeus ottaa asianmukaisen huolellisuuden järjestelmää sekä puutavaran ja puutuotteiden jäljitettävyyttä koskevat asiakirjat tai niistä laadittu jäljennös sekä muuta tarkastettavaa aineistoa haltuunsa, jos se on tarkastuksen kohteena olevien seikkojen selvittämisen kannalta välttämätöntä. Lisäksi Ruokavirastolla on oikeus tarkastuksen yhteydessä tehdä puutavaraan tai puutuotteeseen liittyviä tutkimuksia ja ottaa korvauksetta valvontaa varten tarpeellinen määrä näytteitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5v20210491__subsec_4v20210491">
+                        <content>
+                            <p>Suomen metsäkeskuksella on oikeus tehdä tässä pykälässä tarkoitettu tarkastus Ruokaviraston antaman valtuutuksen perusteella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20210491__headingv20210491">Tietojensaanti toimijalta ja kauppaa käyvältä</heading>
+                    <subsection eId="sec_6v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Ruokavirastolla on oikeus saada toimijalta ja kauppaa käyvältä ne tiedot, jotka ovat tarpeen 1 §:ssä tarkoitettujen Euroopan unionin säädösten valvonnassa. Sama oikeus on Suomen metsäkeskuksella, jos Ruokavirasto on antanut sille 5 §:n 4 momentissa tarkoitetun valtuutuksen tehdä toimijaa ja kauppaa käyvää koskevan tarkastuksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20210491__subsec_2v20210491">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitettu tiedonsaantioikeus koskee myös sellaisia tietoja, jotka yksityistä liiketoimintaa tai yksityisen taloudellista asemaa koskevina olisivat muutoin salassa pidettävä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20210491__headingv20210491">Tietojensaanti viranomaiselta ja muulta julkista hallintotehtävää hoitavalta</heading>
+                    <subsection eId="sec_7v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Ruokavirasto, Suomen metsäkeskus, Tulli ja Suomen ympäristökeskus ovat salassapitosäännösten estämättä velvollisia antamaan toisilleen 1 §:ssä tarkoitettujen Euroopan unionin säädösten valvonnassa välttämättömät tiedot. Mainituilla viranomaisilla ja Suomen metsäkeskuksella on oikeus salassapitosäännösten estämättä saada muulta viranomaiselta tai muulta julkista hallintotehtävää hoitavalta 1 §:ssä tarkoitettujen Euroopan unionin säädösten valvonnassa välttämättömät tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20210491__subsec_2v20210491">
+                        <content>
+                            <p>
+                                Suomen metsäkeskuksen on omasta aloitteestaan ilmoitettava Ruokavirastolle, jos sillä on todennäköisiä perusteita epäillä sellaisen metsälain 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/1093#sec_18">(1093/1996) 18 §:ssä</ref>
+                                 tarkoitetun teon tai laiminlyönnin tapahtuneen, joka liittyy metsänkäyttöilmoituksen tekemiseen tai puuston hakkuuseen. Suomen metsäkeskuksella ei kuitenkaan ole ilmoitusvelvollisuutta, jos lainvastaisen toimenpiteen osalta on ryhdytty metsälain 20 §:ssä tarkoitettuihin korjaaviin toimenpiteisiin taikka jos teko tai laiminlyönti on sellainen, josta metsäkeskus saa metsälain 22 §:n nojalla jättää tekemättä ilmoituksen poliisille.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20210491__headingv20210491">Kehotuksen antaminen</heading>
+                    <subsection eId="sec_8v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Jos asianmukaisen huolellisuuden järjestelmää koskevan velvoitteen noudattamisen valvonnassa tai muuten havaitaan puutteita mainitun velvoitteen noudattamisessa, Ruokaviraston on annettava toimijalle kirjallinen kehotus puutteiden korjaamiseksi tai virheellisen menettelyn lopettamiseksi sekä asetettava määräaika, jonka kuluessa näin on meneteltävä. Sama koskee puutavaran ja puutuotteiden jäljitettävyyttä koskevan velvoitteen noudattamisen valvontaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>9 §</num>
+                    <heading eId="sec_9v20210491__headingv20210491">Korjausmääräys, kielto ja uhkasakko</heading>
+                    <subsection eId="sec_9v20210491__subsec_1v20210491">
+                        <intro eId="sec_9v20210491__subsec_1v20210491__introv20210491">
+                            <p>Jos asianmukaisen huolellisuuden järjestelmän puutteita ei ole korjattu 8 §:n mukaisessa kehotuksessa tarkoitetulla tavalla ja määräajassa, Ruokaviraston on määrättävä toimija asettamassaan määräajassa korjaamaan puutteet. Määräys voidaan antaa vain, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_9v20210491__subsec_1v20210491__para_1v20210491">
+                            <num>1)</num>
+                            <content>
+                                <p>toimija on saattanut markkinoille puutavaraa tai puutuotteita ilman asianmukaisen huolellisuuden järjestelmää; taikka</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9v20210491__subsec_1v20210491__para_2v20210491">
+                            <num>2)</num>
+                            <content>
+                                <p>toimijan asianmukaisen huolellisuuden järjestelmässä on toistuvasti ollut merkittäviä puutteita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9v20210491__subsec_2v20210491">
+                        <content>
+                            <p>Ruokavirasto voi kieltää toimijaa saattamasta markkinoille sellaista puutavaraa tai sellaisia puutuotteita, joiden osalta toimija ei ole noudattanut 1 momentissa tarkoitettua korjausmääräystä. Kielto on annettava määräaikaisena ja sen voimassaoloaika voi olla enintään kolme kuukautta. Jos toimija saattaa puutavaraa tai puutuotteita markkinoille kausiluonteisesti, kiellon voimassaoloaika voi kuitenkin olla enintään vuosi. Kielto on viipymättä peruutettava, kun asianmukaisen huolellisuuden järjestelmän puutteet on korjattu Ruokaviraston hyväksymällä tavalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9v20210491__subsec_3v20210491">
+                        <content>
+                            <p>
+                                Ruokavirasto voi asettaa 2 momentissa säädetyn kiellon tehosteeksi uhkasakon. Uhkasakosta säädetään uhkasakkolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1990/1113">(1113/1990)</ref>. Ruokaviraston tehtävänä on valvoa kiellon noudattamista. Maahantuonnin osalta kiellon noudattamista valvoo kuitenkin Tulli.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>10 §</num>
+                    <heading eId="sec_10v20210491__headingv20210491">Virka-apu</heading>
+                    <subsection eId="sec_10v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Ruokavirastolla on oikeus tarvittaessa saada virka-apua muilta viranomaisilta tämän lain mukaisten valvonta- ja tarkastustehtävien suorittamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>11 §</num>
+                    <heading eId="sec_11v20210491__headingv20210491">Ilmoitus esitutkintaviranomaiselle ja Ruokaviraston kuuleminen</heading>
+                    <subsection eId="sec_11v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Jos Ruokavirastolla on todennäköisiä perusteita epäillä 12 §:ssä tarkoitetun teon tapahtuneen, sen on ilmoitettava asiasta esitutkintaviranomaiselle esitutkintaa varten. Ilmoitus saadaan kuitenkin jättää tekemättä, jos teko on olosuhteet huomioon ottaen vähäinen eikä yleinen etu vaadi asian tarkempaa selvittämistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11v20210491__subsec_2v20210491">
+                        <content>
+                            <p>Syyttäjän on ennen puutavararikkomusta tai puutavararikosta koskevan syytteen nostamista kuultava Ruokavirastoa. Tuomioistuimen on tällaista rikkomusta tai rikosta koskevaa asiaa käsitellessään varattava Ruokavirastolle tilaisuus tulla kuulluksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Rangaistukset</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>
+                                Rangaistus puutavararikoksesta säädetään rikoslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_48a__sec_3b">(39/1889) 48 a luvun 3 b §:ssä</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <intro eId="sec_12__subsec_2__intro">
+                            <p>Joka tahallaan rikkoo</p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>puutavara-asetuksen 4 artiklassa tarkoitettua asianmukaisen huolellisuuden järjestelmän velvoitetta tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>puutavara-asetuksen 5 artiklan jäljitettävyyttä koskevaa velvoitetta,</p>
+                            </content>
+                        </paragraph>
+                        <wrapUp eId="sec_12__subsec_2__wrapUp">
+                            <p>
+                                on tuomittava, jollei teosta muualla laissa säädetä ankarampaa rangaistusta, 
+                                <i>puutavararikkomuksesta</i>
+                                 sakkoon.
+                            </p>
+                        </wrapUp>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>Joka rikkoo 9 §:n nojalla määrättyä uhkasakolla tehostettua kieltoa, voidaan jättää tuomitsematta rangaistukseen samasta teosta, jos uhkasakko on lainvoimaisella päätöksellä tuomittu maksettavaksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13v20260642" finlex:originalVersion="@20260642" finlex:originalVersionLabel="26.6.2026/642">
+                    <num>13 §</num>
+                    <heading eId="sec_13v20260642__headingv20260642">Menettämisseuraamus ja takavarikoinnin kustannukset</heading>
+                    <subsection eId="sec_13v20260642__subsec_1v20260642">
+                        <content>
+                            <p>
+                                Menettämisseuraamuksesta säädetään 
+                                <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_10">rikoslain 10 luvussa</ref>. Menettämisseuraamuksen täytäntöönpanosta säädetään sakon täytäntöönpanosta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/672">(672/2002)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20260642__subsec_2v20260642">
+                        <content>
+                            <p>Toimijan on suoritettava valtiolle ne kustannukset, jotka aiheutuvat puutavaran tai puutuotteiden varastoinnista takavarikoinnin aikana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20260642__subsec_3v20260642">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitetut kustannukset saadaan vähentää myydyn puutavaran tai puutuotteiden hinnasta. Toimijan on kuitenkin suoritettava valtiolle ne kustannukset, joita ei saada katetuiksi myynnistä saatavilla varoilla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L:lla 
+                            <ref href="/akn/fi/act/statute/2026/642">642/2026</ref>
+                              muutettu 13 § tulee voimaan 1.3.2028. Aiempi sanamuoto kuuluu:
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Menettämisseuraamus ja takavarikoinnin kustannukset</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>
+                                Menettämisseuraamuksesta säädetään 
+                                <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_10">rikoslain 10 luvussa</ref>. Laiton puutavara tai puutuote, joka tuomitaan valtiolle menetetyksi, voidaan myydä julkisella huutokaupalla.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Toimijan on suoritettava valtiolle ne kustannukset, jotka aiheutuvat puutavaran tai puutuotteiden varastoinnista takavarikoinnin aikana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitetut kustannukset saadaan vähentää julkisella huutokaupalla myydyn puutavaran tai puutuotteiden hinnasta. Toimijan on kuitenkin suoritettava valtiolle ne kustannukset, joita ei saada katetuiksi myytäessä puutavara tai puutuotteet julkisella huutokaupalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>14 §</num>
+                    <heading eId="sec_14v20210491__headingv20210491">Maa- ja metsätalousministeriön ohjaus- ja valvontatehtävä sekä puutavara-asetuksen täytäntöönpanoa koskevat tiedot</heading>
+                    <subsection eId="sec_14v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Maa- ja metsätalousministeriön tehtävänä on valvoa Ruokaviraston toimintaa sille tässä laissa säädettyjen tehtävien hoitamisen osalta. Ministeriöllä on oikeus saada Ruokavirastolta salassapitosäännösten estämättä valvonnassa välttämättömiä tietoja ja tehdä tämän lain noudattamisen valvonnassa tarpeellisia Ruokaviraston toimintaan kohdistuvia tarkastuksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14v20210491__subsec_2v20210491">
+                        <content>
+                            <p>Ruokaviraston on asetettava yleisön ja komission saataville tiedot puutavara-asetuksen soveltamisesta kyseisen asetuksen 20 artiklassa edellytetyllä tavalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15v20210491" finlex:originalVersion="@20210491" finlex:originalVersionLabel="4.6.2021/491">
+                    <num>15 §</num>
+                    <heading eId="sec_15v20210491__headingv20210491">Euroopan unionin tarkastajat</heading>
+                    <subsection eId="sec_15v20210491__subsec_1v20210491">
+                        <content>
+                            <p>Mitä 5–7 §:ssä säädetään Suomen viranomaisen tarkastus- ja tiedonsaantioikeudesta, koskee myös Euroopan unionin toimielimiä ja Euroopan unionin jäsenmaiden toimivaltaisia viranomaisia, jos kyse on mainittujen viranomaisten yhteistyössä Ruokaviraston kanssa tehtävästä tarkastuksesta. Mitä 5–7 §:ssä säädetään, koskee tällöin myös maa- ja metsätalousministeriötä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16" finlex:entryIntoForce="true" finlex:vsId="897/2013">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Voimaantulo</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2014.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2013/97">HE 97/2013</ref>
+                        </p>
+                        <p>MmVM 9/2013</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+129/2013">EV 129/2013</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20210491" name="entryIntoForce">
+                    <heading>4.6.2021/491:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 15 päivänä kesäkuuta 2021.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/133">HE 133/2020</ref>, MmVM 5/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+49/2021">EV 49/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260642" name="entryIntoForce">
+                    <heading>26.6.2026/642:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 2028.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/26">HE 26/2026</ref>, LaVM 12/2026, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+80/2026">EV 80/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,925 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1463/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1463"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1463/ajantasa"/>
+                    <FRBRdate date="2007-12-28" name="dateIssued"/>
+                    <FRBRdate date="2007-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1463"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1463/fin@20210688/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1463/fin@20210688"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1463/ajantasa/2021-08-29/fin"/>
+                    <FRBRdate date="2007-12-28" name="dateIssued"/>
+                    <FRBRdate date="2021-06-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20210688"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1463/fin@20210688/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1463/fin@20210688.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1463/ajantasa/2021-08-29/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2007-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Helsingin eurooppalainen koulu" value="/akn/ontology/concept/statute-keyword.5699"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2007</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/522">522/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-08-01">1.8.2020</finlex:dateEntryIntoForce>
+                            <finlex:dateInForceEnd date="2020-12-31">31.12.2020</finlex:dateInForceEnd>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 8 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/908">908/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-08-01">1.8.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 ja 29 § sekä 5 ja 15 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/688">688/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-08-01">1.8.2021</finlex:dateEntryIntoForce>
+                            <finlex:dateInForceEnd date="2022-07-31">31.7.2022</finlex:dateInForceEnd>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 8 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/1192">1192/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-01-01">1.1.2021</finlex:dateEntryIntoForce>
+                            <finlex:dateInForceEnd date="2021-07-31">31.7.2021</finlex:dateInForceEnd>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 8 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/268">268/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-04-01">1.4.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 11 ja 31 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/832">832/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-01-01">1.1.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 26 ja 43 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/1226">1226/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-08-01">1.8.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 39 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/361">361/2008</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/15">15/2008</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1463/2007</docNumber>
+                <docTitle>Laki Helsingin eurooppalaisesta koulusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Lain tarkoitus</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä laissa säädetään eurooppalaisen koulun perustamisesta Helsinkiin, koulussa annettavan opetuksen järjestämisestä sekä koulun hallinnosta ja henkilöstöstä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2v20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2v20110908__headingv20110908">Koulun perustaminen</heading>
+                        <subsection eId="chp_1__sec_2v20110908__subsec_1v20110908">
+                            <content>
+                                <p>Tällä lailla perustetaan valtion ylläpitämä Helsingin eurooppalainen koulu. Koulun oppilasmäärästä ja muista tarpeellisista opetuksen järjestämiseen liittyvistä asioista päättää opetus- ja kulttuuriministeriö.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Koulutustehtävä</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Koulun tehtävänä on tarjota Eurooppa-koulujen opetussuunnitelmiin perustuvaa opetusta siten kuin tässä laissa ja sen nojalla säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Koulutuksen päätteeksi voidaan järjestää eurooppalainen ylioppilastutkinto (European Baccalaureate -tutkinto). Tutkinnosta ja sen järjestämisestä säädetään erikseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Opetus</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Opetuksen yleiset tavoitteet</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Koulussa annettavan opetuksen tarkoituksena on tarjota joustavat opiskelumahdollisuudet ja mahdollisuus monipuoliseen kasvuun ja oppimiseen sekä terveen itsetunnon kehittymiseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Opetus järjestetään oppilaiden ikäkauden ja edellytysten mukaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Opetuksen rakenne</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1v20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                            <content>
+                                <p>Koulussa annettava opetus jakaantuu kaksivuotiseen esikouluun, viisivuotiseen alakouluun sekä seitsemänvuotiseen yläkoululukioon siten kuin opetus- ja kulttuuriministeriön päätöksessä tarkemmin määrätään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Koulun opetus jakaantuu kieliosastoihin. Kieliosastojen määrästä ja niiden opetuskielistä säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_3">
+                            <content>
+                                <p>Opetusryhmät muodostetaan vuosiluokittain. Eri vuosiluokkien opetus voidaan järjestää samassa opetusryhmässä, jos se on opetuksen järjestämisen kannalta tarkoituksenmukaista. Opetusryhmien muodostamisesta ja opetusryhmien koosta säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Opetuksen sisältö ja opetussuunnitelma</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Esikoulua lukuun ottamatta koulussa opetetaan äidinkieltä, vieraita kieliä, matematiikkaa, kemiaa, fysiikkaa, biologiaa, ympäristö- ja luonnontietoa, luonnontutkimusta, historiaa, maantietoa, taloustietoa, filosofiaa, uskontotietoa, tietotekniikkaa, kuvataidetta, musiikkia ja liikuntaa. Muista oppiaineista ja oppilaan ohjauksesta sekä esikoulussa opetettavista aihealueista määrätään opetussuunnitelmassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Oppiaineiden opetuksen sekä oppilaan ohjauksen tavoitteet ja periaatteet, keskeinen sisältö ja tuntijako sekä oppilashuollon ja oppimisen tehostetun tukemisen tavoitteet määrätään opetussuunnitelmassa. Opetussuunnitelma tulee laatia Eurooppa-koulujen opetussuunnitelmia soveltuvin osin noudattaen. Opetussuunnitelman laatii ja vahvistaa opetushallitus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Opetuksen vuosittainen suunnitelma</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Koulun johtokunnan tulee vuosittain ennen kunkin lukuvuoden alkua laatia opetussuunnitelmaan perustuva suunnitelma lukuvuoden opetuksen järjestämiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Opetuksen julkisuus</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Tässä laissa tarkoitettu opetus on julkista. Koulun rehtori voi perustellusta syystä rajoittaa oikeutta päästä seuraamaan opetusta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Oppilaaksi hakeminen ja ottaminen</heading>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Koulunkäynnin aloittamisikä</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>Esikouluun otettavan oppilaan tulee täyttää neljä vuotta sinä kalenterivuonna, kun lukuvuosi alkaa. Alakoulun ensimmäiselle luokalle otettavan oppilaan tulee täyttää kuusi vuotta sinä kalenterivuonna, kun lukuvuosi alkaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Oppilaaksi hakeminen</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Koulun oppilaaksi voidaan hakea aikaisintaan sinä vuonna, kun lapsi täyttää kolme vuotta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>Hakijan tulee hakea oppilaspaikkaa lapsen oman äidinkielen kieliosastosta tai siitä kieliosastosta, jonka kieli on lapsen hallitseva kieli.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_3">
+                            <content>
+                                <p>Jos koulussa ei ole hakijan äidinkielen kieliosastoa, hänellä on oikeus hakea oppilaspaikkaa kieliosastosta, jonka opetuskielellä hän pystyy opiskelemaan. Kielitaito osoitetaan tarvittaessa koulun järjestämällä kielikokeella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_4">
+                            <content>
+                                <p>Alakoulun ensimmäisen vuosiluokan jälkeiseen opetukseen haettaessa hakijan tulee esittää viimeisin koulutodistuksensa tai osallistumistodistuksensa aiemmasta koulunkäynnistä tai esiopetuksesta. Jos hakija ei voi esittää edellä tarkoitettua todistusta, hänen tulee osallistua koulun järjestämään valintakokeeseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_5">
+                            <content>
+                                <p>Jäljempänä 31 §:ssä tarkoitettu johtokunta antaa tarkemmat määräykset kouluun hakemisen ajankohdista, kieli- ja valintakokeiden järjestämisestä sekä muusta menettelystä kouluun hakemisessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Oppilaaksi ottaminen</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1v20110268" finlex:originalVersion="@20110268" finlex:originalVersionLabel="25.3.2011/268">
+                            <content>
+                                <p>
+                                    Koulun oppilaaksi otetaan ensisijaisesti Euroopan unionin henkilöstön lapsia sen mukaan kuin Eurooppa-koulujen perussäännöstä tehdyssä yleissopimuksessa (SopS 105–106/2004) määrätään (<i>ensimmäinen oppilaskategoria</i>). Kouluun otetaan mahdollisuuksien mukaan myös muita lapsia (<i>toinen oppilaskategoria</i>), jos se ei edellytä uuden opetusryhmän muodostamista.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>Esikoulun jälkeiseen opetukseen otettava oppilas sijoitetaan ensisijaisesti hänen ikänsä mukaiselle vuosiluokalle tai, jos se ei vastaa hänen tietojaan ja taitojaan, muulle vuosiluokalle. Tarkempia säännöksiä oppilaan sijoittamisesta annetaan valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_3">
+                            <content>
+                                <p>Oppilaaksi ottamisessa tulee noudattaa yhdenvertaisia valintaperusteita. Valintaperusteista päättää koulun johtokunta. Tieto valintaperusteista tulee olla saatavilla etukäteen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_4">
+                            <content>
+                                <p>Jos oppilas on osallistunut 10 §:n 4 momentissa tarkoitettuun valintakokeeseen, oppilaaksi ottamisen edellytyksenä on, että hakija on suorittanut valintakokeen hyväksyttävästi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_5">
+                            <content>
+                                <p>Koulun rehtorin tulee tehdä oppilaaksi ottamisesta kirjallinen päätös.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Oppilaan oikeudet ja velvollisuudet</heading>
+                    <section eId="chp_4__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_4__sec_12__heading">Oikeus opetukseen</heading>
+                        <subsection eId="chp_4__sec_12__subsec_1">
+                            <content>
+                                <p>Oppilaaksi otetulla on oikeus saada tämän lain mukaista opetusta sekä opetuksen tukipalveluja siten kuin niistä tässä laissa säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_2">
+                            <content>
+                                <p>Oman äidinkielen mukaisessa kieliosastossa opiskelevalla on oikeus saada äidinkielen opetusta. Jos koulussa ei ole oppilaan äidinkielen kieliosastoa, koulu järjestää äidinkielen opetusta mahdollisuuksien mukaan, kuitenkin siten, että toisen kategorian oppilaalle äidinkielen opetusta järjestetään vain, jos se ei edellytä uuden opetusryhmän perustamista. Opetus voidaan järjestää tarvittaessa etäopetuksena.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_4__sec_13__heading">Oppiaineen opiskelua koskevat rajoitukset eräissä tilanteissa</heading>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Yksittäisen oppiaineen opetuksen järjestämiseksi oppilas voidaan sijoittaa tai siirtää muuhun kuin oman kieliosaston opetusryhmään, jos se on perusteltua opetuksen järjestämiseen liittyvästä syystä. Päätöksen edellä tarkoitetusta sijoittamisesta tai siirtämisestä tekee koulun rehtori.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_13__subsec_2">
+                            <content>
+                                <p>Rehtori voi muuttaa valitun oppiaineen tai oppimäärän toiseksi, jos se on perusteltua opetuksen tarkoituksenmukaisen järjestämisen takia. Ennen oppiaineen tai oppimäärän muuttamista koulutuksen järjestäjän tulee varata huoltajalle tilaisuus tulla kuulluksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14__heading">Turvallinen opiskeluympäristö ja järjestyssääntö</heading>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <content>
+                                <p>Oppilaalla on oikeus turvalliseen opiskeluympäristöön.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_2">
+                            <content>
+                                <p>Koulun johtokunnan tulee laatia suunnitelma oppilaiden suojaamiseksi väkivallalta, kiusaamiselta ja häirinnältä sekä toimeenpanna suunnitelma ja valvoa sen noudattamista ja toteutumista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_3">
+                            <content>
+                                <p>Koulun johtokunnan tulee hyväksyä koulun järjestyssääntö. Järjestyssäännössä voidaan antaa kouluyhteisön turvallisuuden ja viihtyisyyden kannalta tarpeellisia määräyksiä käytännön järjestelyistä ja asianmukaisesta käyttäytymisestä. Lisäksi määräyksiä voidaan antaa koulun omaisuuden käsittelystä sekä oleskelusta ja liikkumisesta koulurakennuksissa ja koulun alueella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15__headingv20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                            Opetuksen maksuttomuus ja oppilailta perittävät maksut 
+                            <ref href="#entryIntoForce_20110908">(22.7.2011/908)</ref>
+                        </heading>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>Koulussa annettava opetussuunnitelman mukainen opetus on maksutonta ensimmäisen kategorian oppilaille. Toisen kategorian oppilailta peritään opetuksesta lukukausimaksuja. Opetuksen maksuttomuuden piiriin eivät kuulu ateriat ja koulukuljetukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_2v20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                            <content>
+                                <p>Oppilailta voidaan periä materiaali- ja ruokailumaksuja. Lisäksi oppilailta voidaan periä maksuja eurooppalaiseen ylioppilastutkintoon (European Baccalaureate -tutkinto) ja siihen kuuluviin kokeisiin osallistumisesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_3v20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                            <content>
+                                <p>
+                                    Edellä 1 ja 2 momentissa tarkoitetut maksut määrätään noudattaen soveltuvin osin, mitä valtion maksuperustelaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1992/150">(150/1992)</ref>
+                                     säädetään julkisoikeudellisista suoritteista perittävistä maksuista. Tarkempia säännöksiä annetaan tarvittaessa opetus- ja kulttuuriministeriön asetuksella.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_4">
+                            <content>
+                                <p>
+                                    Jos tässä laissa tarkoitettua oppilaalta perittävää maksua ei ole suoritettu eräpäivänä, saadaan vuotuista viivästyskorkoa periä eräpäivästä siten kuin korkolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1982/633">(633/1982)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_5">
+                            <content>
+                                <p>
+                                    Maksu saadaan ulosottaa ilman tuomiota tai päätöstä siten kuin verojen ja maksujen täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/706">(706/2007)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Oppilaan velvollisuudet</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>Oppilaan on suoritettava tehtävänsä tunnollisesti ja käyttäydyttävä asiallisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16__subsec_2">
+                            <content>
+                                <p>Oppilaan tulee osallistua opetukseen, jollei hänelle ole erityisestä syystä tilapäisesti myönnetty vapautusta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Oppilaan arviointi ja opinnoissa eteneminen</heading>
+                    <section eId="chp_5__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_5__sec_17__heading">Oppilaan arviointi</heading>
+                        <subsection eId="chp_5__sec_17__subsec_1">
+                            <content>
+                                <p>Oppilaan ja hänen huoltajansa tulee saada riittävän usein tietoa oppilaan opintojen edistymisestä sekä oppilaan työskentelystä ja käyttäytymisestä. Oppilaan arvioinnilla pyritään ohjaamaan ja kannustamaan opiskelua sekä kehittämään oppilaan edellytyksiä itsearviointiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_17__subsec_2">
+                            <content>
+                                <p>Oppilaan opintosuoritusten arvioinnista, todistuksiin merkittävistä tiedoista ja opintojen suorittamisesta hyväksytysti määrätään opetussuunnitelmassa Eurooppa-kouluissa noudatettavia määräyksiä soveltuvin osin noudattaen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_17__subsec_3">
+                            <content>
+                                <p>Oppilaan arviointi ja oppilaan todistukset annetaan oppilaan kieliosaston kielellä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_5__sec_18__heading">Vuosiluokalta siirtyminen</heading>
+                        <subsection eId="chp_5__sec_18__subsec_1">
+                            <content>
+                                <p>Oppilas, joka on suorittanut vuosiluokkansa hyväksytysti, siirtyy lukuvuoden päätyttyä seuraavalle vuosiluokalle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_18__subsec_2">
+                            <content>
+                                <p>Oppilas, joka ei ole suorittanut vuosiluokkansa opintoja hyväksytysti, jää luokalle. Luokalle jäävän oppilaan suoritukset asianomaiselta vuosiluokalta raukeavat. Jos oppilas ei luokalle jäätyään suorita uudelleen aloittamansa vuosiluokan opintoja hyväksytysti, oppilas menettää opinto-oikeutensa tässä laissa tarkoitetussa koulussa. Koulun johtokunta voi painavasta syystä antaa edellä tarkoitetulle oppilaalle luvan jatkaa opintojaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_5__sec_19__heading">Opintojen hyväksilukeminen</heading>
+                        <subsection eId="chp_5__sec_19__subsec_1">
+                            <content>
+                                <p>Oppilas voi aikaisempien opintosuoritustensa perusteella saada korvatuksi osan hänen vuosiluokallaan noudatettavan opetussuunnitelman mukaisista opinnoistaan. Opintojen korvaavuutta koskevan päätöksen tekee koulun rehtori.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_19__subsec_2">
+                            <content>
+                                <p>Opintosuoritusten korvaamista haetaan koulun rehtorilta kirjallisella hakemuksella. Hakemuksen yhteydessä tulee esittää aikaisempia suorituksia koskevat todistukset. Koulun johtokunta antaa tarvittavat määräykset korvaamisen hakemisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Oppimisen tukeminen</heading>
+                    <section eId="chp_6__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_6__sec_20__heading">Oppilashuolto</heading>
+                        <subsection eId="chp_6__sec_20__subsec_1">
+                            <content>
+                                <p>Oppilashuollolla tarkoitetaan oppilaan oppimisen, psyykkisen ja fyysisen terveyden sekä sosiaalisen hyvinvoinnin edistämistä ja ylläpitämistä sekä niiden edellytyksiä lisäävää toimintaa. Oppilashuoltoon kuuluu opetussuunnitelmassa tarkoitettu oppilashuolto, jonka toteuttaminen kuuluu kaikille kouluyhteisössä työskenteleville.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_20__subsec_2">
+                            <content>
+                                <p>Koulussa on 31 §:ssä tarkoitetun johtokunnan asettama oppilashuoltoryhmä. Oppilashuoltoryhmän tehtävät määrätään 36 §:ssä tarkoitetussa johtosäännössä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_6__sec_21__heading">Oppimisen tehostettu tukeminen</heading>
+                        <subsection eId="chp_6__sec_21__subsec_1">
+                            <content>
+                                <p>Oppimisessa tehostettua tukea tarvitsevalle oppilaalle laaditaan oppimissuunnitelma. Oppimissuunnitelmassa koulu määrää oppilaalle opetussuunnitelman tavoitteiden saavuttamiseksi järjestettävistä tukimuodoista. Oppimissuunnitelma laaditaan oppilaan, hänen huoltajansa sekä oppilaan opettamisesta vastaavien opettajien ja muiden tarvittavien asiantuntijoiden yhteistyönä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_21__subsec_2">
+                            <content>
+                                <p>Jos 1 momentissa tarkoitettu oppimisen tuki ei oppilashuoltoryhmän arvion mukaan ole riittävä oppilaan oppimisen tukemiseksi, oppilaalle tulee tehdä päätös erityisten tukitoimien järjestämisestä ja erityisopetussuunnitelman hyväksymisestä. Oppilaalle järjestetään erityisiä tukitoimia koulun resurssien mukaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_21__subsec_3">
+                            <content>
+                                <p>Edellä 2 momentissa tarkoitetun päätöksen tekee koulun rehtori oppilaan huoltajan hakemuksesta. Erityisopetussuunnitelman valmistelee oppilashuoltoryhmä. Päätös tehdään enintään vuodeksi kerrallaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Työaika</heading>
+                    <section eId="chp_7__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_7__sec_22__heading">Koulun työaika</heading>
+                        <subsection eId="chp_7__sec_22__subsec_1">
+                            <content>
+                                <p>Koulun lukuvuodessa on 180 työpäivää. Lukuvuoden työajoista säädetään tarkemmin valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_22__subsec_2">
+                            <content>
+                                <p>Jos opetusta ei arkipäiviksi sattuneiden pyhäpäivien takia tai pakottavasta syystä ole voitu järjestää työpäiviksi määrättyinä päivinä eikä opetussuunnitelman mukaisia tavoitteita muutoin voida saavuttaa, menetetyt työpäivät on korvattava.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_7__sec_23__heading">Oppilaan työmäärä</heading>
+                        <subsection eId="chp_7__sec_23__subsec_1">
+                            <content>
+                                <p>Oppilaan työmäärä saa olla enintään sellainen, että hänelle koulunkäyntiin ja kotitehtäviin käytettävä aika huomioon ottaen jää riittävästi aikaa lepoon, virkistykseen ja harrastuksiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_23__subsec_2">
+                            <content>
+                                <p>Oppilaalle annettavan opetuksen päivittäisestä ja viikoittaisesta määrästä sekä oppituntien pituudesta säädetään valtioneuvoston asetuksella Eurooppa-koulujen johtokunnan päätöksiä soveltuvin osin noudattaen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_8">
+                    <num>8 luku</num>
+                    <heading eId="chp_8__heading">Kurinpito</heading>
+                    <section eId="chp_8__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_8__sec_24__heading">Kurinpitokeinot</heading>
+                        <subsection eId="chp_8__sec_24__subsec_1">
+                            <content>
+                                <p>Oppilas, joka häiritsee opetusta tai muuten rikkoo koulun järjestystä, taikka menettelee vilpillisesti, voidaan määrätä jälki-istuntoon enintään kahdeksi tunniksi tai hänelle voidaan antaa kirjallinen varoitus. Jos rikkomus on vakava tai jos oppilas jatkaa edellä tarkoitettua epäasiallista käyttäytymistään jälkiistunnon tai kirjallisen varoituksen saatuaan, oppilas voidaan erottaa määräajaksi tai kokonaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_24__subsec_2">
+                            <content>
+                                <p>Oppilaan opettaja tai koulun rehtori voi määrätä kotitehtävänsä laiminlyöneen oppilaan työpäivän päätyttyä enintään tunniksi kerrallaan valvonnan alaisena suorittamaan tehtäviään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_8__sec_25__heading">Menettely kurinpitoasiassa</heading>
+                        <subsection eId="chp_8__sec_25__subsec_1">
+                            <content>
+                                <p>Oppilaalle annettavasta kirjallisesta varoituksesta ja oppilaan erottamisesta tulee tehdä kirjallinen päätös. Muut 24 §:ssä tarkoitetut toimenpiteet tulee kirjata.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_25__subsec_2">
+                            <content>
+                                <p>Oppilaalle annettavasta kirjallisesta varoituksesta ja oppilaan erottamisesta päättää 31 §:ssä tarkoitettu johtokunta. Jälki-istuntoa koskevan määräyksen antaa oppilaan opettaja tai koulun rehtori.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_25__subsec_3">
+                            <content>
+                                <p>Ennen 24 §:n 1 momentissa tarkoitettua kurinpitotoimenpidettä koskevan määräyksen tai päätöksen antamista on yksilöitävä toimenpiteeseen johtanut teko tai laiminlyönti, kuultava oppilasta ja hankittava muu tarpeellinen selvitys. Lisäksi ennen kirjallista varoitusta tai oppilaan erottamista koskevan päätöksen antamista oppilaan huoltajalle on varattava tilaisuus tulla kuulluksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_26">
+                        <num>26 §</num>
+                        <heading eId="chp_8__sec_26__heading">Oppilaan erottamista koskevan päätöksen täytäntöönpano</heading>
+                        <subsection eId="chp_8__sec_26__subsec_1">
+                            <content>
+                                <p>Oppilaan erottamista koskeva päätös voidaan panna täytäntöön lainvoimaa vailla olevana, jos oppilas on käyttäytynyt niin väkivaltaisesti tai uhkaavasti, että toisen oppilaan tai koulussa taikka muussa opetustilassa työskentelevän henkilön turvallisuus on kärsinyt tai vakavasti vaarantunut, ja on olemassa ilmeinen vaara, että väkivaltainen tai uhkaava käyttäytyminen toistuu. Päätöksen täytäntöönpanosta lainvoimaa vailla olevana ja täytäntöönpanon alkamisen ajankohta on päätettävä samalla kun erottamisesta päätetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_26__subsec_2v20190832" finlex:originalVersion="@20190832" finlex:originalVersionLabel="5.7.2019/832">
+                            <content>
+                                <p>
+                                    Edellä 1 momentissa säädetyn lisäksi erottamista koskevan päätöksen täytäntöönpanosta on voimassa, mitä oikeudenkäynnistä hallintoasioissa annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808#chp_14">(808/2019) 14 luvussa</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_9">
+                    <num>9 luku</num>
+                    <heading eId="chp_9__heading">Arviointi ja koulun toiminnan tarkastukset</heading>
+                    <section eId="chp_9__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_9__sec_27__heading">Arvioinnin tarkoitus</heading>
+                        <subsection eId="chp_9__sec_27__subsec_1">
+                            <content>
+                                <p>Opetuksen arvioinnin tarkoituksena on turvata tämän lain tarkoituksen toteuttamista sekä tukea koulutuksen kehittämistä ja oppimisen edellytyksiä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_9__sec_28__heading">Koulun arviointivelvollisuudet</heading>
+                        <subsection eId="chp_9__sec_28__subsec_1">
+                            <content>
+                                <p>Koulun tulee arvioida antamaansa koulutusta ja sen vaikuttavuutta säännöllisin väliajoin. Arvioinnin kohteet ja ajankohdat päättää opetushallitus. Arvioinnin keskeiset tulokset tulee julkistaa 31 §:ssä tarkoitetun johtokunnan päättämällä tavalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_29v20110908" finlex:originalVersion="@20110908" finlex:originalVersionLabel="22.7.2011/908">
+                        <num>29 §</num>
+                        <heading eId="chp_9__sec_29v20110908__headingv20110908">Arviointeihin ja tarkastuksiin osallistuminen</heading>
+                        <subsection eId="chp_9__sec_29v20110908__subsec_1v20110908">
+                            <content>
+                                <p>Koulun tulee osallistua opetus- ja kulttuuriministeriön päättämiin koulun toiminnan ulkopuolisiin arviointeihin ja tarkastuksiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_10">
+                    <num>10 luku</num>
+                    <heading eId="chp_10__heading">Koulun hallinto</heading>
+                    <section eId="chp_10__sec_30">
+                        <num>30 §</num>
+                        <heading eId="chp_10__sec_30__heading">Sisäiset hallintoelimet</heading>
+                        <subsection eId="chp_10__sec_30__subsec_1">
+                            <content>
+                                <p>Koulun sisäistä hallintoa hoitavat koulun rehtori ja 36 §:ssä tarkoitetussa johtosäännössä määrätyllä tavalla koulun johtokunta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_31">
+                        <num>31 §</num>
+                        <heading eId="chp_10__sec_31__heading">Koulun johtokunta</heading>
+                        <subsection eId="chp_10__sec_31__subsec_1">
+                            <content>
+                                <p>Koulun johtokunnan asettaa opetushallitus enintään 4 vuodeksi kerrallaan. Johtokunnassa on puheenjohtaja, varapuheenjohtaja ja enintään 8 muuta jäsentä. Kullekin heistä nimetään henkilökohtainen varajäsen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_10__sec_31__subsec_2v20110268" finlex:originalVersion="@20110268" finlex:originalVersionLabel="25.3.2011/268">
+                            <content>
+                                <p>Johtokunnassa tulee olla ainakin oppilaiden, opettajien ja muun koulun henkilöstön sekä oppilaiden huoltajien edustus. Oppilaiden keskuudesta valittavan jäsenen tulee olla 15 vuotta täyttänyt ja hänen toimikautensa voi poiketa muun johtokunnan jäsenen toimikaudesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_10__sec_31__subsec_3">
+                            <content>
+                                <p>Johtokunnan kokoonpanosta ja asettamisesta sekä asioiden käsittelystä johtokunnassa annetaan tarkemmat säännökset valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_32">
+                        <num>32 §</num>
+                        <heading eId="chp_10__sec_32__heading">Koulun johtokunnan tehtävät</heading>
+                        <subsection eId="chp_10__sec_32__subsec_1">
+                            <content>
+                                <p>Koulun johtokunta vastaa muiden tässä laissa säädettyjen tehtäviensä lisäksi koulun opetuksen järjestämisestä ja kehittämisestä. Johtokunnan tehtävistä annetaan tarkemmat määräykset 36 §:ssä tarkoitetussa johtosäännössä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_33">
+                        <num>33 §</num>
+                        <heading eId="chp_10__sec_33__heading">Rehtori</heading>
+                        <subsection eId="chp_10__sec_33__subsec_1">
+                            <content>
+                                <p>Koululla on rehtori, jonka nimittää opetushallitus. Rehtorin kelpoisuusvaatimuksista säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_34">
+                        <num>34 §</num>
+                        <heading eId="chp_10__sec_34__heading">Rehtorin tehtävät</heading>
+                        <subsection eId="chp_10__sec_34__subsec_1">
+                            <content>
+                                <p>Rehtori johtaa koulun toimintaa ja vastaa siitä, että koululle kuuluvat tehtävät hoidetaan tuloksellisesti ja laadukkaasti, sekä hoitaa muut hänelle tässä laissa säädetyt tehtävät. Rehtorin tehtävistä annetaan tarkemmat määräykset 36 §:ssä tarkoitetussa johtosäännössä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_35">
+                        <num>35 §</num>
+                        <heading eId="chp_10__sec_35__heading">Oppilaskunta</heading>
+                        <subsection eId="chp_10__sec_35__subsec_1">
+                            <content>
+                                <p>Koulussa on koulun oppilaista muodostuva oppilaskunta. Oppilaskunnan tehtävänä on edistää oppilaiden yhteistoimintaa ja koulutyötä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_10__sec_36">
+                        <num>36 §</num>
+                        <heading eId="chp_10__sec_36__heading">Koulun johtosääntö</heading>
+                        <subsection eId="chp_10__sec_36__subsec_1">
+                            <content>
+                                <p>Koulun johtosäännössä annetaan tarkemmat määräykset opetuksen järjestämisen yleisistä perusteista, hallinnosta, toimielinten tehtävistä ja toimivallasta, oppilaskunnan toiminnasta sekä muista tarpeellisista asioista. Johtosäännön hyväksyy opetushallitus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_11">
+                    <num>11 luku</num>
+                    <heading eId="chp_11__heading">Koulun henkilöstö</heading>
+                    <section eId="chp_11__sec_37">
+                        <num>37 §</num>
+                        <heading eId="chp_11__sec_37__heading">Henkilöstö</heading>
+                        <subsection eId="chp_11__sec_37__subsec_1">
+                            <content>
+                                <p>Koululla on opettajia ja muuta koulun toiminnassa tarpeellista henkilöstöä. Koulun henkilöstö on virka- tai työsuhteessa valtioon.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_11__sec_37__subsec_2">
+                            <content>
+                                <p>Rehtori nimittää tai ottaa koulun opettajat ja muun henkilöstön. Toistaiseksi tai vähintään vuodeksi nimitettävän opettajan nimittää kuitenkin koulun johtokunta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_11__sec_38">
+                        <num>38 §</num>
+                        <heading eId="chp_11__sec_38__heading">Opetushenkilöstön kelpoisuusvaatimukset</heading>
+                        <subsection eId="chp_11__sec_38__subsec_1">
+                            <content>
+                                <p>Koulun opetushenkilöstön kelpoisuusvaatimuksista säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_12">
+                    <num>12 luku</num>
+                    <heading eId="chp_12__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_12__sec_39">
+                        <num>39 §</num>
+                        <heading eId="chp_12__sec_39__heading">Oppivelvollisuuden suorittamiseen rinnastaminen</heading>
+                        <subsection eId="chp_12__sec_39__subsec_1v20201226" finlex:originalVersion="@20201226" finlex:originalVersionLabel="30.12.2020/1226">
+                            <content>
+                                <p>Suomessa oppivelvollisen lapsen katsotaan suorittavan oppivelvollisuuttaan opiskellessaan tässä laissa tarkoitetussa koulussa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_12__sec_39__subsec_2">
+                            <content>
+                                <p>Jos kouluun otetaan Suomessa oppivelvollinen lapsi tai nuori, koulun rehtorin tulee tehdä siitä ilmoitus oppivelvollisen asuinkunnalle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_12__sec_40">
+                        <num>40 §</num>
+                        <heading eId="chp_12__sec_40__heading">Avustukset ja lahjoitukset</heading>
+                        <subsection eId="chp_12__sec_40__subsec_1">
+                            <content>
+                                <p>Koulu voi vastaanottaa toimintansa järjestämiseksi avustuksia ja lahjoituksia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_12__sec_41">
+                        <num>41 §</num>
+                        <heading eId="chp_12__sec_41__heading">Salassapito</heading>
+                        <subsection eId="chp_12__sec_41__subsec_1">
+                            <content>
+                                <p>Opetuksen järjestämisestä vastaavien toimielinten jäsenet, rehtori, koulun opetus- ja muu henkilöstö sekä opetusharjoittelua suorittavat eivät saa luvattomasti sivullisille ilmaista, mitä he ovat koulutukseen liittyviä tehtäviä hoitaessaan saaneet tietää oppilaiden tai tässä laissa tarkoitetun henkilöstön taikka heidän perheenjäsentensä henkilökohtaisista oloista ja taloudellisesta asemasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_12__sec_41__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitetut henkilöt ja oppilashuollosta vastaavat henkilöt saavat sen estämättä, mitä 1 momentissa tai salassapitovelvollisuudesta erikseen säädetään, antaa toisilleen sekä koulutuksesta vastaaville viranomaisille opetuksen asianmukaisen järjestämisen edellyttämät välttämättömät tiedot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_13">
+                    <num>13 luku</num>
+                    <heading eId="chp_13__heading">Muutoksenhaku</heading>
+                    <section eId="chp_13__sec_42">
+                        <num>42 §</num>
+                        <heading eId="chp_13__sec_42__heading">Oikaisuvaatimus</heading>
+                        <subsection eId="chp_13__sec_42__subsec_1">
+                            <content>
+                                <p>Oppilasta koskevaan tämän lain nojalla tehtyyn päätökseen ei saa hakea muutosta valittamalla. Päätökseen tyytymätön voi tehdä oikaisuvaatimuksen koulun johtokunnalle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_13__sec_42__subsec_2">
+                            <content>
+                                <p>
+                                    Oikaisuvaatimus on tehtävä kirjallisesti 14 päivän kuluessa päätöksen tiedoksisaannista. Oikaisuvaatimuksen käsittelemisestä on voimassa, mitä hallintolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_13__sec_43v20190832" finlex:originalVersion="@20190832" finlex:originalVersionLabel="5.7.2019/832">
+                        <num>43 §</num>
+                        <heading eId="chp_13__sec_43v20190832__headingv20190832">Valitus</heading>
+                        <subsection eId="chp_13__sec_43v20190832__subsec_1v20190832">
+                            <content>
+                                <p>Koulun johtokunnan oikaisuvaatimuksen johdosta antamaan päätökseen tai muuhun päätökseen tyytymätön voi hakea muutosta valittamalla hallinto-oikeuteen siten kuin oikeudenkäynnistä hallintoasioissa annetussa laissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_14" finlex:entryIntoForce="true" finlex:vsId="1463/2007">
+                    <num>14 luku</num>
+                    <heading eId="chp_14__heading">Voimaantulosäännökset</heading>
+                    <section eId="chp_14__sec_44">
+                        <num>44 §</num>
+                        <heading eId="chp_14__sec_44__heading">Voimaantulo</heading>
+                        <subsection eId="chp_14__sec_44__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_14__sec_44__subsec_2">
+                            <content>
+                                <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_14__sec_44__subsec_3">
+                            <content>
+                                <p>Kun koulun johtokunta asetetaan tai koulun rehtori nimitetään ensimmäistä kertaa, sen tekee opetusministeriö.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_14__sec_45">
+                        <num>45 §</num>
+                        <heading eId="chp_14__sec_45__heading">Siirtymäsäännös</heading>
+                        <subsection eId="chp_14__sec_45__subsec_1">
+                            <content>
+                                <p>Toisen kategorian oppilaita voidaan ottaa kouluun aikaisintaan vuonna 2010 alkavan lukuvuoden alusta lukien.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2007/69">HE 69/2007</ref>
+                        </p>
+                        <p>SiVM 10/2007</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+123/2007">EV 123/2007</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20110268" name="entryIntoForce">
+                    <heading>25.3.2011/268:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2011.</p>
+                        <p>Ennen tämän lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        <p>Ne Helsingin eurooppalaisen koulun henkilöstön lapset, jotka on hyväksytty kouluun ensimmäisen oppilaskategorian oppilaina ennen tämän lain voimaantuloa, voivat jatkaa koulunkäyntiä Helsingin eurooppalaisessa koulussa siten, että heiltä ei peritä Helsingin eurooppalaisesta koulusta annetun lain 15 §:n 1 momentissa säädettyjä lukukausimaksuja.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/334">HE 334/2010</ref>, SiVM 12/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+335/2010">EV 335/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20110908" name="entryIntoForce">
+                    <heading>22.7.2011/908:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2011.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2011/5">HE 5/2011</ref>, SiVM 1/2011, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+7/2011">EV 7/2011</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190832" name="entryIntoForce">
+                    <heading>5.7.2019/832:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/29">HE 29/2018</ref>, LaVM 18/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+295/2018">EV 295/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200522" name="entryIntoForce">
+                    <heading>26.6.2020/522:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2020 ja on voimassa 31 päivään joulukuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/86">HE 86/2020</ref>, SiVM 8/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+83/2020">EV 83/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20201192" name="entryIntoForce">
+                    <heading>30.12.2020/1192:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2021 ja on voimassa 31 päivään heinäkuuta 2021.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/218">HE 218/2020</ref>, SiVM 16/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+209/2020">EV 209/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20201226" name="entryIntoForce">
+                    <heading>30.12.2020/1226:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2021.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/173">HE 173/2020</ref>, SiVM 15/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+218/2020">EV 218/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20210688" name="entryIntoForce">
+                    <heading>29.6.2021/688:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2021 ja on voimassa 31 päivään heinäkuuta 2022.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2021/93">HE 93/2021</ref>, SiVM 7/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+94/2021">EV 94/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

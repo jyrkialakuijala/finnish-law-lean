@@ -126,6 +126,19 @@ import FinnishLaw.Property.EramaaKoskiensuojeluMetkaJaLomitus
 import FinnishLaw.Public.VaylamaksutRaideliikennevastuuJaOTKES
 import FinnishLaw.Public.VerkkolaskuDSAKielitaitoJaValtuutetut
 import FinnishLaw.Public.NaistenAsepalvelusSotilasavustusJaLeluturva
+import FinnishLaw.Constitutional.OrtodoksikirkkoVERJaSyrjintalautakunta
+import FinnishLaw.Tax.DAC7CESOPAhvenanmaaJaVeroriidat
+import FinnishLaw.Corporate.KauppakamariLuotonhallinnoijatJaPankkitilit
+import FinnishLaw.Civil.LautamiehetAuskultointiJaLiiketoimintakielto
+import FinnishLaw.Criminal.EPPOEuropolKoevapausJaVirkaApu
+import FinnishLaw.Labor.AsbestipurkuEWCJaTutkijaOleskelu
+import FinnishLaw.Social.TurvakotiTulkkauspalveluJaLaaketutkimus
+import FinnishLaw.Public.TUVAOpiskelijahuoltoJaTaiteilijaelake
+import FinnishLaw.Property.YhteisalueMaaAinesUlkoiluJaRyhti
+import FinnishLaw.Property.RuokavirastoElainkuljetusJaElintarvikemarkkina
+import FinnishLaw.Public.PuhtaatAjoneuvotLaivavakiJaSaaristo
+import FinnishLaw.Public.LVVElinvoimakeskusTuoteturvaJaPalveluseteli
+import FinnishLaw.Public.TehoreserviCCSUusiutuvaLupaJaKaasulaite
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -172,6 +185,19 @@ open FinnishLaw.Property.EramaaKoskiensuojeluMetkaJaLomitus
 open FinnishLaw.Public.VaylamaksutRaideliikennevastuuJaOTKES
 open FinnishLaw.Public.VerkkolaskuDSAKielitaitoJaValtuutetut
 open FinnishLaw.Public.NaistenAsepalvelusSotilasavustusJaLeluturva
+open FinnishLaw.Constitutional.OrtodoksikirkkoVERJaSyrjintalautakunta
+open FinnishLaw.Tax.DAC7CESOPAhvenanmaaJaVeroriidat
+open FinnishLaw.Corporate.KauppakamariLuotonhallinnoijatJaPankkitilit
+open FinnishLaw.Civil.LautamiehetAuskultointiJaLiiketoimintakielto
+open FinnishLaw.Criminal.EPPOEuropolKoevapausJaVirkaApu
+open FinnishLaw.Labor.AsbestipurkuEWCJaTutkijaOleskelu
+open FinnishLaw.Social.TurvakotiTulkkauspalveluJaLaaketutkimus
+open FinnishLaw.Public.TUVAOpiskelijahuoltoJaTaiteilijaelake
+open FinnishLaw.Property.YhteisalueMaaAinesUlkoiluJaRyhti
+open FinnishLaw.Property.RuokavirastoElainkuljetusJaElintarvikemarkkina
+open FinnishLaw.Public.PuhtaatAjoneuvotLaivavakiJaSaaristo
+open FinnishLaw.Public.LVVElinvoimakeskusTuoteturvaJaPalveluseteli
+open FinnishLaw.Public.TehoreserviCCSUusiutuvaLupaJaKaasulaite
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -1597,6 +1623,100 @@ theorem case110_womens_voluntary_service_and_toy_safety :
     isRegulatedToyByAge 13 = true ∧
     bicycleExcludedFromToyAct 436 = true ∧
     eligibleForMilitaryAssistance .womensVoluntaryService = true := by
+  decide
+
+/-! ## Cases 111–123: Fourth 130-Statute Mega-Expansion Across All 13 Pillars (780 Finlex Statutes Total!) -/
+
+theorem case111_ver_pension_fund_orthodox_church_and_tribunal :
+    verAnnualBudgetTransferCents (euros 10000) = euros 4620 ∧
+    equalityTribunalChairQualified true true = true ∧
+    churchStatuteFor .orthodoxChurch = Statutes.ortodoksinenkirkkolaki := by
+  decide
+
+theorem case112_cesop_dac7_oil_duty_and_tax_disputes :
+    cesopReportingTriggered 25 = false ∧
+    cesopReportingTriggered 26 = true ∧
+    dac7MinRetentionYears = 6 ∧
+    oilWasteDutyCents 100 = 575 ∧
+    taxDisputeAcknowledgementTimely 2 = true := by
+  decide
+
+theorem case113_credit_servicers_2025_bank_monitoring_and_mortgage_society :
+    creditServicerConductCompliant true true true = true ∧
+    creditServicerConductCompliant true true false = false ∧
+    mustReportToAccountMonitoringSystem .cryptoAssetServiceProvider = true ∧
+    mortgageSocietyMemberPersonallyLiableForSocietyDebts = false := by
+  decide
+
+theorem case114_lay_judges_court_training_and_business_prohibition :
+    layJudgeEligible 35 true true false = true ∧
+    layJudgeEligible 65 true true false = false ∧
+    courtTrainingTotalMonths = 12 ∧
+    businessProhibitionDurationLawful 5 = true ∧
+    businessProhibitionDurationLawful 8 = false := by
+  decide
+
+theorem case115_defence_police_assistance_and_probationary_freedom :
+    defenceForcesPoliceAssistanceLawful true false = true ∧
+    defenceForcesPoliceAssistanceLawful true true = false ∧
+    supervisedProbationaryFreedomEligible 6 true true true = true ∧
+    supervisedProbationaryFreedomEligible 7 true true true = false := by
+  decide
+
+theorem case116_asbestos_removal_and_domestic_ship_hours :
+    asbestosRemovalLicenceRequired false = true ∧
+    asbestosRemovalLicenceRequired true = false ∧
+    domesticShipRegularHoursLawful 8 40 = true ∧
+    domesticShipRegularHoursLawful 9 40 = false := by
+  decide
+
+theorem case117_disability_interpreting_and_clinical_trials :
+    minAnnualDisabilityInterpretingHours .deafblind = 360 ∧
+    minAnnualDisabilityInterpretingHours .hearingOrSpeechImpaired = 180 ∧
+    clinicalTrialRequiresLegalRep false = true := by
+  decide
+
+theorem case118_student_welfare_tuva_and_artist_pensions :
+    studentWelfareAppointmentMaxSchoolDays true = 1 ∧
+    studentWelfareAppointmentMaxSchoolDays false = 7 ∧
+    tuvaScopeWeeks = 38 ∧
+    stateArtistGrantMonthsValid 36 = true ∧
+    extraArtistPensionAgeEligible 60 false = true := by
+  decide
+
+theorem case119_land_extraction_permits_and_camping_sites :
+    maxLandExtractionPermitYears .standardSoilOrGravel = 10 ∧
+    maxLandExtractionPermitYears .bedrockQuarrying = 20 ∧
+    isStatutoryCampingSite 10 10 = true ∧
+    isStatutoryCampingSite 9 24 = false := by
+  decide
+
+theorem case120_food_market_payment_caps_and_animal_transport :
+    maxFoodMarketPaymentDays true = 30 ∧
+    maxFoodMarketPaymentDays false = 60 ∧
+    animalTransportLoadingCompliant true true true = true := by
+  decide
+
+theorem case121_seafarer_medicals_and_clean_vehicle_procurement :
+    seafarerMedicalCertValidityYears 17 false = 1 ∧
+    seafarerMedicalCertValidityYears 30 false = 2 ∧
+    seafarerMedicalCertValidityYears 30 true = 6 ∧
+    meetsCleanPassengerCarThreshold 50 false = true ∧
+    meetsCleanPassengerCarThreshold 0 true = true := by
+  decide
+
+theorem case122_lvv_2025_gpsr_service_voucher_and_partnership :
+    countyMustArrangeAlternativeService true = true ∧
+    productSafetyLanguageCompliant true false = true ∧
+    lvvJurisdictionIsNationwide = true ∧
+    registeredPartnershipEquivalentToMarriage = true := by
+  decide
+
+theorem case123_ccs_power_reserve_and_wind_compensation :
+    ccsGeologicalStorageSiteLawful true = true ∧
+    ccsGeologicalStorageSiteLawful false = false ∧
+    powerReserveAssessmentCadenceCompliant 2 = true ∧
+    separateDefenceRadarClearanceRequired true = false := by
   decide
 
 end FinnishLaw.Examples.CaseStudies

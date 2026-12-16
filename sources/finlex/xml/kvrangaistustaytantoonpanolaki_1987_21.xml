@@ -1,0 +1,976 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/21/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/21"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/21/ajantasa"/>
+                    <FRBRdate date="1987-01-16" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="21"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/21/fin@20250548/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/21/fin@20250548"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/21/ajantasa/2025-06-27/fin"/>
+                    <FRBRdate date="1987-01-16" name="dateIssued"/>
+                    <FRBRdate date="2025-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250548"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/21/fin@20250548/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/21/fin@20250548.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/21/ajantasa/2025-06-27/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kansainvälinen sopimus" value="/akn/ontology/concept/statute-keyword.1848"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rangaistus" value="/akn/ontology/concept/statute-keyword.3314"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rikosoikeudellinen seuraamus" value="/akn/ontology/concept/statute-keyword.3381"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Vapausrangaistus" value="/akn/ontology/concept/statute-keyword.4338"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1987</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1987-05-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>nimike muutettu L:lla 9/1994</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1991/705">705/1991</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1992-04-01">1.4.1992</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/485">485/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/912">912/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1994/9">9/1994</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1994-01-15">15.1.1994</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/865">865/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-12-01">1.12.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 24 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/1171">1171/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-12-05">5.12.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 9 §:ää sekä 23 a ja 23 b §, lis. 2 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1997/207">207/1997</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1997-12-01">1.12.1997</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/985">985/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-01">1.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 24 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/418">418/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/825">825/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-01-01">1.1.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 b ja 13 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2005/773">773/2005</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-10-01">1.10.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 b §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2010/181">181/2010</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-08-15">15.8.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/548">548/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5, 7 ja 21 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2005/542">542/2005</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2005-08-02">2.8.2005</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 13 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/919">919/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 24 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/236">236/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2001-03-25">25.3.2001</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2003/1289">1289/2003</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2004-01-01">1.1.2004</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3, 9 ja 19 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/223">223/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-11-24">24.11.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/22">22/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>21/1987</docNumber>
+                <docTitle>Laki kansainvälisestä yhteistoiminnasta eräiden rikosoikeudellisten seuraamusten täytäntöönpanossa</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu L:lla 
+                <ref href="/akn/fi/act/statute/1994/9">9/1994</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleisiä säännöksiä</heading>
+                    <section eId="chp_1__sec_1v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>1 §</num>
+                        <subsection eId="chp_1__sec_1v19940009__subsec_1v19940009">
+                            <content>
+                                <p>Tämän lain säännösten mukaisesti voidaan vieraan valtion tuomioistuimen määräämä vapaudenmenetystä tarkoittava seuraamus ja menettämisseuraamus panna täytäntöön Suomessa ja Suomen tuomioistuimen tuomitsema vankeusrangaistus ja menettämisseuraamus jättää täytäntöönpantavaksi vieraassa valtiossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1v19940009__subsec_2v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                            <content>
+                                <p>
+                                    Tämän lain säännösten mukaisesti myös vieraassa valtiossa rangaistukseen tuomitsematta jätetylle määrätty tahdosta riippumaton psykiatrinen sairaalahoito (<i>hoitoseuraamus</i>) voidaan panna täytäntöön Suomessa ja Suomessa määrätty hoitoseuraamus jättää pantavaksi täytäntöön vieraassa valtiossa. Hoitoseuraamuksen kansainvälisestä täytäntöönpanosta säädetään lisäksi mielenterveyslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1990/1116">(1116/1990)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2v20080223" finlex:originalVersion="@20080223" finlex:originalVersionLabel="11.4.2008/223">
+                        <num>2 §</num>
+                        <subsection eId="chp_1__sec_2v20080223__subsec_1v20080223">
+                            <content>
+                                <p>
+                                    Suomen ja muiden pohjoismaiden välisestä yhteistoiminnasta rikosasioissa annettujen tuomioiden täytäntöönpanossa annettua lakia 
+                                    <ref href="/akn/fi/act/statute-consolidated/1963/326">(326/1963)</ref>
+                                     sekä vastavuoroisen tunnustamisen periaatteen soveltamisesta menetetyksi tuomitsemista koskeviin päätöksiin tehdyn puitepäätöksen lainsäädännön alaan kuuluvien säännösten kansallisesta täytäntöönpanosta ja puitepäätöksen soveltamisesta annettua lakia 
+                                    <ref href="/akn/fi/act/statute-consolidated/2008/222">(222/2008)</ref>
+                                     voidaan soveltaa tämän lain estämättä.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2av20111171" finlex:originalVersion="@20111171" finlex:originalVersionLabel="25.11.2011/1171">
+                        <num>2 a §</num>
+                        <subsection eId="chp_1__sec_2av20111171__subsec_1v20111171">
+                            <content>
+                                <p>Suomen ja muiden Euroopan unionin jäsenvaltioiden välisestä yhteistoiminnasta vankeusrangaistusten täytäntöönpanossa säädetään erikseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Vieraassa valtiossa määrätyn seuraamuksen täytäntöönpano Suomessa</heading>
+                    <crossHeading eId="chp_2__crossHeading">Edellytykset</crossHeading>
+                    <section eId="chp_2__sec_3v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>3 §</num>
+                        <subsection eId="chp_2__sec_3v19940009__subsec_1v20031289" finlex:originalVersion="@20031289" finlex:originalVersionLabel="30.12.2003/1289">
+                            <intro eId="chp_2__sec_3v19940009__subsec_1v20031289__introv20031289">
+                                <p>Seuraamus, jonka vieraan valtion tuomioistuin on määrännyt, saadaan panna täytäntöön Suomessa, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_3v19940009__subsec_1v20031289__para_1v20031289">
+                                <num>1)</num>
+                                <content>
+                                    <p>tuomio on saanut lainvoiman ja se on täytäntöönpanokelpoinen siinä valtiossa, missä se on annettu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v19940009__subsec_1v20031289__para_2v20031289">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        teko, josta seuraamus on määrätty, on tai olisi Suomessa vastaavissa olosuhteissa tehtynä Suomen lain mukaan rikos taikka on rikoksen johdosta tapahtuvasta luovuttamisesta Suomen ja muiden Euroopan unionin jäsenvaltioiden välillä annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2003/1286#sec_3">(1286/2003) 3 §:ssä</ref>
+                                         tarkoitettu teko; ja
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v19940009__subsec_1v20031289__para_3v20031289">
+                                <num>3)</num>
+                                <content>
+                                    <p>valtio, jossa seuraamus on määrätty, on sitä pyytänyt tai siihen suostunut.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v19940009__subsec_2v20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                            <intro eId="chp_2__sec_3v19940009__subsec_2v20010236__introv20010236">
+                                <p>Vapaudenmenetystä tarkoittava seuraamus voidaan 1 momentin mukaisesti panna täytäntöön Suomessa, jos tuomittu on Suomen kansalainen tai hänellä on kotipaikkansa täällä ja tuomittu on suostunut siihen. Vapaudenmenetystä tarkoittava seuraamus voidaan kuitenkin panna täytäntöön Suomessa ilman tuomitun suostumusta, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_3v19940009__subsec_2v20010236__para_1v20010236">
+                                <num>1)</num>
+                                <content>
+                                    <p>tuomittu Suomeen pakenemalla tai muuten Suomessa karttaa seuraamuksen täytäntöönpanoa tai täytäntöönpanon jatkamista; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v19940009__subsec_2v20010236__para_2v20010236">
+                                <num>2)</num>
+                                <content>
+                                    <p>seuraamukseen tai siitä johtuvaan lainvoimaiseen hallinnolliseen päätökseen sisältyy määräys karkottamisesta tai muusta toimenpiteestä, jonka seurauksena tuomitun ei vankilasta vapautumisensa jälkeen sallita jäävän sen valtion alueelle, jossa seuraamus on määrätty.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v19940009__subsec_3v19970207" finlex:originalVersion="@19970207" finlex:originalVersionLabel="11.3.1997/207">
+                            <content>
+                                <p>Vieraassa valtiossa määrättyä seuraamusta ei saa panna Suomessa täytäntöön, jos syyte siitä rikoksesta, josta seuraamus on määrätty, tai menettämisseuraamuksen osalta erikseen ajettu kanne on täällä vireillä tai asia on lainvoimaisella tuomiolla ratkaistu taikka jos valtakunnansyyttäjä on määrännyt syytteen nostettavaksi tuosta rikoksesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <crossHeading eId="chp_2__crossHeading_2">Menettely</crossHeading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Oikeusministeriö voi pyytää vieraalta valtiolta, että siellä määrätty seuraamus saadaan panna Suomessa täytäntöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Vieraassa valtiossa määrätyn seuraamuksen täytäntöönpanosta Suomessa päättää oikeusministeriö.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2v20250548" finlex:originalVersion="@20250548" finlex:originalVersionLabel="27.6.2025/548">
+                            <content>
+                                <p>Ennen kuin oikeusministeriö päättää vieraassa valtiossa määrätyn hoitoseuraamuksen täytäntöönpanosta Suomessa, sen on hankittava Lupa- ja valvontaviraston lausunto. Jos Lupa- ja valvontavirasto katsoo, että hoitoseuraamuksen täytäntöönpano Suomessa ei ole perusteltua hoidon tarkoituksen saavuttamiseksi, sitä ei saa määrätä täytäntöönpantavaksi Suomessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5av20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                        <num>5 a §</num>
+                        <subsection eId="chp_2__sec_5av20010236__subsec_1v20010236">
+                            <content>
+                                <p>Täytäntöönpanon varmistamiseksi pidättämiseen oikeutettu virkamies voi 3 §:n 2 momentin 1 kohdassa tarkoitetussa tapauksessa ottaa tuomitun säilöön, jos valtio, jossa seuraamus on määrätty, sitä pyytää. Mainitun pyynnön voi vieraan valtion viranomainen tehdä suoraan pidättämiseen oikeutetulle virkamiehelle. Säilöön ottamisesta on viipymättä ilmoitettava sen paikkakunnan käräjäoikeudelle, jossa säilössä pitäminen tapahtuu, sekä asianomaiselle syyttäjälle ja oikeusministeriölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5bv20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                        <num>5 b §</num>
+                        <subsection eId="chp_2__sec_5bv20010236__subsec_1v20010236">
+                            <content>
+                                <p>Saatuaan ilmoituksen säilöön ottamisesta käräjäoikeuden on kiireellisesti otettava asia käsiteltäväkseen siinä järjestyksessä kuin vangitsemisvaatimuksen käsittelystä säädetään ja päätettävä, onko toimenpide pysytettävä voimassa. Päätöksestään käräjäoikeuden on heti ilmoitettava oikeusministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5bv20010236__subsec_2v20110825" finlex:originalVersion="@20110825" finlex:originalVersionLabel="22.7.2011/825">
+                            <content>
+                                <p>
+                                    Säilöön ottamisesta ja säilössä pitämisestä on soveltuvin osin voimassa, mitä vangitsemisesta ja tutkintavankeudesta pakkokeinolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/806">(806/2011)</ref>
+                                     ja tutkintavankeuslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/768">(768/2005)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5cv20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                        <num>5 c §</num>
+                        <subsection eId="chp_2__sec_5cv20010236__subsec_1v20010236">
+                            <content>
+                                <p>Jos oikeusministeriö katsoo, että seuraamuksen täytäntöönpanolle on olemassa este, sen on määrättävä säilöön otettu heti päästettäväksi vapaaksi. Säilöön otettu on myös päästettävä vapaaksi, jollei oikeusministeriö ole vastaanottanut täytäntöönpanoa koskevaa pyyntöä ja siihen liitettäviä asiakirjoja 40 päivän kuluessa säilöön ottamisesta. Säilöön otettu on päästettävä vapaaksi viimeistään silloin, kun vapaudenmenetyksen yhteenlaskettu aika Suomessa ja valtiossa, jossa seuraamus on määrätty, vastaa aikaa, jonka tuomittu olisi ollut vapautensa menettäneenä, jos seuraamus olisi pantu täytäntöön asianomaisessa vieraassa valtiossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5cv20010236__subsec_2v20010236">
+                            <content>
+                                <p>
+                                    Vapaudenmenetystä vastaava aika on vähennettävä täytäntöönpantavasta seuraamuksesta rikoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_3__sec_11">(39/1889) 3 luvun 11 §:n</ref>
+                                     mukaisesti.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5dv20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                        <num>5 d §</num>
+                        <subsection eId="chp_2__sec_5dv20010236__subsec_1v20010236">
+                            <content>
+                                <p>Tuomittu voidaan säilöön ottamisen sijasta määrätä matkustuskieltoon. Matkustuskiellosta on soveltuvin osin voimassa, mitä siitä säädetään pakkokeinolaissa ja mitä säilöön ottamisesta säädetään tässä laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <intro eId="chp_2__sec_6__subsec_1__intro">
+                                <p>Kun vieraassa valtiossa määrätyn seuraamuksen täytäntöönpano määrätään tapahtuvaksi Suomessa, oikeusministeriön on joko</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        noudattaen mitä 7 §:ssä on säädetty annettava tarpeelliset määräykset täytäntöönpanosta (<i>täytäntöönpanon jatkaminen</i>) tai
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_2v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        ryhdyttävä toimenpiteisiin vieraassa valtiossa määrätyn seuraamuksen muuntamiseksi Suomessa täytäntöönpantavaksi seuraamukseksi siten kuin 8–14 §:ssä on säädetty (<i>seuraamuksen muuntaminen</i>).
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <crossHeading eId="chp_2__crossHeading_3">Täytäntöönpanon jatkaminen</crossHeading>
+                    <section eId="chp_2__sec_7v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                        <num>7 §</num>
+                        <subsection eId="chp_2__sec_7v20090418__subsec_1v20090418">
+                            <content>
+                                <p>Päättäessään muun vapaudenmenetystä tarkoittavan seuraamuksen kuin hoitoseuraamuksen täytäntöönpanon jatkamisesta oikeusministeriön on määrättävä, että seuraamus pannaan täytäntöön vankeusrangaistuksena. Tällöin on noudatettava, mitä seuraamuksen pituudesta on asianomaisessa vieraassa valtiossa määrätty. Täytäntöönpanon jatkaminen ei ole mahdollista, jos vankeusrangaistus on laadultaan vieraassa valtiossa määrättyä seuraamusta ankarampi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7v20090418__subsec_2v20090418">
+                            <content>
+                                <p>Päättäessään menettämisseuraamuksen täytäntöönpanon jatkamisesta oikeusministeriön on määrättävä, että seuraamus pannaan täytäntöön sellaisena kuin se asianomaisessa vieraassa valtiossa on määrätty. Täytäntöönpanon jatkaminen ei ole mahdollista, jos menettämisseuraamus on laadultaan sellainen, jota Suomen lain mukaan ei olisi mahdollista määrätä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7v20090418__subsec_3v20250548" finlex:originalVersion="@20250548" finlex:originalVersionLabel="27.6.2025/548">
+                            <content>
+                                <p>Päättäessään vieraassa valtiossa määrätyn hoitoseuraamuksen täytäntöönpanon jatkamisesta oikeusministeriön on määrättävä, että seuraamus pannaan täytäntöön Lupa- ja valvontaviraston lausunnon mukaisesti tahdosta riippumattomana psykiatrisena sairaalahoitona. Suomeen siirrettyä henkilöä ei vieraassa valtiossa määrätyn hoitoseuraamuksen perusteella saa pitää tahdosta riippumattomassa hoidossa pidempään kuin vieraassa valtiossa on määrätty. Hoidossapidon kokonaiskestoa laskettaessa on vähennettävä aika, jonka hoitoseuraamukseen määrätty on täytäntöönpanon siirtämisen perusteena olleen rikoksen johdosta ollut vapautensa menettäneenä. Suomen lain mukaisten tahdosta riippumattoman hoidon edellytysten selvittämisestä ja selvityksen käynnistämisen ajankohdasta säädetään mielenterveyslain 4 b luvun 22 o §:ssä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <crossHeading eId="chp_2__crossHeading_4">Seuraamuksen muuntaminen</crossHeading>
+                    <section eId="chp_2__sec_8v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                        <num>8 §</num>
+                        <subsection eId="chp_2__sec_8v20090418__subsec_1v20090418">
+                            <content>
+                                <p>Vaatimus vieraassa valtiossa tuomitun muun seuraamuksen kuin hoitoseuraamuksen muuntamisesta Suomessa täytäntöön pantavaksi seuraamukseksi tutkitaan Helsingin käräjäoikeudessa. Vaatimuksen seuraamuksen muuntamisesta tekee syyttäjä oikeusministeriön pyynnöstä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <subsection eId="chp_2__sec_9__subsec_1v20111171" finlex:originalVersion="@20111171" finlex:originalVersionLabel="25.11.2011/1171">
+                            <content>
+                                <p>Tuomioistuimen on muunnettava vieraassa valtiossa tuomittu muu vapaudenmenetystä tarkoittava seuraamus kuin hoitoseuraamus Suomen laissa vastaavasta rikoksesta säädetyksi vankeusrangaistukseksi. Muunnettu seuraamus ei saa olla ankarampi kuin rikoksesta vieraassa valtiossa määrätty seuraamus, vaikka viimeksi mainittu seuraamus olisi lievempi kuin Suomen laissa rikoksesta säädetty vähimmäisrangaistus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Tuomioistuimen on vähennettävä rangaistuksesta se aika, jonka tuomittu on täällä ja vieraassa valtiossa rikoksen johdosta ollut vapautensa menettäneenä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                            <content>
+                                <p>
+                                    <i>
+                                        3 momentti on kumottu L:lla 
+                                        <ref href="#entryIntoForce_19940009">5.1.1994/9</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9av19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>9 a §</num>
+                        <subsection eId="chp_2__sec_9av19940009__subsec_1v19940009">
+                            <content>
+                                <p>Tuomioistuimen on muunnettava vieraassa valtiossa tuomittu menettämisseuraamus Suomen lain mukaiseksi menettämisseuraamukseksi. Tämä seuraamus ei kuitenkaan saa olla ankarampi kuin rikoksesta vieraassa valtiossa määrätty seuraamus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9av19940009__subsec_2v19940009">
+                            <content>
+                                <p>Vieraassa valtiossa määrätyn tiettyä esinettä koskevan menettämisen sijasta tuomioistuin voi määrätä esineen arvon menetettäväksi, mikäli arvon menettämiseen voitaisiin tuomita Suomen lain mukaan vastaavanlaisesta rikoksesta tuomittaessa ja vieras valtio on sitä pyytänyt tai siihen suostunut.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9bv19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>9 b §</num>
+                        <subsection eId="chp_2__sec_9bv19940009__subsec_1v19940009">
+                            <content>
+                                <p>Seuraamuksen muuntamista koskevassa asiassa ei saa tutkia, onko tuomittu syyllistynyt siihen rikokseen, josta seuraamus on määrätty vieraassa valtiossa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Seuraamuksen muuntamista koskevan asian käsittelyssä noudatetaan, jollei tässä laissa ole toisin säädetty, soveltuvin osin mitä on voimassa rikosasiain käsittelystä. Tällöin kysymys siitä, mikä rangaistus rikoksesta on säädetty, on arvosteltava Suomen lain mukaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>11 §</num>
+                        <subsection eId="chp_2__sec_11v19940009__subsec_1v19940009">
+                            <content>
+                                <p>Ennen vieraassa valtiossa tuomitun seuraamuksen muuntamista tuomioistuimen on varattava tuomitulle tilaisuus tulla kuulluksi. Vapaudenmenetystä tarkoittavaa seuraamusta muunnettaessa tuomittua on kuultava henkilökohtaisesti, jos hän sitä pyytää eikä ole vapautensa menettäneenä vieraassa valtiossa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12v20010236" finlex:originalVersion="@20010236" finlex:originalVersionLabel="16.3.2001/236">
+                        <num>12 §</num>
+                        <subsection eId="chp_2__sec_12v20010236__subsec_1v20010236">
+                            <content>
+                                <p>Tuomioistuimen on määrättävä asianajaja edustamaan tai avustamaan tuomittua seuraamuksen muuntamista koskevassa oikeudenkäynnissä, jollei se ole ilmeisen tarpeetonta. Avustajaksi on määrättävä tuomitun nimeämä asianajaja tai jos tuomittu ei nimeä asianajajaa, muu tehtävään sopiva asianajaja.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_12v20010236__subsec_2v20010236">
+                            <content>
+                                <p>Oikeusministeriö suorittaa valtion varoista laskun perusteella asianajajalle tästä tehtävästä kohtuullisen korvauksen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13">
+                        <num>13 §</num>
+                        <subsection eId="chp_2__sec_13__subsec_1v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                            <content>
+                                <p>Jos tuomittu on ennen vapaudenmenetystä tarkoittavan seuraamuksen muuntamista siirretty Suomeen, hänet on pidettävä täällä säilössä, kunnes seuraamus on täytäntöönpanokelpoisella päätöksellä muunnettu Suomen lain mukaiseksi rangaistukseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_13__subsec_2">
+                            <content>
+                                <p>Säilössä pitämisestä on soveltuvilta kohdin voimassa, mitä tutkintavankeudesta on säädetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_13__subsec_3v20110825" finlex:originalVersion="@20110825" finlex:originalVersionLabel="22.7.2011/825">
+                            <content>
+                                <p>
+                                    Tässä laissa tarkoitetun menettämisseuraamuksen täytäntöönpanon turvaamisessa noudatetaan, mitä pakkokeinolaissa, kansainvälisestä oikeusavusta rikosasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/4">(4/1994)</ref>
+                                     ja omaisuuden tai todistusaineiston jäädyttämistä koskevien päätösten täytäntöönpanosta Euroopan unionissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/540">(540/2005)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <crossHeading eId="chp_2__crossHeading_5">Erityisiä säännöksiä</crossHeading>
+                    <section eId="chp_2__sec_14">
+                        <num>14 §</num>
+                        <subsection eId="chp_2__sec_14__subsec_1v20090912" finlex:originalVersion="@20090912" finlex:originalVersionLabel="20.11.2009/912">
+                            <content>
+                                <p>
+                                    Tässä laissa tarkoitettu täytäntöönpano tapahtuu Suomessa niin kuin Suomen tuomioistuimen antaman lainvoimaisen tuomion täytäntöönpanosta säädetään. Kansainvälisten rikostuomioistuinten määräämien rangaistusten täytäntöönpanoon ei kuitenkaan sovelleta 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_2c__sec_2">rikoslain 2 c luvun 2 §:n</ref>
+                                     säännöksiä vankeuden pituudesta, mainitun luvun 4 §:n säännöksiä vankeusrangaistusten yhteenlaskemisesta, mainitun luvun 5–14 §:n säännöksiä ehdonalaisesta vapauttamisesta eikä vankeuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/767#chp_21">(767/2005) 21 luvun</ref>
+                                     säännöksiä vangin vapauttamisesta. Kansainvälisten rikostuomioistuinten määräämiin rangaistuksiin tuomitut vangit voidaan päästää ehdonalaiseen vapauteen vain toimivaltaisen tahon suostumuksella. Oikeusministeriö tekee kyseiselle taholle esityksen ehdonalaiseen vapauteen päästämisestä noudattaen soveltuvin osin 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_2c__sec_5">rikoslain 2 c luvun 5 §:n</ref>
+                                     2 momentin säännöksiä ehdonalaiseen vapauteen päästämiseen vaikuttavista seikoista.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14__subsec_2v20250485" finlex:originalVersion="@20250485" finlex:originalVersionLabel="27.6.2025/485">
+                            <content>
+                                <p>
+                                    Kun vieraan valtion tuomioistuimen määräämä menettämisseuraamus pannaan Suomessa täytäntöön, menee menetetyksi tuomittu omaisuus tai esine Suomen valtiolle. Vieraan valtion viranomaisen pyynnöstä oikeusministeriö voi kuitenkin päättää, että omaisuus, osa siitä tai menetetyksi tuomittu esine luovutetaan vieraalle valtiolle. Tämän lain nojalla täytäntöönpantavan menettämisseuraamuksen täytäntöönpanosta säädetään sakon täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2002/672">(672/2002)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14__subsec_3">
+                            <content>
+                                <p>Vieraassa valtiossa määrätyn seuraamuksen täytäntöönpano Suomessa on heti lopetettava, kun asianomainen vieras valtio on ilmoittanut päätöksestä tai toimenpiteestä, jonka mukaan seuraamusta ei enää voida panna täytäntöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_15">
+                        <num>15 §</num>
+                        <subsection eId="chp_2__sec_15__subsec_1">
+                            <content>
+                                <p>Vieraassa valtiossa määrätyn seuraamuksen täytäntöönpanon vanhentuminen määräytyy sen valtion lain mukaan, jossa seuraamus on määrätty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_16">
+                        <num>16 §</num>
+                        <subsection eId="chp_2__sec_16__subsec_1">
+                            <content>
+                                <p>Suomen lain armahdussäännöksiä on sovellettava myös vieraassa valtiossa annettuihin Suomessa täytäntöönpantaviksi määrättyihin tuomioihin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_16__subsec_2">
+                            <content>
+                                <p>Pantaessa täytäntöön vieraassa valtiossa määrättyä seuraamusta Suomessa on noudatettava, mitä siellä armoa antamalla on päätetty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_17">
+                        <num>17 §</num>
+                        <subsection eId="chp_2__sec_17__subsec_1">
+                            <content>
+                                <p>Jos vieraassa valtiossa määrätty seuraamus on tämän lain nojalla päätetty panna täytäntöön, ei Suomessa saa nostaa syytettä siitä rikollisesta teosta, josta tämä seuraamus on määrätty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_18v20100181" finlex:originalVersion="@20100181" finlex:originalVersionLabel="19.3.2010/181">
+                        <num>18 §</num>
+                        <subsection eId="chp_2__sec_18v20100181__subsec_1v20100181">
+                            <content>
+                                <p>
+                                    Vieraassa valtiossa määrätyn seuraamuksen ottamisesta huomioon yhteistä rangaistusta määrättäessä säädetään 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_7__sec_9">rikoslain 7 luvun 9 §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__headingv20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                        Suomessa määrätyn seuraamuksen täytäntöönpano vieraassa valtiossa 
+                        <ref href="#entryIntoForce_20090418">(12.6.2009/418)</ref>
+                    </heading>
+                    <section eId="chp_3__sec_19v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>19 §</num>
+                        <subsection eId="chp_3__sec_19v19940009__subsec_1v19940009">
+                            <content>
+                                <p>Suomessa tuomittu seuraamus saadaan jättää täytäntöönpantavaksi vieraassa valtiossa, jos tuomio on saanut lainvoiman ja vieras valtio on täytäntöönpanoa pyytänyt tai siihen suostunut.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_19v19940009__subsec_2v20031289" finlex:originalVersion="@20031289" finlex:originalVersionLabel="30.12.2003/1289">
+                            <intro eId="chp_3__sec_19v19940009__subsec_2v20031289__introv20031289">
+                                <p>Suomessa tuomittu vankeusrangaistus voidaan 1 momentin mukaisesti jättää täytäntöönpantavaksi vieraassa valtiossa, jos tuomittu on asianomaisen vieraan valtion kansalainen, hänellä on kotipaikkansa tai hän oleskelee siinä valtiossa ja tuomittu on suostunut siihen. Muulle kuin Suomen kansalaiselle Suomessa tuomittu vankeusrangaistus voidaan kuitenkin jättää täytäntöönpantavaksi asianomaisessa vieraassa valtiossa ilman tuomitun suostumusta, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_19v19940009__subsec_2v20031289__para_1v20031289">
+                                <num>1)</num>
+                                <content>
+                                    <p>tuomittu vieraaseen valtioon pakenemalla tai muuten siellä karttaa vankeusrangaistuksen täytäntöönpanoa tai täytäntöönpanon jatkamista; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_19v19940009__subsec_2v20031289__para_2v20031289">
+                                <num>2)</num>
+                                <content>
+                                    <p>tuomittu edellä tarkoitetun vankeusrangaistuksen tai siihen johtaneen rikoksen johdosta lainvoimaisella päätöksellä on määrätty käännytettäväksi tai karkotettavaksi Suomesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_19v19940009__subsec_3v19940009">
+                            <content>
+                                <p>Suomessa tuomittu menettämisseuraamus voidaan 1 momentin mukaisesti jättää täytäntöönpantavaksi vieraassa valtiossa, jos menetettäväksi tuomittu esine tai omaisuus on tuossa vieraassa valtiossa tai tuomitulla on tuossa vieraassa valtiossa omaisuutta, johon Suomessa tuomittu menettämisseuraamus voidaan kohdistaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_19v19940009__subsec_4v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                            <content>
+                                <p>Suomessa määrätty hoitoseuraamus voidaan 1 ja 2 momentissa säädetyin edellytyksin jättää pantavaksi täytäntöön siinä valtiossa, jonka kansalainen hoitoseuraamukseen määrätty on tai jossa hänellä on kotipaikka.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_20v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>20 §</num>
+                        <subsection eId="chp_3__sec_20v19940009__subsec_1v19940009">
+                            <content>
+                                <p>Oikeusministeriö voi 19 §:n 2 ja 3 momentissa tarkoitetuin edellytyksin pyytää vieraalta valtiolta, että Suomessa lainvoimaisella tuomiolla määrätty seuraamus pannaan siellä täytäntöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_21v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                        <num>21 §</num>
+                        <subsection eId="chp_3__sec_21v20090418__subsec_1v20090418">
+                            <content>
+                                <p>Suomessa määrätyn seuraamuksen jättämisestä pantavaksi täytäntöön vieraassa valtiossa päättää oikeusministeriö.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_21v20090418__subsec_2v20250548" finlex:originalVersion="@20250548" finlex:originalVersionLabel="27.6.2025/548">
+                            <content>
+                                <p>Oikeusministeriö tekee hoitoseuraamuksesta 1 momentissa tarkoitetun päätöksen Lupa- ja valvontaviraston esityksestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_21v20090418__subsec_3v20090418">
+                            <content>
+                                <p>Oikeusministeriön on asetettava 19 §:n 2 momentin 2 kohdassa tarkoitetun siirtämisen ehdoksi, ettei tuomittua saa asianomaisessa vieraassa valtiossa asettaa ilman oikeusministeriön lupaa syytteeseen tai rangaista muusta ennen siirtämistä tehdystä rikoksesta kuin siitä, josta seuraamus on hänelle Suomessa määrätty, paitsi siinä tapauksessa, ettei tuomittu ole poistunut asianomaisesta vieraasta valtiosta 45 päivän kuluessa sen jälkeen, kun estettä siihen ei enää ollut tai hän on sinne palannut sieltä poistuttuaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_22v20090418" finlex:originalVersion="@20090418" finlex:originalVersionLabel="12.6.2009/418">
+                        <num>22 §</num>
+                        <subsection eId="chp_3__sec_22v20090418__subsec_1v20090418">
+                            <content>
+                                <p>Kun oikeusministeriö on päättänyt, että Suomessa määrätty seuraamus jätetään pantavaksi täytäntöön vieraassa valtiossa, seuraamusta ei saa Suomessa enää panna täytäntöön, kun asianomainen vieras valtio katsoo, että se on jo pantu kokonaan täytäntöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Täydentäviä säännöksiä</heading>
+                    <section eId="chp_4__sec_23">
+                        <num>23 §</num>
+                        <subsection eId="chp_4__sec_23__subsec_1">
+                            <content>
+                                <p>Oikeusministeriö voi antaa luvan siihen, että vieraasta valtiosta toiseen vieraaseen valtioon seuraamuksen suorittamista varten siirrettävä henkilö, joka ei ole Suomen kansalainen, saadaan kuljettaa Suomen kautta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23av20111171" finlex:originalVersion="@20111171" finlex:originalVersionLabel="25.11.2011/1171">
+                        <num>23 a §</num>
+                        <subsection eId="chp_4__sec_23av20111171__subsec_1v20111171">
+                            <content>
+                                <p>
+                                    Tuomitun kuulemisesta on voimassa, mitä hallintolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23bv20111171" finlex:originalVersion="@20111171" finlex:originalVersionLabel="25.11.2011/1171">
+                        <num>23 b §</num>
+                        <subsection eId="chp_4__sec_23bv20111171__subsec_1v20111171">
+                            <content>
+                                <p>Tuomitulla on oikeus käyttää avustajaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23bv20111171__subsec_2v20111171">
+                            <content>
+                                <p>
+                                    Tuomitulle on määrättävä puolustaja, jos hän sitä pyytää, kun kyse on vapaudenmenetyksen tarkoittavan seuraamuksen tai hoitoseuraamuksen täytäntöönpanon siirtämisestä vieraasta valtiosta Suomeen tai Suomesta vieraaseen valtioon. Puolustajan määräämisestä viran puolesta samoin kuin puolustajasta muutoin on soveltuvin osin voimassa, mitä oikeudenkäynnistä rikosasioissa annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/689#chp_2">(689/1997) 2 luvussa</ref>
+                                     säädetään. Puolustajan määrää oikeusministeriö. Puolustajan voi määrätä myös tässä laissa tarkoitettua asiaa käsittelevä tuomioistuin. Tuomitulle on viipymättä selvitettävä hänen oikeutensa käyttää avustajaa sekä se, että hänelle voidaan määrätä puolustaja.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23bv20111171__subsec_3v20111171">
+                            <content>
+                                <p>Jos tuomittu on vieraassa valtiossa ja hänelle on siellä määrätty oikeusavustaja, puolustajan määrääminen edellyttää, että siihen on tuomitun oikeusturvan kannalta erityisiä syitä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23bv20111171__subsec_4v20111171">
+                            <content>
+                                <p>Oikeusministeriö määrää valtion varoista maksettavaksi puolustajalle kohtuullisen korvauksen, joka jää valtion vahingoksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_24v20200865" finlex:originalVersion="@20200865" finlex:originalVersionLabel="27.11.2020/865">
+                        <num>24 §</num>
+                        <subsection eId="chp_4__sec_24v20200865__subsec_1v20200865">
+                            <content>
+                                <p>
+                                    Oikeusministeriön päätökseen saa hakea muutosta valittamalla Helsingin hallinto-oikeuteen. Valitus on käsiteltävä kiireellisenä. Hallinto-oikeuden päätökseen ei saa hakea muutosta valittamalla. Muutoin muutoksenhaussa hallintotuomioistuimeen sovelletaan, mitä oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_24av20070985" finlex:originalVersion="@20070985" finlex:originalVersionLabel="9.11.2007/985">
+                        <num>24 a §</num>
+                        <subsection eId="chp_4__sec_24av20070985__subsec_1v20070985">
+                            <content>
+                                <p>
+                                    Viranomaisen, joka ulkomaalaislain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/301">(301/2004)</ref>
+                                     nojalla tekee käännyttämis- tai karkottamispäätöksen, jonka yhtenä perusteena on henkilölle tuomittu ehdoton vankeusrangaistus, on toimitettava oikeusministeriölle jäljennös käännyttämis- tai karkottamispäätöksestä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_24av20070985__subsec_2v20070985">
+                            <content>
+                                <p>Oikeusministeriön on toimitettava Maahanmuuttovirastolle jäljennös tämän lain 19 §:n 2 momentin 2 kohdan nojalla tekemästään päätöksestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_25v19940009" finlex:originalVersion="@19940009" finlex:originalVersionLabel="5.1.1994/9">
+                        <num>25 §</num>
+                        <subsection eId="chp_4__sec_25v19940009__subsec_1v19940009">
+                            <content>
+                                <p>Tässä laissa tarkoitetusta yhteydenpidosta vieraan valtion viranomaisiin huolehtii oikeusministeriö. Tarvittaessa yhteydenpito voi tapahtua myös diplomaattista tietä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_26">
+                        <num>26 §</num>
+                        <subsection eId="chp_4__sec_26__subsec_1">
+                            <content>
+                                <p>Tarkempia säännöksiä tämän lain soveltamisesta annetaan asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_27" finlex:entryIntoForce="true" finlex:vsId="21/1987">
+                        <num>27 §</num>
+                        <subsection eId="chp_4__sec_27__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 1987.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1986/81">HE 81/86</ref>
+                        </p>
+                        <p>lvk.miet. 7/86</p>
+                        <p>svk.miet. 135/86</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19910705" name="entryIntoForce">
+                    <heading>19.4.1991/705:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 1992.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1990/40">HE 40/90</ref>, lvk.miet. 15/90, svk.miet. 314/90
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19940009" name="entryIntoForce">
+                    <heading>5.1.1994/9:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 15 päivänä tammikuuta 1994.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1993/61">HE 61/93</ref>, LaVM 25/93
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19970207" name="entryIntoForce">
+                    <heading>11.3.1997/207:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 1997.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1996/131">HE 131/1996</ref>, LaVM 20/1996, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+237/1996">EV 237/1996</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20010236" name="entryIntoForce">
+                    <heading>16.3.2001/236:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 25 päivänä maaliskuuta 2001.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/1">HE 1/2001</ref>, LaVM 2/2001, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+8/2001">EV 8/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20031289" name="entryIntoForce">
+                    <heading>30.12.2003/1289:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2004.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2003/88">HE 88/2003</ref>, LaVM 7/2003, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+128/2003">EV 128/2003</a>, Neuvoston puitepäätös (2002/584/YOS); EYVL N:o L 190, 18.7.2002, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20050542" name="entryIntoForce">
+                    <heading>15.7.2005/542:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 2 päivänä elokuuta 2005.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2005/56">HE 56/2005</ref>, LaVM 7/2005, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+84/2005">EV 84/2005</a>, Neuvoston puitepäätös 2003/577/YOS, EYVL N:o L 196, 2.8.2003, s. 45
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20050773" name="entryIntoForce">
+                    <heading>23.9.2005/773:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä lokakuuta 2006.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2004/263">HE 263/2004</ref>, LaVM 10/2005, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PeVL+20/2005">PeVL 20/2005</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+98/2005">EV 98/2005</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20070985" name="entryIntoForce">
+                    <heading>9.11.2007/985:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                        <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2007/90">HE 90/2007</ref>, PeVM 4/2007, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+48/2007">EV 48/2007</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080223" name="entryIntoForce">
+                    <heading>11.4.2008/223:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 24 päivänä marraskuuta 2008.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2007/47">HE 47/2007</ref>, LaVM 3/2008, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+7/2008">EV 7/2008</a>, Neuvoston puitepäätös 2006/783/YOS; EUVL N:o L 328, 24.11.2006, s. 59
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20090418" name="entryIntoForce">
+                    <heading>12.6.2009/418:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2008/95">HE 95/2008</ref>, LaVM 6/2009, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+55/2009">EV 55/2009</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20090912" name="entryIntoForce">
+                    <heading>20.11.2009/912:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/120">HE 120/2009</ref>, UaVM 11/2009, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+136/2009">EV 136/2009</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20100181" name="entryIntoForce">
+                    <heading>19.3.2010/181:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 15 päivänä elokuuta 2010.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/261">HE 261/2009</ref>, LaVM 1/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+8/2010">EV 8/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20110825" name="entryIntoForce">
+                    <heading>22.7.2011/825:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2014.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/222">HE 222/2010</ref>, LaVM 44/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+374/2010">EV 374/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20111171" name="entryIntoForce">
+                    <heading>25.11.2011/1171:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 5 päivänä joulukuuta 2011.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2011/10">HE 10/2011</ref>, LaVM 4/2011, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+23/2011">EV 23/2011</a>, Neuvoston puitepäätös 2008/909/YOS  (32008F0909); EUVL L 327, 5.12.2008, s. 27, Neuvoston puitepäätös 2008/947/YOS  (32008F0947); EUVL L 337, 16.12.2008, s. 102
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150919" name="entryIntoForce">
+                    <heading>7.8.2015/919:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>Muutoksenhaussa ennen tämän lain voimaantuloa annettuun hallintopäätökseen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/230">HE 230/2014</ref>, LaVM 26/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+319/2014">EV 319/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200865" name="entryIntoForce">
+                    <heading>27.11.2020/865:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/109">HE 109/2020</ref>, LaVM 10/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+136/2020">EV 136/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250485" name="entryIntoForce">
+                    <heading>27.6.2025/485:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/5">HE 5/2025</ref>, LaVM 6/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+52/2025">EV 52/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250548" name="entryIntoForce">
+                    <heading>27.6.2025/548:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/13">HE 13/2025</ref>, HaVM 15/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+74/2025">EV 74/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

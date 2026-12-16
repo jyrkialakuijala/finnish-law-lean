@@ -1,0 +1,378 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/659/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/659"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/659/ajantasa"/>
+                    <FRBRdate date="2023-04-14" name="dateIssued"/>
+                    <FRBRdate date="2023-04-18" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="659"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/659/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/659/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/659/ajantasa/2023-04-14/fin"/>
+                    <FRBRdate date="2023-04-14" name="dateIssued"/>
+                    <FRBRdate date="2023-04-14" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230659"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/659/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/659/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/659/ajantasa/2023-04-14/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-04-18" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maksu" value="/akn/ontology/concept/statute-keyword.2627"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maksupalvelu" value="/akn/ontology/concept/statute-keyword.5831"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2024-01-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>659/2023</docNumber>
+                <docTitle>Laki rajat ylittäviä maksuja koskevasta maksupalveluntarjoajien tiedonantovelvollisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään: </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä laissa säädetään rajat ylittävistä maksuista, joita koskevat tiedot maksupalveluntarjoajien on annettava oma-aloitteisten verojen verotusmenettelystä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/768#sec_29">(768/2016) 29 §:n</ref>
+                                 7 momentin mukaisesti sen Suomessa tarjoamiensa maksupalveluiden osalta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Maksua pidetään rajat ylittävänä maksuna, jos maksaja sijaitsee yhdessä jäsenvaltiossa ja maksunsaaja toisessa jäsenvaltiossa tai kolmannessa maassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Maksajan katsotaan sijaitsevan siinä jäsenvaltiossa, joka vastaa maksajan maksutilin IBAN-tilinumeroa tai muuta tunnistetta, joka yksiselitteisesti yksilöi maksajan ja antaa hänen sijaintinsa. Jos tällaisia tunnisteita ei ole, maksajan katsotaan kuitenkin sijaitsevan siinä jäsenvaltiossa, joka vastaa BIC- tai muuta tunnistekoodia, joka yksiselitteisesti yksilöi maksajan puolesta toimivan maksupalveluntarjoajan ja antaa sen sijainnin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Maksunsaajan katsotaan sijaitsevan jäsenvaltiossa tai kolmannessa maassa, joka vastaa maksunsaajan maksutilin IBAN-tilinumeroa tai muuta tunnistetta, joka yksiselitteisesti yksilöi maksunsaajan ja antaa hänen sijaintinsa. Jos tällaisia tunnisteita ei ole, maksunsaajan katsotaan kuitenkin sijaitsevan siinä jäsenvaltiossa, joka vastaa BIC- tai muuta tunnistekoodia, joka yksiselitteisesti yksilöi maksunsaajan puolesta toimivan maksupalveluntarjoajan ja antaa sen sijainnin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <intro eId="sec_2__subsec_1__para_1__intro">
+                                <p>
+                                    <i>maksupalveluntarjoajalla</i>
+                                    :
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>
+                                        toimijaa, joka tarvitsee maksulaitoslain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2010/297#sec_6">(297/2010) 6 §:n</ref>
+                                         taikka luottolaitostoiminnasta annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_2__sec_1">(610/2014) 2 luvun 1 §:n</ref>, 16 luvun 1 §:n 1 momentin tai 17 luvun 2 §:n 1 momentin mukaan toimiluvan;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>maksulaitoslain 7 §:n 1 momentissa ja 7 a §:ssä tarkoitettua maksupalveluntarjoajaa; ja</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>
+                                        postilain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2011/415#sec_2">(415/2011) 2 §:n</ref>
+                                         8 kohdassa tarkoitettua postiyritystä;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>maksupalvelulla</i>
+                                     maksupalvelulain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/290#sec_1">(290/2010) 1 §:n</ref>
+                                     2 momentin 2–5 kohdassa tarkoitettua liiketoimintaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>maksulla</i>
+                                     maksupalvelulain 8 §:n 3 kohdassa tarkoitettua maksutapahtumaa ja 8 kohdassa tarkoitettua rahanvälitystä, lukuun ottamatta mainitun lain 2 ja 3 §:ssä lueteltuja toimenpiteitä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>maksajalla</i>
+                                     maksupalveluista sisämarkkinoilla, direktiivien 2002/65/EY, 2009/110/EY ja 2013/36/EU ja asetuksen (EU) N:o 1093/2010 muuttamisesta sekä direktiivin 2007/64/EY kumoamisesta annetun Euroopan parlamentin ja neuvoston direktiivin (EU) 2015/2366 4 artiklan 8 kohdassa määriteltyä maksajaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>maksunsaajalla</i>
+                                     4 kohdassa mainitun direktiivin 4 artiklan 9 kohdassa määriteltyä maksunsaajaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>maksutilillä</i>
+                                     maksupalvelulain 8 §:n 5 kohdassa tarkoitettua maksutiliä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>IBAN-tilinumerolla</i>
+                                     euromääräisiä tilisiirtoja ja suoraveloituksia koskevista teknisistä ja liiketoimintaa koskevista vaatimuksista sekä asetuksen (EY) N:o 924/2009 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 260/2012 2 artiklan 15 kohdassa määriteltyä IBAN-tilinumeroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>BIC-koodilla</i>
+                                     7 kohdassa mainitun asetuksen 2 artiklan 16 kohdassa määriteltyä BIC-koodia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>jäsenvaltiolla</i>
+                                     Euroopan unionin jäsenvaltion aluetta, johon sovelletaan unionin lainsäädäntöä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>Suomella</i>
+                                     Euroopan unionin lainsäädännön mukaista Suomen arvonlisäveroaluetta ja Ahvenanmaan maakuntaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>
+                                    <i>kolmannella maalla</i>
+                                     valtiota tai aluetta, johon ei sovelleta Euroopan unionin lainsäädäntöä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tietojen antaminen ja säilyttäminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Maksupalveluntarjoajien on annettava Suomessa tarjoamiensa maksupalveluiden osalta 5 §:ssä tarkoitetut tiedot Verohallinnolle sähköisesti. Tiedot on annettava kultakin kalenterivuoden neljännekseltä neljännestä seuraavan kalenterikuukauden loppuun mennessä. Maksupalveluntarjoajan on säilytettävä tiedot sähköisessä muodossa kolmen kalenterivuoden ajan sen kalenterivuoden päättymisestä, jonka aikana maksu on päivätty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tiedonanto- ja säilytysvelvollisuuden rajaukset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Mitä oma-aloitteisten verojen verotusmenettelystä annetun lain 29 §:n 7 momentissa ja tämän lain 3 §:ssä säädetään, sovelletaan vain, jos maksupalveluntarjoaja tarjoaa Suomessa kalenterivuosineljänneksen aikana maksajalle tai maksunsaajalle maksupalvelua yli 25:n rajat ylittävän, samalle saajalle menevän maksun osalta. Maksujen määrä lasketaan kunkin maksunsaajan 1 §:n 4 momentissa tarkoitetun tunnisteen osalta. Jos maksupalveluntarjoajan tiedossa on, että maksunsaajalla on useita tunnisteita, laskenta suoritetaan maksunsaajakohtaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Maksajan maksupalveluntarjoajalla ei ole oma-aloitteisten verojen verotusmenettelystä annetun lain 29 §:n 7 momentissa ja tämän lain 3 §:ssä säädettyä ilmoitus- ja säilytysvelvollisuutta sellaisen tarjoamaansa maksupalveluun liittyvän maksun osalta, johon osallistuu vähintään yksi jonkin jäsenvaltion alueella sijaitseva maksunsaajan maksupalveluntarjoaja. Maksupalveluntarjoajan sijainti määritetään maksupalveluntarjoajan ja sen sijainnin yksiselitteisesti yksilöivän BIC- tai muun tunnistekoodin perusteella. Näitä maksuja koskevat tiedot tulee kuitenkin sisällyttää 1 momentissa tarkoitettuun laskentaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Annettavat ja säilytettävät tiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Maksupalveluntarjoajien on annettava ja säilytettävä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>maksupalveluntarjoajan yksiselitteisesti yksilöivä BIC- tai muu tunnistekoodi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>maksunsaajan nimi tai toiminimi, sellaisena kuin se on maksupalveluntarjoajan tiedoissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jos saatavilla, maksunsaajan arvonlisäverotunniste tai muu kansallinen veronumero;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>IBAN-tilinumero, tai jos sitä ei ole saatavilla, muu tunniste, joka yksiselitteisesti yksilöi maksunsaajan ja antaa hänen sijaintinsa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>BIC- tai muu tunnistekoodi, joka yksiselitteisesti yksilöi maksunsaajan puolesta toimivan maksupalveluntarjoajan ja antaa tämän sijainnin, jos maksunsaaja ottaa vastaan varoja ilman maksutiliä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>jos saatavilla, maksunsaajan osoite sellaisena kuin se on maksupalveluntarjoajan tiedoissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>1 §:ssä tarkoitettuja rajat ylittäviä maksuja koskevat tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>1 §:ssä tarkoitettujen rajat ylittävien maksujen tunnistettuja maksunpalautuksia koskevat tiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <intro eId="sec_5__subsec_2__intro">
+                            <p>Edellä 1 momentin 7 ja 8 kohdassa tarkoitetut tiedot ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>maksun tai maksunpalautuksen päivämäärä ja kellonaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>maksun tai maksunpalautuksen määrä ja valuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tapauksen mukaan maksunsaajan vastaanottaman tai hänen puolestaan vastaanotetun maksun alkuperäjäsenvaltio tai palautuksen määräpaikkana oleva jäsenvaltio sekä tiedot, joita on käytetty maksun tai maksunpalautuksen alkuperän tai määräpaikan määrittämiseen 1 §:n 3 ja 4 momentin mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>viite, joka yksiselitteisesti yksilöi maksun;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tapauksen mukaan tieto siitä, että maksu on käynnistetty kauppiaan fyysisissä tiloissa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="659/2023">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/317">HE 317/2022</ref>
+                        </p>
+                        <p>VaVM 41/2022</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+297/2022">EV 297/2022</a>
+                        </p>
+                        <p>Neuvoston direktiivi (EU) 2020/284  (32020L0284); EUVL L 62, 2.3.2020, s. 7</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

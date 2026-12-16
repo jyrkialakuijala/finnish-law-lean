@@ -1,0 +1,656 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/959/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/959"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/959/ajantasa"/>
+                    <FRBRdate date="2019-08-22" name="dateIssued"/>
+                    <FRBRdate date="2019-08-26" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="959"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/959/fin@20250756/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/959/fin@20250756"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/959/ajantasa/2025-06-27/fin"/>
+                    <FRBRdate date="2019-08-22" name="dateIssued"/>
+                    <FRBRdate date="2025-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250756"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/959/fin@20250756/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/959/fin@20250756.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/959/ajantasa/2025-06-27/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-08-26" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Lautakunta" value="/akn/ontology/concept/statute-keyword.2357"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Liikennevahinko" value="/akn/ontology/concept/statute-keyword.2414"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Potilasvahinkolautakunta" value="/akn/ontology/concept/statute-keyword.3174"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Liikennevahinkolautakunta" value="/akn/ontology/concept/statute-keyword.5269"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/441">441/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/756">756/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/511">511/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-01-01">1.1.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/957">957/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-01-01">1.1.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 ja 17 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/756">756/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>959/2019</docNumber>
+                <docTitle>Laki liikenne- ja potilasvahinkolautakunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Liikenne- ja potilasvahinkolautakunnan toimivalta</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Liikenne- ja potilasvahinkolautakunta on riippumaton ja puolueeton liikenne- ja potilasvahinkoasioita käsittelevä oikeussuojaelin. Lautakunnan tehtävänä on antaa ratkaisusuosituksia ja lausuntoja yksittäisissä liikennevakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/460">(460/2016)</ref>, liikennevakuutuslain perusteella korvattavasta kuntoutuksesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1991/626">(626/1991)</ref>
+                                 ja potilasvakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/948">(948/2019)</ref>
+                                 mukaisissa korvausasioissa ja tarvittaessa myös yleisiä mainittujen lakien soveltamista koskevia suosituksia.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Lautakunnan tulee pyrkiä korvauskäytännön yhtenäistämiseen sekä liikenne- ja potilasvahinkoja koskevan yleisen tiedonsaannin edistämiseen tiedottamalla toiminnastaan ja ratkaisukäytännöstään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Lautakunnan osastot ja jaostot</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Lautakunnassa on kaksi osastoa, joista toinen käsittelee liikennevahinkoasioita ja toinen käsittelee potilasvahinkoasioita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Osastot toimivat jaostoihin jakautuneina. Jaostoista ja niiden toiminnasta säädetään tarkemmin sosiaali- ja terveysministeriön asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Jäsenet</heading>
+                    <subsection eId="sec_3__subsec_1v20240957" finlex:originalVersion="@20240957" finlex:originalVersionLabel="19.12.2024/957">
+                        <content>
+                            <p>Lautakunnassa on puheenjohtaja, kuusi varapuheenjohtajaa ja neljätoista muuta jäsentä sekä riittävä määrä varajäseniä. Puheenjohtaja ja yksi varapuheenjohtajista ovat päätoimisia. Lautakunnan muut jäsenet ovat sivutoimisia. Varajäseneen sovelletaan, mitä tässä laissa säädetään lautakunnan jäsenestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Puheenjohtaja johtaa lautakuntaa ja vastaa sen toiminnasta, valvoo laintulkinnan yhdenmukaisuutta sekä vastaa lautakunnan hallinnollisista asioista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Puheenjohtaja vastaa myös toisen osaston ratkaisutoiminnasta ja päätoiminen varapuheenjohtaja toisen osaston ratkaisutoiminnasta. Lisäksi päätoiminen varapuheenjohtaja toimii puheenjohtajan sijaisena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Puheenjohtajan, jäsenten ja esittelijöiden kelpoisuus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Puheenjohtajan ja varapuheenjohtajien on oltava muun oikeustieteen ylemmän korkeakoulututkinnon kuin kansainvälisen ja vertailevan oikeustieteen maisterin tutkinnon suorittaneita ja liikennevahinkoasioihin tai potilasvahinkoasioihin perehtyneitä sen mukaan, kummalla osastolla he toimivat. Lisäksi puheenjohtajan ja päätoimisen varapuheenjohtajan sekä kahden muun varapuheenjohtajan on oltava perehtyneitä vahingonkorvausasioihin. Puheenjohtajalta edellytetään käytännössä osoitettua johtamistaitoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Lautakunnan liikennevahinkoasioita käsittelevän osaston jäsenten on oltava liikennevahinkoasioihin perehtyneitä. Osaston jäsenistä ainakin kolmen on oltava erikoislääkäreitä, joilla on perehtyneisyys osastolla käsiteltäviin asioihin. Lisäksi ainakin yhden osaston jäsenen on oltava diplomi-insinööri ja perehtynyt ajoneuvon tekniikkaan. Yhden jäsenen on oltava perehtynyt ajoneuvojen korjaustoimintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Potilasvahinkoasioita käsittelevän osaston jäsenten on oltava terveyden- ja sairaanhoitoasioihin perehtyneitä. Osaston jäsenistä ainakin kolmen on oltava erikoislääkäreitä, joilla on perehtyneisyys osastolla käsiteltäviin asioihin. Osaston jokaisessa jaostossa vähintään yhden jäsenen tulee olla lääkäri. Lisäksi osaston jäsenistä ainakin yhden on oltava muu terveydenhuollon ammattihenkilö ja ainakin yhden varajäsenen on oltava erikoishammaslääkäri.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Esittelijöiden on oltava muun oikeustieteen ylemmän korkeakoulututkinnon kuin kansainvälisen ja vertailevan oikeustieteen maisterin tutkinnon suorittaneita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Puheenjohtajien ja jäsenten nimittäminen, lautakunnan jäsenyydestä vapautuminen ja eroamisikä </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Valtioneuvosto nimittää sosiaali- ja terveysministeriön esityksestä lautakunnan puheenjohtajan ja yhden varapuheenjohtajan toistaiseksi ja muut varapuheenjohtajat sekä jäsenet viideksi vuodeksi kerrallaan. Puheenjohtaja, varapuheenjohtajat ja jäsenet nimitetään kummallekin osastolle erikseen. Jos lautakunnan jäsenen tehtävä vapautuu kesken toimikauden, sosiaali- ja terveysministeriö nimittää hänen tilalleen uuden jäsenen jäljellä olevaksi toimikaudeksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v20230511" finlex:originalVersion="@20230511" finlex:originalVersionLabel="23.3.2023/511">
+                        <content>
+                            <p>
+                                Lautakunnan jäseneksi esitettävän on ennen tehtävään nimittämistä annettava sosiaali- ja terveysministeriölle valtion virkamieslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/750#sec_8a">(750/1994) 8 a §:n</ref>
+                                 1 momentissa tarkoitettu selvitys sidonnaisuuksistaan. Jäseneksi nimitetyn on lisäksi toimitettava ilmoitus tiedoksi lautakunnalle. Tehtävän aikana tapahtuneista sidonnaisuuksia koskevista muutoksista jäsenen on viipymättä ilmoitettava sosiaali- ja terveysministeriölle ja lautakunnalle. Jäsenen on myös muutoin annettava vastaava selvitys sosiaali- ja terveysministeriön tai lautakunnan sitä pyytäessä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Lautakuntaan nimitettyä ei saa erottaa kesken hänen toimikautensa ilman painavaa perustetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Lautakunnan puheenjohtaja, varapuheenjohtaja ja muu jäsen ovat velvollisia eroamaan sen kuukauden päättyessä, jonka kuluessa hän täyttää 70 vuotta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_5v20230511" finlex:originalVersion="@20230511" finlex:originalVersionLabel="23.3.2023/511">
+                        <content>
+                            <p>
+                                Sidonnaisuuksia koskevien tietojen rekisteröinnistä säädetään sidonnaisuus- ja sivutoimirekisteristä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/507">(507/2023)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Osastojen täysistunnot ja lautakunnan yleiskokous</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Lautakunnassa on liikennevahinko-osaston ja potilasvahinko-osaston täysistunnot sekä lautakunnan yleiskokous. Osaston täysistunnon puheenjohtajana toimii osaston ratkaisutoiminnasta vastaava lautakunnan puheenjohtaja tai varapuheenjohtaja taikka osastolle nimetty varapuheenjohtaja. Yleiskokouksen puheenjohtajana toimii lautakunnan puheenjohtaja tai varapuheenjohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Osaston täysistunto on päätösvaltainen, kun siihen osallistuu lautakunnan puheenjohtaja tai varapuheenjohtaja sekä vähintään viisi muuta osaston jäsentä. Yleiskokous on päätösvaltainen, kun siihen osallistuu lautakunnan puheenjohtaja tai varapuheenjohtaja sekä vähintään kolme jäsentä kummaltakin osastolta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Asian ratkaiseminen yleiskokouksessa, täysistunnoissa ja jaostoissa</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Ratkaisusuosituksia ja lausuntoja koskevat asiat ratkaistaan yleiskokouksessa, täysistunnossa tai jaostossa esittelystä. Menettely on kirjallista. Asian käsittely lautakunnassa on maksutonta. Asia voidaan ratkaista myös istuntoa järjestämättä sen jälkeen, kun kaikki ratkaisukokoonpanon jäsenet ovat asiakirjoihin perehdyttyään olleet asiasta yksimielisiä ja hyväksyneet päätösehdotuksen perusteluineen merkinnällään eikä yksikään jäsen ole esittänyt istunnon järjestämistä. Ratkaisukokoonpanon puheenjohtajan on luettuaan ratkaisukokoonpanon muiden jäsenten kannanotot vahvistettava omalla merkinnällään asia joko istunnossa käsiteltäväksi tai yksimielisyyden vallitessa ilman istuntoa ratkaistavaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Yleiskokouksessa on käsiteltävä lautakunnan työjärjestystä, talousarviota, tilinpäätöstä ja tilintarkastajien valintaa sekä yleisiä lain soveltamissuosituksia koskevat asiat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Jos ratkaistavalla asialla on periaatteellista merkitystä lain soveltamisen kannalta muissa vastaavanlaisissa tapauksissa tai jos se muusta syystä katsotaan aiheelliseksi, lautakunnan puheenjohtaja, varapuheenjohtaja tai jaosto voi määrätä asian käsiteltäväksi osaston täysistunnossa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Ratkaisusuositusasian käsittelemättä jättäminen ja asian käsittelyn raukeaminen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Lautakunta voi jättää asian käsittelemättä, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asian ratkaiseminen edellyttää suullisten todistuskeinojen käyttämistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ratkaisusuosituspyyntö ei ole saapunut laissa säädettynä määräaikana lautakuntaan; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>asia on selvitetty vakuutusyhtiössä tai Potilasvakuutuskeskuksessa puutteellisesti.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Lautakunnan puheenjohtaja tai varapuheenjohtaja ja päätoiminen esittelijä voivat tehdä päätöksen asian käsittelemättä jättämisestä 1 momentissa mainituilla perusteilla, jos he ovat päätöksestä yksimielisiä. Muussa tapauksessa päätös käsittelemättä jättämisestä tehdään osaston täysistunnossa tai jaostossa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Jos lautakunta ei ota liikennevahinkoasiaa käsiteltäväkseen, sen on annettava ratkaisusuosituksen pyytäjälle ja tarvittaessa vakuutusyhtiölle perusteltu päätös käsittelemättä jättämisestä viimeistään kolmen viikon kuluttua siitä, kun peruste olla käsittelemättä asia ilmeni.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Jos hakija peruuttaa tekemänsä hakemuksen, asian käsittely lautakunnassa raukeaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Asian muu ratkaiseminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Lautakunnan puheenjohtaja tai varapuheenjohtaja, päätoiminen esittelijä ja henkilövahinkoasioissa asiantuntijana toimiva lääkäri tai lautakunnan jäsenenä toimiva lääkäri voivat yhdessä ratkaista asian, jos he ovat päätöksestä yksimielisiä ja:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ratkaisusuosituspyyntö on ilmeisen perusteeton;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>asia on merkitykseltään vähäinen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ratkaisukäytäntö on samankaltaisissa asioissa vakiintunut; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sama asia on jo ratkaistu osaston täysistunnossa tai jaostossa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Jos 1 momentissa tarkoitetun asian käsitteleminen olennaisesti riippuu muusta kuin lääketieteellisestä kysymyksestä, puheenjohtaja tai varapuheenjohtaja ja päätoiminen esittelijä voivat yhdessä ratkaista asian.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Ratkaisusuosituspyynnön käsittely ja ratkaisusuosituksen antaminen eräissä liikennevahinkoasioissa</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Jos ratkaisusuositusta on liikennevahinkoasiassa pyytänyt luonnollinen henkilö, lautakunnan on ilmoitettava asianosaisille viipymättä, kun se on saanut kaiken asian ratkaisusuosituksen antamiseksi tarvittavan aineiston.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Jos liikennevahinkoasiassa ratkaisusuositusta on pyytänyt luonnollinen henkilö, perusteltu ratkaisusuositus on annettava kirjallisena viimeistään 90 päivän kuluttua siitä, kun lautakunnan käytettävissä on ollut kaikki ratkaisusuosituksen antamiseksi tarpeellinen aineisto. Erittäin monimutkaisessa asiassa lautakunta voi harkintansa mukaan pidentää 90 päivän määräaikaa. Asianosaisille on tällöin ilmoitettava määräajan pidentämisestä sekä ratkaisusuosituksen antamisen arvioidusta ajankohdasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Päätöksen luonne</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Lautakunnan päätös ei ole täytäntöönpanokelpoinen, eikä sillä ole tuomion oikeusvaikutuksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Lautakuntakäsittely ei estä asian viemistä yleisen tuomioistuimen käsiteltäväksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Antaessaan päätöksen tiedoksi osapuolille ratkaisustaan lautakunnan on samalla mainittava, että lautakunnan ratkaisut ovat suosituksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Päätöksessä olevan virheen korjaaminen</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Jos lautakunnan päätös perustuu selvästi virheelliseen tai puutteelliseen selvitykseen taikka ilmeisen väärään lain soveltamiseen taikka päätöstä tehtäessä on tapahtunut menettelyvirhe, lautakunta voi poistaa virheellisen päätöksen ja ratkaista asian uudelleen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun asiavirheen korjaaminen ei edellytä asianosaisten suostumusta. Asianosaisille on kuitenkin ilmoitettava päätöksessä olevasta virheestä ja siitä, että asia aiotaan ratkaista uudelleen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>Lautakunnan on korjattava päätöksessään oleva ilmeinen kirjoitus- tai laskuvirhe taikka muu niihin verrattava selvä virhe. Virhettä ei kuitenkaan tarvitse korjata, jos päätöksen antamisesta on kulunut yli kaksi vuotta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_4">
+                        <content>
+                            <p>Lautakunnan päätöksen korjaamisesta päätetään kokoonpanoltaan sitä vastaavassa täysistunnossa tai jaostossa, jossa virheellinen päätös on tehty. Jos asia on ratkaistu 9 §:n nojalla, päätöksen korjaamisesta päättää puheenjohtaja tai varapuheenjohtaja sen mukaan kuin työjärjestyksessä määrätään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Toiminnan rahoitus</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>
+                                Lautakunnan toiminta rahoitetaan liikennevahinkoasioiden osalta Liikennevakuutuskeskukselta ja potilasvahinkoasioiden osalta Potilasvakuutuskeskukselta perittävällä maksulla. Maksu vastaa niitä kustannuksia, jotka aiheutuvat lautakunnalle säädettyjen tehtävien hoitamisesta. Liikennevakuutuskeskuksen kustannusten jakamisesta liikennevakuutuslain mukaista vakuutustoimintaa harjoittavien vakuutusyhtiöiden ja Valtiokonttorin kesken säädetään Liikennevakuutuskeskuksesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/461">(461/2016)</ref>. Potilasvakuutuskeskuksen kustannusten jakamisesta potilasvakuutustoimintaa harjoittavien vakuutusyhtiöiden kesken säädetään Potilasvakuutuskeskuksesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/949">(949/2019)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Finanssivalvonta vahvistaa vuosittain lautakunnan talousarvion lautakunnan esityksestä. Finanssivalvonta voi erityisestä syystä vahvistaa tilikauden aikana lisätalousarvion.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Finanssivalvonta vahvistaa Liikennevakuutuskeskukselta ja Potilasvakuutuskeskukselta perittävien maksujen suuruuden.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_4">
+                        <content>
+                            <p>Maksun perimisestä ja tilittämisestä lautakunnalle voidaan  antaa  tarkempia  säännöksiä sosiaali- ja terveysministeriön asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Kirjanpito, tilinpäätös ja toimintakertomus</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>
+                                Lautakunnan kirjanpidossa sekä tilinpäätöksen ja toimintakertomuksen laadinnassa on noudatettava kirjanpitolakia 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/1336">(1336/1997)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Tilintarkastus</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>
+                                Lautakunnalla on oltava kalenterivuodeksi kerrallaan valittu tilintarkastuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/1141#chp_6__sec_2">(1141/2015) 6 luvun 2 §:ssä</ref>
+                                 tarkoitettu HT-tilintarkastaja ja varatilintarkastaja. Tilintarkastajan on annettava lautakunnalle tilintarkastuskertomus tilikauden päättymistä seuraavan vuoden huhtikuun loppuun mennessä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Lautakunnan on toimitettava tilinpäätös ja tilintarkastuskertomus Finanssivalvonnalle tilikauden päättymistä seuraavan vuoden kesäkuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Oikeus saada tietoja</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <intro eId="sec_16__subsec_1__intro">
+                            <p>Lautakunnalla on oikeus salassapitosäännösten estämättä saada:</p>
+                        </intro>
+                        <paragraph eId="sec_16__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    vakuutus- ja eläkelaitokselta, viranomaiselta sekä muulta taholta, johon viranomaisten toiminnan julkisuudesta annettua lakia 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>
+                                     sovelletaan, tiedot vahinkoa kärsineen tai korvaukseen oikeutetun työsuhteista, yrittäjätyöstä ja ansioista, hänelle maksetuista etuuksista ja muista tarpeellisista seikoista;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>työnantajalta tiedot vahinkoa kärsineen työstä, työnantajan hänelle maksamista vastikkeista ja niiden perusteista ja muista näihin verrattavista seikoista; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    lääkäriltä ja muulta terveydenhuollon ammattihenkilöistä annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/559">(559/1994)</ref>
+                                     tarkoitetulta ammattihenkilöltä, potilaan asemasta ja oikeuksista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1992/785#sec_2">(785/1992) 2 §:n</ref>
+                                     4 kohdassa tarkoitetulta terveydenhuollon toimintayksiköltä, vahinkoa kärsineen kuntoutusta toimeenpanevalta taholta, muulta terveydenhuollon toimintayksiköltä ja sosiaalipalveluiden tuottajalta tai hoitolaitokselta näiden laatimat lausunnot ja muita tietoja potilasasiakirjoista, terveydentilasta, työkyvystä, hoidosta ja kuntoutuksesta.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun tietojensaantioikeuden edellytyksenä on, että tiedot ovat välttämättömiä käsiteltävänä olevan korvausasian ratkaisemista varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_3">
+                        <content>
+                            <p>Lautakunnalla on velvollisuus maksaa 1 momentin 3 kohdassa tarkoitettujen tietojen toimittamisesta kuluja vastaava kohtuullinen korvaus, ellei kysymys ole tietojen saannista siltä terveyden- ja sairaanhoidon harjoittajalta, jonka antamaa hoitoa potilasvahinkoasia koskee. Lautakunnan pyytämistä asiantuntijalausunnoista on lausunnon antajalla oikeus saada kohtuullinen palkkio.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Salassapitovelvollisuus ja oikeus tietojen luovuttamiseen</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>
+                                Lautakunnan jäsenen sekä sen palveluksessa tai asiantuntijana toimeksiannon perusteella toimivan henkilön salassapitovelvollisuuteen, salassapitovelvollisuuden piiriin kuuluvien tietojen luovuttamiseen ja salassapitovelvollisuuden rikkomiseen sovelletaan, mitä vakuutusyhtiölain 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/521#chp_30">(521/2008) 30 luvun</ref>
+                                 1, 3 ja 4 §:ssä säädetään vakuutusyhtiöistä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2v20240957" finlex:originalVersion="@20240957" finlex:originalVersionLabel="19.12.2024/957">
+                        <content>
+                            <p>Liikenne- ja potilasvahinkolautakunnan käsitellessä potilasvahinkoasioita sovelletaan sitä, mitä potilasvakuutuslain 35 §:n 2 momentissa säädetään Potilasvakuutuskeskuksen oikeudesta lähettää päätös tiedoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18v20250756" finlex:originalVersion="@20250756" finlex:originalVersionLabel="27.6.2025/756">
+                    <num>18 §</num>
+                    <heading eId="sec_18v20250756__headingv20250756">Lautakunnan oikeus saada virka-apua potilasvahinkoasiassa</heading>
+                    <subsection eId="sec_18v20250756__subsec_1v20250756">
+                        <content>
+                            <p>Lupa- ja valvontavirasto on velvollinen antamaan lautakunnalle virka-apua potilasvahinkoasiassa 16 §:ssä tarkoitetun tiedonsaantioikeuden toteuttamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Virkavastuu</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>
+                                Lautakunnan jäseniin, esittelijöihin, asiantuntijoihin ja muihin lautakunnan asioita käsitteleviin sovelletaan rikosoikeudellista virkavastuuta koskevia säännöksiä heidän hoitaessaan lautakunnan tehtäviä. Vahingonkorvausvastuusta säädetään vahingonkorvauslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20">
+                    <num>20 §</num>
+                    <heading eId="sec_20__heading">Valvonta</heading>
+                    <subsection eId="sec_20__subsec_1">
+                        <content>
+                            <p>Lautakunnan rahoituksessa ja sen toiminnassa muutoin noudatettujen menettelytapojen valvonta kuuluu Finanssivalvonnalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <heading eId="sec_21__heading">Tarkemmat säännökset</heading>
+                    <subsection eId="sec_21__subsec_1">
+                        <content>
+                            <p>Lautakunnan organisaatiosta, hallinnosta ja hallintoasioiden ratkaisemisesta, puheenjohtajan tehtävistä ja lautakunnan toimintaan liittyvästä tiedottamisesta säädetään tarkemmin sosiaali- ja terveysministeriön asetuksella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_2">
+                        <content>
+                            <p>Työskentelyn järjestämisestä lautakunnassa määrätään tarkemmin lautakunnan työjärjestyksessä, jonka yleiskokous vahvistaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Ks. STMa liikenne- ja potilasvahinkolautakunnasta 
+                            <ref href="/akn/fi/act/statute-consolidated/2020/756">756/2020</ref>, joka tulee voimaan 1 päivänä tammikuuta 2021.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_22" finlex:entryIntoForce="true" finlex:vsId="959/2019">
+                    <num>22 §</num>
+                    <heading eId="sec_22__heading">Voimaantulo</heading>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan liikennevahinkolautakunnasta annettu laki 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/441">(441/2002)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_3">
+                        <content>
+                            <p>
+                                Liikennevahinkolautakunnasta annetussa laissa tarkoitetun liikennevahinkolautakunnan ja potilasvahinkolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1986/585">(585/1986)</ref>
+                                 tarkoitetun potilasvahinkolautakunnan toiminta lakkaa tämän lain voimaan tullessa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_4">
+                        <content>
+                            <p>Mitä muualla säädetään liikennevahinkolautakunnasta tai potilasvahinkolautakunnasta, koskee tämän lain voimaan tultua liikenne- ja potilasvahinkolautakuntaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_5">
+                        <content>
+                            <p>Tämän lain voimaan tullessa liikennevahinkolautakunnassa ja potilasvahinkolautakunnassa vireillä olevat asiat siirtyvät liikenne- ja potilasvahinkolautakunnan käsiteltäviksi ja ratkaistaviksi tämän lain säännösten sekä liikennevakuutuslain ja potilasvakuutuslain mukaisesti siten kuin näissä laeissa säädetään tämän lain voimaan tullessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_6">
+                        <content>
+                            <p>Liikennevahinkolautakunnan ja potilasvahinkolautakunnan sivutoimisten puheenjohtajien, varapuheenjohtajien sekä muiden jäsenten ja varajäsenten toimikausi päättyy tämän lain voimaan tullessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/299">HE 299/2018</ref>
+                        </p>
+                        <p>LiVM 45/2018</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+293/2018">EV 293/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20230511" name="entryIntoForce">
+                    <heading>23.3.2023/511:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/301">HE 301/2022</ref>, StVM 51/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+308/2022">EV 308/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20240957" name="entryIntoForce">
+                    <heading>19.12.2024/957:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/172">HE 172/2024</ref>, StVM 29/2024, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+181/2024">EV 181/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250756" name="entryIntoForce">
+                    <heading>27.6.2025/756:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/13">HE 13/2025</ref>, HaVM 15/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+74/2025">EV 74/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
