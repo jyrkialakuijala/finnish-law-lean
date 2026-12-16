@@ -1,0 +1,988 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1970/456/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1970/456"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1970/456/ajantasa"/>
+                    <FRBRdate date="1970-07-07" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="456"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1970/456/fin@20150660/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1970/456/fin@20150660"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1970/456/ajantasa/2015-05-22/fin"/>
+                    <FRBRdate date="1970-07-07" name="dateIssued"/>
+                    <FRBRdate date="2015-05-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150660"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1970/456/fin@20150660/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1970/456/fin@20150660.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1970/456/ajantasa/2015-05-22/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rikosasia" value="/akn/ontology/concept/statute-keyword.3379"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1970</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1971-01-01"/>
+                </finlex:inForce>
+                <finlex:commonName>Yleinen luovuttamislaki</finlex:commonName>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1922/43">43/1922</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/296">296/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-05-01">1.5.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 30 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1990/819">819/1990</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1991-01-01">1.1.1991</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2003/1287">1287/2003</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2004-01-01">1.1.2004</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1987/465">465/1987</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/13">13/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-15">15.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 12 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/238">238/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2001-03-25">25.3.2001</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 31 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/1384">1384/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-01">1.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 25 ja 33 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/182">182/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1999-03-01">1.3.1999</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1979/114">114/1979</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/660">660/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 31 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1993/607">607/1993</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1993-12-01">1.12.1993</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/1176">1176/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-12-05">5.12.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 24 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/826">826/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-01-01">1.1.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 30 ja 31 a §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/298">298/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-04-24">24.4.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>456/1970</docNumber>
+                <docTitle>Laki rikoksen johdosta tapahtuvasta luovuttamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleinen säännös</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämän lain mukaan voidaan henkilö, joka vieraassa valtiossa on epäiltynä, syytteessä tai tuomittu siellä rangaistavaksi säädetystä teosta, luovuttaa Suomesta tuohon valtioon sekä henkilö, joka Suomessa on epäiltynä, syytteessä tai tuomittu rikoksesta, pyytää luovutettavaksi Suomeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>Rikoksen johdosta tapahtuvasta luovuttamisesta Suomen ja muiden Euroopan unionin jäsenvaltioiden sekä Suomen ja muiden pohjoismaiden välillä on säädetty erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Luovuttaminen Suomesta</crossHeading>
+                <crossHeading eId="crossHeading_3">Edellytykset ja ehdot</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Suomen kansalaista ei saa luovuttaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>
+                                <i>
+                                    2 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>3 §</num>
+                    <subsection eId="sec_3v20031287__subsec_1v20031287">
+                        <content>
+                            <p>Suomessa taikka suomalaisessa laivassa tai ilma-aluksessa tehdystä rikoksesta saadaan luovuttaa vain, jos rikoksen oikeudellinen selvittäminen luovuttamista pyytävässä valtiossa on katsottava tarkoituksenmukaiseksi eikä rangaistus, joka tuon valtion lain mukaan voisi seurata rikoksesta, olennaisesti poikkea siitä, mitä rikoksesta Suomen oikeuden mukaan saattaisi seurata. Jos luovuttamista pyydetään rangaistuksen täytäntöönpanoa varten, voidaan pyyntöön suostua ainoastaan, jollei rangaistusseuraamus olennaisesti poikkea siitä, mitä rikoksesta olisi täällä voinut seurata.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v20031287__subsec_1v20031287">
+                        <content>
+                            <p>Luovuttaa ei saa, ellei pyynnössä tarkoitettu teko ole sellainen rikos tai ellei sitä Suomessa vastaavissa olosuhteissa tehtynä olisi pidettävä sellaisena rikoksena, josta Suomen lain mukaan säädetty ankarin rangaistus on vähintään vuosi vankeutta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20031287__subsec_2v20031287">
+                        <content>
+                            <p>Joka vieraassa valtiossa on tuomittu 1 momentissa tarkoitetusta teosta, saadaan luovuttaa vain, jos määrätty seuraamus käsittää vähintään neljän kuukauden vapaudenmenetyksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20031287__subsec_3v20031287">
+                        <content>
+                            <p>Jos luovuttamispyyntö käsittää useita tekoja ja edellä mainitut edellytykset ovat olemassa jonkin teon osalta, pyyntöön voidaan suostua myös niiden muiden tekojen osalta, jotka tai joita vastaavat teot ovat Suomen oikeuden mukaan rangaistavia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20031287__subsec_4v20031287">
+                        <content>
+                            <p>Sen estämättä, mitä 1 ja 2 momentissa säädetään, voidaan luovuttaa teosta, jota Suomessa vastaavissa olosuhteissa tehtynä olisi pidettävä rahanväärennysrikoksena, rahanväärennyksen valmisteluna tai väärän rahan käyttönä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Sotilasrikoksena pidettävästä teosta ei saa luovuttaa. Jos teko samalla käsittää rikoksen, josta luovuttaminen muuten on sallittu, saa luovuttaminen kuitenkin tapahtua tästä rikoksesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Poliittisesta rikoksesta ei saa luovuttaa. Jos poliittiseen rikokseen samalla sisältyy tai liittyy rikos, joka ei ole luonteeltaan poliittinen, eikä tekoa kokonaisuudessaan voida pitää pääasialliselta luonteeltaan poliittisena rikoksena, luovuttaminen on kuitenkin sallittu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Tahallista surmaamista tai sen yritystä, joka ei ole tapahtunut avoimessa taistelussa, ei missään tapauksessa ole pidettävä poliittisena rikoksena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>
+                                <i>
+                                    3 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Luovuttamispyyntöön ei voida suostua, jos on pelättävissä luovutettavaksi pyydetyn henkilön joutuvan tällöin rotunsa, kansallisuutensa, uskontonsa, poliittisen katsomuksensa tai yhteiskunnalliseen ryhmään kuulumisensa vuoksi taikka poliittisista olosuhteista johtuen henkeään tai vapauttaan uhkaavan tai muun vainon kohteeksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Jos luovuttaminen asianomaisen henkilön ikään, terveydentilaan tai muihin henkilökohtaisiin seikkoihin katsoen taikka erityisiin olosuhteisiin nähden olisi inhimillisistä syistä kohtuutonta, häntä ei voida luovuttaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Luovuttamispyynnön tulee pohjautua joko sellaiseen täytäntöönpanokelpoiseen tuomioon, jolla luovutettavaksi pyydetty henkilö on riittävänä pidettävän näytön nojalla tuomittu syypääksi pyynnössä tarkoitettuun rikokseen, taikka sellaiseen vieraan valtion asianomaisen viranomaisen antamaan vangitsemismääräykseen, joka perustuu kysymyksessä olevan henkilön todennäköistä syyllisyyttä rikokseen osoittavaan näyttöön.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Vieraan valtion kanssa tehdyllä sopimuksella voidaan määrätä, että täytäntöönpanokelpoinen tuomio taikka tuomioistuimen tai tuomarin antama vangitsemismääräys sellaisenaan on sen valtion osalta hyväksyttävä luovuttamisen perustaksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Jos luovuttamispyynnössä tarkoitetusta rikoksesta on Suomessa annettu tuomio taikka jos oikeus panna rikos syytteeseen tai rangaistus täytäntöön olisi Suomen lain mukaan arvosteltuna katsottava rauenneeksi, pyyntöön ei voida suostua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>
+                                <i>
+                                    2 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Jos luovutettavaksi pyydetty henkilö on Suomessa syytteessä muusta rikoksesta, josta saattaa seurata vapausrangaistus, tai hänen on tuomion perusteella joko kärsittävä sanotunlainen rangaistus tai muutoin oltava vapautensa menettäneenä, häntä ei voida luovuttaa niin kauan kuin tuo este on olemassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Sen estämättä, mitä 1 momentissa säädetään, voidaan erittäin painavista syistä määrätä, että luovutettavaksi pyydetty saadaan luovuttamispyynnössä tarkoitettua tekoa koskevaa oikeudenkäyntiä varten luovuttaa vieraalle valtiolle ehdolla, että hänet välittömästi oikeudenkäynnin päätyttyä luovutetaan Suomen viranomaiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>12 §</num>
+                    <subsection eId="sec_12v20031287__subsec_1v20031287">
+                        <intro eId="sec_12v20031287__subsec_1v20031287__introv20031287">
+                            <p>Luovuttamispyyntöön suostuttaessa on soveltuvilta osin asetettava seuraavat ehdot:</p>
+                        </intro>
+                        <paragraph eId="sec_12v20031287__subsec_1v20031287__para_1v20031287">
+                            <num>1)</num>
+                            <content>
+                                <p>luovutettua henkilöä ei saa siinä valtiossa, jolle hänet luovutetaan, ilman 32 §:ssä tarkoitettua lupaa asettaa syytteeseen tai rangaista muusta ennen luovuttamista tehdystä rikoksesta eikä luovuttaa edelleen toiselle valtiolle, paitsi siinä tapauksessa, ettei hän ole poistunut maasta 45 päivän kuluessa sen jälkeen, kun estettä ei enää ollut, taikka hän on sinne palannut sieltä poistuttuaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12v20031287__subsec_1v20031287__para_2v20031287">
+                            <num>2)</num>
+                            <content>
+                                <p>luovutettua ei saa ilman lupaa panna kysymyksessä olevasta rikoksesta syytteeseen tuomioistuimessa, jolle on annettu valta vain tilapäisesti tai erityisissä poikkeusoloissa tuomita sellaisissa asioissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12v20031287__subsec_1v20031287__para_3v20080013" finlex:originalVersion="@20080013" finlex:originalVersionLabel="11.1.2008/13">
+                            <content>
+                                <p>
+                                    <i>
+                                        3 kohta on kumottu L:lla 
+                                        <ref href="#entryIntoForce_20080013">11.1.2008/13</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_12v20031287__subsec_2v20031287">
+                        <content>
+                            <p>Edellä 5 §:ssä tarkoitetussa tapauksessa on nimenomaan mainittava, ettei luovutettua saa rangaista sotilasrikosta tarkoittavan säännöksen nojalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v20031287__subsec_3v20031287">
+                        <content>
+                            <p>Kun joku luovutetaan 6 §:n mukaan teosta, jota ei voida pääasialliselta luonteeltaan pitää poliittisena rikoksena, on ehdoksi pantava, ettei tekoa luovutettua rangaistukseen tuomittaessa saa katsoa poliittiseksi rikokseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v20031287__subsec_4v20031287">
+                        <content>
+                            <p>Luovuttamiseen suostuttaessa voidaan lisäksi asettaa tarpeellisiksi katsottuja muita ehtoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="statuteWrapUp" finlex:outline="Säädöksen loppukappale" name="statuteWrapUp">
+                    <content>
+                        <p>
+                            <i>Menettely</i>
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Luovuttamista pyydetään diplomaattista tietä, jollei asianomaisen vieraan valtion kanssa ole toisin sovittu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Pyyntöön on liitettävä jäljennös vangitsemismääräyksestä tai täytäntöönpanokelpoisesta tuomiosta. Samalla on ilmoitettava luovutettavaksi pyydetyn henkilön kansalaisuus ja asuinpaikka, rikoksen laatu, sen tekoaika ja -paikka sekä puheena olevassa vieraassa valtiossa asiaan sovellettavat rangaistussäännökset, mikäli nämä tiedot eivät muuten ilmene asiakirjoista. Tuntomerkit on, mikäli mahdollista, esitettävä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Saapuneet asiakirjat on toimitettava oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Oikeusministeriö ratkaisee, onko luovuttamispyyntöön suostuttava.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Jos asiakirjoista havaitaan, ettei pyyntöön voida lain mukaan suostua, tai jos ministeriö muuten katsoo, ettei pyyntöön ole syytä suostua, on se heti hylättävä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_3">
+                        <content>
+                            <p>Oikeusministeriö päättää myös 11 §:n 2 momentissa säädetystä luovuttamisesta, 12 §:n 1 momentin 2 kohdassa mainitusta luvasta sekä 12 §:n 4 momentissa tarkoitetuista ehdoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1v19870465" finlex:originalVersion="@19870465" finlex:originalVersionLabel="30.4.1987/465">
+                        <content>
+                            <p>Jollei pyyntöä heti hylätä, on asiakirjat lähetettävä keskusrikospoliisille, jonka on kiireellisesti suoritettava asiassa tutkinta. Tutkinnassa on tämän lain säännösten ohella soveltuvilta osin noudatettava, mitä rikoksen esitutkinnasta on säädetty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Jos luovutettavaksi pyydetty henkilö on Suomessa syytteessä rikoksesta, on asianomaista syyttäjää ja, mikäli mahdollista, asianomistajaa kuultava luovuttamispyynnöstä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_3">
+                        <content>
+                            <p>Tutkinnan päätyttyä on siitä laaditut pöytäkirjat ja muut asiakirjat viipymättä toimitettava oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_4">
+                        <content>
+                            <p>Ministeriö voi sen perusteella, mitä tutkinnassa on käynyt ilmi, hankkia pyytävältä valtiolta tarpeelliseksi katsomansa lisäselvityksen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Jos luovutettavaksi pyydetty henkilö tutkinnassa tai oikeusministeriöön ennen asian ratkaisemista toimitetussa kirjoituksessa on ilmoittanut katsovansa ettei luovuttamiseen ole laillisia edellytyksiä, ministeriön on, jollei luovuttamispyyntöä heti hylätä, ennen asian ratkaisemista pyydettävä siitä korkeimman oikeuden lausunto. Ministeriö voi muutenkin pyytää lausunnon, milloin se pitää sitä tarpeellisena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Tutkinnassa on luovutettavaksi pyydetylle henkilölle ilmoitettava edellä 1 momentissa mainitusta oikeussuojakeinosta ja tehtävä siitä merkintä pöytäkirjaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Korkein oikeus tutkii, huomioon ottaen 1–10 §:n säännökset tai Suomea velvoittavan kansainvälisen sopimuksen vastaavat määräykset, voidaanko luovuttamispyyntöön suostua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2">
+                        <content>
+                            <p>Jos korkein oikeus katsoo, että luovuttamiselle on olemassa este, pyyntöön ei voida suostua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18v19930607" finlex:originalVersion="@19930607" finlex:originalVersionLabel="28.6.1993/607">
+                    <num>18 §</num>
+                    <subsection eId="sec_18v19930607__subsec_1v19930607">
+                        <content>
+                            <p>Korkein oikeus voi määrätä todisteiden esittämisen tai muun tarpeellisen toimenpiteen asiassa suoritettavaksi sopivaksi katsomassaan käräjäoikeudessa taikka, jos luovutettavaksi pyydetty henkilö on otettu säilöön niin kuin siitä jäljempänä säädetään, siinä käräjäoikeudessa, joka on ratkaissut säilössä pitämistä koskevan asian. Tällöin on voimassa, mitä rikosasiain käsittelystä yleensä on säädetty. Asianomaisen syyttäjän tulee siinä valvoa vieraan valtion etua. Käsittelyn päätyttyä käräjäoikeuden tulee viipymättä toimittaa korkeimmalle oikeudelle ote asiassa laatimastaan pöytäkirjasta ja muut asiakirjat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <subsection eId="sec_19__subsec_1v19930607" finlex:originalVersion="@19930607" finlex:originalVersionLabel="28.6.1993/607">
+                        <content>
+                            <p>Tutkinnan edistämiseksi ja luovuttamisen varmistamiseksi voi pidättämiseen oikeutettu poliisimies ottaa luovutettavaksi pyydetyn henkilön säilöön. Säilöön ottamisesta on viipymättä ilmoitettava sen paikkakunnan käräjäoikeudelle, jossa säilössä pitäminen tapahtuu, sekä asianomaiselle syyttäjälle ja oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <content>
+                            <p>Säilössä pitämisestä on soveltuvilta kohdin voimassa mitä tutkintavankeudesta on säädetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20">
+                    <num>20 §</num>
+                    <subsection eId="sec_20__subsec_1v19930607" finlex:originalVersion="@19930607" finlex:originalVersionLabel="28.6.1993/607">
+                        <content>
+                            <p>Saatuaan ilmoituksen säilöön ottamisesta käräjäoikeuden on kiireellisesti otettava asia käsiteltäväkseen siinä järjestyksessä kuin vangitsemisvaatimuksen käsittelystä säädetään ja päätettävä, onko toimenpide pysytettävä voimassa. Päätöksestään tuomioistuimen on heti ilmoitettava oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_2">
+                        <content>
+                            <p>Säilöön otetulla henkilöllä on aina oikeus pyynnöstä saada asia uudelleen käsiteltäväksi tuomioistuimessa kahden viikon kuluessa pyynnön esittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <subsection eId="sec_21__subsec_1">
+                        <content>
+                            <p>Jos oikeusministeriö hylkää luovuttamispyynnön taikka jos korkein oikeus katsoo, että luovuttamiselle on olemassa este, niiden on määrättävä säilöön otettu heti päästettäväksi vapaaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_2">
+                        <content>
+                            <p>Jos ministeriö suostuu pyyntöön, sen on asetettava määräaika, jonka kuluessa vieraan valtion on noudettava luovutettavaksi määrätty henkilö. Tätä aikaa ei ilman erityistä syytä saa määrätä yhtä kuukautta pitemmäksi siitä lukien, kun mainittu valtio on saanut tiedon luovuttamispäätöksestä, eikä missään tapauksessa kahta kuukautta pitemmäksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_3">
+                        <content>
+                            <p>Ministeriön ja korkeimman oikeuden edellä tässä pykälässä tarkoitetusta päätöksestä on viivytyksettä ilmoitettava asianomaiselle raastuvanoikeudelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_22">
+                    <num>22 §</num>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Asian alioikeudessa tapahtuvasta tarpeettomasta lykkäämisestä ja luovutettavaksi pyydetyn henkilön säilössä pitämistä koskevasta alioikeuden päätöksestä saadaan määräajasta riippumatta kannella korkeimpaan oikeuteen toimitettavalla kirjoituksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_23">
+                    <num>23 §</num>
+                    <subsection eId="sec_23__subsec_1">
+                        <content>
+                            <p>Poliisimies voi suorittaa, niin kuin siitä on erikseen säädetty, takavarikon ja etsinnän myös silloin kun luovuttamispyynnössä tarkoitetunlaista tekoa, itse teon olematta Suomen lain mukaan rangaistava, Suomessa tehtynä olisi täällä pidettävä rikoksena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_23__subsec_2">
+                        <content>
+                            <p>Luovuttamispäätöksessään oikeusministeriöllä on valta määrätä, että takavarikoitu esine on annettava luovuttamista pyytäneen viranomaisen haltuun.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_24v20111176" finlex:originalVersion="@20111176" finlex:originalVersionLabel="25.11.2011/1176">
+                    <num>24 §</num>
+                    <subsection eId="sec_24v20111176__subsec_1v20111176">
+                        <content>
+                            <p>Luovutettavaksi pyydetyllä on oikeus käyttää avustajaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_24v20111176__subsec_2v20111176">
+                        <content>
+                            <p>
+                                Luovutettavaksi pyydetylle on määrättävä puolustaja, jos hän sitä pyytää. Puolustajan määräämisestä viran puolesta samoin kuin puolustajasta muutoin on soveltuvin osin voimassa, mitä oikeudenkäynnistä rikosasioissa annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/689#chp_2">(689/1997) 2 luvussa</ref>
+                                 säädetään. Puolustajan määrää säilöön ottamista käsittelevä käräjäoikeus tai muu luovuttamisasiaa käsittelevä tuomioistuin. Luovutettavaksi pyydetylle, joka on otettu kiinni tai muuten tavoitettu Suomessa, on viipymättä selvitettävä hänen oikeutensa käyttää avustajaa sekä se, että hänelle voidaan määrätä puolustaja.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_24v20111176__subsec_3v20111176">
+                        <content>
+                            <p>Oikeusministeriö määrää valtion varoista maksettavaksi puolustajalle kohtuullisen korvauksen, joka jää valtion vahingoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_25v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>25 §</num>
+                    <subsection eId="sec_25v20031287__subsec_1v20071384" finlex:originalVersion="@20071384" finlex:originalVersionLabel="21.12.2007/1384">
+                        <content>
+                            <p>Jos useat vieraat valtiot pyytävät samaa henkilöä luovutettavaksi, määrää oikeusministeriö, ottaen huomioon rikoksen laadun, tekoajan ja -paikan, pyyntöjen saapumisjärjestyksen, luovutettavaksi pyydetyn kansalaisuuden ja kotipaikan sekä muut asiaan vaikuttavat olosuhteet, mille valtiolle hänet on luovutettava.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_25v20031287__subsec_2v20031287">
+                        <content>
+                            <p>Milloin luovuttamispyynnöt koskevat eri rikoksia, voidaan samalla määrätä, että tietylle valtiolle luovutettava henkilö on luovutettava sieltä edelleen toiselle valtiolle niillä ehdoilla, joilla luovuttaminen kyseiseen valtioon olisi mahdollista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Luovuttaminen Suomeen</crossHeading>
+                <section eId="sec_26">
+                    <num>26 §</num>
+                    <subsection eId="sec_26__subsec_1v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>Poliisi- tai syyttäjäviranomaisen taikka rangaistuksen täytäntöönpanoa koskevassa asiassa rikosseuraamusviraston, joka haluaa esitettäväksi pyynnön vieraassa valtiossa oleskelevan henkilön luovuttamisesta Suomeen, on tehtävä siitä esitys oikeusministeriölle. Jos ministeriö katsoo, että esitykseen on suostuttava, ministeriö tekee luovuttamispyynnön diplomaattista tietä, jollei asianomaisen vieraan valtion kanssa ole toisin sovittu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_2v19790114" finlex:originalVersion="@19790114" finlex:originalVersionLabel="2.2.1979/114">
+                        <content>
+                            <p>Oikeusministeriö voi myös omasta aloitteestaan tehdä 1 momentissa tarkoitetun luovuttamispyynnön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_27">
+                    <num>27 §</num>
+                    <subsection eId="sec_27__subsec_1">
+                        <content>
+                            <p>Luovuttamispyynnön yhteydessä ilmoitettavien tietojen osalta on vastaavasti sovellettava, mitä edellä 13 §:n 2 momentissa säädetään. Pyynnön perusteeksi on lisäksi esitettävä sellainen näyttö, jota vieraassa valtiossa luovuttamista varten ehkä vaaditaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_28v19870465" finlex:originalVersion="@19870465" finlex:originalVersionLabel="30.4.1987/465">
+                    <num>28 §</num>
+                    <content>
+                        <p>
+                            28 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_19870465">30.4.1987/465</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_29v19870465" finlex:originalVersion="@19870465" finlex:originalVersionLabel="30.4.1987/465">
+                    <num>29 §</num>
+                    <content>
+                        <p>
+                            29 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_19870465">30.4.1987/465</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_30">
+                    <num>30 §</num>
+                    <subsection eId="sec_30__subsec_1">
+                        <content>
+                            <p>Suomeen luovutetun henkilön kohdalta on vastaavasti noudatettava 12 §:n 1 momentissa mainittuja ehtoja samoin kuin niitä ehtoja, joita luovuttamispäätöksessä on asetettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_30__subsec_2v20020296" finlex:originalVersion="@20020296" finlex:originalVersionLabel="19.4.2002/296">
+                        <content>
+                            <p>Jos Suomeen luovutetun henkilön todennäköisin syin epäillään syyllistyneen muuhun kuin luovuttamispäätöksessä tarkoitettuun tekoon, josta voi seurata vankeusrangaistus ja joka on tehty ennen hänen luovuttamistaan Suomeen, tuomioistuin voi pidättämiseen oikeutetun virkamiehen pyynnöstä määrätä hänet vangittavaksi kyseisestä teosta henkilön syyttämistä koskevan suostumuksen saamiseksi vieraalta valtiolta. Rikoksesta epäillyltä ei kuitenkaan saa riistää vapautta tämän vangitsemispäätöksen nojalla ennen kuin vieras valtio on antanut suostumuksensa syytteen nostamiseen vangitsemispäätöksessä tarkoitetusta teosta. Vangitsemispäätös raukeaa, jos vieras valtio ei anna suostumusta syytteen nostamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_30__subsec_3v20110826" finlex:originalVersion="@20110826" finlex:originalVersionLabel="22.7.2011/826">
+                        <content>
+                            <p>
+                                Jos vieras valtio on antanut 2 momentissa tarkoitetun suostumuksen ja epäillyltä on riistetty vapaus momentissa tarkoitetun vangitsemispäätöksen nojalla, kysymys epäillyn vangitsemisesta pakkokeinolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/806#chp_2__sec_11">(806/2011) 2 luvun 11 §:n</ref>
+                                 nojalla on saatettava tuomioistuimen ratkaistavaksi noudattaen soveltuvin osin, mitä mainitun lain 3 luvun 4 ja 5 §:ssä säädetään. Jos epäilty on vapautensa menettäneenä muusta syystä, vangitsemispäätös on ilman viivytystä vieraan valtion suostumuksen jälkeen saatettava tuomioistuimen käsiteltäväksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_30__subsec_4v20020296" finlex:originalVersion="@20020296" finlex:originalVersionLabel="19.4.2002/296">
+                        <content>
+                            <p>Edellä 2 ja 3 momentissa tarkoitetuissa tilanteissa noudatetaan muutoin soveltuvin osin, mitä vangitsemisasian käsittelystä säädetään pakkokeinolaissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Täydentäviä säännöksiä</crossHeading>
+                <section eId="sec_31">
+                    <num>31 §</num>
+                    <subsection eId="sec_31__subsec_1v19870465" finlex:originalVersion="@19870465" finlex:originalVersionLabel="30.4.1987/465">
+                        <content>
+                            <p>Rikoksesta, josta tämän lain mukaan voidaan luovuttaa, saadaan henkilö, vaikka pyyntöä hänen luovuttamisestaan ei olisi vielä tullut, ottaa säilöön, jos vieras valtio on sitä pyytänyt taikka jos hänet on siellä etsintäkuulutettu sellaisesta rikoksesta. Säilöön ottamisessa on vastaavasti noudatettava mitä 19–22 §:ssä on säädetty. Mainitun pyynnön, jonka tulee perustua vangitsemismääräykseen tai täytäntöönpanokelpoiseen tuomioon, voi vieraan valtion asianomainen viranomainen tehdä suoraan pidättämiseen oikeutetulle virkamiehelle Suomessa. Näissä tapauksissa voidaan toimittaa myös takavarikko ja etsintä. Pakkokeinojen käyttämisestä on viipymättä ilmoitettava oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_31__subsec_2v20150660" finlex:originalVersion="@20150660" finlex:originalVersionLabel="22.5.2015/660">
+                        <content>
+                            <p>Jos oikeusministeriö katsoo, että säilöön otetun luovuttamiselle on olemassa este, ministeriön on heti määrättävä hänet päästettäväksi vapaaksi. Jos estettä ei ole eikä käräjäoikeus ole määrännyt säilöön otettua päästettäväksi vapaaksi, vieraalle valtiolle on viipymättä ilmoitettava toimenpiteestä ja samalla määrättävä aika, enintään 30 ja erityisestä syystä 45 päivää ilmoituksen lähettämisestä, jonka kuluessa säilöön otettu on pyydettävä luovutettavaksi. Jollei näin tapahdu, hänet on päästettävä vapaaksi. Ilmoittamisesta päättää oikeusministeriö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_31__subsec_3v19870465" finlex:originalVersion="@19870465" finlex:originalVersionLabel="30.4.1987/465">
+                        <content>
+                            <p>Pidättämiseen oikeutettu virkamies voi pyytää suoraan sen vieraan valtion poliisilta tai muulta toimivaltaiselta viranomaiselta, jossa Suomeen luovutettavaksi pyydettävä henkilö oleskelee, hänen säilöön ottamistaan sekä takavarikon ja etsinnän toimittamista, jos se on vieraassa valtiossa sopimuksen perusteella tai muuten sallittua. Pyynnöstä on välittömästi ilmoitettava oikeusministeriölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_31av20110826" finlex:originalVersion="@20110826" finlex:originalVersionLabel="22.7.2011/826">
+                    <num>31 a §</num>
+                    <subsection eId="sec_31av20110826__subsec_1v20110826">
+                        <content>
+                            <p>Niissä tapauksissa, joissa henkilö voidaan tämän lain mukaan ottaa säilöön, hänet voidaan säilöön ottamisen sijasta määrätä matkustuskieltoon. Matkustuskiellosta on soveltuvin osin voimassa, mitä siitä säädetään pakkokeinolaissa ja mitä säilöön ottamisesta säädetään tässä laissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_32">
+                    <num>32 §</num>
+                    <subsection eId="sec_32__subsec_1v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                        <content>
+                            <p>Oikeusministeriö voi luovuttamisen ehtojen estämättä vieraan valtion pyynnöstä antaa luvan siihen, että luovutettu henkilö saadaan asettaa syytteeseen tai häntä rangaista muusta ennen luovuttamista tehdystä rikoksesta kuin siitä, jonka perusteella luovuttaminen on tapahtunut, taikka luovuttaa edelleen muulle valtiolle. Tällaiseen pyyntöön ja luovuttamiselle määrättäviin ehtoihin sovelletaan vastaavasti, mitä on säädetty luovuttamisesta Suomesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_32__subsec_2">
+                        <content>
+                            <p>Lupa voidaan antaa vain, mikäli asiakirjojen mukaan lainmukaiset edellytykset luovuttamiselle kysymyksessä olevalle valtiolle ovat olemassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_32__subsec_3">
+                        <content>
+                            <p>Jos asiakirjoista todetaan, ettei pyyntöön voida lain mukaan suostua, tai jos ministeriö muuten katsoo, ettei ole syytä siihen suostua, pyyntö on heti hylättävä. Muussa tapauksessa korkein oikeus ratkaisee, onko pyydetty toimenpide lain mukainen. Jos tällöin havaitaan, että luvan antamiselle on olemassa este, pyyntöön ei voida suostua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_33">
+                    <num>33 §</num>
+                    <subsection eId="sec_33__subsec_1">
+                        <content>
+                            <p>Oikeusministeriö voi antaa luvan siihen, että vieraasta valtiosta toiseen vieraaseen valtioon luovutettava henkilö, joka ei ole Suomen kansalainen, saadaan kuljettaa Suomen kautta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_33__subsec_2v20071384" finlex:originalVersion="@20071384" finlex:originalVersionLabel="21.12.2007/1384">
+                        <content>
+                            <p>
+                                Suomen kansalainen saadaan kuitenkin kuljettaa Suomen kautta, jos kysymys on hänen luovuttamisestaan muuhun Pohjoismaahan ja rikoksen johdosta tapahtuvasta luovuttamisesta Suomen ja muiden Pohjoismaiden välillä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/1383">(1383/2007)</ref>
+                                 säädetyt edellytykset hänen luovuttamiselleen vastaanottavalle valtiolle ovat olemassa taikka jos kysymys on hänen luovuttamisestaan Euroopan unionin jäsenvaltioon ja rikoksen johdosta tapahtuvasta luovuttamisesta Suomen ja muiden Euroopan unionin jäsenvaltioiden välillä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/1286">(1286/2003)</ref>
+                                 kauttakuljetukselle säädetyt edellytykset ovat käsillä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_33__subsec_3">
+                        <content>
+                            <p>Pyyntö, joka koskee kuljettamista Suomen kautta muuhun kuin johonkin pohjoismaahan, on tehtävä diplomaattista tietä, jollei asianomaisen vieraan valtion kanssa ole toisin sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_34v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>34 §</num>
+                    <subsection eId="sec_34v20031287__subsec_1v20031287">
+                        <content>
+                            <p>Oikeusministeriön tämän lain nojalla tekemään päätökseen ei saa hakea muutosta valittamalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_35v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>35 §</num>
+                    <content>
+                        <p>
+                            35 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_36v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>36 §</num>
+                    <content>
+                        <p>
+                            36 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_37v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>37 §</num>
+                    <content>
+                        <p>
+                            37 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_38v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>38 §</num>
+                    <content>
+                        <p>
+                            38 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_39v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>39 §</num>
+                    <content>
+                        <p>
+                            39 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_40v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>40 §</num>
+                    <content>
+                        <p>
+                            40 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_41v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>41 §</num>
+                    <content>
+                        <p>
+                            41 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_42v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>42 §</num>
+                    <content>
+                        <p>
+                            42 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_43v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>43 §</num>
+                    <content>
+                        <p>
+                            43 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_44v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>44 §</num>
+                    <content>
+                        <p>
+                            44 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_45v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>45 §</num>
+                    <content>
+                        <p>
+                            45 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_46v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>46 §</num>
+                    <content>
+                        <p>
+                            46 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_47v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>47 §</num>
+                    <content>
+                        <p>
+                            47 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_48v20031287" finlex:originalVersion="@20031287" finlex:originalVersionLabel="30.12.2003/1287">
+                    <num>48 §</num>
+                    <content>
+                        <p>
+                            48 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20031287">30.12.2003/1287</ref>.
+                        </p>
+                    </content>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <heading>Voimaantulo ja soveltaminen</heading>
+                <content>
+                    <p finlex:vsId="456/1970">
+                        Tämä laki tulee voimaan 1 päivänä tammikuuta 1971. Sillä kumotaan rikoksentekijäin luovuttamisesta 11 päivänä helmikuuta 1922 annettu laki 
+                        <ref href="/akn/fi/act/statute/1922/43">(43/22)</ref>
+                         siihen tehtyine muutoksineen.
+                    </p>
+                    <p finlex:vsId="456/1970">Jos vieras valtio on esittänyt luovuttamispyynnön ennen tämän lain voimaantuloa, mutta kysymystä ei ole sitä ennen lopullisesti ratkaistu, asia on ratkaistava tämän lain nojalla. Menettelyä koskevilta osin on kuitenkin aikaisempaa lakia sovellettava.</p>
+                    <p finlex:vsId="456/1970">Vieraan valtion kanssa tehtyä tämän lain voimaan tullessa voimassa olevaa sopimusta on, niin kauan kuin se on voimassa, edelleen noudatettava, vaikka sen määräykset eivät vastaisi tämän lain säännöksiä.</p>
+                </content>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19790114" name="entryIntoForce">
+                    <heading>2.2.1979/114:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 1979.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19870465" name="entryIntoForce">
+                    <heading>30.4.1987/465:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1989.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1985/14">HE 14/85</ref>, lvk.miet. 9/86, svk.miet. 230/86
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19900819" name="entryIntoForce">
+                    <heading>24.8.1990/819:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1991.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1988/66">HE 66/88</ref>, lvk.miet. 6/90, svk.miet. 56/90
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19930607" name="entryIntoForce">
+                    <heading>28.6.1993/607:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 1993.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1993/79">HE 79/93</ref>, LaVM 11/93
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19990182" name="entryIntoForce">
+                    <heading>12.2.1999/182:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 1999. Lain säännöksiä Suomen kansalaisen luovuttamisesta sovelletaan kuitenkin vasta kun Brysselissä 27 päivänä syyskuuta 1996 tehty yleissopimus rikoksen johdosta tapahtuvasta luovuttamisesta Euroopan unionin jäsenvaltioiden välillä on tullut voimaan tai sitä ennen Suomen ja sellaisen valtion välillä, joka on antanut yleissopimuksen 18 artiklan 4 kohdassa tarkoitetun julistuksen, jolloin säännöksiä sovelletaan 90 päivän kuluttua viimeksi talletetun julistuksen tallettamispäivästä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1998/187">HE 187/1998</ref>, LaVM 18/1998, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+207/1998">EV 207/1998</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20010238" name="entryIntoForce">
+                    <heading>16.3.2001/238:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 25 päivänä maaliskuuta 2001.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/1">HE 1/2001</ref>, LaVM 2/2001, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+8/2001">EV 8/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20020296" name="entryIntoForce">
+                    <heading>19.4.2002/296:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 2002.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2002/4">HE 4/2002</ref>, LaVM 4/2002, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+31/2002">EV 31/2002</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20020298" name="entryIntoForce">
+                    <heading>19.4.2002/298:</heading>
+                    <content>
+                        <p>Tämän lain tarkoituksena on saattaa voimaan rikoksen johdosta tapahtuvaa luovuttamista koskevan eurooppalaisen yleissopimuksen (SopS 32–33/1971) 2 artiklan 1 kohta sellaisena kuin Suomi on siihen sitoutunut.</p>
+                        <p>Tämä laki tulee voimaan 24 päivänä huhtikuuta 2002.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/209">HE 209/2001</ref>, LaVM 1/2002, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+5/2002">EV 5/2002</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20031287" name="entryIntoForce">
+                    <heading>30.12.2003/1287:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2004.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2003/88">HE 88/2003</ref>, LaVM 7/2003, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+128/2003">EV 128/2003</a>, Neuvoston puitepäätös (2002/584/YOS); EYVL N:o L 190, 18.7.2002, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20071384" name="entryIntoForce">
+                    <heading>21.12.2007/1384:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2007/51">HE 51/2007</ref>, LaVM 8/2007, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+101/2007">EV 101/2007</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080013" name="entryIntoForce">
+                    <heading>11.1.2008/13:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 15 päivänä tammikuuta 2008.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2005/86">HE 86/2005</ref>, LaVM 10/2007, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+126/2007">EV 126/2007</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20110826" name="entryIntoForce">
+                    <heading>22.7.2011/826:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2014.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/222">HE 222/2010</ref>, LaVM 44/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+374/2010">EV 374/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20111176" name="entryIntoForce">
+                    <heading>25.11.2011/1176:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 5 päivänä joulukuuta 2011.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2011/10">HE 10/2011</ref>, LaVM 4/2011, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+23/2011">EV 23/2011</a>, Neuvoston puitepäätös 2008/909/YOS  (32008F0909); EUVL L 327, 5.12.2008, s. 27, Neuvoston puitepäätös 2008/947/YOS  (32008F0947); EUVL L 337, 16.12.2008, s. 102
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150660" name="entryIntoForce">
+                    <heading>22.5.2015/660:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/231">HE 231/2014</ref>, LaVM 34/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+340/2014">EV 340/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

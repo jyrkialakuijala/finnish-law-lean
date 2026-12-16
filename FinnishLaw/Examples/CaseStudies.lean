@@ -20,6 +20,8 @@ import FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 import FinnishLaw.Public.OpetusKulttuuriJaKieli
 import FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 import FinnishLaw.Public.LiikenneVeneilyJaPosti
+import FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
+import FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
 import FinnishLaw.Civil.Oikeustoimilaki
 import FinnishLaw.Civil.Kauppalaki
 import FinnishLaw.Civil.Kuluttajansuojalaki
@@ -55,6 +57,7 @@ import FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 import FinnishLaw.Property.RakentaminenJaYmparisto
 import FinnishLaw.Property.MetsaJaLuonnonsuojelu
 import FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+import FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
 import FinnishLaw.Social.HyvinvointiJaViestinta
 import FinnishLaw.Social.TyottomyysJaElake
 import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
@@ -68,13 +71,16 @@ import FinnishLaw.Labor.Tyosopimuslaki
 import FinnishLaw.Labor.TyoaikaJaVuosiloma
 import FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
 import FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+import FinnishLaw.Labor.PalkkaturvaOpintovapaaJaTyosuojelu
 import FinnishLaw.Criminal.Rikoslaki
 import FinnishLaw.Criminal.RikosprosessiJaPoliisi
 import FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+import FinnishLaw.Criminal.RikosrekisteriYhdyskuntaJaLuovuttaminen
 import FinnishLaw.Tax.Tuloverolaki
 import FinnishLaw.Tax.Arvonlisaverolaki
 import FinnishLaw.Tax.PerintoJaVarainsiirtovero
 import FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+import FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -105,6 +111,8 @@ open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 open FinnishLaw.Public.OpetusKulttuuriJaKieli
 open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 open FinnishLaw.Public.LiikenneVeneilyJaPosti
+open FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
+open FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -140,6 +148,7 @@ open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 open FinnishLaw.Property.RakentaminenJaYmparisto
 open FinnishLaw.Property.MetsaJaLuonnonsuojelu
 open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+open FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
 open FinnishLaw.Social.HyvinvointiJaViestinta
 open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
@@ -153,13 +162,16 @@ open FinnishLaw.Labor.Tyosopimuslaki
 open FinnishLaw.Labor.TyoaikaJaVuosiloma
 open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
 open FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+open FinnishLaw.Labor.PalkkaturvaOpintovapaaJaTyosuojelu
 open FinnishLaw.Criminal.Rikoslaki
 open FinnishLaw.Criminal.RikosprosessiJaPoliisi
 open FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+open FinnishLaw.Criminal.RikosrekisteriYhdyskuntaJaLuovuttaminen
 open FinnishLaw.Tax.Tuloverolaki
 open FinnishLaw.Tax.Arvonlisaverolaki
 open FinnishLaw.Tax.PerintoJaVarainsiirtovero
 open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+open FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
 
 /-! ## Case 1: Urgent Constitutional Amendment (PL 73 §) & Constitutional Primacy (PL 106 §) -/
 
@@ -1064,6 +1076,72 @@ theorem case59_ip_terms_citizens_initiative_and_summary_fines :
     qualifiesCitizensInitiativeForParliament 5 50000 180 = true ∧
     mayPoliceIssueSummaryFineOrder2026 true 6 40 = true ∧
     mayPoliceIssueSummaryFineOrder2026 true 6 41 = false := by
+  decide
+
+/-! ## Case 60: Emergency Powers (ValmiusL 6 §), State of Defence (2 §), Intel, 112 ERC & Church Act -/
+
+theorem case60_emergency_defence_intel_erc_and_church :
+    isEmergencyCommissioningDecreeValid true 6 = true ∧
+    isEmergencyCommissioningDecreeValid true 7 = false ∧
+    mayInvokeStateOfDefence true true = false ∧
+    mayShareNonPersonalMilitaryIntel true = true ∧
+    mayERCPerformNonUrgentSupport false = true ∧
+    mustFormParishUnion 2 = true := by
+  decide
+
+/-! ## Case 61: ASO Sublet, Expropriation (LunastusL 4 & 29 §), Private Roads, Nuisance & Co-ownership -/
+
+theorem case61_aso_expropriation_roads_nuisance_and_coownership :
+    isASOTemporaryTransferLawful true 24 = true ∧
+    isExpropriationLawful true false 100 120 = false ∧
+    totalExpropriationCompensationCents (euros 200000) (euros 30000) (euros 5000) = euros 235000 ∧
+    requiresPrivateRoadPermit false true = false ∧
+    violatesAdjoiningPropertiesAct true = true ∧
+    coOwnerMayDemandDissolution true = true := by
+  decide
+
+/-! ## Case 62: Business Tax (EVL 30/34 §), Farm Tax (MVL 9 §), 2026 Source Tax (18%) & Customs Fees -/
+
+theorem case62_evl_mvl_source_tax_2026_and_customs :
+    maxAnnualDepreciationCents .evlMachineryAndEquipment (euros 100000) = euros 25000 ∧
+    maxAnnualDepreciationPct .mvlFarmProductionBuilding = 10 ∧
+    nonresidentSourceTaxPct2026 .foreignCorporateDividend = 18 ∧
+    nonresidentSourceTaxPct2026 .wageOrWorkCompensation = 35 ∧
+    isLawfulCustomsErrorFeeEuros 1000 = true ∧
+    qualifiesForReducedCHPFuelExcise true = true := by
+  decide
+
+/-! ## Case 63: Pay Security (19k € / 3 mo), Municipal Probation, Study Leave & Workplace OSH Thresholds -/
+
+theorem case63_pay_security_study_leave_and_osh :
+    paySecurityPayoutCents (euros 25000) 2 = euros 19000 ∧
+    paySecurityPayoutCents (euros 5000) 4 = 0 ∧
+    maxOfficeholderProbationDays true 120 = 60 ∧
+    maxStudyLeaveDaysIn5Years 12 = 730 ∧
+    requiresOSHRepresentative 10 = true ∧
+    requiresOSHCommittee 20 = true := by
+  decide
+
+/-! ## Case 64: Biobank Consent, Radiation 3 Pillars (SäteilyL 5–7 §), Chemicals, Sote Data & Licensing -/
+
+theorem case64_biobank_radiation_chemicals_sote_and_licensing :
+    isBiobankSampleCollectionLawful true true = false ∧
+    compliesWithRadiationPrinciples 100 20 true 500 1000 = true ∧
+    compliesWithRadiationPrinciples 100 20 true 1500 1000 = false ∧
+    compliesWithChemicalsDutyOfCare true true = true ∧
+    mayAccessCrossSectorSoteData true true = true ∧
+    mayPracticeLicensedHealthProfession .licensed = true := by
+  decide
+
+/-! ## Case 65: Criminal Records (5/10/20y), Community Service (14–240h), Extradition & Fine Conversion -/
+
+theorem case65_criminal_records_community_service_and_extradition :
+    criminalRecordExpungementYears .conditionalOrCorporateFine = 5 ∧
+    criminalRecordExpungementYears .unconditionalUpTo2Years = 10 ∧
+    isLawfulCommunityServiceOrder 80 20 = true ∧
+    isGeneralExtraditionPermitted true false 24 = false ∧
+    isGeneralExtraditionPermitted false false 24 = true ∧
+    mayProsecutorWaiveFineConversion true = true := by
   decide
 
 end FinnishLaw.Examples.CaseStudies

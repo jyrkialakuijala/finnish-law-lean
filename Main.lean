@@ -19,6 +19,8 @@ open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 open FinnishLaw.Public.OpetusKulttuuriJaKieli
 open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
 open FinnishLaw.Public.LiikenneVeneilyJaPosti
+open FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
+open FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -54,6 +56,7 @@ open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 open FinnishLaw.Property.RakentaminenJaYmparisto
 open FinnishLaw.Property.MetsaJaLuonnonsuojelu
 open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
+open FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
 open FinnishLaw.Social.HyvinvointiJaViestinta
 open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
@@ -67,19 +70,27 @@ open FinnishLaw.Labor.Tyosopimuslaki
 open FinnishLaw.Labor.TyoaikaJaVuosiloma
 open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
 open FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
+open FinnishLaw.Labor.PalkkaturvaOpintovapaaJaTyosuojelu
 open FinnishLaw.Criminal.Rikoslaki
 open FinnishLaw.Criminal.RikosprosessiJaPoliisi
 open FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
+open FinnishLaw.Criminal.RikosrekisteriYhdyskuntaJaLuovuttaminen
 open FinnishLaw.Tax.Tuloverolaki
 open FinnishLaw.Tax.Arvonlisaverolaki
 open FinnishLaw.Tax.PerintoJaVarainsiirtovero
 open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
+open FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
   Statutes.vaalilaki,
   Statutes.kansalaisaloitelaki,
   Statutes.asevelvollisuuslaki,
+  Statutes.valmiuslaki,
+  Statutes.puolustustilalaki,
+  Statutes.sotilastiedustelulaki,
+  Statutes.hatakeskuslaki,
+  Statutes.kirkkolaki,
   Statutes.maaraaikalaki,
   Statutes.valimiesmenettelylaki,
   Statutes.oikeudenkaymiskaari,
@@ -124,6 +135,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.tartuntatautilaki,
   Statutes.pelastuslaki,
   Statutes.laakelaki,
+  Statutes.biopankkilaki,
+  Statutes.sateilylaki,
+  Statutes.kemikaalilaki,
+  Statutes.asiakastietolaki,
+  Statutes.ammattihenkilolaki,
   Statutes.oikeustoimilaki,
   Statutes.kauppalaki,
   Statutes.kuluttajansuojalaki,
@@ -206,6 +222,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.kaivoslaki,
   Statutes.metsastyslaki,
   Statutes.jatelaki,
+  Statutes.asumisoikeuslaki,
+  Statutes.lunastuslaki,
+  Statutes.yksityistielaki,
+  Statutes.naapuruussuhdelaki,
+  Statutes.yhteisomistuslaki,
   Statutes.elaintenhyvinvointilaki,
   Statutes.kalastuslaki,
   Statutes.potilaslaki,
@@ -252,6 +273,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.tyotapaturmalaki,
   Statutes.nuortentyontekijainlaki,
   Statutes.tyoelamantietosuojalaki,
+  Statutes.palkkaturvalaki,
+  Statutes.kunnallinenviranhaltijalaki,
+  Statutes.opintovapaalaki,
+  Statutes.tyoterveyshuoltolaki,
+  Statutes.tyosuojeluvalvontalaki,
   Statutes.rikoslaki,
   Statutes.rikosprosessilaki,
   Statutes.esitutkintalaki,
@@ -263,6 +289,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.huumausainelaki,
   Statutes.viivastyshyvityslaki,
   Statutes.sakkomenettelylaki,
+  Statutes.rikosrekisterilaki,
+  Statutes.yhdyskuntaseuraamuslaki,
+  Statutes.syyttajalaitoslaki,
+  Statutes.luovuttamislaki,
+  Statutes.sakontaytantoonpanolaki,
   Statutes.paivasakkoasetus,
   Statutes.tuloverolaki,
   Statutes.verotusmenettelylaki,
@@ -275,7 +306,12 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.autoverolaki,
   Statutes.ajoneuvoverolaki,
   Statutes.valmisteverotuslaki,
-  Statutes.ennakkoperintalaki
+  Statutes.ennakkoperintalaki,
+  Statutes.elinkeinoverolaki,
+  Statutes.maatilaverolaki,
+  Statutes.lahdeverolaki,
+  Statutes.tullilaki,
+  Statutes.polttoaineverolaki
 ]
 
 def main : IO Unit := do
@@ -520,6 +556,14 @@ def main : IO Unit := do
   IO.println s!"57. Maksunsaantijärjestyslaki 5 § & Tuomioistuinmaksulaki 2 § (2026): 1M € floating-charge priority = {formatEuroCents (enterpriseMortgagePriorityPayoutCents (euros 800000) (euros 1000000))} | KKO 2026 fee = {statutoryCourtFee2026Euros .supremeCourtKKO2026} €"
   IO.println s!"58. Terveydenhuoltolaki 51 a § (2026) & Varhaiskasvatusmaksulaki 8 §: 90d primary care meets guarantee = {meetsPrimaryCareGuarantee2026 90} | 2nd child ECEC fee = {ececSiblingFeeEuros 290 2} €"
   IO.println s!"59. Kansalaisaloitelaki 5 § & Sakkomenettelylaki 3 § (2026): 50k sigs in 180d qualifies = {qualifiesCitizensInitiativeForParliament 5 50000 180} | police 40 day-fines w/ consent allowed = {mayPoliceIssueSummaryFineOrder2026 true 6 40}"
+
+  -- 60–65. Ring 13 (30 surrounding acts → 230 Finlex statutes!): Emergency/Defence, Expropriation/ASO, EVL/Source Tax, Pay Security/OSH, Biobank/Radiation, Criminal Records/Extradition
+  IO.println s!"60. Valmiuslaki 6 § & Puolustustilalaki 2 §: 6-mo commissioning decree valid = {isEmergencyCommissioningDecreeValid true 6} | Defence State when Valmiuslaki suffices = {mayInvokeStateOfDefence true true}"
+  IO.println s!"61. Lunastuslaki 4 & 29 § & Yksityistielaki 28 §: full expropriation award = {formatEuroCents (totalExpropriationCompensationCents (euros 200000) (euros 30000) (euros 5000))} | everyman's right road permit = {requiresPrivateRoadPermit false true}"
+  IO.println s!"62. EVL 30 § & Lähdeverolaki 7 § (2026): 100k € machinery max depreciation = {formatEuroCents (maxAnnualDepreciationCents .evlMachineryAndEquipment (euros 100000))} | foreign corp dividend source tax = {nonresidentSourceTaxPct2026 .foreignCorporateDividend}%"
+  IO.println s!"63. Palkkaturvalaki 9 § & Työsuojeluvalvontalaki 29/38 §: 25k € wage claim payout = {formatEuroCents (paySecurityPayoutCents (euros 25000) 2)} | 20-staff OSH committee required = {requiresOSHCommittee 20}"
+  IO.println s!"64. Biopankkilaki 12 § & Säteilylaki 7 §: withdrawn consent lawful = {isBiobankSampleCollectionLawful true true} | dose 1500 > 1000 limit compliant = {compliesWithRadiationPrinciples 100 20 true 1500 1000}"
+  IO.println s!"65. Rikosrekisterilaki 10 § & Luovuttamislaki 2 §: ≤2y prison expungement = {criminalRecordExpungementYears .unconditionalUpTo2Years} yrs | general extradition of Finnish citizen = {isGeneralExtraditionPermitted true false 24}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

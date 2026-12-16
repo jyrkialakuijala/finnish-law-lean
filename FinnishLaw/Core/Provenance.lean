@@ -1822,6 +1822,276 @@ def sakkomenettelylaki : StatuteId := {
   finlexExpressionUri := "/akn/fi/act/statute-consolidated/2010/754/fin@20260695"
 }
 
+def valmiuslaki : StatuteId := {
+  sdkNumber := "1552", year := 2011
+  finnishTitle := "Valmiuslaki"
+  englishTitle := "Emergency Powers Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2011/1552/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2011/1552/fin@20250571"
+}
+
+def puolustustilalaki : StatuteId := {
+  sdkNumber := "1083", year := 1991
+  finnishTitle := "Puolustustilalaki"
+  englishTitle := "State of Defence Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1991/1083/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1991/1083/fin@20260117"
+}
+
+def sotilastiedustelulaki : StatuteId := {
+  sdkNumber := "590", year := 2019
+  finnishTitle := "Laki sotilastiedustelusta"
+  englishTitle := "Act on Military Intelligence"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2019/590/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2019/590/fin@20260169"
+}
+
+def hatakeskuslaki : StatuteId := {
+  sdkNumber := "692", year := 2010
+  finnishTitle := "Laki hätäkeskustoiminnasta"
+  englishTitle := "Act on Emergency Response Centre Operations"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2010/692/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2010/692/fin@20260528"
+}
+
+def kirkkolaki : StatuteId := {
+  sdkNumber := "652", year := 2023
+  finnishTitle := "Kirkkolaki"
+  englishTitle := "Church Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2023/652/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2023/652/fin@20240216"
+}
+
+def asumisoikeuslaki : StatuteId := {
+  sdkNumber := "393", year := 2021
+  finnishTitle := "Laki asumisoikeusasunnoista"
+  englishTitle := "Act on Right-of-Occupancy Housing"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2021/393/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2021/393/fin@20251488"
+}
+
+def lunastuslaki : StatuteId := {
+  sdkNumber := "603", year := 1977
+  finnishTitle := "Laki kiinteän omaisuuden ja erityisten oikeuksien lunastuksesta"
+  englishTitle := "Expropriation Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1977/603/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1977/603/fin@20250550"
+}
+
+def yksityistielaki : StatuteId := {
+  sdkNumber := "560", year := 2018
+  finnishTitle := "Yksityistielaki"
+  englishTitle := "Private Roads Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2018/560/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2018/560/fin@20261121"
+}
+
+def naapuruussuhdelaki : StatuteId := {
+  sdkNumber := "26", year := 1920
+  finnishTitle := "Laki eräistä naapuruussuhteista"
+  englishTitle := "Adjoining Properties Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1920/26/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1920/26/fin@20230773"
+}
+
+def yhteisomistuslaki : StatuteId := {
+  sdkNumber := "180", year := 1958
+  finnishTitle := "Laki eräistä yhteisomistussuhteista"
+  englishTitle := "Co-ownership Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1958/180/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1958/180/fin@20090138"
+}
+
+def elinkeinoverolaki : StatuteId := {
+  sdkNumber := "360", year := 1968
+  finnishTitle := "Laki elinkeinotulon verottamisesta"
+  englishTitle := "Business Income Tax Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1968/360/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1968/360/fin@20261005"
+}
+
+def maatilaverolaki : StatuteId := {
+  sdkNumber := "543", year := 1967
+  finnishTitle := "Maatilatalouden tuloverolaki"
+  englishTitle := "Agricultural Income Tax Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1967/543/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1967/543/fin@20261004"
+}
+
+def lahdeverolaki : StatuteId := {
+  sdkNumber := "627", year := 1978
+  finnishTitle := "Laki rajoitetusti verovelvollisen tulon verottamisesta"
+  englishTitle := "Act on the Taxation of Nonresidents' Income"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1978/627/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1978/627/fin@20261173"
+}
+
+def tullilaki : StatuteId := {
+  sdkNumber := "304", year := 2016
+  finnishTitle := "Tullilaki"
+  englishTitle := "Customs Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2016/304/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2016/304/fin@20260640"
+}
+
+def polttoaineverolaki : StatuteId := {
+  sdkNumber := "1472", year := 1994
+  finnishTitle := "Laki nestemäisten polttoaineiden valmisteverosta"
+  englishTitle := "Act on Excise Duty on Liquid Fuels"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1994/1472/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1994/1472/fin@20260185"
+}
+
+def palkkaturvalaki : StatuteId := {
+  sdkNumber := "866", year := 1998
+  finnishTitle := "Palkkaturvalaki"
+  englishTitle := "Pay Security Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1998/866/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1998/866/fin@20260945"
+}
+
+def kunnallinenviranhaltijalaki : StatuteId := {
+  sdkNumber := "304", year := 2003
+  finnishTitle := "Laki kunnan ja hyvinvointialueen viranhaltijasta"
+  englishTitle := "Act on Municipal and Wellbeing County Officeholders"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2003/304/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2003/304/fin@20260074"
+}
+
+def opintovapaalaki : StatuteId := {
+  sdkNumber := "273", year := 1979
+  finnishTitle := "Opintovapaalaki"
+  englishTitle := "Study Leave Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1979/273/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1979/273/fin@20260944"
+}
+
+def tyoterveyshuoltolaki : StatuteId := {
+  sdkNumber := "1383", year := 2001
+  finnishTitle := "Työterveyshuoltolaki"
+  englishTitle := "Occupational Health Care Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2001/1383/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2001/1383/fin@20250944"
+}
+
+def tyosuojeluvalvontalaki : StatuteId := {
+  sdkNumber := "44", year := 2006
+  finnishTitle := "Laki työsuojelun valvonnasta ja työpaikan työsuojeluyhteistoiminnasta"
+  englishTitle := "Act on Occupational Safety and Health Enforcement"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2006/44/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2006/44/fin@20261116"
+}
+
+def biopankkilaki : StatuteId := {
+  sdkNumber := "688", year := 2012
+  finnishTitle := "Biopankkilaki"
+  englishTitle := "Biobank Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2012/688/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2012/688/fin@20230671"
+}
+
+def sateilylaki : StatuteId := {
+  sdkNumber := "859", year := 2018
+  finnishTitle := "Säteilylaki"
+  englishTitle := "Radiation Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2018/859/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2018/859/fin@20260776"
+}
+
+def kemikaalilaki : StatuteId := {
+  sdkNumber := "599", year := 2013
+  finnishTitle := "Kemikaalilaki"
+  englishTitle := "Chemicals Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2013/599/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2013/599/fin@20250981"
+}
+
+def asiakastietolaki : StatuteId := {
+  sdkNumber := "703", year := 2023
+  finnishTitle := "Laki sosiaali- ja terveydenhuollon asiakastietojen käsittelystä"
+  englishTitle := "Act on Processing of Client Data in Social and Health Care"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2023/703/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2023/703/fin@20261118"
+}
+
+def ammattihenkilolaki : StatuteId := {
+  sdkNumber := "559", year := 1994
+  finnishTitle := "Laki terveydenhuollon ammattihenkilöistä"
+  englishTitle := "Health Care Professionals Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1994/559/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1994/559/fin@20260373"
+}
+
+def rikosrekisterilaki : StatuteId := {
+  sdkNumber := "770", year := 1993
+  finnishTitle := "Rikosrekisterilaki"
+  englishTitle := "Criminal Records Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1993/770/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1993/770/fin@20261179"
+}
+
+def yhdyskuntaseuraamuslaki : StatuteId := {
+  sdkNumber := "400", year := 2015
+  finnishTitle := "Laki yhdyskuntaseuraamusten täytäntöönpanosta"
+  englishTitle := "Act on the Enforcement of Community Sanctions"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2015/400/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2015/400/fin@20260880"
+}
+
+def syyttajalaitoslaki : StatuteId := {
+  sdkNumber := "32", year := 2019
+  finnishTitle := "Laki Syyttäjälaitoksesta"
+  englishTitle := "Act on the National Prosecution Authority"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2019/32/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2019/32/fin@20260908"
+}
+
+def luovuttamislaki : StatuteId := {
+  sdkNumber := "456", year := 1970
+  finnishTitle := "Laki rikoksen johdosta tapahtuvasta luovuttamisesta"
+  englishTitle := "Extradition Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1970/456/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1970/456/fin@20150660"
+}
+
+def sakontaytantoonpanolaki : StatuteId := {
+  sdkNumber := "672", year := 2002
+  finnishTitle := "Laki sakon täytäntöönpanosta"
+  englishTitle := "Act on the Enforcement of a Fine"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2002/672/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2002/672/fin@20261169"
+}
+
 def korkolaki : StatuteId := {
   sdkNumber := "633", year := 1982
   finnishTitle := "Korkolaki"
