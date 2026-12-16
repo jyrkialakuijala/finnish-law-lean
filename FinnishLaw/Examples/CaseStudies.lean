@@ -19,6 +19,7 @@ import FinnishLaw.Public.TerveysElintarvikeJaPelastus
 import FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 import FinnishLaw.Public.OpetusKulttuuriJaKieli
 import FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+import FinnishLaw.Public.LiikenneVeneilyJaPosti
 import FinnishLaw.Civil.Oikeustoimilaki
 import FinnishLaw.Civil.Kauppalaki
 import FinnishLaw.Civil.Kuluttajansuojalaki
@@ -35,6 +36,7 @@ import FinnishLaw.Civil.Perintokaari
 import FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 import FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 import FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+import FinnishLaw.Civil.MatkaValitysJaMajoitus
 import FinnishLaw.Family.Avioliittolaki
 import FinnishLaw.Family.PerheLapsiJaValtuutus
 import FinnishLaw.Corporate.Osakeyhtiolaki
@@ -44,8 +46,10 @@ import FinnishLaw.Corporate.RahanpesuJaArvopaperi
 import FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 import FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 import FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+import FinnishLaw.Corporate.RahastoKryptoJaVakuus
 import FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 import FinnishLaw.Insolvency.SaneerausJaHolhous
+import FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
 import FinnishLaw.Property.AsuntoOsakeyhtiolaki
 import FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 import FinnishLaw.Property.RakentaminenJaYmparisto
@@ -56,8 +60,10 @@ import FinnishLaw.Social.TyottomyysJaElake
 import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 import FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 import FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+import FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 import FinnishLaw.IP.TekijanoikeusJaTietosuoja
 import FinnishLaw.IP.PatenttiJaLiikesalaisuus
+import FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
 import FinnishLaw.Labor.Tyosopimuslaki
 import FinnishLaw.Labor.TyoaikaJaVuosiloma
 import FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
@@ -98,6 +104,7 @@ open FinnishLaw.Public.TerveysElintarvikeJaPelastus
 open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 open FinnishLaw.Public.OpetusKulttuuriJaKieli
 open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+open FinnishLaw.Public.LiikenneVeneilyJaPosti
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -114,6 +121,7 @@ open FinnishLaw.Civil.Perintokaari
 open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+open FinnishLaw.Civil.MatkaValitysJaMajoitus
 open FinnishLaw.Family.Avioliittolaki
 open FinnishLaw.Family.PerheLapsiJaValtuutus
 open FinnishLaw.Corporate.Osakeyhtiolaki
@@ -123,8 +131,10 @@ open FinnishLaw.Corporate.RahanpesuJaArvopaperi
 open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+open FinnishLaw.Corporate.RahastoKryptoJaVakuus
 open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 open FinnishLaw.Insolvency.SaneerausJaHolhous
+open FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
 open FinnishLaw.Property.AsuntoOsakeyhtiolaki
 open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 open FinnishLaw.Property.RakentaminenJaYmparisto
@@ -135,8 +145,10 @@ open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+open FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 open FinnishLaw.IP.TekijanoikeusJaTietosuoja
 open FinnishLaw.IP.PatenttiJaLiikesalaisuus
+open FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
 open FinnishLaw.Labor.Tyosopimuslaki
 open FinnishLaw.Labor.TyoaikaJaVuosiloma
 open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
@@ -985,6 +997,73 @@ theorem case53_prison_restraining_crime_damage_and_delay :
     crimeDamagePainSufferingNetCents (euros 1200) = euros 1000 ∧
     isNarcoticsActivityLawful false = false ∧
     trialDelayCompensationEuros 3 true = 6500 := by
+  decide
+
+/-! ## Case 54: Package Travel (901/2017), Real Estate Brokerage (1074–1075/2000), Pawnshops & Hospitality -/
+
+theorem case54_package_travel_brokerage_pawn_and_hospitality :
+    organiserMinCancellationNoticeHours 10 = 480 ∧
+    packageTravelRefundDeadline { year := 2026, month := 7, day := 1 } =
+      { year := 2026, month := 7, day := 15 } ∧
+    meetsBrokerageQualificationRatio 3 6 = true ∧
+    isBrokerageAssignmentTermLawful 4 = true ∧
+    isPawnSurplusClaimTimely 365 = true ∧
+    mayRefuseHospitalityEntry true false = true := by
+  decide
+
+/-! ## Case 55: Boating (VesiliikenneL), Rail Safety, 3-Day Post (PostiL 17 §) & Highway 20m Zone -/
+
+theorem case55_transport_boating_rail_postal_and_highways :
+    mayOperateRegisteredMotorboat 15 = true ∧
+    compliesWithBoatLifeJacketRule 4 5 = false ∧
+    mayOperateOnRailNetwork true false = true ∧
+    meetsUniversalPostalDeliveryFrequency 3 = true ∧
+    isWithinStandardHighwayProtectionZone 15 = true ∧
+    isTaxiDriverQualified true = true := by
+  decide
+
+/-! ## Case 56: AIFM 100M/500M Threshold, Crowdfunding 5M €, MiCA Crypto, Gas & Enterprise Mortgage -/
+
+theorem case56_aifm_crowdfunding_mica_gas_and_floating_charge :
+    requiresFullAIFMAuthorization 200 false true = false ∧
+    requiresFullAIFMAuthorization 200 true true = true ∧
+    isWithinECSPRCrowdfundingCap (euros 5000000) = true ∧
+    isCASPAncillaryBusinessLawful true false = true ∧
+    isCoveredByEnterpriseMortgage .machineryOrInventory = true ∧
+    mustNegotiateGasStorageAccess true = true := by
+  decide
+
+/-! ## Case 57: 50% Enterprise Mortgage Priority (MJL 5 §), 2026 Court Fees (610 €), Legal Aid & Class Actions -/
+
+theorem case57_priority_legal_aid_mediation_class_action_and_fees :
+    enterpriseMortgagePriorityPayoutCents (euros 800000) (euros 1000000) = euros 500000 ∧
+    statutoryCourtFee2026Euros .supremeCourtKKO2026 = 610 ∧
+    statutoryCourtFee2026Euros .individualSocialOrHealthAppeal = 0 ∧
+    isJurisdictionallyEligibleForLegalAid false true = true ∧
+    mayCommenceCourtMediation true true = true ∧
+    hasClassActionStanding true = true := by
+  decide
+
+/-! ## Case 58: YEL Cohort Ages, 2026 Primary Care 3-Mo Guarantee, Mental Health & ECEC Sibling Fees -/
+
+theorem case58_yel_healthcare_mental_health_ecec_fees_and_home_care :
+    yelUpperAgeLimit 1965 = 70 ∧
+    meetsPrimaryCareGuarantee2026 90 = true ∧
+    meetsInvoluntaryPsychiatricCommitmentCriteria true true false = false ∧
+    isPsychiatricObservationStatementTimely 4 = true ∧
+    ececSiblingFeeEuros 290 2 = 116 ∧
+    isEligibleForChildHomeCareAllowance 2 true false = true := by
+  decide
+
+/-! ## Case 59: IP Terms (10/15/25/30 yrs), Citizens' Initiative (50k / 6 mo) & 2026 Police 40 Day-Fines -/
+
+theorem case59_ip_terms_citizens_initiative_and_summary_fines :
+    maxUtilityModelYears = 10 ∧
+    maxDesignProtectionYears false = 25 ∧
+    maxPlantBreedersRightYears = 30 ∧
+    qualifiesCitizensInitiativeForParliament 5 50000 180 = true ∧
+    mayPoliceIssueSummaryFineOrder2026 true 6 40 = true ∧
+    mayPoliceIssueSummaryFineOrder2026 true 6 41 = false := by
   decide
 
 end FinnishLaw.Examples.CaseStudies

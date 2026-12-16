@@ -1552,6 +1552,276 @@ def viivastyshyvityslaki : StatuteId := {
   finlexExpressionUri := "/akn/fi/act/statute-consolidated/2009/362/fin@20210648"
 }
 
+def matkapalvelulaki : StatuteId := {
+  sdkNumber := "901", year := 2017
+  finnishTitle := "Laki matkapalveluyhdistelmistä"
+  englishTitle := "Act on Travel Service Combinations"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2017/901/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2017/901/fin@20200577"
+}
+
+def valitysliikelaki : StatuteId := {
+  sdkNumber := "1075", year := 2000
+  finnishTitle := "Laki kiinteistönvälitysliikkeistä ja vuokrahuoneiston välitysliikkeistä"
+  englishTitle := "Act on Real Estate Agencies and Letting Agencies"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2000/1075/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2000/1075/fin@20250719"
+}
+
+def valityslaki : StatuteId := {
+  sdkNumber := "1074", year := 2000
+  finnishTitle := "Laki kiinteistöjen ja vuokrahuoneistojen välityksestä"
+  englishTitle := "Act on Brokerage of Real Estate and Rental Apartments"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2000/1074/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2000/1074/fin@20110229"
+}
+
+def panttilainauslaki : StatuteId := {
+  sdkNumber := "1353", year := 1992
+  finnishTitle := "Laki panttilainauslaitoksista"
+  englishTitle := "Pawnshops Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1992/1353/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1992/1353/fin@20250595"
+}
+
+def majoitusravitsemislaki : StatuteId := {
+  sdkNumber := "308", year := 2006
+  finnishTitle := "Laki majoitus- ja ravitsemistoiminnasta"
+  englishTitle := "Act on Accommodation and Food Service Operations"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2006/308/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2006/308/fin@20240361"
+}
+
+def liikennepalvelulaki : StatuteId := {
+  sdkNumber := "320", year := 2017
+  finnishTitle := "Laki liikenteen palveluista"
+  englishTitle := "Act on Transport Services"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2017/320/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2017/320/fin@20260646"
+}
+
+def vesiliikennelaki : StatuteId := {
+  sdkNumber := "782", year := 2019
+  finnishTitle := "Vesiliikennelaki"
+  englishTitle := "Water Traffic Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2019/782/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2019/782/fin@20250709"
+}
+
+def raideliikennelaki : StatuteId := {
+  sdkNumber := "1302", year := 2018
+  finnishTitle := "Raideliikennelaki"
+  englishTitle := "Rail Traffic Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2018/1302/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2018/1302/fin@20251002"
+}
+
+def postilaki : StatuteId := {
+  sdkNumber := "415", year := 2011
+  finnishTitle := "Postilaki"
+  englishTitle := "Postal Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2011/415/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2011/415/fin@20230178"
+}
+
+def maantielaki : StatuteId := {
+  sdkNumber := "503", year := 2005
+  finnishTitle := "Laki liikennejärjestelmästä ja maanteistä"
+  englishTitle := "Act on the Transport System and Highways"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2005/503/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2005/503/fin@20250701"
+}
+
+def maakaasumarkkinalaki : StatuteId := {
+  sdkNumber := "587", year := 2017
+  finnishTitle := "Maakaasumarkkinalaki"
+  englishTitle := "Natural Gas Market Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2017/587/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2017/587/fin@20251384"
+}
+
+def aifmlaki : StatuteId := {
+  sdkNumber := "162", year := 2014
+  finnishTitle := "Laki vaihtoehtorahastojen hoitajista"
+  englishTitle := "Act on Alternative Investment Fund Managers"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2014/162/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2014/162/fin@20260261"
+}
+
+def joukkorahoituslaki : StatuteId := {
+  sdkNumber := "203", year := 2022
+  finnishTitle := "Laki joukkorahoituspalvelun tarjoamisesta"
+  englishTitle := "Act on Crowdfunding Service Providers"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2022/203/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2022/203/fin@20260262"
+}
+
+def kryptovaralaki : StatuteId := {
+  sdkNumber := "402", year := 2024
+  finnishTitle := "Laki kryptovarapalvelun tarjoajista ja kryptovaramarkkinoista"
+  englishTitle := "Act on Crypto-Asset Service Providers and Markets"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2024/402/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2024/402/fin@"
+}
+
+def yrityskiinnityslaki : StatuteId := {
+  sdkNumber := "634", year := 1984
+  finnishTitle := "Yrityskiinnityslaki"
+  englishTitle := "Enterprise Mortgage Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1984/634/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1984/634/fin@20260390"
+}
+
+def maksunsaantijarjestyslaki : StatuteId := {
+  sdkNumber := "1578", year := 1992
+  finnishTitle := "Laki velkojien maksunsaantijärjestyksestä"
+  englishTitle := "Act on the Order of Priority of Claims"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1992/1578/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1992/1578/fin@20150672"
+}
+
+def oikeusapulaki : StatuteId := {
+  sdkNumber := "257", year := 2002
+  finnishTitle := "Oikeusapulaki"
+  englishTitle := "Legal Aid Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2002/257/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2002/257/fin@20260399"
+}
+
+def tuomioistuinsovittelulaki : StatuteId := {
+  sdkNumber := "394", year := 2011
+  finnishTitle := "Laki riita-asioiden sovittelusta ja sovinnon vahvistamisesta yleisissä tuomioistuimissa"
+  englishTitle := "Act on Mediation in Civil Matters"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2011/394/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2011/394/fin@20260404"
+}
+
+def ryhmakannelaki : StatuteId := {
+  sdkNumber := "444", year := 2007
+  finnishTitle := "Ryhmäkannelaki"
+  englishTitle := "Act on Class Actions"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2007/444/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2007/444/fin@20260403"
+}
+
+def tuomioistuinmaksulaki : StatuteId := {
+  sdkNumber := "1455", year := 2015
+  finnishTitle := "Tuomioistuinmaksulaki"
+  englishTitle := "Act on Court Fees"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2015/1455/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2015/1455/fin@20260967"
+}
+
+def yrittajanelakelaki : StatuteId := {
+  sdkNumber := "1272", year := 2006
+  finnishTitle := "Yrittäjän eläkelaki"
+  englishTitle := "Self-Employed Persons' Pensions Act (YEL)"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2006/1272/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2006/1272/fin@20260890"
+}
+
+def terveydenhuoltolaki : StatuteId := {
+  sdkNumber := "1326", year := 2010
+  finnishTitle := "Terveydenhuoltolaki"
+  englishTitle := "Health Care Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2010/1326/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2010/1326/fin@20260913"
+}
+
+def mielenterveyslaki : StatuteId := {
+  sdkNumber := "1116", year := 1990
+  finnishTitle := "Mielenterveyslaki"
+  englishTitle := "Mental Health Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1990/1116/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1990/1116/fin@20250781"
+}
+
+def varhaiskasvatusmaksulaki : StatuteId := {
+  sdkNumber := "1503", year := 2016
+  finnishTitle := "Laki varhaiskasvatuksen asiakasmaksuista"
+  englishTitle := "Act on Client Fees in Early Childhood Education and Care"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2016/1503/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2016/1503/fin@20251050"
+}
+
+def kotihoidontukilaki : StatuteId := {
+  sdkNumber := "1128", year := 1996
+  finnishTitle := "Laki lasten kotihoidon ja yksityisen hoidon tuesta"
+  englishTitle := "Act on Child Home Care and Private Care Allowance"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1996/1128/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1996/1128/fin@20261120"
+}
+
+def mallioikeuslaki : StatuteId := {
+  sdkNumber := "221", year := 1971
+  finnishTitle := "Mallioikeuslaki"
+  englishTitle := "Registered Designs Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1971/221/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1971/221/fin@20190551"
+}
+
+def hyodyllisyysmallilaki : StatuteId := {
+  sdkNumber := "800", year := 1991
+  finnishTitle := "Laki hyödyllisyysmallioikeudesta"
+  englishTitle := "Utility Models Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/1991/800/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/1991/800/fin@20261104"
+}
+
+def kasvinjalostajanoikeuslaki : StatuteId := {
+  sdkNumber := "1279", year := 2009
+  finnishTitle := "Laki kasvinjalostajanoikeudesta"
+  englishTitle := "Plant Breeders' Rights Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2009/1279/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2009/1279/fin@20210563"
+}
+
+def kansalaisaloitelaki : StatuteId := {
+  sdkNumber := "12", year := 2012
+  finnishTitle := "Kansalaisaloitelaki"
+  englishTitle := "Citizens' Initiative Act"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2012/12/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2012/12/fin@20260820"
+}
+
+def sakkomenettelylaki : StatuteId := {
+  sdkNumber := "754", year := 2010
+  finnishTitle := "Laki sakon ja rikesakon määräämisestä"
+  englishTitle := "Act on the Imposition of a Fine and a Fixed Petty Fine"
+  rank := .actOfParliament
+  eliUri := "http://data.finlex.fi/eli/sd/2010/754/ajantasa"
+  finlexExpressionUri := "/akn/fi/act/statute-consolidated/2010/754/fin@20260695"
+}
+
 def korkolaki : StatuteId := {
   sdkNumber := "633", year := 1982
   finnishTitle := "Korkolaki"

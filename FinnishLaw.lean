@@ -19,6 +19,7 @@ import FinnishLaw.Public.TerveysElintarvikeJaPelastus
 import FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 import FinnishLaw.Public.OpetusKulttuuriJaKieli
 import FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+import FinnishLaw.Public.LiikenneVeneilyJaPosti
 import FinnishLaw.Civil.Oikeustoimilaki
 import FinnishLaw.Civil.Kauppalaki
 import FinnishLaw.Civil.Kuluttajansuojalaki
@@ -35,6 +36,7 @@ import FinnishLaw.Civil.Perintokaari
 import FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 import FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 import FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+import FinnishLaw.Civil.MatkaValitysJaMajoitus
 import FinnishLaw.Family.Avioliittolaki
 import FinnishLaw.Family.PerheLapsiJaValtuutus
 import FinnishLaw.Corporate.Osakeyhtiolaki
@@ -44,8 +46,10 @@ import FinnishLaw.Corporate.RahanpesuJaArvopaperi
 import FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 import FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 import FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+import FinnishLaw.Corporate.RahastoKryptoJaVakuus
 import FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 import FinnishLaw.Insolvency.SaneerausJaHolhous
+import FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
 import FinnishLaw.Property.AsuntoOsakeyhtiolaki
 import FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 import FinnishLaw.Property.RakentaminenJaYmparisto
@@ -56,8 +60,10 @@ import FinnishLaw.Social.TyottomyysJaElake
 import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 import FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 import FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+import FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 import FinnishLaw.IP.TekijanoikeusJaTietosuoja
 import FinnishLaw.IP.PatenttiJaLiikesalaisuus
+import FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
 import FinnishLaw.Labor.Tyosopimuslaki
 import FinnishLaw.Labor.TyoaikaJaVuosiloma
 import FinnishLaw.Labor.YhteistoimintaJaTurvallisuus

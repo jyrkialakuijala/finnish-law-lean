@@ -1,0 +1,667 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/444/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/444"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/444/ajantasa"/>
+                    <FRBRdate date="2007-04-13" name="dateIssued"/>
+                    <FRBRdate date="2007-04-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="444"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/444/fin@20260403/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/444/fin@20260403"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/444/ajantasa/2026-05-22/fin"/>
+                    <FRBRdate date="2007-04-13" name="dateIssued"/>
+                    <FRBRdate date="2026-05-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260403"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/444/fin@20260403/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/444/fin@20260403.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/444/ajantasa/2026-05-22/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2007-04-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Oikeudenkäynti" value="/akn/ontology/concept/statute-keyword.2863"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ryhmäkanne" value="/akn/ontology/concept/statute-keyword.5649"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2007</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2007-10-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/403">403/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-09-01">1.9.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/284">284/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-04-01">1.4.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/1103">1103/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-06-25">25.6.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 7 ja 8 §:ää sekä 4 §; lis. 1 a, 2 a, 4 a–4 c, 15 a ja 18 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1758">1758/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/863">863/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>444/2007</docNumber>
+                <docTitle>Ryhmäkannelaki</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1v20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                        <content>
+                            <p>Tätä lakia sovelletaan kuluttaja-asiamiehen toimivallan mukaisessa laajuudessa kuluttajan ja elinkeinonharjoittajan välisen riita-asian käsittelyyn ryhmäkanteena. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                        <content>
+                            <p>
+                                Lakia sovelletaan myös kuluttajien yhteisten etujen suojaamiseksi nostettavista edustajakanteista ja direktiivin 2009/22/EY kumoamisesta annetussa Euroopan parlamentin ja neuvoston direktiivissä (EU) 2020/1828, jäljempänä 
+                                <i>edustajakannedirektiivi</i>, tarkoitettujen vaatimusten käsittelyyn ryhmäkanteena. Lakia ei kuitenkaan sovelleta edustajakannedirektiivissä tarkoitettuja kieltotoimenpiteitä koskevien vaatimusten käsittelyyn.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                <i>Ryhmäkanteella</i>
+                                 tarkoitetaan kannetta, jota kantaja ajaa kanteessa määritellyn ryhmän puolesta siten, että asiassa annettava tuomio tulee myös ryhmän jäseniä sitovaksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4v20260403" finlex:originalVersion="@20260403" finlex:originalVersionLabel="22.5.2026/403">
+                        <content>
+                            <p>
+                                Ryhmäkanteen käsittelystä on tämän lain lisäksi soveltuvin osin voimassa, mitä riita-asian käsittelystä muutoin säädetään. Ryhmäkanteen käsittelyssä ei kuitenkaan sovelleta 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_6a">oikeudenkäymiskaaren 6 a luvun</ref>
+                                 säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_1av20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>1 a §</num>
+                    <heading eId="sec_1av20221103__headingv20221103">Vireillepano-oikeus toisessa Euroopan talousalueeseen kuuluvassa valtiossa</heading>
+                    <subsection eId="sec_1av20221103__subsec_1v20221103">
+                        <content>
+                            <p>Tässä laissa säädetään myös 4 a §:ssä tarkoitetun oikeutetun yksikön oikeudesta nostaa edustajakannedirektiivissä tarkoitettu hyvitystoimenpidettä koskeva edustajakanne toisessa Euroopan talousalueeseen kuuluvassa valtiossa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Ryhmäkanteen edellytykset</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Asia voidaan käsitellä ryhmäkanteena, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>useilla henkilöillä on samaa vastaajaa vastaan vaatimuksia, jotka perustuvat samoihin tai samankaltaisiin seikkoihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>asian käsittely ryhmäkanteena on tarkoituksenmukaista ottaen huomioon ryhmän koko, asiassa esitettävien vaatimusten sisältö ja asiassa esitettävä todistelu; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ryhmä on riittävän täsmällisesti määritelty.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2av20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>2 a §</num>
+                    <heading eId="sec_2av20221103__headingv20221103">Ryhmäkanteen rahoitus</heading>
+                    <subsection eId="sec_2av20221103__subsec_1v20221103">
+                        <content>
+                            <p>Ryhmäkanteen ulkopuolinen rahoittaja ei saa olla ryhmäkanteen vastaajan kilpailija tai vastaajasta riippuvainen. Rahoittaja ei saa vaikuttaa kantajan ryhmäkanteen käsittelyn puitteissa tekemiin päätöksiin kuluttajien yhteisten etujen kannalta haitallisella tavalla. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2av20221103__subsec_2v20221103">
+                        <content>
+                            <p>Jos ilmenee perusteltuja epäilyjä, että ryhmäkanteen rahoittaja on ryhmäkanteen vastaajan kilpailija tai vastaajasta riippuvainen taikka pyrkii vaikuttamaan kantajaan epäasianmukaisesti 1 momentissa tarkoitetulla tavalla, kantajaa on kehotettava määräajassa toimittamaan tuomioistuimelle selvitys kanteen rahoituksesta ja mahdollisista korjaavista toimenpiteistä. Kantajalle on samalla ilmoitettava, että kanne voidaan jättää tutkimatta, jos kantaja ei noudata kehotusta. Tuomioistuimen on jätettävä kanne tutkimatta, jos ilmenee, että rahoitus on järjestetty 1 momentin vastaisesti eikä kantaja ole korjannut tilannetta, taikka jos kantaja ei toimita selvitystä kanteen rahoituksesta. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20170863" finlex:originalVersion="@20170863" finlex:originalVersionLabel="14.12.2017/863">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20170863__headingv20170863">Toimivaltainen tuomioistuin</heading>
+                    <subsection eId="sec_3v20170863__subsec_1v20170863">
+                        <content>
+                            <p>Ryhmäkanneasioissa toimivaltainen käräjäoikeus on Helsingin käräjäoikeus, jonka tuomiopiirinä on koko maa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20221103__headingv20221103">Kanneoikeus</heading>
+                    <subsection eId="sec_4v20221103__subsec_1v20221103">
+                        <content>
+                            <p>Jäljempänä 4 a §:ssä tarkoitettu oikeutettu yksikkö panee kantajana vireille ryhmäkanteen ja käyttää siinä asianosaisena puhevaltaa. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4av20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>4 a §</num>
+                    <heading eId="sec_4av20221103__headingv20221103">Oikeutettu yksikkö</heading>
+                    <subsection eId="sec_4av20221103__subsec_1v20221103">
+                        <intro eId="sec_4av20221103__subsec_1v20221103__introv20221103">
+                            <p>Tässä laissa tarkoitettuja oikeutettuja yksikköjä ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_4av20221103__subsec_1v20221103__para_1v20221103">
+                            <num>1)</num>
+                            <content>
+                                <p>kuluttaja-asiamies valvontavaltaansa kuuluvassa asiassa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4av20221103__subsec_1v20221103__para_2v20221103">
+                            <num>2)</num>
+                            <content>
+                                <p>sääntömääräiseen tarkoitukseensa kuuluvassa asiassa kuluttajien yhteisiä etuja edistävä järjestö, jonka oikeusministeriö on nimennyt oikeutetuksi yksiköksi tässä laissa tarkoitettuja ryhmäkanteita varten; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4av20221103__subsec_1v20221103__para_3v20221103">
+                            <num>3)</num>
+                            <content>
+                                <p>sääntömääräiseen tarkoitukseensa kuuluvassa asiassa toisessa Euroopan talousalueeseen kuuluvassa valtiossa edustajakannedirektiivissä tarkoitettuja rajat ylittäviä edustajakanteita varten nimetty oikeutettu yksikkö, joka on merkitty edustajakannedirektiivin 5 artiklan 1 kohdassa tarkoitettuun luetteloon. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4bv20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>4 b §</num>
+                    <heading eId="sec_4bv20221103__headingv20221103">Oikeutettu yksikkö rajat ylittäviä edustajakanteita varten </heading>
+                    <subsection eId="sec_4bv20221103__subsec_1v20221103">
+                        <content>
+                            <p>Kuluttaja-asiamies voi valvontavaltaansa kuuluvassa asiassa panna vireille kuluttajaryhmän puolesta edustajakannedirektiivin 9 artiklan 1 kohdassa tarkoitettua hyvitystoimenpidettä koskevan edustajakanteen toisessa Euroopan talousalueeseen kuuluvassa valtiossa sanotun valtion lainsäädännön mukaisesti, jos elinkeinonharjoittajan menettely on loukannut kuluttajaryhmän oikeuksia Suomessa. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4bv20221103__subsec_2v20221103">
+                        <content>
+                            <p>Kuluttajien yhteisiä etuja edistävä järjestö, jonka oikeusministeriö on nimennyt oikeutetuksi yksiköksi rajat ylittäviä edustajakanteita varten, voi sääntömääräiseen tarkoitukseensa kuuluvassa asiassa kuluttajaryhmän puolesta panna vireille 1 momentissa tarkoitetun edustajakanteen toisessa Euroopan talousalueeseen kuuluvassa valtiossa sanotun valtion lainsäädännön mukaisesti. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4bv20221103__subsec_3v20221103">
+                        <content>
+                            <p>
+                                Oikeusministeriö ilmoittaa 1 momentissa tarkoitetun viranomaisen sekä sen tehtävät Euroopan komissiolle edustajakannedirektiivin 5 artiklan 1 kohdassa tarkoitettua luetteloa varten. Edellä 2 momentissa tarkoitettujen järjestöjen ilmoittamisesta säädetään kuluttajien yhteisiä etuja edistävien järjestöjen nimeämisestä oikeutetuiksi yksiköiksi annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/1102">(1102/2022)</ref>. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4cv20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>4 c §</num>
+                    <heading eId="sec_4cv20221103__headingv20221103">Järjestön nimeäminen oikeutetuksi yksiköksi </heading>
+                    <subsection eId="sec_4cv20221103__subsec_1v20221103">
+                        <content>
+                            <p>Järjestön nimeämisestä oikeutetuksi yksiköksi ja nimeämiselle asetetuista vaatimuksista säädetään kuluttajien yhteisiä etuja edistävien järjestöjen nimeämisestä oikeutetuiksi yksiköiksi annetussa laissa. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Ryhmäkanteen vireillepano</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Ryhmäkannetta koskevassa haastehakemuksessa on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ryhmä, jota kanne koskee;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiedossa olevat vaatimukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>seikat, joihin vaatimukset perustuvat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>millä perusteella asia voidaan käsitellä ryhmäkanteena;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>kantajan tiedossa olevat seikat, joilla on merkitystä vain joidenkin ryhmän jäsenten vaatimusten tutkimiselle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>mahdollisuuksien mukaan ne todisteet, jotka kantaja aikoo kanteensa tueksi esittää, sekä mitä hän kullakin todisteella aikoo näyttää toteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>oikeudenkäyntikulujen korvaamista koskeva vaatimus, jos kantaja pitää sitä aiheellisena; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>millä perusteella tuomioistuin on toimivaltainen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Haastehakemuksessa on ilmoitettava myös 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_5__sec_2">oikeudenkäymiskaaren 5 luvun 2 §:n</ref>
+                                 2 momentissa tarkoitetut tiedot. Haastehakemus on kantajan tai, jollei hän ole sitä itse laatinut, sen laatijan allekirjoitettava. Laatijan on samalla ilmoitettava ammattinsa ja asuinpaikkansa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Ilmoittaminen ryhmäkanteen käsittelyn alkamisesta</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Jollei kannetta ole 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_5__sec_6">oikeudenkäymiskaaren 5 luvun 6 §:n</ref>
+                                 mukaisesti jätetty tutkimatta tai hylätty, tuomioistuimen on viipymättä ennen haasteen antamista ilmoitettava postitse tai sähköisesti asianosaisille ryhmäkanteen käsittelyn alkamisesta ja asian valmistelusta vastaavasta tuomarista. Lisäksi tuomioistuimen on asetettava määräaika ryhmään ilmoittautumiselle. Tuomioistuin voi erityisestä syystä pidentää määräaikaa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Kantajan on viipymättä ilmoitettava tiedossa oleville ryhmän jäsenille asian vireilletulosta. Ilmoitus on toimitettava postitse tai sähköisesti. Jos ilmoitusta ei mainituin tavoin voida toimittaa kaikille määritelmän mukaisille ryhmän jäsenille, ryhmäkanteesta voidaan ilmoittaa yhdessä tai useammassa sanomalehdessä taikka muulla asianmukaisella tavalla. Kantajan on toimitettava ilmoitus myös vastaajalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Ilmoituksen sisältö</heading>
+                    <subsection eId="sec_7__subsec_1v20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                        <intro eId="sec_7__subsec_1v20221103__introv20221103">
+                            <p>Kantajan toimittaman ilmoituksen tulee sisältää:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1v20221103__para_1v20221103">
+                            <num>1)</num>
+                            <content>
+                                <p>lyhyt kuvaus asiasta ja esitettävistä vaatimuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1v20221103__para_2v20221103">
+                            <num>2)</num>
+                            <content>
+                                <p>kuvaus ryhmästä, jonka puolesta kanne on nostettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1v20221103__para_3v20221103">
+                            <num>3)</num>
+                            <content>
+                                <p>kantajan yhteystiedot; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1v20221103__para_4v20221103">
+                            <num>4)</num>
+                            <content>
+                                <p>tieto siitä, miten ryhmään ilmoittaudutaan ja ilmoittautumiselle asetetusta määräajasta sekä mahdollisesta ilmoittautumismaksusta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Lisäksi ilmoituksessa on mainittava perustiedot ryhmäkanteesta oikeudenkäyntimuotona, ryhmän jäsenen asemasta oikeudenkäynnissä, sovinnosta, ryhmäkanteen johdosta annetun tuomion oikeusvaikutuksista, muutoksenhakuoikeudesta ja oikeudenkäyntikuluvastuusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Ryhmän jäsenyys</heading>
+                    <subsection eId="sec_8__subsec_1v20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                        <content>
+                            <p>Määritelmän mukainen ryhmän jäsen, joka asetetussa määräajassa on toimittanut kantajalle kirjallisen ilmoituksen halukkuudestaan osallistua ryhmäkanteeseen, kuuluu ryhmään. Jos kanteen on nostanut oikeutetuksi yksiköksi nimetty järjestö, kantaja voi edellyttää ryhmäkanteeseen osallistuvalta kohtuullisen ilmoittautumismaksun suorittamista. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Jos määritelmän mukainen jäsen ilmoittautuu ryhmään asetetun määräajan jälkeen, mutta ennen kuin täsmennetty haastehakemus on toimitettu tuomioistuimelle, kantaja voi erityisestä syystä hyväksyä hänet ryhmän jäseneksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Täsmennetty haastehakemus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Kantajan on laadittava täsmennetty haastehakemus, joka sisältää jäsenten nimet ja osoitteet sekä yksilöidyt vaatimukset ja, jos se on tarpeellista, täsmennetyt perusteet. Haastehakemus on toimitettava tuomioistuimelle kuukauden kuluessa ryhmään ilmoittautumiselle asetetusta määräajasta. Tuomioistuin voi erityisestä syytä pidentää määräaikaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Haaste</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tuomioistuimen on viipymättä annettava haaste vastaanotettuaan täsmennetyn haastehakemuksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>
+                                Vastaajaa kehotetaan haasteessa vastaamaan kanteeseen kirjallisesti. Haasteen antamiseen ja siihen vastaamiseen sovelletaan muutoin soveltuvin osin, mitä 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_5">oikeudenkäymiskaaren 5 luvun</ref>
+                                 10–12 §:ssä säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Ryhmän jäsenen asema</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Ryhmän jäsen rinnastetaan asianosaiseen sovellettaessa riidan kohteen luovuttamista, tuomarin esteellisyyttä, oikeudenkäynnin vireilläolovaikutuksia, kanteiden yhdistämistä ja kuulemista koskevia oikeudenkäymiskaaren säännöksiä. Ryhmän jäsenen tulee tehdä väite tuomarin esteellisyydestä niin pian kuin mahdollista saatuaan tiedon asian käsittelyyn osallistuvista tuomareista. Ryhmän jäsen ei voi osallistua oikeudenkäyntiin väliintulijana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Kanteen laajentaminen</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Kantaja saa valmistelun aikana ryhmän määritelmää muuttamalla ulottaa kanteen koskemaan myös uusia ryhmän jäseniä, jos tämä ei merkittävästi viivytä asian käsittelyä tai aiheuta vastaajalle kohtuutonta haittaa. Uusien jäsenten osalta on soveltuvin osin ilmoitettava 5 §:ssä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>
+                                Kantajan vaatimusten muuttamiseen sovelletaan 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_14__sec_2">oikeudenkäymiskaaren 14 luvun 2 §:n</ref>
+                                 säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Kanteen rajaaminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Jos kantaja peruuttaa kanteen ryhmän jonkin jäsenen vaatimuksen osalta ennen kuin täsmennetty haastehakemus on toimitettu käräjäoikeuteen, tuomioistuimen on tältä osin jätettävä kanne sillensä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Jos kantaja sen jälkeen, kun täsmennetty haastehakemus on toimitettu käräjäoikeuteen, rajoittaa kannetta siten, että se ei enää koske jonkin jäsenen vaatimusta, tuomioistuimen on asetettava määräaika, jonka kuluessa ryhmän jäsen voi ilmoittaa tuomioistuimelle haluavansa omassa asiassaan jatkaa oikeudenkäyntiä asianosaisena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Jos ryhmän jäsen ilmoittaa jatkavansa oikeudenkäyntiä asianosaisena, tuomioistuimen on erotettava hänen vaatimuksensa käsiteltäväksi erikseen omana asianaan ja päätettävä sen jatkokäsittelystä. Tuomioistuin voi ryhmän jäsenen pyynnöstä siirtää erotetun asian toisen toimivaltaisen tuomioistuimen käsiteltäväksi, jos tämä on asian käsittelyn kannalta tarkoituksenmukaista. Jos oikeudenkäyntiä ei edellä sanotun vaatimuksen osalta jatketa, asia on siltä osin jätettävä sillensä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Käsittely alaryhmissä</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tuomioistuin voi määrätä tiettyjä ryhmän jäseniä koskevat vaatimukset tai tietyt kysymykset käsiteltäviksi erikseen alaryhmissä, jos tämä edistää asian tarkoituksenmukaista käsittelyä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Ryhmästä irrottautuminen</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Ryhmän jäsen voi ennen asian siirtämistä pääkäsittelyyn irrottautua ryhmästä ilmoittamalla siitä kirjallisesti tuomioistuimelle tai sen kansliaan. Kanne jätetään tällöin ryhmästä irrottautuneen osalta sillensä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Sen jälkeen kun asia on siirretty pääkäsittelyyn, ryhmän jäsen voi vain vastaajan suostumuksella 1 momentissa säädetyllä tavalla irrottautua ryhmästä. Kanne jätetään tällöinkin ryhmästä irrottautuneen osalta sillensä. Kun asia on jätetty päätettäväksi, ryhmästä ei voi enää irrottautua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15av20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>15 a §</num>
+                    <heading eId="sec_15av20221103__headingv20221103">Tuomiosta tai muusta ratkaisusta ilmoittaminen ryhmän jäsenille</heading>
+                    <subsection eId="sec_15av20221103__subsec_1v20221103">
+                        <content>
+                            <p>Kantaja ilmoittaa ryhmän jäsenille annetusta tuomiosta ja muista tuomioistuimen ratkaisuista. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15av20221103__subsec_2v20221103">
+                        <content>
+                            <p>Kantajan vaatimuksesta tuomioistuin voi velvoittaa vastaajan antamaan ryhmän jäsenille 1 momentissa tarkoitetut tiedot. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Tuomion oikeusvoimasta</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tuomioistuimen ratkaisu sitoo niitä ryhmän jäseniä, joita tuomioistuin on ratkaisussaan ilmoittanut sen koskevan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Oikeudenkäyntikulut</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>
+                                Oikeudenkäyntikuluista on voimassa, mitä 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_21">oikeudenkäymiskaaren 21 luvussa</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2">
+                        <content>
+                            <p>
+                                Ryhmän jäsen ei vastaa oikeudenkäyntikuluista. Ryhmän jäsen on kuitenkin velvollinen korvaamaan vastaajalle 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_21__sec_5">oikeudenkäymiskaaren 21 luvun 5 §:ssä</ref>
+                                 tarkoitetulla menettelyllä aiheuttamansa kustannukset.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_3">
+                        <content>
+                            <p>Jos ryhmän jäsenen vaatimus on erotettu käsiteltäväksi erikseen omana asianaan, hän on asianosaisena vastuussa erottamisen jälkeen syntyneistä oikeudenkäyntikuluista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Muutoksenhaku</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Asianosaisilla on oikeus hakea valittamalla muutosta ryhmäkanteen johdosta annettuun ratkaisuun siten kuin oikeudenkäymiskaaressa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2">
+                        <content>
+                            <p>Ryhmäkannemenettelyn edellytyksiä koskevan oikeudenkäyntiväitteen johdosta annettuun hylkäävään ratkaisuun saa hakea muutosta erikseen, jollei tuomioistuin aiheettoman viivästymisen estämiseksi tai muusta erityisestä syystä määrää, että muutosta haetaan pääasiassa annetun tuomion tai lopullisen päätöksen yhteydessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_3">
+                        <content>
+                            <p>Jos kantaja ei hae muutosta ryhmäkanteen johdosta annettuun ratkaisuun, ryhmän jäsenellä on omassa asiassaan oikeus hakea ratkaisuun muutosta 14 päivän kuluessa valitusajan tai vastaavasti vastavalitusajan päättymisestä. Ryhmän jäsenen ei tarvitse ilmoittaa ratkaisuun tyytymättömyyttä. Muilta osin muutoksenhakuun sovelletaan oikeudenkäymiskaaren säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18av20221103" finlex:originalVersion="@20221103" finlex:originalVersionLabel="20.12.2022/1103">
+                    <num>18 a §</num>
+                    <heading eId="sec_18av20221103__headingv20221103">Ryhmäkanteista tiedottaminen</heading>
+                    <subsection eId="sec_18av20221103__subsec_1v20221103">
+                        <content>
+                            <p>Kantajan on annettava verkkosivustollaan tietoa suunnitelluista ja nostetuista ryhmäkanteista, ryhmäkanteiden käsittelyvaiheesta sekä käsittelyn päättymisestä ja lopputuloksesta. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19" finlex:entryIntoForce="true" finlex:vsId="444/2007">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Voimaantulo</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä lokakuuta 2007.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2006/154">HE 154/2006</ref>
+                        </p>
+                        <p>LaVM 30/2006</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+303/2006">EV 303/2006</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20091758" name="entryIntoForce">
+                    <heading>29.12.2009/1758:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>Tämän lain voimaan tullessa vireillä ollut asia siirtyy:</p>
+                        <p>1) Turun käräjäoikeudesta Varsinais-Suomen käräjäoikeuteen;</p>
+                        <p>2) Vaasan käräjäoikeudesta Pohjanmaan käräjäoikeuteen;</p>
+                        <p>3) Kuopion käräjäoikeudesta Pohjois-Savon käräjäoikeuteen;</p>
+                        <p>4) Lahden käräjäoikeudesta Päijät-Hämeen käräjäoikeuteen.</p>
+                        <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimiin.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/227">HE 227/2009</ref>, LaVM 18/2009, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+240/2009">EV 240/2009</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20130284" name="entryIntoForce">
+                    <heading>19.4.2013/284:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2014.</p>
+                        <p>Sen estämättä, mitä 3 §:ssä säädetään, Päijät-Hämeen käräjäoikeus käsittelee tämän lain voimaan tullessa siellä vireillä olevan tässä laissa tarkoitetun asian.</p>
+                        <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimiin.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2012/153">HE 153/2012</ref>, LaVM 2/2013, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+28/2013">EV 28/2013</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20170863" name="entryIntoForce">
+                    <heading>14.12.2017/863:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                        <p>Sen estämättä, mitä 3 §:ssä säädetään, Oulun, Pohjanmaan, Pohjois-Savon ja Varsinais-Suomen käräjäoikeudet käsittelevät niissä tämän lain voimaan tullessa vireillä olevan tässä laissa tarkoitetun asian.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/270">HE 270/2016</ref>, LaVM 11/2017, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+126/2017">EV 126/2017</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20221103" name="entryIntoForce">
+                    <heading>20.12.2022/1103:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 25 päivänä kesäkuuta 2023.</p>
+                        <p>Ennen tämän lain voimaantuloa vireillä olleiden asioiden käsittelyyn sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/111">HE 111/2022</ref>, LaVM 20/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+204/2022">EV 204/2022</a>, Euroopan parlamentin ja neuvoston direktiivi (EU) 2020/1828 (32020L1828); EUVL L 409, 4.12.2020, s.1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260403" name="entryIntoForce">
+                    <heading>22.5.2026/403:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä syyskuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/89">HE 89/2025</ref>, LaVM 4/2026, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+24/2026">EV 24/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

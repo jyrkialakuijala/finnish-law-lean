@@ -18,6 +18,7 @@ open FinnishLaw.Public.TerveysElintarvikeJaPelastus
 open FinnishLaw.Public.TurvallisuusRajaJaLiikenneluvat
 open FinnishLaw.Public.OpetusKulttuuriJaKieli
 open FinnishLaw.Public.HallintoDigitaaliJaHyvinvointialue
+open FinnishLaw.Public.LiikenneVeneilyJaPosti
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -34,6 +35,7 @@ open FinnishLaw.Civil.Perintokaari
 open FinnishLaw.Civil.LiikennevakuutusLuontoJaTunnistus
 open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
+open FinnishLaw.Civil.MatkaValitysJaMajoitus
 open FinnishLaw.Family.Avioliittolaki
 open FinnishLaw.Family.PerheLapsiJaValtuutus
 open FinnishLaw.Corporate.Osakeyhtiolaki
@@ -43,8 +45,10 @@ open FinnishLaw.Corporate.RahanpesuJaArvopaperi
 open FinnishLaw.Corporate.RahoitusEnergiaJaRahapeli
 open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
+open FinnishLaw.Corporate.RahastoKryptoJaVakuus
 open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 open FinnishLaw.Insolvency.SaneerausJaHolhous
+open FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
 open FinnishLaw.Property.AsuntoOsakeyhtiolaki
 open FinnishLaw.Property.AsuntokauppaJaLiikevuokra
 open FinnishLaw.Property.RakentaminenJaYmparisto
@@ -55,8 +59,10 @@ open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
 open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
+open FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 open FinnishLaw.IP.TekijanoikeusJaTietosuoja
 open FinnishLaw.IP.PatenttiJaLiikesalaisuus
+open FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
 open FinnishLaw.Labor.Tyosopimuslaki
 open FinnishLaw.Labor.TyoaikaJaVuosiloma
 open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
@@ -72,11 +78,16 @@ open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
   Statutes.vaalilaki,
+  Statutes.kansalaisaloitelaki,
   Statutes.asevelvollisuuslaki,
   Statutes.maaraaikalaki,
   Statutes.valimiesmenettelylaki,
   Statutes.oikeudenkaymiskaari,
   Statutes.hallintoprosessilaki,
+  Statutes.oikeusapulaki,
+  Statutes.tuomioistuinsovittelulaki,
+  Statutes.ryhmakannelaki,
+  Statutes.tuomioistuinmaksulaki,
   Statutes.ulosottokaari,
   Statutes.hallintolaki,
   Statutes.kuntalaki,
@@ -102,6 +113,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.turvallisuuspalvelulaki,
   Statutes.meripelastuslaki,
   Statutes.tieliikennelaki,
+  Statutes.liikennepalvelulaki,
+  Statutes.vesiliikennelaki,
+  Statutes.raideliikennelaki,
+  Statutes.postilaki,
+  Statutes.maantielaki,
   Statutes.alkoholilaki,
   Statutes.tupakkalaki,
   Statutes.ampumaaselaki,
@@ -112,6 +128,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.kauppalaki,
   Statutes.kuluttajansuojalaki,
   Statutes.kuluttajariitalautakuntalaki,
+  Statutes.matkapalvelulaki,
+  Statutes.valitysliikelaki,
+  Statutes.valityslaki,
+  Statutes.panttilainauslaki,
+  Statutes.majoitusravitsemislaki,
   Statutes.kauppaedustajalaki,
   Statutes.avoinyhtiolaki,
   Statutes.sopmenlaki,
@@ -153,6 +174,11 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.sijoitusrahastolaki,
   Statutes.vakuutusyhtiolaki,
   Statutes.arvoosuuslaki,
+  Statutes.maakaasumarkkinalaki,
+  Statutes.aifmlaki,
+  Statutes.joukkorahoituslaki,
+  Statutes.kryptovaralaki,
+  Statutes.yrityskiinnityslaki,
   Statutes.sahkomarkkinalaki,
   Statutes.arpajaislaki,
   Statutes.kaupparekisterilaki,
@@ -166,6 +192,7 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.kirjanpitolaki,
   Statutes.tilintarkastuslaki,
   Statutes.konkurssilaki,
+  Statutes.maksunsaantijarjestyslaki,
   Statutes.takaisinsaantilaki,
   Statutes.yrityssaneerauslaki,
   Statutes.velkajarjestelylaki,
@@ -182,15 +209,20 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.elaintenhyvinvointilaki,
   Statutes.kalastuslaki,
   Statutes.potilaslaki,
+  Statutes.terveydenhuoltolaki,
+  Statutes.mielenterveyslaki,
   Statutes.oppivelvollisuuslaki,
   Statutes.perusopetuslaki,
   Statutes.lukiolaki,
   Statutes.varhaiskasvatuslaki,
+  Statutes.varhaiskasvatusmaksulaki,
+  Statutes.kotihoidontukilaki,
   Statutes.yliopistolaki,
   Statutes.opintotukilaki,
   Statutes.sairausvakuutuslaki,
   Statutes.tyottomyysturvalaki,
   Statutes.tyontekijanelakelaki,
+  Statutes.yrittajanelakelaki,
   Statutes.kansanelakelaki,
   Statutes.takuuelakelaki,
   Statutes.lapsilisalaki,
@@ -205,6 +237,9 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.tekijanoikeuslaki,
   Statutes.patenttilaki,
   Statutes.tavaramerkkilaki,
+  Statutes.mallioikeuslaki,
+  Statutes.hyodyllisyysmallilaki,
+  Statutes.kasvinjalostajanoikeuslaki,
   Statutes.liikesalaisuuslaki,
   Statutes.tietosuojalaki,
   Statutes.tyosopimuslaki,
@@ -227,6 +262,7 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.rikosvahinkolaki,
   Statutes.huumausainelaki,
   Statutes.viivastyshyvityslaki,
+  Statutes.sakkomenettelylaki,
   Statutes.paivasakkoasetus,
   Statutes.tuloverolaki,
   Statutes.verotusmenettelylaki,
@@ -476,6 +512,14 @@ def main : IO Unit := do
   IO.println s!"51. Asiointilaki 19 § & Hyvinvointialuelaki 24 §: 1.10.2026 e-service received = {(ordinaryElectronicServiceDate { year := 2026, month := 10, day := 1 }).formatFI} | 450k county min councillors = {minWellbeingCountyCouncilSize 450000}"
   IO.println s!"52. Lapsilisälaki 7 § & Vanhuspalvelulaki 20 §: 2-child single-parent benefit = {formatEuroCents (totalMonthlyChildBenefitCents 2 true)}/mo | 12/20 care staffing compliant = {meetsElderlyCareStaffingRatio 12 20}"
   IO.println s!"53. Vankeuslaki 15:4 § & Viivästyshyvityslaki 6 §: max solitary = {maxPrisonDisciplineDays .solitaryConfinement}d | 3-yr significant delay remedy = {trialDelayCompensationEuros 3 true} €"
+
+  -- 54–59. Ring 12 (30 surrounding acts → 200 Finlex statutes!): Travel/Brokerage, Transport/Post, AIFM/Crypto, Priority/Court Fees, YEL/Health, IP/Initiatives/Summary Fines
+  IO.println s!"54. Matkapalvelulaki 14 § & Välityslaki 5 §: 10-day trip min cancel notice = {organiserMinCancellationNoticeHours 10}h | 4-mo brokerage term lawful = {isBrokerageAssignmentTermLawful 4}"
+  IO.println s!"55. Vesiliikennelaki 108 § & Postilaki 17 §: 4 vests for 5 boaters compliant = {compliesWithBoatLifeJacketRule 4 5} | 3-day postal delivery compliant = {meetsUniversalPostalDeliveryFrequency 3}"
+  IO.println s!"56. AIFML 1:2 § & Joukkorahoituslaki (203/2022): 200M € unleveraged 5y-lockup needs licence = {requiresFullAIFMAuthorization 200 false true} | 5M € ECSPR cap ok = {isWithinECSPRCrowdfundingCap (euros 5000000)}"
+  IO.println s!"57. Maksunsaantijärjestyslaki 5 § & Tuomioistuinmaksulaki 2 § (2026): 1M € floating-charge priority = {formatEuroCents (enterpriseMortgagePriorityPayoutCents (euros 800000) (euros 1000000))} | KKO 2026 fee = {statutoryCourtFee2026Euros .supremeCourtKKO2026} €"
+  IO.println s!"58. Terveydenhuoltolaki 51 a § (2026) & Varhaiskasvatusmaksulaki 8 §: 90d primary care meets guarantee = {meetsPrimaryCareGuarantee2026 90} | 2nd child ECEC fee = {ececSiblingFeeEuros 290 2} €"
+  IO.println s!"59. Kansalaisaloitelaki 5 § & Sakkomenettelylaki 3 § (2026): 50k sigs in 180d qualifies = {qualifiesCitizensInitiativeForParliament 5 50000 180} | police 40 day-fines w/ consent allowed = {mayPoliceIssueSummaryFineOrder2026 true 6 40}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
