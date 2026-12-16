@@ -1,0 +1,91 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/620/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/620"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/620/ajantasa"/>
+                    <FRBRdate date="2000-06-21" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="620"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/620/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/620/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/620/ajantasa/2000-06-21/fin"/>
+                    <FRBRdate date="2000-06-21" name="dateIssued"/>
+                    <FRBRdate date="2000-06-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20000620"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/620/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/620/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/620/ajantasa/2000-06-21/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2000</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2000-08-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>Kumoutunut, ks. L 591/2013 8 § 2 mom.</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/507">507/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>620/2000</docNumber>
+                <docTitle>Valtioneuvoston asetus Energiamarkkinavirastosta annetun lain voimaantulosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti, joka on tehty kauppa- ja teollisuusministeriön esittelystä, säädetään Energiamarkkinavirastosta 11 päivänä helmikuuta 2000 annetun lain (507/2000) 5 §:n nojalla:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Energiamarkkinavirastosta 11 päivänä helmikuuta 2000 annettu laki (507/2000) tulee voimaan 1 päivänä elokuuta 2000.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2000.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

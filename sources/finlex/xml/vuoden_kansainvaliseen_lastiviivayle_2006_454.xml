@@ -1,0 +1,93 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/454/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/454"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/454/ajantasa"/>
+                    <FRBRdate date="2006-06-02" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="454"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/454/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/454/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/454/ajantasa/2006-06-02/fin"/>
+                    <FRBRdate date="2006-06-02" name="dateIssued"/>
+                    <FRBRdate date="2006-06-02" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20060454"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/454/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/454/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/454/ajantasa/2006-06-02/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2006</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2006-07-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>454/2006</docNumber>
+                <docTitle>Tasavallan presidentin asetus vuoden 1966 kansainväliseen lastiviivayleissopimukseen liittyvään vuoden 1988 pöytäkirjaan tehtyjen muutosten voimaansaattamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Tasavallan presidentin päätöksen mukaisesti, joka on tehty liikenne- ja viestintäministerin esittelystä, säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Vuoden 1966 kansainväliseen lastiviivayleissopimukseen (SopS 52/1968) liittyvään vuoden 1988 pöytäkirjaan (SopS 12/2000) Lontoossa 9 päivänä joulukuuta 2004 Kansainvälisen merenkulkujärjestön meriturvallisuuskomitean päätöksellä MSC.172(79) tehdyt muutokset, jotka tasavallan presidentti on hyväksynyt 9 päivänä joulukuuta 2005, tulevat voimaan 1 päivänä heinäkuuta 2006 niin kuin siitä on sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Muutosten määräykset ovat asetuksena voimassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2006.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

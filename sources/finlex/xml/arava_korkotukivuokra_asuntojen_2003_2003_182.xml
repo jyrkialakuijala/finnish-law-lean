@@ -1,0 +1,113 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/182/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/182"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/182/ajantasa"/>
+                    <FRBRdate date="2003-02-25" name="dateIssued"/>
+                    <FRBRdate date="2003-03-05" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="182"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/182/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/182/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/182/ajantasa/2003-02-25/fin"/>
+                    <FRBRdate date="2003-02-25" name="dateIssued"/>
+                    <FRBRdate date="2003-02-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20030182"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/182/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/182/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/182/ajantasa/2003-02-25/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2003-03-05" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2003</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-03-05"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kum. 10.2.1994 annettu YMp aravavuokra-asuntojen julkisesta ja yleisestä hakumenettelystä</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/1190">1190/1993</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/604">604/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>182/2003</docNumber>
+                <docTitle>Ympäristöministeriön asetus arava- ja korkotukivuokra-asuntojen julkisesta ja yleisestä hakumenettelystä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriö on 17 päivänä joulukuuta 1993 annetun aravarajoituslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1993/1190#sec_4">(1190/1993) 4 §:n</ref>
+                     4 momentin sekä vuokra-asuntolainojen ja asumisoikeustalolainojen korkotuesta 29 päivänä kesäkuuta 2001 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2001/604#sec_11">(604/2001) 11 §:n</ref>
+                     3 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Arava- ja korkotukivuokra-asuntojen on oltava julkisesti ja yleisesti haettavina.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Asunnot voivat olla vain rajatun joukon haettavina, milloin se edustaa paikkakunnalla riittävän laajaa asunnontarvitsijaryhmää ja rajattu hakumenettely on perusteltu asuntojen omistussuhteet ja käyttötarkoitus huomioon ottaen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <heading>Voimaantulo ja soveltaminen</heading>
+                <content>
+                    <p finlex:vsId="182/2003">Tämä asetus tulee voimaan 5 päivänä maaliskuuta 2003.</p>
+                    <p finlex:vsId="182/2003">
+                        Tätä asetusta sovelletaan myös vuokra-asuntolainojen korkotuesta annetun lain 
+                        <ref href="/akn/fi/act/statute/1980/867">(867/1980)</ref>
+                         nojalla lainoitettuun vuokra-asuntoon, jota koskee 20 vuoden käyttörajoitusaika.
+                    </p>
+                    <p finlex:vsId="182/2003">Tällä asetuksella kumotaan 10 päivänä helmikuuta 1994 annettu ympäristöministeriön päätös aravavuokra-asuntojen julkisesta ja yleisestä hakumenettelystä.</p>
+                </content>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

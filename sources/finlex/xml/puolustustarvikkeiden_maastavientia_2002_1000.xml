@@ -1,0 +1,484 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1000/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1000"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1000/ajantasa"/>
+                    <FRBRdate date="2002-12-03" name="dateIssued"/>
+                    <FRBRdate date="2002-12-04" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1000"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1000/fin@20070180/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1000/fin@20070180"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1000/ajantasa/2007-02-15/fin"/>
+                    <FRBRdate date="2002-12-03" name="dateIssued"/>
+                    <FRBRdate date="2007-02-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20070180"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1000/fin@20070180/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1000/fin@20070180.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1000/ajantasa/2007-02-15/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-12-04" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-12-09"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 282/2012 39 §</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/474">474/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1990/242">242/1990</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/180">180/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2007-02-22">22.2.2007</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2003/101">101/2003</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2003-02-19">19.2.2003</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1000/2002</docNumber>
+                <docTitle>Valtioneuvoston päätös puolustustarvikkeiden maastavientiä, kauttakuljetusta ja välitystä koskevista yleisistä suuntaviivoista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut 30.6.2012 alkaen. Ks. L puolustustarvikkeiden viennistä 
+                <ref href="/akn/fi/act/statute-consolidated/2012/282#sec_39">282/2012 39 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on puolustustarvikkeiden maastaviennistä ja kauttakuljetuksesta 9 päivänä maaliskuuta 1990 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1990/242#sec_3">(242/90) 3 §:n</ref>
+                     2 momentin nojalla, sellaisena kuin se on 17 päivänä helmikuuta 1995 annetussa laissa 
+                    <ref href="/akn/fi/act/statute/1995/197">(197/95)</ref>, ulkoasiainministeriön esittelystä päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Puolustustarvikkeiden maastaviennissä ja kauttakuljetuksessa sekä välityksessä noudatetaan seuraavia yleisiä suuntaviivoja:</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                <b>1. Suuntaviivojen kohde ja tarkoitus</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1.</num>
+                            <content>
+                                <p>
+                                    1. Nämä suuntaviivat koskevat puolustustarvikkeiden maastaviennistä ja kauttakuljetuksesta annetussa laissa (242/90, 197/95, 900/2002), asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/108">(108/1997)</ref>
+                                     ja puolustusministeriön päätöksessä 
+                                    <ref href="/akn/fi/act/statute/1997/192">(192/1997)</ref>
+                                     tarkoitettuja tuotteita samoin kuin lain 1 §:ssä tarkoitettuja tietotaitoa, valmistusoikeuksia, valmistuslaitteita ja tietokoneohjelmistoja.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_1_2">
+                            <num>1.</num>
+                            <content>
+                                <p>
+                                    2. Suuntaviivat koskevat soveltuvin osin myös ampuma-aselaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1998/1">(1/1998)</ref>
+                                     ja asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1998/145">(145/1998)</ref>
+                                     tarkoitettuja siviililuonteisia aseita ja ampumatarvikkeita.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_1_3">
+                            <num>1.</num>
+                            <content>
+                                <p>3. Kauppa- ja teollisuusministeriön antamissa säädöksissa tai julkaisuissa on esitetty suuntaviivat ja ohjeet sellaisten tuotteiden (kaksikäyttötuotteiden) viennille tai kauttakuljetukselle, jotka voivat edistää joukkotuhoaseiden kehittelyä ja valmistusta.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_1_4">
+                            <num>1.</num>
+                            <content>
+                                <p>4. Suuntaviivat sisältävät täsmentäviä, ohjeellisia soveltamissääntöjä ulko- ja turvallisuuspolitiikan näkökulmasta lain 3 §:n määräyksestä, jonka mukaan maastavientilupaa tai välityslupaa ei myönnetä, jos lupa vaarantaisi Suomen turvallisuutta tai olisi Suomen omaksuman ulkopoliittisen linjan vastainen.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_1_5">
+                            <num>1.</num>
+                            <content>
+                                <p>5. Nämä kansalliset ulko- ja turvallisuuspoliittiset suuntaviivat täydentävät ja täsmentävät samalla niitä kansainvälisiä sopimuksia ja sitoumuksia, jotka puolustustarvikkeiden maastaviennissä sitovat Suomea.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_1_6">
+                            <num>1.</num>
+                            <content>
+                                <p>6. Näiden suuntaviivojen liitteet hyväksytään ulkoasiainministeriön päätöksellä. Ulkoasiainministeriö vastaa liitteiden pitämisestä kansainvälisen kehityksen tasalla. Liitteet ja niiden muutokset julkaistaan ulkoasiainministeriön määräyskokoelmassa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>
+                                <b>2. Kansainväliset sopimukset ja sitoumukset</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <intro eId="sec_1__subsec_2__para_1__intro">
+                                <p>
+                                    <i>2.1. Luparatkaisussa noudatetaan:</i>
+                                </p>
+                            </intro>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2.</num>
+                            <content>
+                                <p>1.1. asianomaisia kansainvälisiä sopimuksia (luettelo tämän kohdan liitteessä);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_2">
+                            <num>2.</num>
+                            <content>
+                                <p>1.2. YK:n turvallisuusneuvoston sitovalla päätöksellään määräämiä talouspakotteita ja asevientikieltoja. Voimassaolevat pakotteet, kiellot ja suositukset on mainittu tämän kohdan liitteessä. Talouspakotteisiin sisältyy yleensä aina puolustustarvikkeiden vientikielto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_3">
+                            <num>2.</num>
+                            <content>
+                                <p>1.3. Euroopan unionin päättämiä asevientikieltoja, jotka on mainittu tämän kohdan liitteessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_4">
+                            <num>2.</num>
+                            <content>
+                                <p>1.4. ETYJ:n tai muiden turvallisuusjärjestöjen taikka kansainvälisten vientivalvontajärjestelyjen päättämiä asianomaisia rajoitteita, kun ne ovat monenvälisesti sitovia.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <intro eId="sec_1__subsec_2__para_3__intro">
+                                <p>
+                                    <i>2.2. Lisäksi luparatkaisussa otetaan huomioon seuraavat kansainvälisesti sovitut asevientiperiaatteet ja -kriteerit:</i>
+                                </p>
+                            </intro>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_5">
+                            <num>2.</num>
+                            <content>
+                                <p>2.1. Euroopan unionin asevientikriteerit, jotka ovat liitteessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_6">
+                            <num>2.</num>
+                            <content>
+                                <p>2.2. tavanomaisen aseistuksen maastasiirtoja ohjaavat ETYJ:n periaatteet, jotka ovat liitteessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_7">
+                            <num>2.</num>
+                            <content>
+                                <p>2.3. muut kansainvälisesti hyväksytyt vastaavat periaatteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2_8">
+                            <num>2.</num>
+                            <content>
+                                <p>2.4. niiden monenvälisten vientivalvontajärjestelyjen hyväksymät suuntaviivat, joissa Suomi on osapuolena ja jotka koskettavat puolustustarvikevientiä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <intro eId="sec_1__subsec_3__intro">
+                            <p>
+                                <b>3. Lupaharkinta ja luparatkaisu</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_3__para_1">
+                            <intro eId="sec_1__subsec_3__para_1__intro">
+                                <p>
+                                    <i>3.1. Puolustustarvikkeiden luokittelu</i>
+                                </p>
+                            </intro>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3">
+                            <num>3.</num>
+                            <content>
+                                <p>
+                                    1.1. Lupaharkintaa varten on puolustustarvikkeet asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/108">(108/97)</ref>
+                                     jaettu neljään tuoteluokkaan ominaisuuksiensa, käyttötarkoituksensa ja sotilaallisen merkityksensä perusteella.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3_2">
+                            <num>3.</num>
+                            <content>
+                                <p>1.2. Luokittelu toimii luparatkaisun välineenä siten, että ensimmäisen tuoteluokan muodostaa varsinaiseen taistelukäyttöön tarkoitettu tuhoatuottava materiaali, toisen muodostavat asealustat, kolmannen panssarointi- tai suojavarustus ja suojarakenteet ja neljännen tuoteluokan muodostavat avustavat laitteet.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3_3">
+                            <num>3.</num>
+                            <content>
+                                <p>1.3. Tämän luokittelun ulkopuolelle jäävän erillisluokan muodostavat lain 1 §:ssä tarkoitetut tietotaito ja valmistusoikeudet - sekä soveltuvin osin siviililuonteiset tai siviilikäyttöön vietävät aseet ja ampumatarvikkeet. Komponenttivientiä koskevat säännöt ovat kohdassa 5.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_4">
+                            <intro eId="sec_1__subsec_3__para_4__intro">
+                                <p>
+                                    <i>3.2. Kokonaisharkinta</i>
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_3__para_4__subpara_3">
+                                <num>3.</num>
+                                <content>
+                                    <p>2.2. Ongelmallisissa lupa-asioissa on perussuhtautumisena pidättyvyys.</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_3__para_4__subpara_3_2">
+                                <num>3.</num>
+                                <content>
+                                    <p>2.3. Jos tuotteet eivät ominaisuuksiensa tai merkityksensä johdosta johda tai niitä suuren todennäköisyyden perusteella ei käytetä ihmisoikeusloukkauksiin, hyökkäykselliseen aseelliseen toimintaan taikka muuhun vastaavaan ei-hyväksyttyyn tarkoitukseen vastaanottajamaassa tai sen ulkopuolella, voidaan lupa myöntää, jos kokonaisharkinnan muut tekijät sitä puoltavat ja ellei lupakäsittelystä muuta johdu.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3_4">
+                            <intro eId="sec_1__subsec_3__para_3_4__intro">
+                                <p>3.2.1. Lupahakemuksen kokonaisharkinnassa otetaan lisäksi huomioon:</p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_3__para_3_4__subpara_3__subpara_a">
+                                <content>
+                                    <p>– ulko- ja turvallisuuspoliittiset näkökohdat, joihin sisältyvät kohdista 2.1. tai 2.2. johtuvat mahdolliset esteet viennille tai välitykselle;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_3__para_3_4__subpara_3__subpara_b">
+                                <content>
+                                    <p>– vastaanottajamaan tilanne, etenkin ihmisoikeustilanteen eritelty arvio mukaan luettuna muiden maiden suhtautuminen vastaanottajamaahan;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_3__para_3_4__subpara_3__subpara_c">
+                                <content>
+                                    <p>– hakemuksessa tarkoitettujen puolustustarvikkeiden ominaisuudet, käyttötarkoitus ja sotilaallinen merkitys;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_3__para_3_4__subpara_3__subpara_d">
+                                <content>
+                                    <p>– hakemuksessa tarkoitettujen puolustustarvikkeiden merkitys Suomen puolustuksen materiaalivalmiuksien ja alan kotimaisen teollisuuden kehittämisen kannalta.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_4_2">
+                            <intro eId="sec_1__subsec_3__para_4_2__intro">
+                                <p>
+                                    <i>3.3. Viennin ja välityksen esteettömyys</i>
+                                </p>
+                            </intro>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3_5">
+                            <num>3.</num>
+                            <content>
+                                <p>3.1. Ulko- ja turvallisuuspoliittista estettä viennille tai välitykselle ei ole, jos vienti tai välitys suuntautuu johonkin liitteessä mainituista valtioista ja ellei vastaanottajamaan olosuhteista muuta johdu.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3v20070180" finlex:originalVersion="@20070180" finlex:originalVersionLabel="15.2.2007/180">
+                            <num>3.</num>
+                            <content>
+                                <p>
+                                    <i>
+                                        3.2. kohta on kumottu  P:llä 
+                                        <ref href="#entryIntoForce_20070180">15.2.2007/180</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_3__para_3_6">
+                            <num>3.</num>
+                            <content>
+                                <p>3.3. Estettä ei myöskään ole, jos tuotteet on tarkoitettu käytettäväksi YK:n tai ETYJ:n toimesta tai niiden valtuuttamana tapahtuvassa rauhanturvatoiminnassa tai kriisinhallinnassa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <intro eId="sec_1__subsec_4__intro">
+                            <p>
+                                <b>4. Lupahakemuksen käsittely</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_4__para_4v20030101" finlex:originalVersion="@20030101" finlex:originalVersionLabel="13.2.2003/101">
+                            <num>4.</num>
+                            <content>
+                                <p>1. Ulkoasiainministeriö vastaa lain 4 §:n 2 momentin mukaisesti lupahakemukseen, ennakkolausuntoon tai ennakkotietoon liittyvien ulko- ja turvallisuuspoliittisten näkökohtien esittämisestä.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_4__para_4v20030101_2" finlex:originalVersion="@20030101" finlex:originalVersionLabel="13.2.2003/101">
+                            <num>4.</num>
+                            <content>
+                                <p>2. Puolustustarvikkeiden määrittelyä koskevat lausunnot, ennakkolausunnot, ennakkotiedot ja lupahakemukset käsitellään puolustusministeriön asettamassa työryhmässä, johon voivat osallistua asianomaiset viranomaiset. Työryhmä toimii yhteistyössä kauppa- ja teollisuusministeriön asettaman neuvoa-antavan vientivalvontaneuvottelukunnan kanssa. Työryhmän toiminnasta määrätään tarkemmin sen toimeksiannossa.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_4__para_4">
+                            <num>4.</num>
+                            <content>
+                                <p>3. Ennakkolausunnon tarkoituksena on antaa viejälle tai välittäjälle, ennen tarjouksen tekemistä tai markkinointiin ryhtymistä, tieto hankkeen ulko- ja turvallisuuspoliittisesta hyväksyttävyydestä. Annettu lausunto on otettava myöhemmin huomioon varsinaisessa luparatkaisussa muiden kokonaisharkintaan vaikuttavien tekijöiden rinnalla.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_4__para_4v20030101_3" finlex:originalVersion="@20030101" finlex:originalVersionLabel="13.2.2003/101">
+                            <num>4.</num>
+                            <content>
+                                <p>4. Kun on todettu, että viennille tai välitykselle ei ole ulko- ja turvallisuuspoliittista estettä, eikä Suomen kansainvälisistä sopimuksista tai sitoumuksista muuta johdu, varmistetaan puolustusministeriölle toimitettujen selvitysten nojalla ennen luparatkaisua loppukäyttäjä, loppukäyttö sekä tavaran päätyminen ilmoitettuun määränpäähän (jälleenvientikielto sekä jälkikäteen asianomaisen maan tulliviranomaisen antama luvassa tarkoitettua materiaalia koskeva todistus).</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_5">
+                        <intro eId="sec_1__subsec_5__intro">
+                            <p>
+                                <b>5. Komponenttivienti</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_5__para_5">
+                            <num>5.</num>
+                            <content>
+                                <p>1. Lain 4 §:n 3 momentin nojalla porrastetaan loppukäyttöä koskevat varmistusmenettelyt sen mukaan, mikä ja miten hallitseva on suomalainen osuus ja identiteetti lopputuotteessa. Asteikon ääripäinä ovat tällöin Suomessa kokonaan valmistettu itsenäinen tuote ja toisaalta erillinen, epäitsenäinen osajärjestelmä tai yksittäiset komponentit, joita käytetään lopputuotteen kokoonpanossa vastaanottajamaassa.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_5__para_5_2">
+                            <num>5.</num>
+                            <content>
+                                <p>2. Kohdassa 5.1. mainittujen osajärjestelmien tai komponenttien mahdollinen jälleenvienti maasta, josta on saatu todistus käytöstä omassa tuotannossa, tapahtuu kyseisen maan vientivalvonnan alaisena.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_5__para_5_3">
+                            <num>5.</num>
+                            <content>
+                                <p>3. Komponenttivientiin rinnastetaan myös ruutien vienti silloin, kun ruuteja on tarkoitus käyttää patruunoiden tai ammusten valmistuksessa raaka-aineena.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_5__para_5_4">
+                            <num>5.</num>
+                            <content>
+                                <p>4. Lupaharkinnassa otetaan huomioon komponentin ostajamaan noudattama vientipolitiikka.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_5__para_5_5">
+                            <num>5.</num>
+                            <content>
+                                <p>5. Noudatettaessa luvussa 3.2. mainittuja kokonaisharkinnan periaatteita lupaharkinnassa otetaan huomioon komponentin merkitys verrattuna siihen valmiiseen tuotteeseen, josta se on osa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_6">
+                        <intro eId="sec_1__subsec_6__intro">
+                            <p>
+                                <b>6. Luvan myöntäminen ja luvan peruuttaminen</b>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_6__para_6v20030101" finlex:originalVersion="@20030101" finlex:originalVersionLabel="13.2.2003/101">
+                            <num>6.</num>
+                            <content>
+                                <p>1. Kun kysymyksessä on lain ja suuntaviivojen tarkoittama, ulko- ja turvallisuuspoliittisesti hyväksyttävä, asianmukaisen valvonnan alaisena tapahtuva puolustustarvikevienti tai -välitys, pidetään lähtökohtana, että lupa myönnetään ja että ennakkolausunnossa ja ennakkotiedossa vientiä tai välitystä puolletaan, ellei estettä myöntämiseen tai puoltamiseen voida osoittaa.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_6__para_6">
+                            <num>6.</num>
+                            <content>
+                                <p>2. Luvan myöntäminen otetaan myös lähtökohdaksi, jos uusi toimitus on luonteeltaan vastaava kuin aiempi vienti, on jatkotoimitus tai on muutoin siihen sidoksissa. Sama koskee varaosien tai täydennysten toimittamista aiemmin luvitettuihin vienteihin.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_6__para_6_2">
+                            <intro eId="sec_1__subsec_6__para_6_2__intro">
+                                <p>6.3. Lain 6 §:ssä tarkoitettu luvan peruuttaminen silloin, jos siihen harkitaan olevan syytä, voi tapahtua esimerkiksi seuraavista syistä:</p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_6__para_6_2__subpara_6__subpara_a">
+                                <content>
+                                    <p>– kohdassa 2.1. mainitun kansainvälisen järjestön asettaman sitovan vastaanottajamaahan kohdistuvan pakotteen, esim. asevientikiellon, voimaantulo niiden tuotteiden osalta, joita lupa koskee;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_6__para_6_2__subpara_6__subpara_b">
+                                <content>
+                                    <p>– vastaanottajamaan tilanteen perustavaa laatua oleva muutos, joka voi johtaa ko. luvalla vietävien tai välitettyjen puolustustarvikkeiden käyttämiseen ihmisoikeusloukkauksissa tai hyökkäyksellisessä aseellisessa toiminnassa tai muussa vastaavassa ei-hyväksyttävässä tarkoituksessa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_6__para_6_2__subpara_6__subpara_c">
+                                <content>
+                                    <p>– jos viennissä tai välityksessä on syyllistytty lain 7 §:ssä tarkoitettuun maastavientirikokseen tai -rikkomukseen.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_6__para_6_3">
+                            <num>6.</num>
+                            <content>
+                                <p>4. Luvan peruuttamista harkittaessa otetaan myös huomioon tehdyt toimitussitoumukset, mukaan luettuna tehtyihin tai käynnissä oleviin puolustustarviketoimituksiin liittyvät huolto- ja varaosatoimitussitoumukset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="1000/2002">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös tulee voimaan 9 päivänä joulukuuta 2002. Tällä päätöksellä kumotaan puolustustarvikkeiden maastavientiä ja kauttakuljetusta koskevista yleisistä suuntaviivoista 24 päivänä maaliskuuta 1995 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute/1995/474">(474/1995)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20030101" name="entryIntoForce">
+                    <heading>13.2.2003/101:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 19 päivänä helmikuuta 2003.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20070180" name="entryIntoForce">
+                    <heading>15.2.2007/180:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 22 päivänä helmikuuta 2007.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

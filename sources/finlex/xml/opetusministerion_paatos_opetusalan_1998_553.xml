@@ -1,0 +1,163 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/553/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/553"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/553/ajantasa"/>
+                    <FRBRdate date="1998-07-30" name="dateIssued"/>
+                    <FRBRdate date="1998-07-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="553"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/553/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/553/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/553/ajantasa/1998-07-30/fin"/>
+                    <FRBRdate date="1998-07-30" name="dateIssued"/>
+                    <FRBRdate date="1998-07-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19980553"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/553/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/553/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/553/ajantasa/1998-07-30/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1998-07-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1998</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1998-08-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/1148">1148/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>553/1998</docNumber>
+                <docTitle>Opetusministeriön päätös Opetusalan koulutuskeskuksen maksullisista suoritteista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Opetusministeriö on valtion maksuperustelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_8">(150/1992) 8 §:n</ref>
+                     nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Suoritteita, jotka Opetusalan koulutuskeskus hinnoittelee liiketaloudellisin perustein, ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>koulutuskeskuksen järjestämä koulutus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>konsultointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tilauksesta tehdyt selvitykset ja tutkimukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>julkaisut ja kustannuspalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>majoitus- ja ruokailupalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>koulutuskeskuksen toimitilojen ja laitteiden käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>valokopio- ja muut jäljennökset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>asiakirjojen ja muun aineiston lähettäminen ja postitus; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>muut tilatut palvelusuoritteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="553/1998">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä elokuuta 1998.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Tällä päätöksellä kumotaan 24 päivänä marraskuuta 1993 annettu opetusministeriön päätös ammattikasvatushallinnon koulutuskeskuksen ja Heinolan kurssikeskuksen maksullisista suoritteista 
+                                <ref href="/akn/fi/act/statute/1993/1148">(1148/1993)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

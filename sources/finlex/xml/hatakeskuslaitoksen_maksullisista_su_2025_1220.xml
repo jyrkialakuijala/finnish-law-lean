@@ -1,0 +1,125 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1220/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1220"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1220/ajantasa"/>
+                    <FRBRdate date="2025-12-11" name="dateIssued"/>
+                    <FRBRdate date="2025-12-18" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1220"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1220/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1220/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1220/ajantasa/2025-12-11/fin"/>
+                    <FRBRdate date="2025-12-11" name="dateIssued"/>
+                    <FRBRdate date="2025-12-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251220"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1220/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1220/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1220/ajantasa/2025-12-11/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-12-18" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-01-01"/>
+                    <finlex:dateInForceEnd date="2027-12-31"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1220/2025</docNumber>
+                <docTitle>Sisäministeriön asetus Hätäkeskuslaitoksen maksullisista suoritteista vuosina 2026 ja 2027</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäministeriön päätöksen mukaisesti säädetään valtion maksuperustelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_8">(150/1992) 8 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 348/1994:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Omakustannusarvon mukaiset maksulliset julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Valtion maksuperustelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_6">(150/1992) 6 §:n</ref>
+                                 2 momentissa tarkoitettuja maksullisia julkisoikeudellisia suoritteita, joista Hätäkeskuslaitos perii omakustannusarvoa vastaavan kiinteän maksun, ovat laissa tai muussa säädöksessä taikka viranomaisen päätöksessä hätäkeskukseen kytkettäväksi edellytetyn paloilmoittimen, vaarallisten kemikaalien vuodoista hälyttävän ilmaisimen sekä vaarallisten kemikaalien vuodosta ympäristössä olevien ihmisten varoittamiseen tarkoitetun hälyttimen liittymän kytkeminen hätäkeskukseen ja liittymän määräajoin suoritettava toimintavalmiuden testaaminen. Kytkentämaksu on 70 euroa liittymältä ja testausmaksu 18 euroa kuukaudessa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Liiketaloudellisin perustein hinnoiteltavat suoritteet</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Valtion maksuperustelain 7 §:ssä tarkoitettuja suoritteita, jotka Hätäkeskuslaitos hinnoittelee liiketaloudellisin perustein, ovat hätäkeskukseen vapaaehtoisesti liitettävän paloilmoittimen, rikosilmoittimen sekä muiden vastaavien järjestelmien liittymän kytkeminen hätäkeskukseen ja liittymän määräajoin suoritettava toimintavalmiuden testaaminen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Viranomaisten toiminnan julkisuudesta annetun lain perusteella annettavat suoritteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Viranomaisten toiminnan julkisuudesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_34">(621/1999) 34 §:n</ref>
+                                 2 momentissa tarkoitetusta tiedon esille hakemisesta sekä 3 momentissa tarkoitettujen kopioiden ja tulosteiden antamisesta perittävistä maksuista päättää Hätäkeskuslaitos noudattaen, mitä mainitussa pykälässä säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="1220/2025">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026 ja on voimassa vuoden 2027 loppuun.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

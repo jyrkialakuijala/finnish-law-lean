@@ -1,0 +1,63 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/317/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/317"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/317/ajantasa"/>
+                    <FRBRdate date="2025-06-13" name="dateIssued"/>
+                    <FRBRdate date="2025-06-17" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="317"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/317/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/317/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/317/ajantasa/2025-06-13/fin"/>
+                    <FRBRdate date="2025-06-13" name="dateIssued"/>
+                    <FRBRdate date="2025-06-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250317"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/317/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/317/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/317/ajantasa/2025-06-13/fin/xml"/>
+                    <FRBRdate date="2026-08-17" name="dateProduced"/>
+                    <FRBRdate date="2025-06-17" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.prime-ministers-office" href="/akn/ontology/organization/fi.prime-ministers-office" showAs="Valtioneuvoston kanslia"/>
+                <TLCConcept eId="letter" href="/akn/ontology/concept/statute/type-statute.letter" showAs="Kirje"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.prime-ministers-office"/>
+                <finlex:typeStatute refersTo="#letter"/>
+                <finlex:isInForce value="true"/>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>317/2025</docNumber>
+                <docTitle>Tasavallan Presidentin avoin kirje valtioneuvostossa toimeenpannusta &#13;
+muutoksesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

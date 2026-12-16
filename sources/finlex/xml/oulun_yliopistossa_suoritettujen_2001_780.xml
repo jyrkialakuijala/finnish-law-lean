@@ -1,0 +1,102 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/780/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/780"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/780/ajantasa"/>
+                    <FRBRdate date="2001-09-06" name="dateIssued"/>
+                    <FRBRdate date="2001-09-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="780"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/780/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/780/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/780/ajantasa/2001-09-06/fin"/>
+                    <FRBRdate date="2001-09-06" name="dateIssued"/>
+                    <FRBRdate date="2001-09-06" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20010780"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/780/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/780/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/780/ajantasa/2001-09-06/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-09-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2001-10-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1998/628">628/1998</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>780/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus eräiden Oulun yliopistossa suoritettujen opintojen tuottamasta kelpoisuudesta teknisen työn opetukseen</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty opetusministeriön esittelystä, säädetään 21 päivänä elokuuta 1998 annetun perusopetuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1998/628#sec_37">(628/1998) 37 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 516/2000:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Sen estämättä, mitä kasvatustieteellisen alan tutkinnoista ja opettajankoulutuksesta annetun asetuksen 
+                                <ref href="/akn/fi/act/statute/1995/576">(576/1995)</ref>
+                                 liitteen mukaan on voimassa opettajankoulutuksen koulutusvastuun jaosta yliopistojen välillä kasvatustieteellisellä alalla ja mitä opetustoimen henkilöstön kelpoisuusvaatimuksista annetun asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/1998/986#sec_5">(986/1998) 5 §:ssä</ref>
+                                 säädetään aineenopettajan koulutukseen kuuluvista opetettavan aineen opinnoista opetettavissa aineissa, ne henkilöt, jotka on vuosina 1996–1998 valittu Oulun yliopistoon suorittamaan vähintään 35 opintoviikon laajuiset teknisen työn opinnot ja suorittavat nämä opinnot vuoden 2004 loppuun mennessä, ovat aineenhallinnan osalta kelpoisia antamaan perusopetuksen teknisen työn aineenopetusta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="780/2001">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2001.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

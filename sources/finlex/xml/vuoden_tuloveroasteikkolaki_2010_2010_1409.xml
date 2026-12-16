@@ -1,0 +1,168 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1409/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1409"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1409/ajantasa"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1409"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1409/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1409/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1409/ajantasa/2010-12-30/fin"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20101409"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1409/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1409/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1409/ajantasa/2010-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tulovero" value="/akn/ontology/concept/statute-keyword.3938"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Vero" value="/akn/ontology/concept/statute-keyword.4376"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-01-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1409/2010</docNumber>
+                <docTitle>Vuoden 2011 tuloveroasteikkolaki</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Vuodelta 2011 toimitettavassa verotuksessa määrätään tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535">(1535/1992)</ref>
+                                 perusteella valtiolle ansiotulosta suoritettava tulovero progressiivisen tuloveroasteikon mukaan seuraavasti:
+                            </p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-33">
+                                        <p>Verotettava ansiotulo, euroa</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>Vero alarajan kohdalla, euroa</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>Vero alarajan ylittävästä tulon osasta, %</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-33">
+                                        <p>15 600 – 23 200</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>8</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>6,5</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-33">
+                                        <p>23 200 – 37 800</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>502</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>17,5</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-33">
+                                        <p>37 800 – 68 200</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>3 057</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>21,5</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-33">
+                                        <p>68 200 –</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>9 593</p>
+                                    </td>
+                                    <td class="align-left valign-top width-33">
+                                        <p>30,0</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="1409/2010">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/122">HE 122/2010</ref>
+                        </p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/258">HE 258/2010</ref>
+                        </p>
+                        <p>VaVM 47/2010</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+240/2010">EV 240/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

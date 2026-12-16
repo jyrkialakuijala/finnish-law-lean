@@ -1,0 +1,126 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1098/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1098"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1098/ajantasa"/>
+                    <FRBRdate date="2004-12-03" name="dateIssued"/>
+                    <FRBRdate date="2004-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1098"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1098/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1098/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1098/ajantasa/2004-12-03/fin"/>
+                    <FRBRdate date="2004-12-03" name="dateIssued"/>
+                    <FRBRdate date="2004-12-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20041098"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1098/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1098/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1098/ajantasa/2004-12-03/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2004-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2004</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-02-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1275">1275/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/796">796/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1098/2004</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus lapsilisän maksupäivästä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriö on 21 päivänä elokuuta 1992 annetun lapsilisälain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/796#sec_10">(796/1992) 10 §:n</ref>
+                     1 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lapsilisän maksupäivä</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Lapsilisän maksupäivä on kunkin kalenterikuukauden 26. päivä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Jos 1 momentissa tarkoitettu maksupäivä on pyhäpäivä, joulu- tai juhannusaatto, arkilauantai taikka pyhäpäivän jälkeinen arkipäivä, on maksupäivä kuitenkin sanottuja päiviä välittömästi edeltävä Suomessa sijaitsevien rahalaitosten aukiolopäivä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Jos lapsilisä maksetaan lapsilisälain 9 §:n 2 momentin nojalla takautuvasti, maksupäivä voi olla myös muu kuin 1 tai 2 momentissa tarkoitettu Suomessa sijaitsevien rahalaitosten aukiolopäivä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="1098/2004">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Voimaantulo</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2005.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Asetuksella kumotaan 8 päivänä marraskuuta 1995 annettu sosiaali- ja terveysministeriön päätös lapsilisän maksupäivästä 
+                                <ref href="/akn/fi/act/statute/1995/1275">(1275/1995)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,116 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/908/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/908"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/908/ajantasa"/>
+                    <FRBRdate date="1994-10-14" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="908"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/908/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/908/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/908/ajantasa/1994-10-14/fin"/>
+                    <FRBRdate date="1994-10-14" name="dateIssued"/>
+                    <FRBRdate date="1994-10-14" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19940908"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/908/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/908/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/908/ajantasa/1994-10-14/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1994</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-10-20"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1991/342">342/1991</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>908/1994</docNumber>
+                <docTitle>Liikenneministeriön päätös eräiden ulkomailla rekisteröityjen ajoneuvojen vapauttamisesta kuljetusluvista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut. Ks. L kaupallisista tavarankuljetuksista tiellä 
+                <ref href="/akn/fi/act/statute-consolidated/2006/693">(693/2006)</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenneministeriö on 15 päivänä helmikuuta 1991 luvanvaraisesta tavaraliikenteestä tiellä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1991/342#sec_5">(342/91) 5 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on kesäkuun 28 päivänä 1994 annetussa laissa 
+                    <ref href="/akn/fi/act/statute/1994/574">(574/94)</ref>, päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Kuljetuslupaa ei vaadita 2 momentissa mainittuja poikkeuksia lukuun ottamatta niiltä ulkomailla rekisteröidyiltä tavaraliikennelain 5 §:n 2 momentissa mainituilta ajoneuvoilta, joiden rekisteröintivaltion kanssa Suomella on tieliikenteen kuljetuslupia koskeva sopimus, mikäli tästä sopimuksesta ei muuta johdu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Kuljetuslupa vaaditaan sellaiselta kuormatulta perävaunulta,</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>jota vetää Italiassa tai Turkissa rekisteröity kuorma-auto, jolla ei ole kolmannen maan liikenteeseen oikeuttavaa lupaa, ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jota ei ole rekisteröity samassa valtiossa kuin vetoauto.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="908/1994">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 20 päivänä lokakuuta 1994.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

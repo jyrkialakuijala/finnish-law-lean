@@ -175,6 +175,18 @@ import FinnishLaw.Regulations.SisaministerioSaadokset
 import FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
 import FinnishLaw.Regulations.PuolustusministerioSaadokset
 import FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
+import FinnishLaw.Treaties.OikeusministerioSopimukset
+import FinnishLaw.Treaties.TyoJaElinkeinoministerioSopimukset
+import FinnishLaw.Treaties.MaaJaMetsatalousministerioSopimukset
+import FinnishLaw.Treaties.SosiaaliJaTerveysministerioSopimukset
+import FinnishLaw.Treaties.ValtiovarainministerioSopimukset
+import FinnishLaw.Treaties.YmparistoministerioSopimukset
+import FinnishLaw.Treaties.LiikenneJaViestintaministerioSopimukset
+import FinnishLaw.Treaties.UlkoministerioSopimukset
+import FinnishLaw.Treaties.SisaministerioSopimukset
+import FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
+import FinnishLaw.Treaties.PuolustusministerioSopimukset
+import FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -270,6 +282,18 @@ open FinnishLaw.Regulations.SisaministerioSaadokset
 open FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
 open FinnishLaw.Regulations.PuolustusministerioSaadokset
 open FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
+open FinnishLaw.Treaties.OikeusministerioSopimukset
+open FinnishLaw.Treaties.TyoJaElinkeinoministerioSopimukset
+open FinnishLaw.Treaties.MaaJaMetsatalousministerioSopimukset
+open FinnishLaw.Treaties.SosiaaliJaTerveysministerioSopimukset
+open FinnishLaw.Treaties.ValtiovarainministerioSopimukset
+open FinnishLaw.Treaties.YmparistoministerioSopimukset
+open FinnishLaw.Treaties.LiikenneJaViestintaministerioSopimukset
+open FinnishLaw.Treaties.UlkoministerioSopimukset
+open FinnishLaw.Treaties.SisaministerioSopimukset
+open FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
+open FinnishLaw.Treaties.PuolustusministerioSopimukset
+open FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2121,5 +2145,116 @@ theorem case162_regulations_expansion_total_is_1000 :
       okm_saadokset_rules_and_registry.1,
       (plm_saadokset_rules_and_registry 0).1,
       vnk_saadokset_rules_and_registry.1]
+
+/-! ## Cases 163–175: 1,000-Statute Orders, Rates & Treaties Expansion (4,780 Finlex Statutes Total!) -/
+
+theorem case163_justice_court_districts_and_eppo :
+    (districtCourtDistrictingDecree .general).sdkNumber = "1021" ∧
+    (districtCourtDistrictingDecree .summaryCivil).sdkNumber = "789" ∧
+    eppoActEffectiveYear = 2021 := by
+  decide
+
+theorem case164_tem_power_reserve_and_adjusted_caps :
+    powerReserveTenderCostWeightPct = 85 ∧
+    adjustedContractorNegligenceFeeInBounds (euros 1702) = true ∧
+    adjustedEqualityCompensationCapCents = euros 17800 ∧
+    securityStockpileProgramme2023Active 2026 = true := by
+  decide
+
+theorem case165_mmm_fisheries_fee_2023_2027_and_stumpage :
+    fisheriesManagementFee2023To2027Cents .calendarYear = euros 47 ∧
+    fisheriesManagementFee2023To2027Cents .sevenDays = euros 16 ∧
+    fisheriesManagementFee2023To2027Cents .singleDay = euros 6 ∧
+    forestryEnvAidStumpagePriceCents .uusimaa = 3856 ∧
+    gameAssocGrantBaseSharePct = 35 := by
+  decide
+
+theorem case166_stm_pension_rates_and_solvency :
+    employeeTyELRate2024Bps false = 715 ∧
+    employeeTyELRate2024Bps true = 865 ∧
+    entrepreneurYELRate2023Bps false = 2410 ∧
+    militaryInjuryFullAnnuityIncomeCapCents = euros 6675 ∧
+    pensionPortfolioTransferSolvencyBps = 3560 ∧
+    nursePrescribingTrainingReimbursementCents = euros 4900 := by
+  decide
+
+theorem case167_vm_base_rates_and_tax_decisions :
+    officialBaseRateSignedBps .h2_2021 = -50 ∧
+    officialBaseRateSignedBps .h2_2023 = 375 ∧
+    averagePrivatePharmacyTurnoverBenchmarkCents 2021 = some (euros 4_000_000) ∧
+    irregularCigarettesTaxValuePer1000Cents = 44495 := by
+  decide
+
+theorem case168_ym_part_ownership_and_env_treaties :
+    partOwnershipSubsidisedInitialSharePct = 15 ∧
+    (environmentalTreatyDecree .kyotoProtocol2005).sdkNumber = "55" ∧
+    (environmentalTreatyDecree .rotterdamPIC2004).sdkNumber = "808" := by
+  decide
+
+theorem case169_lvm_transit_penalty_and_idling_ban :
+    publicTransitPenaltyFare2024Cents .hslHelsinki = euros 100 ∧
+    publicTransitPenaltyFare2024Cents .tampereOrRail = euros 80 ∧
+    motorVehicleIdlingLawful 0 2 = true ∧
+    motorVehicleIdlingLawful (-16) 4 = true ∧
+    motorVehicleIdlingLawful (-15) 3 = false := by
+  decide
+
+theorem case170_um_diplomatic_visa_exemptions :
+    (diplomaticVisaExemptionDecree .india2017).sdkNumber = "759" ∧
+    diplomaticPassportVisaExempt .india2017 true = true ∧
+    diplomaticPassportVisaExempt .india2017 false = false := by
+  decide
+
+theorem case171_sm_border_guard_aid_and_interior_treaties :
+    borderGuardPoliceAidMachineGunCalibreLawful 127 = true ∧
+    borderGuardPoliceAidMachineGunCalibreLawful 128 = false ∧
+    (interiorTreatyDecree .prumTreaty2007).sdkNumber = "664" := by
+  decide
+
+theorem case172_okm_apprenticeship_yki_and_degree_recognition :
+    apprenticeshipDailyBenefitCents true = euros 32 ∧
+    ykiMaxFeeDecreeCents .advanced = euros 119 ∧
+    sportsFacilityGrantRegionalCompetence (euros 700_000) = true ∧
+    foreignDegreeComplementaryStudiesWithinCap 60 180 = true := by
+  decide
+
+theorem case173_plm_varusraha_and_defence_treaties :
+    womensMilitaryEquipmentAllowanceCents 30 = euros 45 ∧
+    defenceExportLicenceDecisionFeeCents = euros 190 ∧
+    (defenceTreatyDecree .nordicMateriel2017).sdkNumber = "160" := by
+  decide
+
+theorem case174_vnk_state_associated_companies_and_decisions :
+    isStateAssociatedCompany 500 true = true ∧
+    isStateAssociatedCompany 1000 false = true ∧
+    swornTranslatorExamChairShareMk + swornTranslatorExamSecShareMk + swornTranslatorExamStateShareMk =
+      swornTranslatorExamTotalMk := by
+  decide
+
+theorem case175_treaties_expansion_total_is_1000 :
+    oikeusministerioSopimuksetStatutes.length +
+    tyoJaElinkeinoministerioSopimuksetStatutes.length +
+    maaJaMetsatalousministerioSopimuksetStatutes.length +
+    sosiaaliJaTerveysministerioSopimuksetStatutes.length +
+    valtiovarainministerioSopimuksetStatutes.length +
+    ymparistoministerioSopimuksetStatutes.length +
+    liikenneJaViestintaministerioSopimuksetStatutes.length +
+    ulkoministerioSopimuksetStatutes.length +
+    sisaministerioSopimuksetStatutes.length +
+    opetusJaKulttuuriministerioSopimuksetStatutes.length +
+    puolustusministerioSopimuksetStatutes.length +
+    valtioneuvostoJaEduskuntaSopimuksetStatutes.length = 1000 := by
+  rw [oikeusministerio_sopimukset_rules_and_registry.1,
+      tem_sopimukset_rules_and_registry.1,
+      mmm_sopimukset_rules_and_registry.1,
+      stm_sopimukset_rules_and_registry.1,
+      vm_sopimukset_rules_and_registry.1,
+      ym_sopimukset_rules_and_registry.1,
+      lvm_sopimukset_rules_and_registry.1,
+      um_sopimukset_rules_and_registry.1,
+      sm_sopimukset_rules_and_registry.1,
+      okm_sopimukset_rules_and_registry.1,
+      (plm_sopimukset_rules_and_registry 0).1,
+      vnk_sopimukset_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

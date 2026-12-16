@@ -1,0 +1,93 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/850/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/850"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/850/ajantasa"/>
+                    <FRBRdate date="2003-10-10" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="850"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/850/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/850/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/850/ajantasa/2003-10-10/fin"/>
+                    <FRBRdate date="2003-10-10" name="dateIssued"/>
+                    <FRBRdate date="2003-10-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20030850"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/850/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/850/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/850/ajantasa/2003-10-10/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2003</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-10-15"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>850/2003</docNumber>
+                <docTitle>Tasavallan presidentin asetus Kirgistanin kanssa Suomen avusta keuhkosairausohjelmalle Kirgistanin Tasavallassa tehdyn sopimuksen voimaansaattamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Tasavallan presidentin päätöksen mukaisesti, joka on tehty ulkomaankauppa- ja kehitysministerin esittelystä, säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Bishkekissä 4 päivänä joulukuuta 2002 Suomen Tasavallan hallituksen ja Kirgistanin Tasavallan hallituksen välillä Suomen avusta keuhkosairausohjelmalle Kirgistanin Tasavallassa tehty sopimus, jonka tasavallan presidentti on hyväksynyt 25 päivänä marraskuuta 2002 ja jonka hyväksymistä koskevat nootit on vaihdettu 15 päivänä syyskuuta 2003, tulee voimaan 15 päivänä lokakuuta 2003 niin kuin siitä on sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sopimuksen määräykset ovat asetuksena voimassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 15 päivänä lokakuuta 2003.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

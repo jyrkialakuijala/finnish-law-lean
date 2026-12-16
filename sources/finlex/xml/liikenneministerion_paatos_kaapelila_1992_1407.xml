@@ -1,0 +1,102 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1407/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1407"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1407/ajantasa"/>
+                    <FRBRdate date="1992-12-18" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1407"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1407/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1407/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1407/ajantasa/1992-12-18/fin"/>
+                    <FRBRdate date="1992-12-18" name="dateIssued"/>
+                    <FRBRdate date="1992-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19921407"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1407/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1407/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1407/ajantasa/1992-12-18/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1992</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1993-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/596">596/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/526">526/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1407/1992</docNumber>
+                <docTitle>Liikenneministeriön päätös kaapelilähetystoiminnan seurannasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Liikenneministeriö on kaapelilähetystoiminnasta 29 päivänä toukokuuta 1987 annetun asetuksen (526/87) 7 §:n nojalla, sellaisena kuin se on 18 päivänä joulukuuta 1992 annetussa asetuksessa (1406/92), antanut seuraavan päätöksen:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Kaapelilähetystoiminnan harjoittajan tulee toimittaa Telehallintokeskukselle Telehallintokeskuksen määräämää lomaketta käyttäen vuosittain ilmoitus lähetystoiminnastaan. Ilmoitus on annettava Telehallintokeskukselle viimeistään kuukauden kuluttua lähetyskauden päättymisestä. Lisäksi kaapelilähetystoiminnan harjoittajan tulee samassa yhteydessä toimittaa Telehallintokeskukselle seloste kuluneen lähetyskauden viikkojen 12 ja 46 ohjelmistosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kaapelilähetystoiminnan harjoittajan tulee toimittaa Telehallintokeskukselle jäljennös edellisen tilikauden tilinpäätöksestään viimeistään kuukauden kuluttua sen vahvistamisesta sekä luettelo luvanhaltijan omistajista, osakkaista tai jäsenistä taikka muista henkilöistä tai yhteisöistä, jotka käyttävät luvanhaltijana olevassa yhteisössä päätösvaltaa 1 päivän tammikuuta kuluvaa vuotta tilanteen mukaisesti, jos luettelossa on tapahtunut muutoksia. Lisäksi kaapelilähetystoiminnan harjoittajan tulee samassa yhteydessä toimittaa Telehallintokeskukselle selvitys ohjelmakanavan tai ohjelma-ajan luovutushinnoista ja muista luovutusehdoista muille ohjelmatoiminnan harjoittajille.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <content>
+                    <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1993.</p>
+                    <p>Tällä päätöksellä kumotaan liikenneministeriön 23 päivänä kesäkuuta 1987 antama päätös kaapelilähetystoiminnan seurannasta (596/87).</p>
+                </content>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

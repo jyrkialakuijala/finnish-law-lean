@@ -1,0 +1,117 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/129/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/129"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/129/ajantasa"/>
+                    <FRBRdate date="1991-01-25" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="129"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/129/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/129/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/129/ajantasa/1991-01-25/fin"/>
+                    <FRBRdate date="1991-01-25" name="dateIssued"/>
+                    <FRBRdate date="1991-01-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19910129"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/129/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/129/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/129/ajantasa/1991-01-25/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1991</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1991-01-30"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1989/917">917/1989</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1991/29">29/1991</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>129/1991</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön päätös kananmunien laatuluokittelusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriö on kananmunien lisähinnasta 10 päivänä tammikuuta 1991 annetun valtioneuvoston päätöksen 
+                    <ref href="/akn/fi/act/statute/1991/29">(29/91) 10 §:n</ref>
+                     3 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Kananmunien ja kananmunavalmisteiden tarkastuksesta annetun asetuksen 
+                                <ref href="/akn/fi/act/statute/1989/866">(866/89) 1 §:ssä</ref>
+                                 tarkoitetun pakkaamon, joka maksaa kananmunien lisähinnasta annetussa valtioneuvoston päätöksessä 
+                                <ref href="/akn/fi/act/statute/1991/29">(29/91)</ref>
+                                 tarkoitettua lisähintaa, on ilmoitettava maatilahallitukselle tuottajille maksetut hinnat ja tuottajilta ostettujen kananmunien määrät tässä päätöksessä määrättyjen laatuluokkien mukaisesti.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Laatuluokkaan 1 A kuuluvat kananmuna-asetuksen 
+                                <ref href="/akn/fi/act/statute/1977/799">(799/77) 4 §:n</ref>
+                                 vaatimukset täyttävät kananmunat lukuunottamatta painoluokkiin alle 45 grammaa ja yli 70 grammaa kuuluvia munia, laatuluokkaan 1 B muut kananmuna-asetuksen 4 §:n vaatimukset täyttävät kananmunat ja laatuluokkaan 2 kananmuna-asetuksen 5 §:n mukaiset kananmunat.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="129/1991">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös tulee voimaan 30 päivänä tammikuuta 1991 ja sitä sovelletaan 1 päivästä helmikuuta 1991 lukien. Tällä päätöksellä kumotaan kananmunien laatuhinnoittelusta 13 päivänä lokakuuta 1989 annettu maa- ja metsätalousministeriön päätös 
+                                <ref href="/akn/fi/act/statute/1989/917">(917/89)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

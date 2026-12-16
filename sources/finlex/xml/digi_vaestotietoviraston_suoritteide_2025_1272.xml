@@ -1,0 +1,780 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1272/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1272"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1272/ajantasa"/>
+                    <FRBRdate date="2025-12-18" name="dateIssued"/>
+                    <FRBRdate date="2025-12-22" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1272"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1272/fin@20260207/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1272/fin@20260207"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1272/ajantasa/2026-03-27/fin"/>
+                    <FRBRdate date="2025-12-18" name="dateIssued"/>
+                    <FRBRdate date="2026-03-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260207"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1272/fin@20260207/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1272/fin@20260207.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1272/ajantasa/2026-03-27/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-12-22" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-01-01"/>
+                    <finlex:dateInForceEnd date="2026-12-31"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/207">207/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-04-01">1.4.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2–5 §:ää sekä liite</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1272/2025</docNumber>
+                <docTitle>Valtiovarainministeriön asetus Digi- ja väestötietoviraston suoritteiden maksuista vuonna 2026</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään valtion maksuperustelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_8">(150/1992) 8 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 348/1994:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa säädetään Digi- ja väestötietoviraston suoritteiden maksullisuudesta, maksuperusteista sekä julkisoikeudellisista suoritteista perittävistä maksuista lukuun ottamatta kiinteistötietojärjestelmän ja julkisen kaupanvahvistajan suoritteita sekä avioliiton esteiden tutkintaa ja avioliittoon vihkimistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Maksuttomat julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Valtion maksuperustelain 5 §:ssä tarkoitettuja Digi- ja väestötietoviraston maksuttomia julkisoikeudellisia suoritteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    uskonnonvapauslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/453">(453/2003)</ref>
+                                     tarkoitetut uskonnollisten yhdyskuntien rekisteröintiin liittyvät tehtävät;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <intro eId="sec_2__subsec_1__para_2__intro">
+                                <p>väestötietojärjestelmän vakiomuotoiset palvelut julkisoikeudellista tietotarvetta varten:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_a">
+                                <num>a.</num>
+                                <content>
+                                    <p>valtioneuvostolle, ministeriöille, valtion virastoille ja laitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_b">
+                                <num>b.</num>
+                                <content>
+                                    <p>tuomioistuimille ja muille lainkäyttöelimille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_c">
+                                <num>c.</num>
+                                <content>
+                                    <p>kunnallisille ja hyvinvointialueiden viranomaisille sekä hyvinvointialueiden yhtymille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_d">
+                                <num>d.</num>
+                                <content>
+                                    <p>eduskunnalle ja sen virastoille ja laitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_e">
+                                <num>e.</num>
+                                <content>
+                                    <p>tasavallan presidentin kanslialle;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_f">
+                                <num>f.</num>
+                                <content>
+                                    <p>Ahvenanmaan maakunnassa toimiville maakunnan, kunnan ja valtion viranomaisille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_g">
+                                <num>g.</num>
+                                <content>
+                                    <p>lakisääteiseen tutkintoon johtavaa koulutusta järjestäville oppilaitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_h">
+                                <num>h.</num>
+                                <content>
+                                    <p>Kansaneläkelaitokselle;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>väestötietojärjestelmän rakennus- ja huoneistotietojen toimittaminen 2 kohdassa tarkoitetuille tahoille julkisoikeudellista tietotarvetta varten Digi- ja väestötietoviraston päätöksen mukaisena vakiomuotoisena poimintapalveluna tai muutostietopalvelun perustietotoimituksena kaksi kertaa kalenterivuoden aikana Digi- ja väestötietoviraston päätöksen mukaisena ajankohtana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    väestötietojärjestelmästä ja Digi- ja väestötietoviraston varmennepalveluista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/661#sec_12">(661/2009) 12 §:n</ref>
+                                     2 momentissa tarkoitetun henkilötunnuksen muuttamista koskevan hakemuksen käsittely;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    sellainen ote tai todistus väestötietojärjestelmästä tai Digi- ja väestötietoviraston eräistä henkilörekistereistä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/1156#sec_8">(1156/2019) 8 §:ssä</ref>
+                                     tarkoitetusta holhousasioiden rekisteristä ja muu niihin verrattava asiakirja, joka annetaan sosiaalisen tuen tai avustuksen hakemista varten;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>edunvalvonnan alkaessa edunvalvojalle ensimmäisen kerran annettava ote holhousasioiden rekisteristä sekä muut kuin 3 ja 4 §:ssä tarkoitetut holhousasioihin liittyvät suoritteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    vanhemmuuslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2022/775">(775/2022)</ref>
+                                     tarkoitetut vanhemmuuden vahvistamista sekä vanhemmuuden tunnustamisen peruuttamista ja kiistämistä koskevat asiat;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    etu- ja sukunimilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2017/946#sec_28">(946/2017) 28 §:ssä</ref>
+                                     tarkoitetut ilmoitus- ja hakemusasiat;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>9)</num>
+                            <intro eId="sec_2__subsec_1__para_9v20260207__introv20260207">
+                                <p>
+                                    hallinnon yhteisistä sähköisen asioinnin tukipalveluista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/571">(571/2016)</ref>
+                                     tarkoitetut luonnollisen henkilön tunnistuspalvelu ja asiointivaltuuspalvelu julkisoikeudellista tietotarvetta varten:
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_av20260207">
+                                <num>a.</num>
+                                <content>
+                                    <p>valtioneuvostolle, ministeriöille, valtion virastoille ja laitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_bv20260207">
+                                <num>b.</num>
+                                <content>
+                                    <p>tuomioistuimille ja muille lainkäyttöelimille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_cv20260207">
+                                <num>c.</num>
+                                <content>
+                                    <p>kunnallisille ja hyvinvointialueiden viranomaisille sekä hyvinvointialueiden yhtymille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_dv20260207">
+                                <num>d.</num>
+                                <content>
+                                    <p>eduskunnalle ja sen virastoille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_ev20260207">
+                                <num>e.</num>
+                                <content>
+                                    <p>tasavallan presidentin kanslialle;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_fv20260207">
+                                <num>f.</num>
+                                <content>
+                                    <p>valtion, kunnan, kuntayhtymän, hyvinvointialueen tai hyvinvointiyhtymän yksin tai yhdessä suoraan tai välillisesti täysin omistamille yhteisöille sekä mainittujen yhteisöjen yksin tai yhdessä perustamille säätiöille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_gv20260207">
+                                <num>g.</num>
+                                <content>
+                                    <p>Ahvenanmaan maakunnassa toimiville maakunnan, kunnan ja valtion viranomaisille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_hv20260207">
+                                <num>h.</num>
+                                <content>
+                                    <p>valtion liikelaitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_iv20260207">
+                                <num>i.</num>
+                                <content>
+                                    <p>itsenäisille julkisoikeudellisille laitoksille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_9v20260207__subpara_jv20260207">
+                                <num>j.</num>
+                                <content>
+                                    <p>niille julkista hallintotehtävää hoitaville yhteisöille tai lakisääteiseen tutkintoon johtavan koulutuksen järjestämisluvan saaneille yhteisöille, joiden toiminta perustuu pääosin valtion tai kunnan taikka niiden yhteiseen rahoitukseen.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Maksulliset julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Valtion maksuperustelain 6 §:ssä tarkoitettuja Digi- ja väestötietoviraston omakustannusarvon mukaisia maksullisia julkisoikeudellisia suoritteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    julkisesta notaarista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/420">(420/2014)</ref>, vekselilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1932/242">(242/1932)</ref>, shekkilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1932/244">(244/1932)</ref>
+                                     tai muun säädöksen perusteella annettavat julkisen notaarin suoritteet;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    avioliittolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1929/234#sec_35">(234/1929) 35 §:ssä</ref>
+                                     tarkoitetun avio-oikeuden poistamista koskevan ilmoituksen, 43 §:ssä tarkoitetun avioehtosopimuksen, 104 §:ssä tarkoitetun osituskirjan, 103 d §:ssä tarkoitetun avio-oikeuden vanhentumista koskevan sopimuksen sekä 127 §:ssä tarkoitetun aviovarallisuussuhteeseen sovellettavaa lakia koskevan sopimuksen rekisteröinti;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    avopuolisoiden yhteistalouden purkamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/26#sec_11">(26/2011) 11 §:n</ref>
+                                     mukainen omaisuuden erottelukirjan taikka hyvitystä koskevan sopimuksen tai muun asiakirjan rekisteröinti;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    lahjanlupauslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1947/625#sec_6">(625/1947) 6 §:n</ref>
+                                     mukainen lahjoitusta koskevan ilmoituksen rekisteröinti;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    ulosottokaaren 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/705#chp_4__sec_81">(705/2007) 4 luvun 81 §:n</ref>
+                                     mukainen perinnöstä luopumisilmoituksen tallettaminen;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    muita kuin alaikäisiä päämiehiä koskevat holhoustoimesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/442">(442/1999)</ref>, jäljempänä holhoustoimilaki, 56 §:ssä tarkoitetut tilintarkastukset;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>muut kuin 2 §:n 8 kohdassa tarkoitetut etu- ja sukunimilain mukaiset hakemusasiat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <intro eId="sec_3__subsec_1__para_8__intro">
+                                <p>seuraavat varmenteita koskevat suoritteet:</p>
+                            </intro>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_a">
+                                <num>a.</num>
+                                <content>
+                                    <p>
+                                        henkilökorttilain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2016/663#sec_3">(663/2016) 3 §:n</ref>
+                                         1 momentissa ja 5 §:n 1 momentissa tarkoitettujen varmenteiden myöntäminen henkilökortille ja siihen liittyvän sirualustan tuottaminen;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_b">
+                                <num>b.</num>
+                                <content>
+                                    <p>
+                                        henkilökorttilain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2016/663#sec_5b">(663/2016) 5 b §:n</ref>
+                                         3 momentissa tarkoitettujen varmenteiden luominen henkilökortille;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_c">
+                                <num>c.</num>
+                                <content>
+                                    <p>
+                                        passilain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2006/671#sec_5c">(671/2006) 5 c §:n</ref>
+                                         2 momentissa tarkoitettujen varmenteiden luominen passille;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_d">
+                                <num>d.</num>
+                                <content>
+                                    <p>
+                                        ulkomaalaislain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2004/301#sec_32">(301/2004) 32 §:ssä</ref>
+                                         tarkoitettujen varmenteiden luominen viisumille;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_e">
+                                <num>e.</num>
+                                <content>
+                                    <p>ulkomaalaislain 33 b §:n 2 momentissa tarkoitettujen varmenteiden luominen oleskelulupakortille ja oleskelukortille;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_f">
+                                <num>f.</num>
+                                <content>
+                                    <p>ulkomaalaislain 133 a §:ssä tarkoitettujen varmenteiden luominen muukalaispassille ja pakolaisen matkustusasiakirjalle;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_8__subpara_g">
+                                <num>g.</num>
+                                <content>
+                                    <p>
+                                        sosiaali- ja terveydenhuollon asiakastietojen käsittelystä annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2023/703#sec_65">(703/2023) 65 §:n</ref>
+                                         3 momentissa tarkoitettujen varmenteiden luominen sosiaali- ja terveydenhuollon toimikortille ja muulle tekniselle alustalle;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>muut kuin vakiomuotoiset väestötietopalvelut 2 §:n 2 kohdassa tarkoitetuille tahoille julkisoikeudellista tietotarvetta varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>väestötietopalvelut muille julkisoikeudellisille yhteisöille kuin 2 §:n 2 kohdassa tarkoitetuille julkisoikeudellisille yhteisöille lakiin tai asetukseen perustuvaa julkisoikeudellista tietotarvetta varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>väestötietopalvelut yrityksille ja yhteisöille lakiin tai asetukseen perustuvaa julkisoikeudellista tietotarvetta varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>väestötietojärjestelmästä annettavat yksittäiset otteet, todistukset ja muut niihin verrattavat asiakirjat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>
+                                    tiettyjen yleisten asiakirjojen esittämistä koskevan Euroopan parlamentin ja neuvoston asetuksen soveltamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2018/1161#sec_3">(1161/2018) 3 §:ssä</ref>
+                                     tarkoitettu monikielinen vakiolomake;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>holhousasioiden rekisteristä ja Digi- ja väestötietoviraston eräistä henkilörekistereistä annetun lain 4 §:ssä tarkoitetusta avioehtoasioiden rekisteristä teknisen rajapinnan välityksellä luovutetut tiedot valtion tai kunnan viranomaisille, yhteisöille tai elinkeinonharjoittajille;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>ote vihkimisoikeusrekisteristä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>
+                                    vaalilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1998/714#sec_23">(714/1998) 23 §:ssä</ref>
+                                     tarkoitetut vaalitietojärjestelmän äänioikeusrekisteristä annettavat otteet;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>holhousasioiden rekisteristä lakiin tai asetukseen perustuvaan käyttötarkoitukseen annettava ote;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>Digi- ja väestötietoviraston eräistä henkilörekistereistä annetun lain 4 §:ssä tarkoitetusta avioehtoasioiden rekisteristä, 4 a §:ssä tarkoitetusta avio-oikeusasioiden rekisteristä, 5 §:ssä tarkoitetusta avoliittoasioiden rekisteristä tai 6 §:ssä tarkoitetusta lahjoitusasioiden rekisteristä kopio tai tuloste niihin liittyvästä asiakirjasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>
+                                    aikuisten kansainvälisestä suojelusta tehdyn yleissopimuksen lainsäädännön alaan kuuluvien määräysten voimaansaattamisesta ja sopimuksen soveltamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute/2010/779">(779/2010) 10 §:n</ref>
+                                     mukainen todistus edunvalvojan asemasta ja valtuuksista; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>
+                                    toimivallasta, sovellettavasta laista, toimenpiteiden tunnustamisesta ja täytäntöönpanosta sekä yhteistyöstä vanhempainvastuuseen ja lasten suojeluun liittyvissä asioissa tehdyn yleissopimuksen lainsäädännön alaan kuuluvien määräysten voimaansaattamisesta ja sopimuksen soveltamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/435#sec_12">(435/2009) 12 §:n</ref>
+                                     mukainen todistus edunvalvojan tai huoltajan asemasta ja valtuuksista; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_21v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>21)</num>
+                            <content>
+                                <p>peruuttamaton ja käyttämätön ajanvaraus Digi- ja väestötietoviraston palvelussa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_22v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>22)</num>
+                            <content>
+                                <p>hallinnon yhteisistä sähköisen asioinnin tukipalveluista annetussa laissa tarkoitettu asiointivaltuuspalvelu muille kuin 2 §:n 9 kohdassa tarkoitetuille toimijoille.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Julkisen notaarin suorittamasta tallelokeron avaamisesta ja sulkemisesta tai muusta toimenpiteestä aiheutuvat matkakustannukset korvataan julkiselle notaarille valtion varoista matkustussäännön mukaan, jos asiassa vastaavasti peritään matkakustannukset valtiolle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetuista suoritteista peritään liitteen mukaiset kiinteät maksut tai, jollei suoritetta ole maksutaulukossa mainittu, tapauskohtaisesti erikseen määrättävät maksut. Sähköisen lääkemääräyksen ja muiden valtakunnallisten tietojärjestelmäpalvelujen käyttömaksuista ja Digi- ja väestötietovirastolle maksettavasta osuudesta käyttömaksujen tuotosta varmennepalvelukustannusten kattamiseksi säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Alennetun omakustannusarvon mukaiset julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Digi- ja väestötietovirasto perii väestötietojärjestelmästä ja Digi- ja väestötietoviraston varmennepalveluista annetun lain 72 §:n 2 momentin perusteella vain suoritteen luovuttamisesta aiheutuneet tietojenkäsittelykustannukset sekä tietopalvelua koskevien järjestelmien, ohjelmien ja sovellusten valmistamisesta ja ylläpidosta aiheutuneet pääoma- ja korkokustannukset luovutettaessa henkilötiedot evankelis-luterilaisen kirkon ja ortodoksisen kirkon seurakunnille jäsenrekisterin ylläpitoa ja erikseen säädettyjä viranomaistehtäviä varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>
+                                Valtion maksuperustelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_6">(150/1992) 6 §:n</ref>
+                                 3 momentissa tarkoitettuja maksullisia julkisoikeudellisia suoritteita, joista Digi- ja väestötietovirasto perii oheisen liitteen maksutaulukon mukaisen omakustannusarvoa alemman kiinteän maksun, ovat:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>holhoustoimilain 12 ja 15–17 §:n mukaiset edunvalvontaa koskevat päätökset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    edunvalvontavaltuutuksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/648#sec_24">(648/2007) 24 §:n</ref>
+                                     mukainen edunvalvontavaltuutuksen vahvistamista koskeva päätös ja 28 §:n mukainen edunvalvontavaltuutuksen peruuttamisen vahvistamista koskeva päätös;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>edunvalvontaan liittyvät käräjäoikeudelle tehtävät hakemukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>alaikäisiä päämiehiä koskevat holhoustoimilain 56 §:ssä tarkoitetut tilintarkastukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    päätös hakemukseen vihkimisoikeudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/1157#sec_2">(1157/2019) 2 §:n</ref>
+                                     nojalla;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    perintökaaren 
+                                    <ref href="/akn/fi/act/statute-consolidated/1965/40#chp_20__sec_9a">(40/1965) 20 luvun 9 a §:ssä</ref>
+                                     tarkoitettu perukirjan osakastietojen vahvistaminen;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    perintöasioista annetun Euroopan parlamentin ja neuvoston asetuksen soveltamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/682#sec_3">(682/2015) 3 §:ssä</ref>
+                                     tarkoitettu eurooppalainen perintötodistus;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_8v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>8)</num>
+                            <content>
+                                <p>päätös holhoustoimilain 35 §:ssä tarkoitetussa lupa-asiassa ja 36 §:n 2 momentissa tarkoitetussa hyväksymistä koskevassa asiassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>holhoustoimilain 40 §:n mukaisen omaisuudenhoitosuunnitelman vahvistaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>holhousviranomaisen lupa holhoustoimilain 53 §:n 2 momentin mukaisessa menettelyssä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Liiketaloudellisin perustein hinnoitellut suoritteet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Valtion maksuperustelain 7 §:ssä tarkoitettuja Digi- ja väestötietoviraston liiketaloudellisin perustein hinnoiteltuja suoritteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>muut kuin 2–4 §:ssä tarkoitetut väestötietopalvelut ja 3 §:ssä tarkoitetut sähköisen asioinnin varmennepalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    muu julkaisutoiminta kuin sellaiset viranomaisten toiminnan julkisuudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>
+                                     nojalla maksuttomat julkaisut, jotka kuuluvat viranomaisen neuvonta-, kuulemis- tai tiedotusvelvoitteen piiriin;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>muut kuin 2–4 §:ssä tarkoitetut asiakirjat tai niiden jäljennökset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tietojen tai asiakirjojen lähettämisestä ja postittamisesta aiheutuvat lisäpalvelut, jollei liitteessä olevasta maksutaulukosta muuta johdu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>Digi- ja väestötietoviraston hallinnassa olevien tilojen ja laitteiden käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>väestötietojärjestelmästä ja Digi- ja väestötietoviraston varmennepalveluista annetun lain 69 a §:ssä tarkoitettu ulkomaan kansalaisen tunnistuspalvelu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tilaukseen perustuvat asiantuntijapalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    vahvasta sähköisestä tunnistamisesta ja sähköisistä luottamuspalveluista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/617">(617/2009)</ref>
+                                     tarkoitettuun sähköiseen tunnistusvälineeseen liittyvät henkilön tunnistetietojen luovutukset;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9v20260207" finlex:originalVersion="@20260207" finlex:originalVersionLabel="27.3.2026/207">
+                            <num>9)</num>
+                            <content>
+                                <p>hallinnon yhteisistä sähköisen asioinnin tukipalveluista annetussa laissa tarkoitettu luonnollisen henkilön tunnistuspalvelu muille kuin 2 §:n 9 kohdassa tarkoitetuille toimijoille.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentin 1 kohdassa tarkoitetuista väestötietopalveluista perittävä hinta määrätään niin, että se vastaa suoritteen verotonta omakustannusarvoa, jos kyse on tieteellistä tutkimusta varten annettavista palveluista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentin 6 kohdassa tarkoitetusta ulkomaan kansalaisen tunnistuspalvelusta perittävä hinta määrätään niin, että se vastaa suoritteen verotonta omakustannusarvoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Holhoussuoritteita koskevista maksuista vapautuminen	</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Maksua tilintarkastuksesta, käräjäoikeudelle tehtävästä hakemuksesta, edunvalvonnan määräämisestä holhoustoimilain 12 §:n mukaisesti tai holhoustoimilain 15–17 §:n mukaisesta edunvalvojan tehtävää koskevasta päätöksestä ei peritä, jos päämiehien nettotulot rahana annetut sosiaaliset etuudet mukaan luettuina ovat vähemmän kuin 11 720 euroa vuodessa. Nettotulolla tarkoitetaan tuloa, joka saadaan vähentämällä päämiehen tuloista ennakonpidätyksen tai ennakonkannon mukainen vero ja siihen mahdollisesti liittyvät työntekijän lakisääteiset maksut.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa säädettyä ei sovelleta, jos kysymys on holhoustoimilain 10 §:n 1–3 kohdassa tarkoitetusta edunvalvonnasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Julkisuuslain perusteella annettavat suoritteet</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Viranomaisten toiminnan julkisuudesta annetun lain 34 §:n 2 momentissa tarkoitetusta tiedon esille hakemisesta sekä 3 momentissa tarkoitetusta tiedon antamisesta kopiona tai tulosteena perittävistä maksuista päättää Digi- ja väestötietovirasto noudattaen, mitä mainitussa pykälässä säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="1272/2025">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026 ja on voimassa 31 päivään joulukuuta 2026.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Suoritteesta, jota koskeva asia on tullut vireille ennen tämän asetuksen voimaantuloa, peritään maksu tämän asetuksen voimaan tullessa voimassa olleiden säännösten mukaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/8448.pdf">Liite: MAKSUTAULUKKO</a>
+                            <ref href="#entryIntoForce_20260207">(27.3.2026/207)</ref>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20260207" name="entryIntoForce">
+                    <heading>27.3.2026/207:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

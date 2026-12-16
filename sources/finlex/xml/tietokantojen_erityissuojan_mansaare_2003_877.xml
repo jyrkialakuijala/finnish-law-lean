@@ -1,0 +1,96 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/877/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/877"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/877/ajantasa"/>
+                    <FRBRdate date="2003-10-22" name="dateIssued"/>
+                    <FRBRdate date="2003-10-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="877"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/877/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/877/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/877/ajantasa/2003-10-22/fin"/>
+                    <FRBRdate date="2003-10-22" name="dateIssued"/>
+                    <FRBRdate date="2003-10-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20030877"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/877/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/877/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/877/ajantasa/2003-10-22/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2003-10-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2003</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-11-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>877/2003</docNumber>
+                <docTitle>Valtioneuvoston asetus tietokantojen erityissuojan soveltamisesta Mansaaresta peräisin oleviin suojan kohteisiin</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti, joka on tehty opetusministeriön esittelystä, säädetään: </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tekijänoikeuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1961/404#sec_49">(404/1961) 49 §:n</ref>
+                                 1 momentin 2 kohdan säännöksiä sovelletaan työhön, jonka valmistajalla on vakinainen asuinpaikka Mansaaressa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tekijänoikeuslain 49 §:n 1 momentin 2 kohdan säännöksiä sovelletaan myös työhön, jonka valmistaja on Mansaaren lainsäädännön mukaisesti perustettu yhtiö tai elinkeinonharjoittaja, jonka kotipaikka, keskushallinto tai pääasiallinen toimipaikka on Mansaaressa. Jos tällaisella yhtiöllä tai elinkeinonharjoittajalla on ainoastaan kotipaikka Mansaaressa, sovelletaan 49 §:n 1 momentin 2 kohdan säännöksiä vain, jos sen toimilla on todellinen ja jatkuva yhteys Mansaaren talouteen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="877/2003">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2003.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,94 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/579/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/579"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/579/ajantasa"/>
+                    <FRBRdate date="2008-08-29" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="579"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/579/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/579/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/579/ajantasa/2008-08-29/fin"/>
+                    <FRBRdate date="2008-08-29" name="dateIssued"/>
+                    <FRBRdate date="2008-08-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20080579"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/579/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/579/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/579/ajantasa/2008-08-29/fin/xml"/>
+                    <FRBRdate date="2026-05-20" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-09-07"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sopimus on saatavissa ulkoasiainministeriössä</finlex:noteEditorial>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>579/2008</docNumber>
+                <docTitle>Tasavallan presidentin asetus Itä-Afrikan yhteisön kanssa Suomen tuesta Itä-Afrikan yhteisön kumppanuusrahastolle sekä yhteistyöstä alueellisen työterveys ja -turvallisuushankkeen toteutuksessa tehdyn sopimuksen voimaansaattamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Tasavallan presidentin päätöksen mukaisesti, joka on tehty ulkoasiainministeriön toimialaan kuuluvia asioita käsittelemään määrätyn ulkomaankauppa- ja kehitysministerin esittelystä, säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suomen tasavallan hallituksen ja Itä-Afrikan yhteisön välillä Suomen tuesta Itä-Afrikan yhteisön kumppanuusrahastolle sekä yhteistyöstä alueellisen työterveys ja -turvallisuushankkeen toteutuksessa Dar es Salaamissa 7 päivänä elokuuta 2008 tehty sopimus, jonka tasavallan presidentti on hyväksynyt 30 päivänä toukokuuta 2008, tulee voimaan 7 päivänä syyskuuta 2008 niin kuin siitä on sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sopimuksen määräykset ovat asetuksena voimassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 7 päivänä syyskuuta 2008.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -174,6 +174,18 @@ open FinnishLaw.Regulations.SisaministerioSaadokset
 open FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
 open FinnishLaw.Regulations.PuolustusministerioSaadokset
 open FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
+open FinnishLaw.Treaties.OikeusministerioSopimukset
+open FinnishLaw.Treaties.TyoJaElinkeinoministerioSopimukset
+open FinnishLaw.Treaties.MaaJaMetsatalousministerioSopimukset
+open FinnishLaw.Treaties.SosiaaliJaTerveysministerioSopimukset
+open FinnishLaw.Treaties.ValtiovarainministerioSopimukset
+open FinnishLaw.Treaties.YmparistoministerioSopimukset
+open FinnishLaw.Treaties.LiikenneJaViestintaministerioSopimukset
+open FinnishLaw.Treaties.UlkoministerioSopimukset
+open FinnishLaw.Treaties.SisaministerioSopimukset
+open FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
+open FinnishLaw.Treaties.PuolustusministerioSopimukset
+open FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -973,7 +985,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioSaadoksetStatutes ++ ymparistoministerioSaadoksetStatutes ++
   liikenneJaViestintaministerioSaadoksetStatutes ++ ulkoministerioSaadoksetStatutes ++
   sisaministerioSaadoksetStatutes ++ opetusJaKulttuuriministerioSaadoksetStatutes ++
-  puolustusministerioSaadoksetStatutes ++ valtioneuvostoJaEduskuntaSaadoksetStatutes
+  puolustusministerioSaadoksetStatutes ++ valtioneuvostoJaEduskuntaSaadoksetStatutes ++
+  oikeusministerioSopimuksetStatutes ++ tyoJaElinkeinoministerioSopimuksetStatutes ++
+  maaJaMetsatalousministerioSopimuksetStatutes ++ sosiaaliJaTerveysministerioSopimuksetStatutes ++
+  valtiovarainministerioSopimuksetStatutes ++ ymparistoministerioSopimuksetStatutes ++
+  liikenneJaViestintaministerioSopimuksetStatutes ++ ulkoministerioSopimuksetStatutes ++
+  sisaministerioSopimuksetStatutes ++ opetusJaKulttuuriministerioSopimuksetStatutes ++
+  puolustusministerioSopimuksetStatutes ++ valtioneuvostoJaEduskuntaSopimuksetStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1335,6 +1353,20 @@ def main : IO Unit := do
   IO.println s!"157. OKM Säädökset ({opetusJaKulttuuriministerioSaadoksetStatutes.length} statutes): 2027 upper-sec unit price = {formatEuroCents upperSecondaryUnitPrice2027Cents} | 5/5/10 study circle ok = {statutoryStudyCircleEligible 5 5 10}"
   IO.println s!"158. PLM Säädökset ({puolustusministerioSaadoksetStatutes.length} statutes): 2025 5-day confinement comp = {formatEuroCents (militaryDisciplinaryCompensation2025Cents (.confinementDays 5))}"
   IO.println s!"159. VNK & Eduskunta Säädökset ({valtioneuvostoJaEduskuntaSaadoksetStatutes.length} statutes): EU Affairs Committee 3y/17 ok = {euAffairsCommitteeValid 3 17} | Grant Board = {authorsTranslatorsGrantBoardTotalMembers} members"
+
+  -- 160–171. Ring 22: 1,000-Statute Orders, Rates & Treaties Expansion (4,780 Finlex Statutes Total!)
+  IO.println s!"160. OM Sopimukset ({oikeusministerioSopimuksetStatutes.length} statutes): general district court decree = {(districtCourtDistrictingDecree .general).sdkNumber}/{(districtCourtDistrictingDecree .general).year} | EPPO active = {eppoActEffectiveYear}"
+  IO.println s!"161. TEM Sopimukset ({tyoJaElinkeinoministerioSopimuksetStatutes.length} statutes): power reserve cost weight = {powerReserveTenderCostWeightPct}% | 2023–28 stockpile active 2026 = {securityStockpileProgramme2023Active 2026}"
+  IO.println s!"162. MMM Sopimukset ({maaJaMetsatalousministerioSopimuksetStatutes.length} statutes): 2023–27 annual fishing fee = {formatEuroCents (fisheriesManagementFee2023To2027Cents .calendarYear)} | Uusimaa stumpage = {formatEuroCents (forestryEnvAidStumpagePriceCents .uusimaa)}/m³"
+  IO.println s!"163. STM Sopimukset ({sosiaaliJaTerveysministerioSopimuksetStatutes.length} statutes): 2024 employee TyEL = {employeeTyELRate2024Bps false} bps (age 53–62: {employeeTyELRate2024Bps true} bps) | solvency transfer = {pensionPortfolioTransferSolvencyBps} bps"
+  IO.println s!"164. VM Sopimukset ({valtiovarainministerioSopimuksetStatutes.length} statutes): H2 2023 base rate = {officialBaseRateSignedBps .h2_2023} bps | cigarette tax value = {formatEuroCents irregularCigarettesTaxValuePer1000Cents}/1000"
+  IO.println s!"165. YM Sopimukset ({ymparistoministerioSopimuksetStatutes.length} statutes): subsidised part-ownership share = {partOwnershipSubsidisedInitialSharePct}% | Kyoto decree = {(environmentalTreatyDecree .kyotoProtocol2005).sdkNumber}/{(environmentalTreatyDecree .kyotoProtocol2005).year}"
+  IO.println s!"166. LVM Sopimukset ({liikenneJaViestintaministerioSopimuksetStatutes.length} statutes): 2024 HSL penalty fare = {formatEuroCents (publicTransitPenaltyFare2024Cents .hslHelsinki)} | -16°C 4-min idling ok = {motorVehicleIdlingLawful (-16) 4}"
+  IO.println s!"167. UM Sopimukset ({ulkoministerioSopimuksetStatutes.length} statutes): India dipl. visa exempt decree = {(diplomaticVisaExemptionDecree .india2017).sdkNumber}/{(diplomaticVisaExemptionDecree .india2017).year} | exempt w/ dipl. passport = {diplomaticPassportVisaExempt .india2017 true}"
+  IO.println s!"168. SM Sopimukset ({sisaministerioSopimuksetStatutes.length} statutes): 12.7mm Border Guard aid cap ok = {borderGuardPoliceAidMachineGunCalibreLawful 127} | Prüm decree = {(interiorTreatyDecree .prumTreaty2007).sdkNumber}/{(interiorTreatyDecree .prumTreaty2007).year}"
+  IO.println s!"169. OKM Sopimukset ({opetusJaKulttuuriministerioSopimuksetStatutes.length} statutes): apprenticeship daily+family = {formatEuroCents (apprenticeshipDailyBenefitCents true)} | YKI advanced max = {formatEuroCents (ykiMaxFeeDecreeCents .advanced)}"
+  IO.println s!"170. PLM Sopimukset ({puolustusministerioSopimuksetStatutes.length} statutes): 30d varusraha = {formatEuroCents (womensMilitaryEquipmentAllowanceCents 30)} | export licence fee = {formatEuroCents defenceExportLicenceDecisionFeeCents}"
+  IO.println s!"171. VNK & Eduskunta Sopimukset ({valtioneuvostoJaEduskuntaSopimuksetStatutes.length} statutes): designated <10% associated co = {isStateAssociatedCompany 500 true} | translator exam fee split = {swornTranslatorExamTotalMk} mk"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

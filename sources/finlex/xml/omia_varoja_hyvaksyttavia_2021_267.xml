@@ -1,0 +1,98 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/267/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/267"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/267/ajantasa"/>
+                    <FRBRdate date="2021-03-31" name="dateIssued"/>
+                    <FRBRdate date="2021-03-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="267"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/267/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/267/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/267/ajantasa/2021-03-31/fin"/>
+                    <FRBRdate date="2021-03-31" name="dateIssued"/>
+                    <FRBRdate date="2021-03-31" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20210267"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/267/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/267/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/267/ajantasa/2021-03-31/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2021-03-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2021</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-04-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/1194">1194/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>267/2021</docNumber>
+                <docTitle>Valtiovarainministeriön asetus omia varoja ja hyväksyttäviä velkoja koskevan vähimmäisvaatimusta täydentävän vaatimuksen laskemiseksi velkojen ja omien varojen kokonaismäärästä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2014/1194#chp_8__sec_7b">(1194/2014) 8 luvun 7 b §:n</ref>
+                     4 momentin nojalla, sellaisena kuin se on laissa 234/2021:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 8 luvun 7 b §:n 4 momentissa säädetyn vähimmäisvaatimusta täydentävän vaatimuksen osuus velkojen ja omien varojen kokonaismäärästä lasketaan kaavalla ((1-X1/X2) x 8 prosenttia velkojen ja omien varojen kokonaismäärästä, jossa X1 on 3,5 prosenttia Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 575/2013 luottolaitosten ja sijoituspalveluyritysten vakavaraisuusvaatimuksista ja asetuksen (EU) N:o 648/2012 muuttamisesta annetun asetuksen (<i>EU:n vakavaraisuusasetus</i>) 92 artiklan 3 kohdan mukaisesti lasketusta kokonaisriskin määrästä ja X2 summa kokonaislisäpääomavaatimuksesta ja 18 prosenttia kyseisen artiklan mukaisesti lasketusta kokonaisriskin määrästä. EU:n vakavaraisuusasetuksen 92 artiklan 3 kohtaa sovellettaessa tulee lisäksi huomioida mahdolliset asetuksen 72 b artiklan 3 kohdassa säädetyt vähennykset.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="267/2021">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
