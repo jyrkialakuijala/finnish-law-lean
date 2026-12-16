@@ -150,6 +150,18 @@ open FinnishLaw.Ministries.Sisaministerio
 open FinnishLaw.Ministries.OpetusJaKulttuuriministerio
 open FinnishLaw.Ministries.Puolustusministerio
 open FinnishLaw.Ministries.ValtioneuvostoJaEduskunta
+open FinnishLaw.Decrees.OikeusministerioAsetukset
+open FinnishLaw.Decrees.TyoJaElinkeinoministerioAsetukset
+open FinnishLaw.Decrees.MaaJaMetsatalousministerioAsetukset
+open FinnishLaw.Decrees.SosiaaliJaTerveysministerioAsetukset
+open FinnishLaw.Decrees.ValtiovarainministerioAsetukset
+open FinnishLaw.Decrees.YmparistoministerioAsetukset
+open FinnishLaw.Decrees.LiikenneJaViestintaministerioAsetukset
+open FinnishLaw.Decrees.UlkoministerioAsetukset
+open FinnishLaw.Decrees.SisaministerioAsetukset
+open FinnishLaw.Decrees.OpetusJaKulttuuriministerioAsetukset
+open FinnishLaw.Decrees.PuolustusministerioAsetukset
+open FinnishLaw.Decrees.ValtioneuvostoJaEduskuntaAsetukset
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -937,7 +949,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioStatutes ++ ymparistoministerioStatutes ++
   liikenneJaViestintaministerioStatutes ++ ulkoministerioStatutes ++
   sisaministerioStatutes ++ opetusJaKulttuuriministerioStatutes ++
-  puolustusministerioStatutes ++ valtioneuvostoJaEduskuntaStatutes
+  puolustusministerioStatutes ++ valtioneuvostoJaEduskuntaStatutes ++
+  oikeusministerioAsetuksetStatutes ++ tyoJaElinkeinoministerioAsetuksetStatutes ++
+  maaJaMetsatalousministerioAsetuksetStatutes ++ sosiaaliJaTerveysministerioAsetuksetStatutes ++
+  valtiovarainministerioAsetuksetStatutes ++ ymparistoministerioAsetuksetStatutes ++
+  liikenneJaViestintaministerioAsetuksetStatutes ++ ulkoministerioAsetuksetStatutes ++
+  sisaministerioAsetuksetStatutes ++ opetusJaKulttuuriministerioAsetuksetStatutes ++
+  puolustusministerioAsetuksetStatutes ++ valtioneuvostoJaEduskuntaAsetuksetStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1270,7 +1288,21 @@ def main : IO Unit := do
   IO.println s!"132. Sisäministeriö ({sisaministerioStatutes.length} acts): >300k shots centre = {isShootingSportsCentre 300001 true} | 50 ha enclave ok = {municipalEnclaveTransferEligible 50 false}"
   IO.println s!"133. Opetus- ja kulttuuriministeriö ({opetusJaKulttuuriministerioStatutes.length} acts): 80% archive subsidy cap = {formatEuroCents (maxPrivateArchiveSubsidyCents (euros 10000))} | max 40 trial providers ok = {vocationalSteeringTrialCapMet 40}"
   IO.println s!"134. Puolustusministeriö ({puolustusministerioStatutes.length} acts): 12-mo security expropriation ban ok = {securityExpropriationTempBanValid 12} | reservist pay diff = {formatEuroCents (stateEmployeeReservistPayDifferentialCents (euros 3000) (euros 500))}"
-  IO.println s!"135. Valtioneuvosto & Eduskunta ({valtioneuvostoJaEduskuntaStatutes.length} acts): 12-mo ministerial cooling-off (738/2026) = {ministerialCoolingOffActApplies2026 12} | 14d security zone ok = {tempParliamentOrGovSecurityZoneValid 14}"    
+  IO.println s!"135. Valtioneuvosto & Eduskunta ({valtioneuvostoJaEduskuntaStatutes.length} acts): 12-mo ministerial cooling-off (738/2026) = {ministerialCoolingOffActApplies2026 12} | 14d security zone ok = {tempParliamentOrGovSecurityZoneValid 14}"
+
+  -- 136–147. Ring 20: 1,000-Decree All-Ministries Expansion (2,780 Finlex Statutes Total!)
+  IO.println s!"136. OM Asetukset ({oikeusministerioAsetuksetStatutes.length} decrees): complex debt-liquidator max fee = {formatEuroCents (maxDebtLiquidatorComplexFeeCents (euros 1000))} | Language Board quorum = {languageBoardHasQuorum true 12 6}"
+  IO.println s!"137. TEM Asetukset ({tyoJaElinkeinoministerioAsetuksetStatutes.length} decrees): 25% circular invest grant = {formatEuroCents (maxCircularEconomyGrantCents true (euros 100000))} | >50 bar·L vessel = {simplePressureVesselEssentialSafetyApplies 51}"
+  IO.println s!"138. MMM Asetukset ({maaJaMetsatalousministerioAsetuksetStatutes.length} decrees): 1,000 m² P3 barn ok = {p3LivestockFireCompartmentCompliant 1000} | small bioenergy cap = {formatEuroCents (maxBioenergyGrantCents .small (euros 100000))}"
+  IO.println s!"139. STM Asetukset ({sosiaaliJaTerveysministerioAsetuksetStatutes.length} decrees): 300 GHz EMF scope = {emfDecreeScopeApplies 300} | Mela EEA residency ok = {melaBoardEEAResidenceCompliant 10 5}"
+  IO.println s!"140. VM Asetukset ({valtiovarainministerioAsetuksetStatutes.length} decrees): 10M € real estate needs Ministry = {stateRealEstateAcquisitionRequiresMinistry (euros 10_000_000)} | Supreme Court AML PEP = {isFinnishAMLPEP .supremeCourtJustice}"
+  IO.println s!"141. YM Asetukset ({ymparistoministerioAsetuksetStatutes.length} decrees): 1200/1500/400mm entrance ok = {accessibleEntranceCompliant 1200 1500 400} | 95% tyre recovery = {wasteTyreRecoveryTargetMet 95 100}"
+  IO.println s!"142. LVM Asetukset ({liikenneJaViestintaministerioAsetuksetStatutes.length} decrees): 94.0 MHz FM band = {inFinnishAnalogFMBandTenthsMHz 940} | 50% ship loan cap = {formatEuroCents (maxSubsidisedShipLoanCents (euros 10_000_000))}"
+  IO.println s!"143. UM Asetukset ({ulkoministerioAsetuksetStatutes.length} decrees): Dev Policy quorum = {devPolicyCommitteeHasQuorum true 20 10} | April dual-use report (172/2026) timely = {dualUseGlobalLicenceReportTimely2026 4}"
+  IO.println s!"144. SM Asetukset ({sisaministerioAsetuksetStatutes.length} decrees): 2% / 500m shelter ok = {civilDefenceShelterCompliant 30 1500 500} | 200-person event rescue plan = {publicEventRescuePlanRequired 200}"
+  IO.println s!"145. OKM Asetukset ({opetusJaKulttuuriministerioAsetuksetStatutes.length} decrees): 7 joint-app choices ok = {jointPostBasicApplicationChoicesValid 7} | abroad school cap = {formatEuroCents (abroadFinnishSchoolTuitionCapCents false)}"
+  IO.println s!"146. PLM Asetukset ({puolustusministerioAsetuksetStatutes.length} decrees): Yr-1 cadet 46% per diem = {formatEuroCents (defenceUniversityCadetAllowanceCents false (euros 50))} | ID-1 badge ok = {defenceSecurityBadgeID1Compliant 856 540}"
+  IO.println s!"147. VNK Asetukset ({valtioneuvostoJaEduskuntaAsetuksetStatutes.length} decrees): 2x tree-height felling safe = {loggingFellingSafetyDistanceMet 20 40} | 40h/8h gov security training ok = {govSecurityInspectorTrainingMet 40 8}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

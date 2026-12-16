@@ -1,0 +1,201 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/962/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/962"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/962/ajantasa"/>
+                    <FRBRdate date="2023-10-05" name="dateIssued"/>
+                    <FRBRdate date="2023-10-06" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="962"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/962/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/962/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/962/ajantasa/2023-10-05/fin"/>
+                    <FRBRdate date="2023-10-05" name="dateIssued"/>
+                    <FRBRdate date="2023-10-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230962"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/962/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/962/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/962/ajantasa/2023-10-05/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-10-06" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.prime-ministers-office" href="/akn/ontology/organization/fi.prime-ministers-office" showAs="Valtioneuvoston kanslia"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.prime-ministers-office"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-10-09"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/162">162/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>962/2023</docNumber>
+                <docTitle>Valtioneuvoston asetus tutkimus- ja innovaationeuvostosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tutkimus- ja innovaationeuvosto</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Hyvinvointia, sivistystä sekä taloudellisesti, sosiaalisesti ja ekologisesti kestävää kasvua ja kilpailukykyä tukevan tutkimus- ja innovaatiopolitiikan kehittämistä varten on tutkimus- ja innovaationeuvosto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Neuvoston tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Neuvoston tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tukea valtioneuvostoa pitkäjänteisen ja kokonaisvaltaisen tutkimus- ja innovaatiopolitiikan kehittämisessä ja yhteensovittamisessa, sekä tehdä aloitteita kansallisiksi strategiavalinnoiksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>seurata alan kansallisen ja kansainvälisen toimintaympäristön muutoksia, sekä edistää tutkimus- ja innovaatiopolitiikan alan maakuvaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    yhteensovittaa ja seurata valtion tutkimus- ja kehittämistoiminnan rahoituksesta vuosina 2024–2030 annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2022/1092">(1092/2022)</ref>
+                                     toimeenpanoa ja sen 3 §:ssä säädetyn monivuotisen rahoituksen suunnitelman valmistelua ja toimeenpanoa; sekä
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>laatia tutkimus- ja innovaatiopolitiikkaa koskevia aloitteita ja suosituksia sekä ehdotuksia tutkimus- ja kehittämisrahoituksen kohdentamisesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kokoonpano</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Neuvostoon kuuluvat pääministeri puheenjohtajana sekä valtiovarainministeri, tiede- ja kulttuuriministeri, elinkeinoministeri ja yhdestä kolmeen muuta valtioneuvoston nimittämää ministeriä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Ministerijäsenten lisäksi neuvostoon kuuluu kuudesta seitsemään muuta jäsentä, jotka valtioneuvosto nimittää valtioneuvoston kanslian esittelystä eduskunnan vaalikaudeksi. Neuvoston jäsenten tulee edustaa laaja-alaisesti tutkimus-, kehittämis- ja innovaatiotoiminnan asiantuntemusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Valtioneuvosto nimittää neuvoston jäsenten joukosta ensimmäisen, toisen ja kolmannen varapuheenjohtajan. Varapuheenjohtajista ensimmäinen on ministeri, toinen tiedeyhteisön edustaja ja kolmas elinkeinoelämän edustaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p> Valtioneuvosto nimittää tutkimus- ja innovaationeuvostolle pysyvät asiantuntijat. Neuvoston pysyvinä asiantuntijoina toimivat opetus- ja kulttuuriministeriön, työ- ja elinkeinoministeriön, valtioneuvoston kanslian ja valtiovarainministeriön kansliapäälliköt tai muu edellä mainittujen ministeriöiden ylimpään virkamiesjohtoon kuuluva virkamies, sekä Suomen Akatemian ja Business Finlandin pääjohtajat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>Valtioneuvosto asettaa neuvostolle päätoimisen sihteeristön. Sihteeristön työtä johtaa pääsihteeri.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Neuvoston toiminta</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvoston puheenjohtajan ollessa estyneenä hänen tehtäviään hoitaa ensimmäinen varapuheenjohtaja ja hänenkin ollessa estyneenä toinen varapuheenjohtaja sekä kaikkien näiden ollessa estyneenä kolmas varapuheenjohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Neuvosto on päätösvaltainen, kun läsnä on puheenjohtajan tai varapuheenjohtajan lisäksi vähintään viisi muuta jäsentä ja läsnäolijoista vähintään kaksi on ministereitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Neuvosto voi kokoontua ilman ministerijäseniään valmistelemaan neuvoston aloitteita ja päätöksiä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Neuvosto voi kutsua toimintansa tueksi asiantuntijoita sekä asiantuntijaverkostoja ja -paneeleita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Palkkiot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>   Neuvoston puheenjohtajan, varapuheenjohtajien, muiden jäsenten ja pysyvien asiantuntijoiden sekä ulkopuolisten asiantuntijoiden palkkioiden ja korvausten perusteista päättää valtioneuvoston kanslia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="962/2023">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>   Tämä asetus tulee voimaan 9. päivänä lokakuuta 2023.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                   Tällä asetuksella kumotaan tutkimus- ja innovaationeuvostosta annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/162">(162/2016)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

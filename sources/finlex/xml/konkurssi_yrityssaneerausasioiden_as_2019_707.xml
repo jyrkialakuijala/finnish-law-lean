@@ -1,0 +1,660 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/707/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/707"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/707/ajantasa"/>
+                    <FRBRdate date="2019-05-23" name="dateIssued"/>
+                    <FRBRdate date="2019-05-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="707"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/707/fin@20230643/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/707/fin@20230643"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/707/ajantasa/2023-03-30/fin"/>
+                    <FRBRdate date="2019-05-23" name="dateIssued"/>
+                    <FRBRdate date="2023-03-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230643"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/707/fin@20230643/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/707/fin@20230643.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/707/ajantasa/2023-03-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-05-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konkurssi" value="/akn/ontology/concept/statute-keyword.2080"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konkurssi- ja yrityssaneerausrekisteri" value="/akn/ontology/concept/statute-keyword.2081"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Yrityssaneerausrekisteri" value="/akn/ontology/concept/statute-keyword.4644"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2019-07-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/643">643/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-06-01">1.6.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2019/667">667/2019</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>707/2019</docNumber>
+                <docTitle>Oikeusministeriön asetus konkurssi- ja yrityssaneerausasioiden asianhallintajärjestelmästä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministeriön päätöksen mukaisesti säädetään konkurssi- ja yrityssaneerausasioiden asianhallintajärjestelmästä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2019/667#sec_4">(667/2019) 4 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Konkurssiasiassa asianhallintajärjestelmään tallennettavat tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Konkurssipesän pesänhoitajan on huolehdittava siitä, että konkurssi- ja yrityssaneerausasioiden asianhallintajärjestelmään tallennetaan viivytyksettä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>pesänhoitajan yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>velkojan nimi, y- tai henkilötunnus ja sähköpostiosoite;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>velallisen toimiala;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>työntekijöiden määrä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tieto siitä, onko kyseessä laaja konkurssipesä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tieto velkojatoimikunnan asettamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>konkurssipesän pankkitilin numero;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    pesäluettelon ja velallisselvityksen arvioidut valmistumispäivämäärät silloin, kun niitä ei konkurssilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/120#chp_9__sec_1">(120/2004) 9 luvun 1 §:n</ref>
+                                     2 momentissa tai 2 §:n 2 momentissa tarkoitetussa tilanteessa saada valmiiksi määräajassa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>pesäluettelon mukaiset velallisen varat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>pesäluettelon mukaiset velallisen velat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>tieto erityistarkastuksen teettämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>tieto rikosilmoituksen tekemisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>konkurssipesän tulot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>konkurssipesän menot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>ulosottoon tilitetyt varat konkurssin oikeusvaikutusten lakatessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>pesänhoitajan palkkio ja kustannusten korvaus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>velkojainkokouksen aika ja paikka;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>konkurssilain 15 luvun 2 §:n 2 momentissa tarkoitetun muun päätöksentekomenettelyn määräpäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>valvontapäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>jakoluetteloehdotuksen valmistumispäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_21">
+                            <num>21)</num>
+                            <content>
+                                <p>määräpäivä velkojan lausumalle jakoluetteloehdotuksesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_22">
+                            <num>22)</num>
+                            <content>
+                                <p>riitautuksen määräpäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_23">
+                            <num>23)</num>
+                            <content>
+                                <p>velkojille maksetut jako-osuudet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_24">
+                            <num>24)</num>
+                            <content>
+                                <p>jako-osuusprosentit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_25">
+                            <num>25)</num>
+                            <content>
+                                <p>tieto siitä, onko velallisella konkurssin päättyessä omaisuutta, jos velallinen on oikeushenkilö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_26">
+                            <num>26)</num>
+                            <content>
+                                <p>tieto siitä, onko jako-osuuksia maksettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_27">
+                            <num>27)</num>
+                            <content>
+                                <p>lopputilityksen hyväksymisen päivämäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_28">
+                            <num>28)</num>
+                            <content>
+                                <p>tieto siitä, onko konkurssipesässä suoritettava lopputilityksen hyväksymisen jälkeen jälkiselvitystoimia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Julkisselvitykseen siirtyneessä konkurssissa julkisselvittäjän on huolehdittava siitä, että asianhallintajärjestelmään tallennetaan viivytyksettä 1 momentissa tarkoitetuista tiedoista ne, joita pesänhoitaja ei ole tallentanut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Konkurssiasiassa asianhallintajärjestelmään tallennettavat asiakirjat</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Pesänhoitajan on huolehdittava siitä, että asianhallintajärjestelmään tallennetaan viivytyksettä seuraavat asiakirjat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>päätös konkurssiin asettamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>päätös konkurssiin asettamista koskevan päätöksen kumoamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>päätös konkurssin peruuntumisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>konkurssilain 9 luvun 1 §:n 2 momentissa tai 2 §:n 2 momentissa tarkoitettu ilmoitus syistä, joiden vuoksi pesäluetteloa ja velallisselvitystä ei ole laadittu määräajassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>pesäluettelo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>velallisselvitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>pesänhoitajan konkurssilain 14 luvun 5 §:n 4 momentissa tarkoitettu ilmoitus rikosepäilystä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>ilmoitus konkurssilain 10 luvun 2 §:n 1 momentissa tarkoitetun viivästyksen syystä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>esitys konkurssin raukeamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>hakemus konkurssin raukeamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>päätös konkurssin raukeamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>päätös julkisselvitykseen siirtymisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>pesänhoitajan tilitys julkisselvittäjälle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>päätös konkurssipesän hallinnon palauttamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>kutsu velkojainkokoukseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>velkojainkokouksen pöytäkirja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>konkurssilain 15 luvun 2 §:n 2 momentissa tarkoitetun muun päätöksentekomenettelyn päätösesitys ja päätös;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>velkojatoimikunnan kokouksen pöytäkirja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>ilmoitus konkurssilain 12 luvun 5 §:n 1 momentissa tarkoitetun viivästyksen syystä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>ilmoitus valvontapäivästä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_21">
+                            <num>21)</num>
+                            <content>
+                                <p>jakoluetteloehdotus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_22">
+                            <num>22)</num>
+                            <content>
+                                <p>konkurssilain 13 luvun 6 §:ssä tarkoitettu uusi riitautus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_23">
+                            <num>23)</num>
+                            <content>
+                                <p>pesänhoitajan jakoluettelo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_24">
+                            <num>24)</num>
+                            <content>
+                                <p>vahvistettu jakoluettelo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_25">
+                            <num>25)</num>
+                            <content>
+                                <p>vuosiselonteko;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_26">
+                            <num>26)</num>
+                            <content>
+                                <p>lopputilitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_27">
+                            <num>27)</num>
+                            <content>
+                                <p>jako-osuuslaskelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_28">
+                            <num>28)</num>
+                            <content>
+                                <p>pesänhoitajan palkkiota ja kustannusten korvausta koskevat laskut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_29">
+                            <num>29)</num>
+                            <content>
+                                <p>selvitys jälkiselvitystoimista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Julkisselvitykseen siirtyneessä konkurssissa julkisselvittäjän on huolehdittava siitä, että asianhallintajärjestelmään tallennetaan viivytyksettä 1 momentissa tarkoitetuista asiakirjoista ne, joita pesänhoitaja ei ole tallentanut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Yrityssaneerausasiassa asianhallintajärjestelmään tallennettavat tiedot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Saneerausmenettelyn selvittäjän on huolehdittava siitä, että asianhallintajärjestelmään tallennetaan viivytyksettä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvittäjän yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>velkojan nimi, y- tai henkilötunnus ja sähköpostiosoite;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>velallisen toimiala;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>työntekijöiden määrä menettelyn alkaessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>menettelyä edeltävän tilikauden liikevaihto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>velallisen varat menettelyn alkaessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>velallisen velat menettelyn alkaessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>tieto velkojatoimikunnan asettamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>saneerausvelkojen leikkausprosentti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>velkojille maksettavat suoritukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>saneerausohjelman kesto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>selvittäjän palkkio ja kustannusten korvaus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>saneerausmenettelyn muut kustannukset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Yrityssaneerausasiassa asianhallintajärjestelmään tallennettavat asiakirjat</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Selvittäjän on huolehdittava siitä, että asianhallintajärjestelmään tallennetaan viivytyksettä seuraavat asiakirjat:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>päätös saneerausmenettelyn aloittamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>päätös saneerausmenettelyn aloittamista koskevan päätöksen kumoamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>hakemus saneerausmenettelyn keskeyttämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>päätös saneerausmenettelyn lakkaamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_5v20230643" finlex:originalVersion="@20230643" finlex:originalVersionLabel="30.3.2023/643">
+                            <num>5)</num>
+                            <content>
+                                <p>selvittäjän ensiarvio;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>ehdotus saneerausohjelmaksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>luettelo riitautuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>äänestysselvitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>päätös äänivallasta ja ryhmäjaosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>vahvistettu saneerausohjelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>velkojatoimikunnan kokouspöytäkirja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>selvittäjän palkkiota ja kustannusten korvausta koskevat laskut.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="707/2019">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2019.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen 1 §:n 1 momentin 8 kohtaa ja 2 §:n 1 momentin 4, 8 ja 19 kohtaa ei sovelleta konkursseihin, jotka ovat alkaneet ennen tämän asetuksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20230643" name="entryIntoForce">
+                    <heading>30.3.2023/643:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2023.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa aloitettuihin saneerausmenettelyihin sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

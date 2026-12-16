@@ -1,0 +1,286 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/384/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/384"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/384/ajantasa"/>
+                    <FRBRdate date="2024-06-20" name="dateIssued"/>
+                    <FRBRdate date="2024-06-25" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="384"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/384/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/384/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/384/ajantasa/2024-06-20/fin"/>
+                    <FRBRdate date="2024-06-20" name="dateIssued"/>
+                    <FRBRdate date="2024-06-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240384"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/384/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/384/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/384/ajantasa/2024-06-20/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2024-06-25" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2024</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2024-07-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1997/1336">1336/1997</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>384/2024</docNumber>
+                <docTitle>Valtioneuvoston asetus tuloverokertomuksen sisällöstä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään kirjanpitolain 
+                    <ref href="/akn/fi/act/statute-consolidated/1997/1336#chp_7b__sec_6">(1336/1997) 7 b luvun 6 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 238/2024:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tuloverokertomuksen yksilöintitiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Kirjanpitolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/1336#chp_7b">(1336/1997) 7 b luvussa</ref>
+                                 tarkoitetussa tuloverokertomuksessa on esitettävä sen perimmäisen emoyrityksen tai itsenäisen yrityksen, jota kertomus koskee, nimi sekä mainittava kyseessä olevan tilikauden alkamis- ja päättymispäivä ja kertomuksessa käytetty valuutta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tuloverokertomukseen sisällytettävät yritykset</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tuloverokertomuksessa on esitettävä tunnistetiedot perimmäisen emoyrityksen konsernitilinpäätökseen yhdistellyistä konserniyrityksistä, jotka ovat sijoittautuneet:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Euroopan talousalueelle; tai </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    jollekin niistä verotuksellisista lainkäyttöalueista, jotka mainitaan tietyntyyppisten yritysten vuositilinpäätöksistä, konsernitilinpäätöksistä ja niihin liittyvistä kertomuksista, Euroopan parlamentin ja neuvoston direktiivin 2006/43/EY muuttamisesta ja neuvoston direktiivien 78/660/ETY ja 83/349/ETY kumoamisesta annetun Euroopan parlamentin ja neuvoston direktiivin 2013/34/EU, jäljempänä 
+                                    <i>tilinpäätösdirektiivin</i>, 48 c artiklan 2 kohdan a alakohdassa tarkoitetuissa liitteissä I ja II. 
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Perimmäisen emoyrityksen ja sen konsernitilinpäätökseen yhdistellyistä konserniyritysten toiminnasta on esitettävä tiivistetty kuvaus sekä kerrottava niiden henkilöstöön kuuluvien yhteenlaskettu lukumäärä tilikauden lopussa kokoaikaisiksi muunnettuina.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Yhteenlasketut tiedot tuloista, veroista ja voitoista sekä kertyneistä voittovaroista</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Perimmäisestä emoyrityksestä ja sen konsernitilinpäätökseen yhdistellyistä konserniyrityksistä esitetään yhteenlaskettuina seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    liikevaihto, liiketoiminnan muut tuotot, tuotot omistusyhteyksistä lukuun ottamatta konserniyrityksistä saatuja osinkoja ja muuta voitonjakoa, tuotot muista pysyviin varoihin kuuluvista sijoituksista, tuotot lainasaamisista ja muut korkotuotot sekä muut vastaavat tuotot tulolaskelmasta, joka on laadittu noudattaen kirjanpitoasetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/1339">(1339/1997)</ref>
+                                     1 tai 2 §:ää taikka pien- ja mikroyrityksen tilinpäätöksessä esitettävistä tiedoista annetun valtioneuvoston asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/1753">(1753/2015)</ref>
+                                     liitettä I tai II; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>voitto tai tappio tilinpäätössiirtojen jälkeen mutta ennen tuloveroja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>verotettavaan voittoon tai tappioon perustuvat tuloverot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>kassaperusteisesti tilikauden aikana suoritetut tuloverot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>edellisten tilikausien voitto tai tappio ja tilikauden voitto tai tappio taseessa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jos yritys sijaitsee Euroopan talousalueella, 1 momentin 1 kohdassa tarkoitetut erät määritetään sen mukaisesti kuin tilinpäätösdirektiivin liitteiden V ja VI tuloslaskelmakaavat on saatettu kyseisessä valtiossa voimaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Sen estämättä, mitä 1 momentin 1 kohdassa ja 2 momentissa säädetään, 1 momentin 1 kohdassa tarkoitetut vastaavat erät määritellään kansainvälisiin tilinpäätösstandardeihin perustuvasta tilinpäätöksestä siten, ettei arvontarkistuksia eikä konserniyritysten osinkoja tai niiden muuta voitonjakoa sisällytetä eriin. Mitä tässä momentissa säädetään, koskee myös Euroopan talousalueen ulkopuolisen valtion säännöstön mukaisesti laadittua tilinpäätöstä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Edellä 1 momentin 1 kohdassa tarkoitettuun tietoon tulee sisällyttää myös tulot lähipiiriltä, joka on määritelty kansainvälisten tilinpäätösstandardien soveltamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 1606/2002 mukaisesti hyväksytyissä kansainvälisissä tilinpäätösstandardeissa tai asianomaista yritystä mainitun asetuksen sijasta koskevassa kansallisessa laissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>Edellä 1 momentin 3 kohdassa tarkoitettuun tietoon ei saa sisällyttää lykättyä verovelkaa eikä epävarmoja verosaamisia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_6">
+                        <content>
+                            <p>Edellä 1 momentin 4 kohdassa tarkoitettuun tietoon tulee sisällyttää lähdeverot, jotka muut yritykset ovat maksaneet konsernin yrityksille ja sivuliikkeille suoritettujen maksujen perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_7">
+                        <content>
+                            <p>Edellä 1 momentin 3 ja 4 kohdan perusteella esitettyjen tietojen eroavaisuuden selventämiseksi tuloverokertomukseen saadaan tarvittaessa sisällyttää konsernitasoinen kuvaus olennaisista syistä eroavaisuudelle. Tässä kuvauksessa voidaan tarvittaessa ottaa huomioon myös aikaisempien tilikausien vastaavat tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_8">
+                        <content>
+                            <p>Edellä 1 momentin 5 kohdassa tarkoitettu tieto saa sisältää vain ne erät, joiden jakamisesta voittona tai muuten ei ole vielä päätetty asianomaisessa yrityksessä. Mainitussa kohdassa tarkoitetut sivuliikettä koskevat erät kohdistetaan sivuliikkeen perustaneelle yritykselle yhteenlaskua varten. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Jäsenvaltiokohtainen erittely</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Edellä 2 ja 3 §:ssä tarkoitetut tiedot on esitettävä erikseen kunkin Euroopan talousalueen jäsenvaltion osalta. Jos jäsenvaltioon kuuluu useita verotuksellisia lainkäyttöalueita, tiedot tulee yhdistellä jäsenvaltiokohtaisiksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Lainkäyttöalueittainen erittely</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Edellä 2 ja 3 §:ssä tarkoitetut tiedot on esitettävä erikseen kultakin verotukselliselta lainkäyttöalueelta, joka on: </p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>1 päivänä maaliskuuta sillä tilikaudella, jota tuloverokertomus koskee, mainittu tilinpäätösdirektiivin 48 c artiklan 2 kohdan a alakohdassa tarkoitetussa liitteessä I; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>1 kohdassa tarkoitettuna päivänä ja yhtä vuotta aikaisemmin mainittu tilinpäätösdirektiivin 48 c artiklan 2 kohdan a alakohdassa tarkoitetussa liitteessä II.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Tuloverokertomuksessa tulee myös esittää yhteenlaskettuina tiedot muilta kuin 1 momentissa tarkoitetuilta lainkäyttöalueilta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tietojen kohdentaminen lainkäyttöalueille</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Edellä 2 ja 3 §:ssä tarkoitetut tiedot on esitettävä, jos verotuksellisella lainkäyttöalueella on toimipaikka, pysyvä liikepaikka tai muutoin sellaista pysyvää liiketoimintaa, joka on siellä aikaansaanut tuloverovelvollisuuden itsenäiselle yritykselle, perimmäiselle emoyritykselle tai perimmäisen emoyrityksen konsernitilinpäätökseen yhdistellylle konserniyritykselle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos tuloverovelvollisuus aiheutuu verotuksellisella lainkäyttöalueella useamman konserniyrityksen toiminnasta, tulee 3 ja 4 §:ssä tarkoitetut tiedot, jotka ilmoitetaan kyseisestä lainkäyttöalueesta, vastata yhteenlaskettuja tietoja kustakin siellä toimivasta konserniyrityksestä sivuliikkeineen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Tiedot tietystä toiminnasta saadaan kohdentaa vain yhdelle verotukselliselle lainkäyttöalueelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Valuutta</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tuloverokertomuksen tiedot tulee julkistaa siinä valuutassa, jolla emoyrityksen konsernitilinpäätös tai itsenäisen yrityksen tilinpäätös on laadittu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Sen estämättä 1 momentissa säädetään, kirjanpitolain 7 b luvun 4 §:ssä tarkoitetussa tilanteessa tuloverokertomus laaditaan euromääräisenä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="384/2024">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2024.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2021/2101  (32021L2101); EUVL L 429, 1.12.2021, s. 1–14</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,540 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/1281/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/1281"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/1281/ajantasa"/>
+                    <FRBRdate date="2018-12-20" name="dateIssued"/>
+                    <FRBRdate date="2018-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1281"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/1281/fin@20260469/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/1281/fin@20260469"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/1281/ajantasa/2026-06-01/fin"/>
+                    <FRBRdate date="2018-12-20" name="dateIssued"/>
+                    <FRBRdate date="2026-06-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260469"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/1281/fin@20260469/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/1281/fin@20260469.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/1281/ajantasa/2026-06-01/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2018-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2018</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2019-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/469">469/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-06-05">5.6.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2012/746">746/2012</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1281/2018</docNumber>
+                <docTitle>Valtiovarainministeriön asetus arvopaperimarkkinalain 3 luvun 2 §:ssä tarkoitetusta perustietoasiakirjasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään arvopaperimarkkinalain 
+                    <ref href="/akn/fi/act/statute-consolidated/2012/746#chp_3__sec_2">(746/2012) 3 luvun 2 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Perustietoasiakirjan saatavilla pito ja ajantasaisuus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Liikkeeseenlaskijan tai muun arvopaperin tarjoajan on pidettävä sijoittajien saatavilla asiakirja, joka sisältää riittävät tiedot perustellun arvion tekemiseksi liikkeeseenlaskijasta ja arvopaperimarkkinalain 
+                                <ref href="/akn/fi/act/statute-consolidated/2012/746#chp_2__sec_1">(746/2012) 2 luvun 1 §:ssä</ref>
+                                 tarkoitetusta arvopaperista (<i>perustietoasiakirja</i>), jos:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1v20260469" finlex:originalVersion="@20260469" finlex:originalVersionLabel="1.6.2026/469">
+                            <num>1)</num>
+                            <content>
+                                <p>arvopaperit sisältyvät tarjoukseen, jonka yhteenlaskettu vastike Euroopan talousalueella laskettuna 12 kuukauden ajanjaksolta on vähintään miljoona ja enintään 12 miljoonaa euroa; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    arvopapereita ei haeta kaupankäynnin kohteeksi kaupankäynnistä rahoitusvälineillä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2017/1070#chp_1__sec_2">(1070/2017) 1 luvun 2 §:n</ref>
+                                     1 momentin 5 kohdassa tarkoitetulle säännellylle markkinalle.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Perustietoasiakirja on julkaistava ennen tarjouksen voimassaoloajan alkamista ja se on pidettävä sijoittajien saatavilla koko tarjouksen voimassaoloajan ainakin liikkeeseenlaskijan internetsivuilla. Perustietoasiakirjaan sisältyvät tiedot on pidettävä ajan tasalla tarjouksen voimassaoloajan. Jos tiedoissa tapahtuu muutoksia tarjouksen voimassaoloaikana, perustietoasiakirja on päivitettävä ilman aiheetonta viivytystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Perustietoasiakirja ja sen muutokset on toimitettava Finanssivalvonnalle siten kuin arvopaperimarkkinalain 3 luvun 2 §:ssä säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Perustietoasiakirjan esitystapa, kieli ja enimmäispituus</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Perustietoasiakirjan on oltava selkeä, helppolukuinen ja ymmärrettävä. Perustietoasiakirjan tiedot on esitettävä siinä järjestyksessä kuin niistä säädetään jäljempänä 3–10 §:ssä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Perustietoasiakirja on laadittava suomeksi tai ruotsiksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Perustietoasiakirja saa olla enintään kuuden A4-kokoisen sivun pituinen, jollei liikkeeseenlaskijan tai tarjouksen erityispiirteistä muuta johdu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Perustiedot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Perustietoasiakirjan ensimmäisen sivun yläosassa on asiakirjan nimenä oltava: ”
+                                <i>Liikkeeseenlaskijan ja arvopaperin perustiedot</i>
+                                ”.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Perustietoasiakirjan nimen alapuolella on oltava seuraava selittävä teksti: ”
+                                <i>Tämä asiakirja sisältää perustiedot liikkeeseenlaskijasta ja arvopaperista. Tämä perustietoasiakirja ei ole markkinointiaineistoa, vaan liikkeeseenlaskijan on annettava tiedot lain nojalla. Asiakirjaan tutustumista suositellaan, jotta sijoittajana voit tehdä perusteltuja sijoituspäätöksiä ja ymmärrät riskit, joita sijoitukseen liittyy.</i>
+                                ”
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <intro eId="sec_3__subsec_3__intro">
+                            <p>Perustietoasiakirjan ensimmäiseltä sivulta on käytävä ilmi:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>liikkeeseenlaskijan nimi tai jos tarjoaja on muu kuin liikkeeseenlaskija, arvopaperin tarjoajan nimi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tarjottava arvopaperi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kerättävien varojen määrä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>kerättävien varojen käyttötarkoitus, jos arvopaperin tarjoaja on niiden liikkeeseenlaskija;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>monenkeskisen kaupankäyntijärjestelmän nimi, jos arvopaperit ovat tai ne on tarkoitus hakea kaupankäynnin kohteeksi kyseisessä järjestelmässä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>liikkeeseenlaskun järjestäjien sekä perustietoasiakirjan laatimisessa käytettyjen ammattimaisten neuvonantajien nimet ja osoitteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Riskit</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Perustietoasiakirjan alussa on lueteltava liikkeeseenlaskijaan, sen liiketoimintaan ja arvopaperiin liittyvät keskeiset riskit, jotka voivat toteutuessaan olennaisesti vaikuttaa liikkeeseenlaskijan toimintaan, taloudelliseen asemaan tai arvopaperin arvoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Perustietoasiakirjaan on lisäksi otettava seuraavista riskeistä ne, jotka liittyvät tarjottavana olevaan arvopaperiin:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>voitte menettää sijoittamanne pääoman osittain tai kokonaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ette välttämättä saa sijoituksellenne lainkaan tuottoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ette ehkä pysty myymään arvopaperia haluamanne ajanhetkenä tai ollenkaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>arvopaperin luovutettavuutta on rajoitettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>liikkeeseenlaskijalla ei ole vakiintunutta liiketoimintaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>ette voi käyttää äänivaltaa liikkeeseenlaskijassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    liikkeeseenlaskija on hakeutunut yrityksen saneerauksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1993/47">(47/1993)</ref>
+                                     mukaiseen saneerausmenettelyyn.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tiedot liikkeeseenlaskijasta</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Perustietoasiakirjaan on sisällytettävä seuraavat tiedot liikkeeseenlaskijasta:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>nimi, toiminimi, kotipaikka sekä hallinnollinen päätoimipaikka, jos se on muu kuin kotipaikka;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>rekisteröintipäivä, rekisteröimisvaltio ja toimintakausi, jos se on määrätty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>oikeudellinen muoto ja sovellettava laki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>hallituksen ja hallintoneuvoston jäsenten, toimitusjohtajan ja toimitusjohtajan sijaisen sekä muuhun ylimpään johtoon kuuluvien henkilöiden nimet, työosoitteet ja tehtävät sekä selvitys heidän päätehtävistään liikkeeseenlaskijan ulkopuolella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>edellä 4 kohdassa mainittujen henkilöiden sekä heidän määräysvallassaan arvopaperimarkkinalain 2 luvun 4 §:ssä tarkoitetulla tavalla olevien yhteisöjen ja säätiöiden yhteenlasketut osuudet liikkeeseenlaskijan liikkeeseen laskemista osakkeista ja niiden tuottamasta äänimäärästä sekä tiedot optio- ja muista erityisistä oikeuksista osakkeisiin mukaan lukien osuus osakkeista ja äänimäärästä, jonka he voivat saada näiden oikeuksien nojalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>liikkeeseenlaskijan tilinpäätökset viimeksi päättyneeltä tilikaudelta tarkastaneen, yhtiökokouksen valitseman tilintarkastajan nimi, osoite ja pätevyyttä koskevat tiedot sekä vastaavat tiedot päävastuullisesta tilintarkastajasta, jos tilintarkastajaksi on valittu tilintarkastusyhteisö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>konserni, johon liikkeeseenlaskija kuuluu, pääpiirteittäinen kuvaus konsernista ja liikkeeseenlaskijan asemasta siinä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>yhtiöjärjestyksen mukainen toimiala, toiminnan tarkoitus, jos se on muu kuin voiton tuottaminen osakkeenomistajille sekä viittaus yhtiöjärjestyksen kohtaan, jossa siitä on määrätty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>rekisteri, johon liikkeeseenlaskija on merkitty, yritys- ja yhteisötunnus tai sitä vastaava ulkomainen tunnus ja rekisteriin merkityn toimipaikan yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>paikat, joissa voi tutustua perustietoasiakirjassa mainittuihin asiakirjoihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>merkittävät viimeaikaiset tapahtumat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>liiketoiminnan kuvaus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_13">
+                            <content>
+                                <p>13 lisätiedot kerättävien varojen käyttötarkoituksesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>taloudellisen tilanteen kuvaus viimeksi päättyneeltä tilikaudelta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentin 14 kohdassa tarkoitettuun taloudellisen tilanteen kuvaukseen on sisällytettävä tiedot liikkeeseenlaskijan tuloksesta, varoista, veloista, vastuista ja maksuvalmiudesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tiedot arvopaperista ja tarjoamisesta</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Perustietoasiakirjaan on sisällytettävä seuraavat tiedot arvopaperista:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>arvopaperiin liittyvät keskeiset oikeudet, velvollisuudet ja rajoitukset sekä ominaisuudet, kuten siirtokelpoisuus, osakkeiden tuottama äänivalta sekä arvopaperin ollessa joukkovelkakirja, sen korko ja mahdollinen vakuudellisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tarjottavien arvopaperien kokonaismäärä sekä tiedot päätöksistä ja valtuuksista, joiden nojalla arvopapereita tarjotaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>merkintähinta ja sen määrittämisen perusteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sijoittajalta veloitettavat kulut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>merkintä- ja maksuehdot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>merkintöjen hyväksyminen ja arvopaperien toimittaminen sijoittajille;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>muut tarjouksen erityiset ehdot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>asiakasvarojen hallinnointia koskevat tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>arvopaperista mahdollisesti perittävä lähdevero ja selvitys siitä, huolehtiiko liikkeeseenlaskija lähdeveron perimisestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tiedot takaajasta ja vakuudesta</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Jos arvopaperilla on takaaja tai vakuus, perustietoasiakirjaan on sisällytettävä seuraavat tiedot takaajasta tai vakuudesta:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>takaajan tai vakuuden antajan nimi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>takauksen tai vakuuden luonne;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>muut takaajasta tai vakuuden antajasta selvitetyt olennaiset seikat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Mitä 1 momentin 4 kohdassa säädetään takaajasta, ei sovelleta, jos takaaja on Suomen valtio tai muu Euroopan talousalueeseen kuuluva valtio.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Muut perustietoasiakirjassa annettavat tiedot</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Perustietoasiakirjaan on sisällyttävä maininta liikkeeseenlaskijan ja arvopaperin perustietojen ajantasaisuudesta. Maininnan jälkeen on kerrottava päivämäärä, jolloin perustietoasiakirja on julkaistu ja sen voimassaoloaika.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Perustietoasiakirjassa on kerrottava, mistä ja miten saa veloituksetta lisätietoa liikkeeseenlaskijasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Viittaukset muihin tietolähteisiin</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Perustietoasiakirjassa saa olla viittauksia muihin lähteisiin, joista sijoittajat saavat lisätietoa, mutta sijoittajalle annettavien arvopaperimarkkinalain 3 luvun 2 §:ssä tarkoitettujen oikeiden ja riittävien tietojen on sisällyttävä perustietoasiakirjaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Liikkeeseenlaskijan tai muun arvopaperin tarjoajan on pidettävä sijoittajien saatavilla liikkeeseenlaskijan viimeisin tilinpäätös, yhtiöjärjestys tai muu sitä vastaava asiakirja ja kaupparekisteriote tai niitä vastaavat kansainvälisillä rahoitusmarkkinoilla yleisesti käytetyllä kielellä laaditut asiakirjat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Perustietoasiakirjan tietojen antaminen osana monenkeskisen kaupankäyntijärjestelmän sääntöjen mukaista yhtiöesitettä</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Jos liikkeeseenlaskija hakee tarjoamiensa arvopaperien ottamista kaupankäynnin kohteeksi kaupankäynnistä rahoitusvälineillä annetun lain 1 luvun 2 §:n 1 momentin 8 kohdassa tarkoitettuun monenkeskiseen kaupankäyntijärjestelmään, liikkeeseenlaskija voi antaa perustietoasiakirjan tiedot osana monenkeskisen kaupankäyntijärjestelmän sääntöjen mukaisesti laadittua yhtiöesitettä. Tällainen yhtiöesite on julkaistava ja toimitettava Finanssivalvonnalle arvopaperimarkkinalain 3 luvun 2 §:n 1 momentin mukaisesti ennen tarjouksen voimassaoloajan alkamista. Esite on pidettävä sijoittajien saatavilla koko tarjouksen voimassaolon ajan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Poikkeaminen perustietoasiakirjan sisältöä koskevista vaatimuksista</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Liikkeeseenlaskija tai muu arvopaperin tarjoaja saa 3–9 §:ssä tarkoitetun tiedon sijaan esittää muun vastaavan tiedon, jos se on tarpeen liikkeeseenlaskijan, sen liiketoiminnan tai arvopaperin erityispiirteiden vuoksi eikä poikkeaminen vaaranna sijoittajansuojaa. Liikkeeseenlaskijan tai arvopaperin tarjoajan on kerrottava sijoittajalle, mistä tiedonantovaatimuksesta on poikettu ja esitettävä perusteet poikkeamiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="1281/2018">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EU) 2017/1129 (32017R1129); EUVL L 168, 30.6.2017, s. 12</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20260469" name="entryIntoForce">
+                    <heading>1.6.2026/469:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 5 päivänä kesäkuuta 2026.</p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EU) 2024/2809  (32024R2809), EUT L-sarja, 14.11.2024, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,256 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/179/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/179"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/179/ajantasa"/>
+                    <FRBRdate date="2023-02-16" name="dateIssued"/>
+                    <FRBRdate date="2023-02-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="179"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/179/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/179/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/179/ajantasa/2023-02-16/fin"/>
+                    <FRBRdate date="2023-02-16" name="dateIssued"/>
+                    <FRBRdate date="2023-02-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230179"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/179/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/179/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/179/ajantasa/2023-02-16/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-02-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-02-20"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2019/306">306/2019</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>179/2023</docNumber>
+                <docTitle>Valtioneuvoston asetus eräiden digitaalisten palvelujen saavutettavuusvaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">Tätä asetusta sovelletaan 28.6.2025 lähtien.
+</block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään digitaalisten palvelujen tarjoamisesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2019/306#sec_10c">(306/2019) 10 c §:n</ref>
+                     2 momentin nojalla, sellaisena kuin se on laissa 104/2023:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään digitaalisten palvelujen tarjoamisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/306">(306/2019)</ref>, jäljempänä 
+                                <i>digipalvelulaki,</i>
+                                 3 a luvussa tarkoitettujen digitaalisten palvelujen tarjoamisesta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tieto digitaalisen palvelun toiminnasta</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Jos digitaalisen palvelun käyttäminen edellyttää toimiakseen tiettyä tuotetta, palveluntarjoajan on annettava saavutettavuusselosteella tietoa siitä, miten kyseinen tuote liittyy digitaaliseen palveluun ja millaiset esteettömyysominaisuudet sillä on sekä miten se toimii yhdessä apuvälineiden ja -järjestelyjen kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Tiedot tulee antaa digipalvelulain 7 §:n 1 momentissa säädettyjen saavutettavuusvaatimusten mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Lisävaatimukset rahoitus- ja pankkipalveluille</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Palveluntarjoajan on tarjotessaan digipalvelulain 10 a §:n 2 kohdassa tarkoitettuja palveluja varmistettava, että palveluiden tarjoamista koskevat tiedot ovat ymmärrettäviä siten, että käytetyn kielen vaikeusaste on enintään Euroopan neuvoston kieliä koskevan yhteisen eurooppalaisen viitekehyksen B2-taso.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Lisävaatimukset sähkökirjoille</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Palveluntarjoajan on sähkökirjoja tarjotessaan varmistettava, että: </p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ääntä ja tekstiä sisältävä sähkökirja tarjoaa synkronoitua tekstiä ja ääntä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sähkökirjan digitaaliset tiedostot eivät estä avustavaa teknologiaa toimimasta moitteettomasti; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>pääsy sisältöön, navigointi tiedostosisällössä ja dynaamisessa ja muussa näkymässä sekä sisällön esittäminen selkeällä ja joustavalla tavalla on varmistettu käyttäjän valintojen mukaan; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sisällön vaihtoehtoiset esittämistavat ja sen yhteentoimivuus eri avustavien teknologioiden kanssa on mahdollistettu siten, että sisältö on havaittavissa, ymmärrettävissä, hallittavissa ja toimintavarma; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sähkökirjat on tehty helpommin löydettäviksi välittämällä metatiedon avulla tietoa niiden esteettömyysominaisuuksista; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>digitaalisten oikeuksien hallintamenetelmät eivät estä esteettömyysominaisuuksien toimintaa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Lisävaatimukset verkkokaupan palveluille</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Palveluntarjoajan on annettava tietoa verkkokaupassaan olevien tuotteiden ja palvelujen esteettömyydestä ja saavutettavuudesta, jos kyseisistä tuotteista ja palveluista vastuussa oleva talouden toimija on toimittanut nämä tiedot palveluntarjoajalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Toiminnallista suorituskykyä koskevat vaatimukset</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p> Jos saavutettavuusvaatimuksien asemesta sovelletaan toiminnallisia suorituskykyä koskevia vaatimuksia, tulee digitaalisen palvelun täyttää seuraavat vaatimukset: </p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>jos palvelulla on näköön perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, joka ei edellytä näkökykyä; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jos palvelulla on näköön perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, jonka avulla käyttäjät, joiden näkökyky on rajoittunut, voivat hyödyntää sitä; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jos palvelulla on näköön perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, joka ei edellytä käyttäjältä kykyä erottaa värit; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>jos palvelulla on kuuloon perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, joka ei edellytä kuulokykyä; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>jos palvelulla on kuuloon perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, johon liittyy tehostettuja ääniominaisuuksia, joiden avulla huonokuuloiset voivat käyttää palvelua; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>jos palvelulla on puheen tuottoon perustuvia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, joka ei edellytä puheen tuottoa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>jos palvelu edellyttää manuaalista toimintaa, sillä on oltava vähintään yksi vaihtoehtoinen käyttötapa, joka ei edellytä hienomotoriikkaa, manipulointia tai käsivoimia eikä useamman kuin yhden hallintatoiminnon käyttöä samanaikaisesti; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>jos palvelulla on manuaalisia käyttötapoja, sillä on oltava vähintään yksi käyttötapa, jonka avulla henkilöt, joiden ulottuvuus ja voimat ovat rajoitettuja, voivat käyttää palvelua; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>palvelulla on oltava vähintään yksi käyttötapa, jota on sen ominaisuuksien vuoksi yksinkertainen ja helppo käyttää; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>jos palvelussa on esteettömyyden varmistavia ominaisuuksia, sillä on oltava vähintään yksi käyttötapa, jossa käyttäjän yksityisyys on turvattu, kun esteettömyyden mahdollistavia ominaisuuksia käytetään.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="179/2023">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 20 päivänä helmikuuta 2023. Sitä sovelletaan kuitenkin vasta 28 päivästä kesäkuuta 2025.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen soveltamisalaan kuuluvista palveluista tehtyjä palvelusopimuksia, jotka on tehty ennen 28 päivää kesäkuuta 2025, voidaan jatkaa entisellään, kunnes niiden voimassaolo päättyy, mutta ei kuitenkaan pidempään kuin viisi vuotta mainitusta päivämäärästä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

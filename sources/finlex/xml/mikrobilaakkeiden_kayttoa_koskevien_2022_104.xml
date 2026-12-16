@@ -1,0 +1,646 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/104/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/104"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/104/ajantasa"/>
+                    <FRBRdate date="2022-01-28" name="dateIssued"/>
+                    <FRBRdate date="2022-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="104"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/104/fin@20221216/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/104/fin@20221216"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/104/ajantasa/2022-12-21/fin"/>
+                    <FRBRdate date="2022-01-28" name="dateIssued"/>
+                    <FRBRdate date="2022-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20221216"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/104/fin@20221216/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/104/fin@20221216.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/104/ajantasa/2022-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2022-04-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1 ja 2</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/1216">1216/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-01-01">1.1.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. liite 1</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/387">387/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>104/2022</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön asetus mikrobilääkkeiden käyttöä koskevien tietojen toimittamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriön päätöksen mukaisesti säädetään eläinten lääkitsemisestä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2014/387#sec_33">(387/2014) 33 §:n</ref>
+                     2 momentin, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2022/16">(16/2022)</ref>, nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tällä asetuksella annetaan tarkempia säännöksiä mikrobilääkkeiden käyttöä koskevien Ruokavirastolle toimitettavien tietojen sisällöstä, toimittamistavasta sekä tietojen toimittamisen määräajasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Mikrobilääkkeiden käyttöä koskevilla tiedoilla tarkoitetaan eläinlääkärin käyttämiä, luovuttamia ja varalle luovuttamia mikrobilääkkeitä koskevia tietoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Mikrobilääkkeiden käyttöä koskevien tietojen sisältö</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Toimitettavien mikrobilääkkeiden käyttöä koskevien tietojen sisällön osalta on noudatettava liitteissä 1 ja 2 säädettyjä vaatimuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Mikrobilääkkeiden käyttöä koskevien tietojen toimittamistapa</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Eläinlääkärin on toimitettava liitteessä 1 luetellut tiedot Ruokavirastolle sähköisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Eläinlääkärin on toimitettava tiedot potilastietojärjestelmänsä ja tiedonkeruuseen käytettävän Ruokaviraston järjestelmän välisen rajapinnan kautta tai Ruokaviraston tarjoaman käyttöliittymän kautta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Lääketukkukaupan on toimitettava liitteessä 2 luetellut tiedot Ruokavirastolle sähköisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Mikrobilääkkeiden käyttöä koskevien tietojen toimittamisen määräaika</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Eläinlääkärin on toimitettava mikrobilääkkeiden käyttöä koskevat tiedot järjestelmään 14 vuorokauden kuluessa lääkkeen antamisesta, luovuttamisesta ja varalle luovuttamisesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Lääketukkukaupan on toimitettava mikrobilääkkeiden käyttöä koskevat tiedot 14 vuorokauden kuluessa lääkkeen myynnistä tai toimittamisesta eläinlääkärille tai 14 vuorokauden kuluessa Ruokaviraston pyynnöstä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Vastuu toimitettavista tiedoista</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Eläinlääkäri on henkilökohtaisesti vastuussa mikrobilääkkeiden käyttöä koskevien tietojen sisältöä, toimittamista ja toimittamisen määräaikoja koskevien vaatimusten noudattamisesta, vaikka toinen henkilö asioisi eläinlääkärin puolesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="104/2022">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2022.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading finlex:originalVersion="@20221216" finlex:originalVersionLabel="21.12.2022/1216">
+                        Liite 1 
+                        <ref href="#entryIntoForce_20221216">(21.12.2022/1216)</ref>
+                    </heading>
+                    <content>
+                        <p>Tiedot, jotka eläinlääkärin on toimitettava</p>
+                        <p>Eläinlääkärin on toimitettava eläimille käyttämistään, luovuttamistaan ja varalle luovuttamistaan mikrobilääkkeistä seuraavat tiedot.</p>
+                        <p>Tiedot toimitetaan mikrobilääkkeistä, jotka on lueteltu komission delegoidun asetuksen (EU) 2021/578 liitteen kohdassa 3 sekä liitteen kohdan 4 ATC-ryhmistä seuraaviin ATC-koodeihin kuuluvista lääkepakkauksista:</p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QJ04AB02 / J04AB02</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Rifampisiinia sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QJ04AB03 / J04AB03</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Rifamysiiniä sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QJ04AB04 / J04AB04</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Rifabutiinia sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QJ04AB05 / J04AB05</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Rifapentiiniä sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QP51AA01 / P01AB01</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Metronidatsolia sisältävät suun kautta annettavat valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-30">
+                                    <p>QS01AA01 / S01AA01</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p>Kloramfenikolia sisältävät silmälääkkeet</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Päivämäärä, jolloin mikrobilääke on käytetty, luovutettu tai luovutettu varalle</p>
+                        <p>Lääkepakkaus (lääkevalmisteen nimi, vahvuus, lääkemuoto, pakkauskoko)</p>
+                        <p>Lääkkeen määrä</p>
+                        <p>Eläinlaji ja eläinluokka delegoidun asetuksen 15 artiklan perusteella sekä kansallisten tarpeiden mukaisesti</p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Kana</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Munintakana, siitospolvi</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Munintakana, tuotantopolvi, yli 500 yksilöä</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Munintakana, tuotantopolvi, 500 yksilöä tai vähemmän</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Broileri, siitospolvi</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Broileri, tuotantopolvi, yli 500 yksilöä</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Broileri, tuotantopolvi, 500 yksilöä tai vähemmän</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Kalkkuna</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Siitospolvi, yli 500 yksilöä</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Siitospolvi, 500 yksilöä tai vähemmän</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Tuotantopolvi, yli 500 yksilöä</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Tuotantopolvi, 500 yksilöä tai vähemmän</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Ankka</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Hanhi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Muu siipikarja (elintarviketuotanto)</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Harrastesiipikarja</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Nauta</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Lihakarja</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Lypsykarja</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Muut naudat</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Vuohi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Lammas</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Sika</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Lihantuotantoon kasvatettavat siat</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Muut siat</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Minisika</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Kirjolohi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Viljelty kala</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Muut viljellyt kalalajit</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Hevonen ja poni</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Alpakka ja laama</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Aasi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Kani</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Lihakani</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Lemmikkikani</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Poro</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Mehiläinen</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Muut elintarviketuotantoeläimet</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Tarhattu riista</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Tarhattu minkki, turkiseläin</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Tarhattu kettu, turkiseläin</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Muut turkiseläimet</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Koira</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Rotutieto</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Kissa</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p>Rotutieto</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Muut seuraeläimet</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-30">
+                                    <p>Eläintarhaeläimet</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-30">
+                                    <p>Luonnonvaraiset eläimet</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-70">
+                                    <p/>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Eläinten määrä, kun lääkettä ei ole luovutettu varalle</p>
+                        <p>Pitopaikkatunnus, kun lääke on käytetty tai luovutettu tai luovutettu varalle sioille tai naudoille</p>
+                        <p>Tieto siitä, onko lääkkeet luovutettu varalle</p>
+                        <p>Eläinlääkärin toimipaikka, jos käytetyt lääkkeet on tilattu toimipaikan eläinlääkärien yhteiskäyttöön. </p>
+                        <p>Tieto lääkerehun määräämisestä ilman lääkkeen luovutusta</p>
+                        <p>Eläinlääkärin tunnusnumero</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <heading>Liite 2</heading>
+                    <content>
+                        <p>Tiedot, jotka lääketukkukaupan on toimitettava</p>
+                        <p>Lääketukkukaupan on toimitettava tiedot eläinlääkäreille toimittamistaan mikrobilääkkeistä.</p>
+                        <p>Tiedot toimitetaan mikrobilääkkeistä, jotka on lueteltu komission delegoidun asetuksen (EU) 2021/578 liitteen kohdassa 3 sekä liitteen kohdan 4 ATC-ryhmistä seuraaviin ATC-koodeihin kuuluvista lääkepakkauksista:</p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-41">
+                                    <p>QJ04AB02 / J04AB02</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-59">
+                                    <p>Rifampisiinia sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-41">
+                                    <p>QJ04AB03 / J04AB03</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-59">
+                                    <p>Rifamysiiniä sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-41">
+                                    <p>QJ04AB04 / J04AB04</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-59">
+                                    <p>Rifabutiinia sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-41">
+                                    <p>QJ04AB05 / J04AB05</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-59">
+                                    <p>Rifapentiiniä sisältävät valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-41">
+                                    <p>QP51AA01 / P01AB01</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-59">
+                                    <p>	Metronidatsolia sisältävät suun kautta annettavat valmisteet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-41">
+                                    <p>QS01AA01 / S01AA01</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-59">
+                                    <p>Kloramfenikolia sisältävät silmälääkkeet</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Lääkkeiden tilaaja, lääkkeiden tilaajan y-tunnus, eläinlääkärin tunnusnumero, toimipaikan nimi ja osoite</p>
+                        <p>Toimituspäivämäärä</p>
+                        <p>Lääkepakkaus (nimi, vahvuus, lääkemuoto, pakkauskoko) </p>
+                        <p>Vnr-numero tai tieto siitä, että kyseessä on erityislupavalmiste</p>
+                        <p>ATC-koodi</p>
+                        <p>Lääkepakkausten lukumäärä</p>
+                        <p>Lääketukun tiedot</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20221216" name="entryIntoForce">
+                    <heading>21.12.2022/1216:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

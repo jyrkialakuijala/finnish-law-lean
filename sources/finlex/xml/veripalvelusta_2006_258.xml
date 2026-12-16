@@ -1,0 +1,638 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/258/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/258"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/258/ajantasa"/>
+                    <FRBRdate date="2006-03-21" name="dateIssued"/>
+                    <FRBRdate date="2006-04-11" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="258"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/258/fin@20090815/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/258/fin@20090815"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/258/ajantasa/2009-10-22/fin"/>
+                    <FRBRdate date="2006-03-21" name="dateIssued"/>
+                    <FRBRdate date="2009-10-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20090815"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/258/fin@20090815/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/258/fin@20090815.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/258/ajantasa/2009-10-22/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2006-04-11" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2006</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2006-05-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:commonName>Veripalveluasetus</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/815">815/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2009-11-01">1.11.2009</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/197">197/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>258/2006</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus veripalvelusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 1 päivänä huhtikuuta 2005 annetun veripalvelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/197">(197/2005)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Tässä asetuksessa säädetään:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>veripalvelulaitoksen toimilupahakemuksesta ja verikeskuksen toiminnasta tehtävästä ilmoituksesta sekä hakemuksessa ja ilmoituksessa vaadittavista tiedoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>veren tai sen osien jäljitettävyyttä koskevista tiedoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vakavien haittavaikutusten ja vaaratilanteiden ilmoittamisesta ja ilmoittamisessa käytettävistä lomakkeista; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                            <num>4)</num>
+                            <content>
+                                <p>Lääkealan turvallisuus- ja kehittämiskeskuksen suorittamissa tarkastuksissa erityisesti huomioon otettavista asioista, tarkastusmenettelyn tarkemmasta sisällöstä sekä pöytäkirjasta, sen säilytysajasta ja tiedoksi antamisesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>vakavalla haittavaikutuksella</i>
+                                     veren tai sen osien keräämisen tai siirron yhteydessä luovuttajassa tai potilaassa syntyvää tahatonta reaktiota, joka voi johtaa kuolemaan tai vaarantaa ihmishengen, johtaa vammautumiseen, työkyvyttömyyteen tai sairaalahoitoon tai sen pidentymiseen taikka sairastumiseen tai sen jatkumiseen; ja
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>vakavalla vaaratilanteella</i>
+                                     mitä tahansa veren tai sen osien keräämisessä, tutkimisessa, käsittelyssä, säilytyksessä ja jakelussa tapahtunutta epätavallista tapahtumaa, joka voi johtaa kuolemaan tai vaarantaa ihmishengen, johtaa vammautumiseen, työkyvyttömyyteen tai sairaalahoitoon tai sen pidentymiseen taikka sairastumiseen tai sen jatkumiseen.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Veripalvelulaitoksen toimilupahakemuksessa vaadittavat tiedot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__introv20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                            <p>
+                                Haettaessa Lääkealan turvallisuus- ja kehittämiskeskukselta veripalvelulain 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/197#sec_4">(197/2005) 4 §:ssä</ref>
+                                 tarkoitettua toimilupaa, hakemukseen on liitettävä:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>veripalvelulaitoksen tunnistetiedot; jos hakijana on yhtiö tai säätiö tulee hakemukseen liittää hakijaa koskeva yhtiöjärjestys ja kaupparekisteriote tai säätiön säännöt ja säätiörekisterin ote;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys veripalvelutoiminnasta ja arvio toiminnan laajuudesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vastuuhenkilöiden nimet, pätevyys ja yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>luettelo terveydenhuollon toimintayksiköistä ja verikeskuksista, joille veripalvelulaitos toimittaa verta tai veren osia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yleinen selvitys laatujärjestelmästä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>organisaatiokaavio sekä organisaation vastuuhenkilöiden tehtävät ja raportointisuhteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>henkilöstön määrä ja pätevyys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>selvitys toimitiloista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>yleinen selvitys toiminnassa käytettävistä laitteista ja välineistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    henkilötietolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/523">(523/1999)</ref>
+                                     mukainen rekisteriseloste verenluovuttajarekisteristä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>selvitys veren tai sen osien jäljitettävyyden toteuttamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>yleinen selvitys toimintaohjejärjestelmästä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>toimintaohjeet verenluovuttajien rekrytoinnista, verenluovuttajien luovutuskelpoisuuden arviointimenettelyistä, hygieniamenettelyistä sekä haittavaikutusten ja vaaratilanteiden dokumentoinnista sekä niitä koskevista ilmoitusmenettelyistä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>luettelo veren ja sen osien käsittelyä, tutkimista, säilytystä, kuljetusta sekä jakelua ja markkinoilta poistoa käsittelevistä toimintaohjeista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20090815__headingv20090815">Toiminnan olennaiset muutokset</heading>
+                    <subsection eId="sec_4v20090815__subsec_1v20090815">
+                        <content>
+                            <p>Veripalvelulaitoksen tehdessä Lääkealan turvallisuus- ja kehittämiskeskukselle veripalvelulain 4 §:n mukaisen ilmoituksen toimintansa olennaisista muutoksista tulee ilmoitukseen sisällyttää soveltuvin osin 3 §:ssä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20090815__headingv20090815">Verikeskuksesta tehtävässä ilmoituksessa vaadittavat tiedot</heading>
+                    <subsection eId="sec_5v20090815__subsec_1v20090815">
+                        <content>
+                            <p>Verikeskusten veripalvelulain 4 §:n mukaisesti Lääkealan turvallisuus- ja kehittämiskeskukselle tekemään, verikeskuksen toimintaa ja sen toiminnan olennaisia muutoksia koskevaan ilmoitukseen on liitettävä verikeskuksen tunnistetiedot ja selvitys verikeskuksen toiminnasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Jäljitettävyyttä koskevat tiedot</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Veripalvelulaitoksessa tulee olla kaiken kerätyn veren ja sen osien jäljittämiseksi veripalvelulain 9 ja 15 §:ssä edellytetyllä tavalla seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>luovuttajan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>luovutuksen tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>veren tai sen osan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>luovutuksen päivämäärä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>terveydenhuollon toimintayksikkö tai verikeskus, johon veri tai sen osa on toimitettu.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetut tiedot on hankittava ja säilytettävä myös tuotaessa verta tai sen osia Suomeen kolmansista maista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <intro eId="sec_6__subsec_3__intro">
+                            <p>Terveydenhuollon toimintayksikössä tulee olla kaiken vastaanotetun veren tai sen osien jäljittämiseksi veripalvelulain 9 §:n ja 15 §:ssä edellytetyllä tavalla seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vastaanotetun veren tai sen osan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>potilaalle siirretyn veren tai sen osan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>verensiirron saajan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käytöstä poistetun tai veripalvelulaitokseen palautetun veren tai sen osan tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>päivämäärä, jolloin veri tai sen osa on siirretty, poistettu käytöstä tai palautettu veripalvelulaitokseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Vakavien haittavaikutusten ja vaaratilanteiden arviointi</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Terveydenhuollon toimintayksikön ja veripalvelulaitoksen tulee arvioida todennäköisyys, jolla vakava haittavaikutus johtuu veren tai sen osan laatupoikkeamasta seuraavasti:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <content>
+                                <p>Poissuljettu (0);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <content>
+                                <p>Epätodennäköinen (0);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3">
+                            <content>
+                                <p>Mahdollinen (1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_4">
+                            <content>
+                                <p>Todennäköinen (2); tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_5">
+                            <content>
+                                <p>Varma (3).</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Terveydenhuollon toimintayksikön ja veripalvelulaitoksen tulee arvioida veren tai sen osien laatuun ja turvallisuuteen vaikuttavat vakavat haittavaikutukset tai vakavat vaaratilanteet sekä suunnitella ja toteuttaa tarvittavat korjaavat toimenpiteet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Vakavien haittavaikutusten ja vaaratilanteiden ilmoittamislomakkeiden kaavat</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Vakavien haittavaikutusten ja vakavien vaaratilanteiden ilmoittamisessa käytettävien lomakkeiden kaavat vahvistetaan tämän asetuksen liitteiden mukaisiksi (liitteet 1–7).</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Ministeriön vahvistuslauseke voidaan liittää vain tämän asetuksen liitteiden mukaisiin sähköisiin tai muihin lomakkeisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kaavan mukaisten lomakkeiden jälkipainokset</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Kaavan mukaisten lomakkeiden jälkipainokset sallitaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Ministeriön vahvistuslauseke voidaan liittää vain kaavan mukaiseen sähköiseen tai muuhun lomakkeeseen, joka on tehty kaavan mukaiselle sähköiselle tai muulle lomakkeelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                    <num>10 §</num>
+                    <heading eId="sec_10v20090815__headingv20090815">Vakavien haittavaikutusten ja vaaratilanteiden ilmoittaminen</heading>
+                    <subsection eId="sec_10v20090815__subsec_1v20090815">
+                        <intro eId="sec_10v20090815__subsec_1v20090815__introv20090815">
+                            <p>Terveydenhuollon toimintayksikön tulee ilmoittaa veripalvelulaitokselle liitteiden 1 ja 2 mukaisilla lomakkeilla viipymättä toimintaansa liittyvät:</p>
+                        </intro>
+                        <paragraph eId="sec_10v20090815__subsec_1v20090815__para_1v20090815">
+                            <num>1)</num>
+                            <content>
+                                <p>vakavat haittavaikutukset, jotka mahdollisesti, todennäköisesti tai varmasti johtuvat veren tai sen osien laatupoikkeamasta; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10v20090815__subsec_1v20090815__para_2v20090815">
+                            <num>2)</num>
+                            <content>
+                                <p>vakavat vaaratilanteet, jotka mahdollisesti, todennäköisesti tai varmasti voivat vaikuttaa veren tai sen osien laatuun ja turvallisuuteen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10v20090815__subsec_2v20090815">
+                        <content>
+                            <p>Terveydenhuollon toimintayksikön tulee antaa veripalvelulaitokselle vahvistus liitteiden 3 ja 4 mukaisilla lomakkeilla, kun vakavaa haittavaikutusta ja vaaratilannetta koskeva selvitys on valmistunut. Veripalvelulaitoksen on toimitettava vahvistus edelleen Lääkealan turvallisuus- ja kehittämiskeskukselle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20090815__subsec_3v20090815">
+                        <content>
+                            <p>Veripalvelulaitoksen tulee ilmoittaa Lääkealan turvallisuus- ja kehittämiskeskukselle liitteiden 2 ja 5 mukaisilla lomakkeilla viipymättä sekä omaan toimintaansa liittyvät että terveydenhuollon toimintayksikössä tapahtuneet 1 momentin mukaiset vakavat haittavaikutukset ja vaaratilanteet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20090815__subsec_4v20090815">
+                        <content>
+                            <p>Veripalvelulaitoksen tulee toimittaa Lääkealan turvallisuus- ja kehittämiskeskukselle vakavia haittavaikutuksia ja vaaratilanteita koskeva vuosiyhteenveto seuraavan vuoden maaliskuun 30 päivään mennessä liitteiden 6 ja 7 mukaisilla lomakkeilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20090815__subsec_5v20090815">
+                        <content>
+                            <p>Edellä 1 ja 3 momentissa tarkoitettu ilmoitusvelvollisuus koskee myös Suomeen kolmansista maista tuotuun vereen ja sen osiin liittyviä vakavia haittavaikutuksia ja vaaratilanteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                    <num>11 §</num>
+                    <heading eId="sec_11v20090815__headingv20090815">Tarkastukset</heading>
+                    <subsection eId="sec_11v20090815__subsec_1v20090815">
+                        <intro eId="sec_11v20090815__subsec_1v20090815__introv20090815">
+                            <p>Lääkealan turvallisuus- ja kehittämiskeskuksen on veripalvelulain 19 §:ssä tarkoitettujen tarkastusten yhteydessä erityisesti kiinnitettävä huomiota siihen, että:</p>
+                        </intro>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_1v20090815">
+                            <num>1)</num>
+                            <content>
+                                <p>veren ja sen osien kerääminen, tutkiminen, käsittely, säilytys ja jakelu vastaavat veripalvelulain ja tämän asetuksen säännösten sekä niiden nojalla annettujen määräysten perusteella myönnettyjä lupia ja että veripalvelulaitos vastaa niitä vaatimuksia, joita lupaa myönnettäessä on edellytetty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_2v20090815">
+                            <num>2)</num>
+                            <content>
+                                <p>veripalvelulaitoksen henkilökunnalla on asianmukainen koulutus ja perehdytys tehtäviinsä ja henkilökuntaa on toiminnan laajuuteen nähden riittävästi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_3v20090815">
+                            <num>3)</num>
+                            <content>
+                                <p>veripalvelulaitoksen tilat soveltuvat toimintaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_4v20090815">
+                            <num>4)</num>
+                            <content>
+                                <p>veripalvelulaitoksessa on toiminnan edellyttämät asianmukaiset laitteet ja välineet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_5v20090815">
+                            <num>5)</num>
+                            <content>
+                                <p>edellytetyn laatujärjestelmän mukainen dokumentaatio on laadittu asianmukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_6v20090815">
+                            <num>6)</num>
+                            <content>
+                                <p>verta ja sen osia käsitellään ja säilytetään asianmukaisesti ja että ne ovat laadultaan moitteettomia sekä niistä annettujen säännösten ja määräysten mukaisia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_7v20090815">
+                            <num>7)</num>
+                            <content>
+                                <p>luovutuskelpoisuuden arviointi on ohjeistettu ja dokumentoitu asianmukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_8v20090815">
+                            <num>8)</num>
+                            <content>
+                                <p>verenluovuttajarekisteri on laadittu ja sitä ylläpidetään asianmukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_9v20090815">
+                            <num>9)</num>
+                            <content>
+                                <p>veren ja sen osien jäljitettävyys toteutuu säännöksissä ja määräyksissä edellytetyllä tavalla; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_1v20090815__para_10v20090815">
+                            <num>10)</num>
+                            <content>
+                                <p>haittavaikutusten ja vaaratilanteiden käsittelyn menettelytavat on ohjeistettu ja tapahtumat kirjataan asianmukaisesti.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_11v20090815__subsec_2v20090815">
+                        <intro eId="sec_11v20090815__subsec_2v20090815__introv20090815">
+                            <p>Tarkastusta varten veripalvelulaitoksen on toimitettava Lääkealan turvallisuus- ja kehittämiskeskukselle vuosittain edellisen vuoden toimintakertomus, joka sisältää seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_1v20090815">
+                            <num>1)</num>
+                            <content>
+                                <p>veren ja sen osien luovuttajien kokonaismäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_2v20090815">
+                            <num>2)</num>
+                            <content>
+                                <p>luovutusten kokonaismäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_3v20090815">
+                            <num>3)</num>
+                            <content>
+                                <p>valmistettujen ja jaeltujen veren osien lukumäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_4v20090815">
+                            <num>4)</num>
+                            <content>
+                                <p>ajantasainen luettelo terveydenhuollon toimintayksiköistä, joille veripalvelulaitos toimittaa verta tai sen osia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_5v20090815">
+                            <num>5)</num>
+                            <content>
+                                <p>kokonaan käyttämättömien luovutusten kokonaismäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_6v20090815">
+                            <num>6)</num>
+                            <content>
+                                <p>verensiirrossa tarttuvien infektioiden merkkiaineiden ilmaantuvuus ja esiintyvyys veren ja sen osien luovuttajissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_7v20090815">
+                            <num>7)</num>
+                            <content>
+                                <p>käytöstä poistetun veren tai sen osien määrä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11v20090815__subsec_2v20090815__para_8v20090815">
+                            <num>8)</num>
+                            <content>
+                                <p>terveydenhuollon toimintayksiköiden ilmoittamien ja veripalvelulaitoksen omaan toimintaan liittyneiden vakavien vaaratilanteiden ja vakavien haittavaikutusten lukumäärä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Tarkastuspöytäkirja</heading>
+                    <subsection eId="sec_12__subsec_1v20090815" finlex:originalVersion="@20090815" finlex:originalVersionLabel="22.10.2009/815">
+                        <content>
+                            <p>Lääkealan turvallisuus- ja kehittämiskeskuksen on laadittava tarkastuksesta pöytäkirja, josta on toimitettava jäljennös 30 päivän kuluessa veripalvelulaitoksen vastuuhenkilölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Tarkastuksesta laaditun pöytäkirjan jäljennöstä on säilytettävä kymmenen vuoden ajan tarkastuksesta lukien.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>Tarkastus katsotaan päättyneeksi, kun tarkastuspöytäkirjan jäljennös on annettu tiedoksi asianomaiselle veripalvelulaitokselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13" finlex:entryIntoForce="true" finlex:vsId="258/2006">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Voimaantulo</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2006.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5712.pdf">Liitteiden 2-7 muutokset. (PDF-tiedostona)</a>
+                            (22.10.2009/815)
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5210.pdf">Lomakkeet PDF-tiedostona.</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20090815" name="entryIntoForce">
+                    <heading>22.10.2009/815:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2009.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

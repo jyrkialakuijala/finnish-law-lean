@@ -1,0 +1,315 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/718/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/718"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/718/ajantasa"/>
+                    <FRBRdate date="2020-10-27" name="dateIssued"/>
+                    <FRBRdate date="2020-10-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="718"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/718/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/718/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/718/ajantasa/2020-10-27/fin"/>
+                    <FRBRdate date="2020-10-27" name="dateIssued"/>
+                    <FRBRdate date="2020-10-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200718"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/718/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/718/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/718/ajantasa/2020-10-27/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-10-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>718/2020</docNumber>
+                <docTitle>Ympäristöministeriön asetus eräiden rakennuksen teknisten järjestelmien energiatehokkuuden vaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117g">(132/1999) 117 g §:n</ref>
+                     4 momentin ja 150 f §:n 4 momentin nojalla, sellaisina kuin ne ovat, 117 g §:n 4 momentti laissa 1151/2016 ja 150 f §:n 4 momentti laissa 41/2014:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan uuden rakennuksen rakentamiseen, rakennuksen korjaus- ja muutostyöhön sekä rakennuksen käyttötarkoituksen muutokseen, kun rakennus koostuu katetusta seinällisestä rakenteesta ja rakennuksessa käytetään energiaa sisäilmaston ylläpitämiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tässä asetuksessa säädetään itsesäätyviä laitteita, rakennuksen automaatio- ja ohjausjärjestelmää sekä paikallista sähköntuotantojärjestelmää koskevista energiatehokkuuden vaatimuksista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>rakennuksen teknisillä järjestelmillä</i>
+                                     laitteita, joita käytetään rakennuksen tai rakennuksen osan tilojen lämmitykseen, tilojen jäähdytykseen, ilmanvaihtoon, käyttöveden lämmitykseen, kiinteään valaistukseen, rakennuksen automaatioon ja ohjaukseen, paikalla tapahtuvaan sähköntuotantoon tai näiden yhdistelmään, mukaan luettuna ne järjestelmät, jotka käyttävät uusiutuvista lähteistä peräisin olevaa energiaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <content>
+                                <p>
+                                    <i>2) rakennuksen automaatio- ja ohjausjärjestelmällä</i>
+                                     järjestelmää, joka kattaa tuotteet, ohjelmistot ja tekniset palvelut, jotka voivat tukea rakennuksen teknisten järjestelmien energiatehokasta, taloudellista ja turvallista toimintaa automaattisen ohjauksen avulla sekä helpottamalla kyseisten rakennuksen teknisten järjestelmien manuaalista hallintaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>paikallisella sähköntuotantojärjestelmällä</i>
+                                     rakennukseen tai kiinteistölle, jolla rakennus sijaitsee, asennettua järjestelmää, joka on suunniteltu paikalla tapahtuvaan sähköntuotantoon ja joka on liitetty rakennukseen ja sen sähkölaitteistoihin;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>itsesäätyvillä laitteilla</i>
+                                     laitteita, jotka säätävät automaattisesti lämmönluovuttimen lämmitystehoa lämmitysasetusten mukaisesti;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>lämmönkehittimellä</i>
+                                     lämmitysjärjestelmän osaa, joka tuottaa hyötylämpöä yhdellä tai useammalla seuraavista prosesseista: polttoaineiden poltto, sähkövastuslämmitysjärjestelmän lämmityselementeissä tapahtuva Joule-ilmiö ja lämmön talteenotto ympäröivästä ilmasta, ilmanvaihdon poistoilmasta tai vesi- tai maalämpölähteestä lämpöpumppua käyttäen;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>teknisellä toteutettavuudella</i>
+                                     säädösten soveltamista siten, ettei siitä aiheudu olennaisia muutoksia rakennukseen tai sen lämmitys-, jäähdytys- tai ilmanvaihtojärjestelmään taikka näiden yhdistelmiin;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>taloudellisella toteutettavuudella</i>
+                                     säädösten soveltamista siten, että investoinnista odotettavissa olevat kokonaishyödyt ovat suuremmat kuin investointi- ja käyttökustannukset;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>toiminnallisella toteutettavuudella</i>
+                                     säädösten soveltamista siten, ettei järjestelmän toiminta tai rakennuksen käyttäminen käyttötarkoitukseensa esty.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Itsesäätyvät laitteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Rakennushankkeeseen ryhtyvän on huolehdittava, että uusiin rakennuksiin asennetaan itsesäätyvät laitteet. Itsesäätyvät laitteet on asennettava siten, että ne säätävät erikseen lämpötilaa kussakin huoneessa. Jos alueen tilojen sisäympäristöä koskevat vaatimukset vastaavat toisiaan tai jos alueen huoneita ei ole rakenteellisesti erotettu toisistaan, itsesäätyvät laitteet saadaan asentaa siten, että ne säätävät lämpötilaa rakennuksen osan määrätyllä lämmitetyllä tai jäähdytetyllä alueella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kun rakennuksen lämmönkehitin tai lämmönjakokeskus vaihdetaan tai lisätään, rakennushankkeeseen ryhtyvän on huolehdittava, että itsesäätyvät laitteet asennetaan niihin tiloihin, joiden lämmitykseen vaihdettavaa tai lisättävää lämmönkehitintä tai lämmönjakokeskusta käytetään. Itsesäätyvät laitteet on asennettava siten, että ne säätävät erikseen lämpötilaa kussakin huoneessa. Jos alueen tilojen sisäympäristöä koskevat vaatimukset vastaavat toisiaan tai jos alueen huoneita ei ole rakenteellisesti erotettu toisistaan, itsesäätyvät laitteet saadaan asentaa siten, että ne säätävät lämpötilaa rakennuksen osan määrätyllä lämmitetyllä alueella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Mitä 1 ja 2 momentissa säädetään, sovelletaan, kun itsesäätyvien laitteiden asentaminen on teknisesti ja taloudellisesti toteutettavissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Rakennuksen automaatio- ja ohjausjärjestelmän sekä paikallisen sähköntuotantojärjestelmän energiatehokkuusvaatimukset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Jos rakennukseen suunnitellaan ja rakennetaan rakennuksen automaatio- ja ohjausjärjestelmä tai paikallinen sähköntuotantojärjestelmä, järjestelmän tulee täyttää energiatehokkuuden vaatimukset, jotka koskevat järjestelmän kokonaisenergiatehokkuutta, asianmukaista mitoitusta, oikeaa asentamista, asiamukaista käyttöönottoa ja asianmukaista ohjaamista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa säädettyjä vaatimuksia sovelletaan uuden rakennuksen rakentamiseen sekä järjestelmien asentamiseen, korvaamiseen tai parantamiseen silloin, kun vaatimukset ovat teknisesti, taloudellisesti ja toiminnallisesti toteutettavissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Järjestelmän kokonaisenergiatehokkuus</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Erityissuunnittelijan on suunniteltava rakennuksen automaatio- ja ohjausjärjestelmä siten, että sillä pystytään ohjaamaan ja valvomaan rakennuksen energiankulutuksen kannalta keskeisiä teknisiä järjestelmiä ja laitteita energiankäytön optimoimiseksi. Ohjaus on toteutettava siten, että rakennus ja sen tekniset järjestelmät toimivat käyttötarkoituksensa mukaisesti. Rakennuksen automaatio- ja ohjausjärjestelmän tulee omalta osaltaan varmistaa hyvän, terveellisen ja turvallisen sisäilmaston aikaansaaminen energiatehokkaasti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Erityissuunnittelijan on suunniteltava paikallinen sähköntuotantojärjestelmä siten, että se on toimintakyvyltään energiatehokas ja liitetty rakennuksen sähköjärjestelmään niin, että tuotettua energiaa voidaan hyödyntää tehokkaasti rakennuksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Järjestelmän asianmukainen mitoitus</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Erityissuunnittelijoiden on tehtäviensä mukaisesti huolehdittava siitä, että rakennuksen automaatio- ja ohjausjärjestelmä suunnitellaan ja mitoitetaan toimimaan yhdessä rakennuksen teknisten järjestelmien kanssa energiankäytön optimoimiseksi. Suunnittelussa ja mitoituksessa on otettava huomioon sisäolosuhteiden tavoitetasot, rakennustyyppi ja energiansäästömahdollisuus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Erityissuunnittelijan on suunniteltava ja mitoitettava paikallinen sähköntuotantojärjestelmä energiatehokkaaksi ottaen huomioon rakennustyyppi ja rakennuksen käyttö, energiansäästömahdollisuus, kyky energian varastointiin, sähköenergian kustannussäästö, paikalliset olosuhteet sekä rajoitteet, jotka voivat vaikuttaa mitoitukseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Järjestelmän oikea asentaminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Rakennuksen automaatio- ja ohjausjärjestelmän rakennusvaiheen vastuuhenkilön on liitettävä selvitys asennuksen suunnitelmanmukaisuudesta osaksi rakennustyön tarkastusasiakirjaa sekä tehtävä merkintä suunnitelmanmukaisesta toiminnasta tarkastusasiakirjaan ja sen yhteenveto-osaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Järjestelmän asianmukainen käyttöönotto</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Rakennuksen automaatio- ja ohjausjärjestelmän rakennusvaiheen vastuuhenkilön on liitettävä selvitys mittauslaitteiden, ohjaus- ja säätöpiirien toiminnan sekä raporttien suunnitelmanmukaisuudesta osaksi rakennustyön tarkastusasiakirjaa sekä tehtävä merkintä suunnitelmanmukaisesta toiminnasta tarkastusasiakirjaan ja sen yhteenveto-osaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Järjestelmän asianmukainen ohjaaminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Erityissuunnittelijan on huolehdittava, että rakennuksen automaatio- ja ohjausjärjestelmässä on rakennukseen kuuluvat, eri käyttäjäryhmille soveltuvat käyttöliittymät asianmukaisen käytön ja helppokäyttöisyyden varmistamiseksi. Erityissuunnittelijan on huolehdittava, että rakennuksen automaatio- ja ohjausjärjestelmän toiminnoissa on tapa, jolla esitetään tieto rakennuksen energiatehokkuudesta ja tieto mahdollisista poikkeamista rakennuksen olosuhteiden tavoitearvoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Erityissuunnittelijan on huolehdittava, että paikallisessa sähköntuotantojärjestelmässä tai rakennuksen automaatio- ja ohjausjärjestelmässä on tapa, jolla esitetään tieto tuotetun sähköenergian määrästä ja ohjautumisesta omaan kulutukseen, varastoon tai yleiseen sähköverkkoon, taikka jonka pohjalta tieto tästä on määritettävissä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Sähkölaitteet ja -laitteistot</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>
+                                Sähkölaitteille ja -laitteistoille asetettavista vaatimuksista, sähkölaitteiden ja -laitteistojen vaatimustenmukaisuuden osoittamisesta ja vaatimustenmukaisuuden valvonnasta sekä sähköalan töistä ja niiden valvonnasta säädetään sähköturvallisuuslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/1135">(1135/2016)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Järjestelmän kokonaisenergiatehokkuuden tarkastus ja kirjaaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Rakennuksen automaatio- ja ohjausjärjestelmän tai paikallisen sähköntuotantojärjestelmän asentamisen, korvaamisen tai parantamisen jälkeen on rakennusvaiheen vastuuhenkilön tehtävä merkintä rakennustyön tarkastusasiakirjaan ja sen yhteenveto-osaan järjestelmien suunnitelmanmukaisuudesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="718/2020">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2018/844/EU (32018L0844); EUVL L 156, 19.6.2018, s. 75</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

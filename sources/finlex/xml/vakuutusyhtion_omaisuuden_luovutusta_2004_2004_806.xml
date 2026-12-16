@@ -1,0 +1,236 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/806/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/806"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/806/ajantasa"/>
+                    <FRBRdate date="2004-08-20" name="dateIssued"/>
+                    <FRBRdate date="2004-08-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="806"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/806/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/806/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/806/ajantasa/2004-08-20/fin"/>
+                    <FRBRdate date="2004-08-20" name="dateIssued"/>
+                    <FRBRdate date="2004-08-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20040806"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/806/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/806/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/806/ajantasa/2004-08-20/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2004-08-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2004</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2004-09-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 522/2008 1 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1979/1062">1062/1979</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>806/2004</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus vakuutusyhtiön omaisuuden luovutusta ja panttausta sekä vakuutuksen takaisinostoarvon suorittamista koskevan kiellon ilmoittamisesta viranomaisille ja rekisteröinnistä</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.10.2008 alkaen. Ks. L vakuutusyhtiölain voimaanpanosta 
+                <ref href="/akn/fi/act/statute-consolidated/2008/522">522/2008</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 28 päivänä joulukuuta 1979 annetun vakuutusyhtiölain 
+                    <ref href="/akn/fi/act/statute-consolidated/1979/1062#chp_14__sec_14">(1062/1979) 14 luvun 14 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 330/2004:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ilmoitukset kaupparekisteriin ja ulosottoviranomaisille</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Vakuutusyhtiöön asetetun asiamiehen on viipymättä ilmoitettava Vakuutusvalvontaviraston päättämästä omaisuuden luovutus- ja panttauskiellosta sekä vakuutuksen takaisinostoarvon suorittamista koskevasta kiellosta:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>patentti- ja rekisterihallitukselle kaupparekisteriin merkitsemistä varten; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vakuutusyhtiön kotipaikan sekä yhtiön kiinteistöjen sijaintipaikkakuntien ulosottoviranomaisille.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Ilmoituksessa on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutusyhtiön toiminimi, kotipaikka ja osoite sekä yritys- ja yhteisötunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>omaisuuden luovutus- ja panttauskiellon sekä vakuutuksen takaisinostoarvon suorittamista koskevan kiellon alkamisen tai peruuttamisen taikka muun lakkaamisen ajankohta sekä Vakuutusvalvontaviraston päätöksen tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vakuutusyhtiöön asetetun asiamiehen täydellinen nimi, henkilötunnus, osoite ja kansalaisuus; jos asiamiehellä ei ole suomalaista henkilötunnusta, ilmoituksessa on mainittava syntymäaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>mihin omaisuuteen omaisuuden luovutus- ja panttauskielto kohdistuu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>omaisuuden luovutus- ja panttauskiellon sekä vakuutuksen takaisinnostoarvon suorittamista koskevan kiellon voimassaoloaika; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>mikä on ollut kiellon peruuttamisen tai muun lakkaamisen syy.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Asiamiehen on ilmoitettava patentti- ja rekisterihallitukselle ja ulosottoviranomaisille myös kiellon aikana tehdystä Vakuutusvalvontaviraston päätöksestä, joka merkitsee muutosta 2 momentin 4 ja 5 kohdassa tarkoitettuihin seikkoihin tai joka koskee asiamiehen määräämistä tai vapauttamista tehtävästään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Ilmoitustapa</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Edellä 1 §:ssä tarkoitetut ilmoitukset voidaan tehdä postitse tai telekopiolaitteella. Ulosottoviranomaiselle ilmoitus voidaan tehdä myös puhelimitse tai sähköisenä viestinä. Muuten kuin postitse tehty ilmoitus on kuitenkin ilman aiheetonta viivytystä lähetettävä myös postitse alkuperäisenä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Merkintä kaupparekisteriin</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Patentti- ja rekisterihallituksen on viipymättä tehtävä kaupparekisteriin merkintä vakuutusyhtiön omaisuuden luovutus- ja panttauskiellon sekä vakuutuksen takaisinostoarvon suorittamista koskevan kiellon alkamisesta ja peruuttamisesta ja muusta lakkaamisesta. Merkinnästä tulee ilmetä kiellon alkamisen tai peruuttamisen taikka muun lakkaamisen ajankohta sekä asiamiehen täydellinen nimi, henkilötunnus, osoite ja kansalaisuus. Jos asiamiehellä ei ole suomalaista henkilötunnusta, merkitään rekisteriin syntymäaika.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kaupparekisteriin on tehtävä merkintä myös kiellon aikana tehdystä Vakuutusvalvontaviraston päätöksestä, joka merkitsee muutosta 1 §:n 2 momentin 4 ja 5 kohdassa tarkoitettuihin seikkoihin tai joka koskee asiamiehen määräämistä tai vapauttamista tehtävästään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Muut ilmoitukset ja kirjaamistoimet</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Jos omaisuuden luovutus- ja panttauskielto kohdistuu omaisuuteen, jota varten on olemassa erityinen kirjaamisjärjestelmä, kiellon alkamisesta, peruuttamisesta ja muusta lakkaamisesta on tehtävä merkintä:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kiinteistön sekä kiinteistöön kohdistuvan vuokraoikeuden tai muun kirjatun oikeuden osalta lainhuuto- ja kiinnitysrekisteriin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kiinnityskelpoisen irtaimen omaisuuden osalta asianomaiseen kiinnityksistä pidettävään rekisteriin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>arvo-osuuksien osalta arvo-osuustilille; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>patentin, rekisteröidyn tavaramerkin, mallioikeuden, hyödyllisyysmallin ja integroidun piirin piirimallin osalta asianomaiseen rekisteriin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Asiamiehen on viipymättä tehtävä ilmoitus omaisuuden luovutus- ja panttauskiellon alkamisesta ja peruuttamisesta sekä muusta lakkaamisesta asianomaiselle rekisterinpitäjälle, jonka on viipymättä huolehdittava asiaa koskevan merkinnän tekemisestä rekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Jos vakuutusyhtiö harjoittaa arvopaperi-, johdannais- tai valuuttakauppaa, asiamiehen on viipymättä ilmoitettava selvitysyhteisölle omaisuuden luovutus- ja panttauskiellon alkamisesta ja peruuttamisesta sekä muusta lakkaamisesta sekä siitä, jatkaako yhtiö arvopaperi-, johdannais- tai valuuttakauppaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Vakuutusyhdistykset ja kolmannen maan vakuutusyhtiöt</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Mitä edellä tässä asetuksessa säädetään vakuutusyhtiön omaisuuden luovutus- ja panttauskiellon sekä vakuutuksen takaisinostoarvon suorittamista koskevan kiellon ilmoittamisesta viranomaisille ja rekisteröinnistä, sovelletaan myös vakuutusyhdistystä ja kolmannen maan vakuutusyhtiötä koskevan vastaavan kiellon ilmoittamiseen ja rekisteröintiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="806/2004">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2004.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

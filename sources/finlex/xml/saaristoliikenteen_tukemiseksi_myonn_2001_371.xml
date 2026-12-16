@@ -1,0 +1,292 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/371/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/371"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/371/ajantasa"/>
+                    <FRBRdate date="2001-04-26" name="dateIssued"/>
+                    <FRBRdate date="2001-05-09" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="371"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/371/fin@20091373/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/371/fin@20091373"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/371/ajantasa/2009-12-22/fin"/>
+                    <FRBRdate date="2001-04-26" name="dateIssued"/>
+                    <FRBRdate date="2009-12-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20091373"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/371/fin@20091373/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/371/fin@20091373.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/371/ajantasa/2009-12-22/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-05-09" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2001-06-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1986/250">250/1986</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1988/423">423/1988</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1373">1373/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>371/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus saaristoliikenteen tukemiseksi myönnettävistä avustuksista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty liikenne- ja viestintäministeriön esittelystä, säädetään valtion talousarviosta 13 päivänä toukokuuta 1988 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1988/423#sec_7c">(423/1988) 7 c §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 217/2000:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtion talousarviossa tarkoitukseen osoitetusta määrärahasta voidaan myöntää avustuksia saaristoliikenteen hoitamisesta aiheutuviin kustannuksiin siten kuin tässä asetuksessa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun liikenteen järjestämisestä ostopalveluna hinnan maksaa Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus kuukausittain jälkikäteen tehtyä liikenneraporttia ja laskua vastaan. Raportin muodon ja siinä ilmaistavat tiedot vahvistaa Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Saaristoliikenteellä tarkoitetaan tässä asetuksessa sellaista yksityisen liikenteenharjoittajan vesiteitse merikelpoisella aluksella hoitamaa säännöllistä liikennettä, joka palvelee saaristossa pysyvästi asuvia henkilöitä sellaisilla saariston sisäisillä tai saariston ja mantereen välisillä reiteillä, joilla ei ole muuta säännöllistä liikennettä tai tieyhteyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                    <num>3 §</num>
+                    <subsection eId="sec_3v20091373__subsec_1v20091373">
+                        <content>
+                            <p>Tukea saava saaristoliikenteen liikenteen harjoittaja perii asiakkailtaan kuljetusmaksut tilittämättä niitä Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskukselle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20091373__subsec_2v20091373">
+                        <content>
+                            <p>Tämän asetuksen mukaisen liikenteen kuljetusmaksuista vapautettuja ovat saaristoliikenteeseen käytettävien alusten reitin varrella sijaitsevassa saaressa pysyvästi asuva henkilö ja hänen omistamansa ajoneuvo ja saaressa pysyvästi asuvalle henkilölle tarkoitettu tavaratoimitus sekä tällaisia kuljetuksia suorittavat henkilöt ja ajoneuvot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v20091373__subsec_1v20091373">
+                        <content>
+                            <p>Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus voi myöntää avustuksia ostamalla liikennepalveluja tarjousten perusteella noudattaen julkisista hankinnoista annettuja säännöksiä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20091373__subsec_2v20091373">
+                        <content>
+                            <p>Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskuksen on laadittava tarjouspyyntö siten, että tarjoukset ovat mahdollisimman vertailukelpoiset. Tarjouspyynnössä on myös ilmoitettava aika, jonka liikennepalvelujen hoitamista laadittava sopimus tulisi kattamaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20091373__subsec_3v20091373">
+                        <content>
+                            <p>Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus julkaisee tarjouspyynnön seuraavan vuoden liikennettä varten sopivalla tavalla sanomalehdissä kesäkuun loppuun mennessä. Erityisestä syystä Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus voi julkaista tarjouspyynnön tiettyä reittiä varten muuna ajankohtana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20091373__subsec_4v20091373">
+                        <content>
+                            <p>Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskuksella on oikeus tarvittaessa hylätä kaikki saadut tarjoukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Liikenteenharjoittajan on esitettävä tarjouksessaan:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>sopimushinta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>oikeat ja riittävät tiedot aluksesta ja sen jäissäkulkuominaisuuksista, tiedot suurimmasta sallitusta matkustaja- ja lastimäärästä sekä jäljennös aluksen katsastustodistuksesta ja todistus varustamolla olevasta ISM-säännösten mukaisesta turvallisuusjohtamisjärjestelmästä, joka on auditoitu varustamojohdolle ja alukselle, jos alus kokonsa puolesta on ISM-säännösten alainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>oikeat ja riittävät aluksen käyttöä kuvaavat taloudelliset tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tarjottavan liikennepalvelun vuorotiheys ja muut laatua kuvaavat tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>perittävien kuljetusmaksujen suuruus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tiedot muusta mahdollisesta toimintaansa saamastaan julkisesta tuesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>mahdollisuudestaan tarjota palvelujaan myös hälytystilanteissa; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>selvitys liikenteenharjoittajan paikallistuntemuksesta ja työntekijöiden kielitaidosta. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v20091373__subsec_1v20091373">
+                        <content>
+                            <p>Ennen kuin Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus tekee päätöksen liikennepalvelujen ostamisesta, sen tulee pyytää alustavista suunnitelmistaan tarjouspyyntöjen ratkaisuperusteiksi lausunto saaristoasiain neuvottelukunnalta sekä kunnilta, joiden alueella liikennöintiä harjoitettaisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                        <content>
+                            <p>Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskus voi tehdä sopimuksen liikennepalvelujen ostamisesta enintään viideksi vuodeksi kerrallaan ehdolla, että valtion talousarviossa kunakin varainhoitovuonna tähän tarkoitukseen osoitetaan riittävä määräraha. Jos valtion talousarviossa ei osoiteta riittävää määrärahaa sopimuksen mukaisen liikenteen jatkamiseksi, sopimus katsotaan rauenneeksi ilman muita oikeusseuraamuksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Sopimus katsotaan rauenneeksi myös, jos liikenteenharjoittaja lopettaa toimintansa ennen sopimuskauden päättymistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20091373" finlex:originalVersion="@20091373" finlex:originalVersionLabel="22.12.2009/1373">
+                    <num>8 §</num>
+                    <subsection eId="sec_8v20091373__subsec_1v20091373">
+                        <content>
+                            <p>Liikenteenharjoittajan tulee liikenteenharjoittamisvuotta seuraavan vuoden maaliskuun loppuun mennessä antaa Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskukselle selvitys liikenteenharjoittamisvuonna harjoitetusta liikenteestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20091373__subsec_2v20091373">
+                        <content>
+                            <p>Liikenteenharjoittajan tulee välittömästi ilmoittaa Varsinais-Suomen elinkeino-, liikenne- ja ympäristökeskukselle huomattavasta toiminnassaan tai toimintaoloissa tapahtuvasta tai tapahtuneesta muutoksesta sekä toimintansa tai sen osan lopettamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa tarkoitettujen määrärahojen myöntämisessä, käyttämisessä, maksamisessa ja käytön valvonnassa noudatetaan soveltuvin osin, mitä valtionavustuksia koskeviksi yleismääräyksiksi annetussa valtioneuvoston päätöksessä 
+                                <ref href="/akn/fi/act/statute/1965/490">(490/1965)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>
+                                Ostopalveluiden hankintamenettelyissä noudatetaan, mitä julkisista hankinnoista annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1505">(1505/1992)</ref>
+                                 ja sen nojalla säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="371/2001">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2001.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan saaristoliikenteen tukemiseksi myönnettävistä avustuksista 20 päivänä maaliskuuta 1986 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute/1986/250">(250/1986)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20091373" name="entryIntoForce">
+                    <heading>22.12.2009/1373:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,440 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/507/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/507"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/507/ajantasa"/>
+                    <FRBRdate date="2018-06-27" name="dateIssued"/>
+                    <FRBRdate date="2018-06-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="507"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/507/fin@20260358/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/507/fin@20260358"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/507/ajantasa/2026-05-13/fin"/>
+                    <FRBRdate date="2018-06-27" name="dateIssued"/>
+                    <FRBRdate date="2026-05-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260358"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/507/fin@20260358/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/507/fin@20260358.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/507/ajantasa/2026-05-13/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2018-06-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2018</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2018-07-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/415">415/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/431">431/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-05-31">31.5.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 ja 8 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/358">358/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-05-15">15.5.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1188">1188/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2017/320">320/2017</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/507/fin@">
+                        <finlex:datePublished date="2018-07-09">9.7.2018</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20180507_1.pdf">507/2018</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/507/swe@">
+                        <finlex:datePublished date="2018-07-09">9.7.2018</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20180507_1.pdf">507/2018</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2026/358/swe@">
+                        <finlex:datePublished date="2026-06-01">1.6.2026</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20260358_1.pdf">358/2026</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2026/358/fin@">
+                        <finlex:datePublished date="2026-06-01">1.6.2026</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20260358_1.pdf">358/2026</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/507/swe@">
+                        <finlex:datePublished date="2018-07-09">9.7.2018</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20180507_1.pdf">507/2018</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>507/2018</docNumber>
+                <docTitle>Valtioneuvoston asetus ajopiirturikorttien myöntämisestä ja poikkeuksista ajopiirturin käytössä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään liikenteen palveluista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2017/320">(320/2017)</ref>
+                     II osan 4 luvun 2, 3 ja 4 §:n nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Johdantolauseen 
+                            <ref href="/akn/fi/act/statute-consolidated/2018/507">(507/2018)</ref>
+                             sanamuotoa on oikaistu.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa säädetään ajopiirturikorttien hakemisesta ja uusimisesta, kortin haltijan ilmoitusvelvollisuudesta, korttien voimassaoloajasta sekä poikkeuksista ajopiirturin käytössä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>ajo- ja lepoaika-asetuksella</i>
+                                     tieliikenteen sosiaalilainsäädännön yhdenmukaistamisesta ja neuvoston asetusten (ETY) N:o 3821/85 ja (EY) N:o 2135/98 muuttamisesta sekä neuvoston asetuksen (ETY) N:o 3820/85 kumoamisesta annettua Euroopan parlamentin ja neuvoston asetusta (EY) N:o 561/2006;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>ajopiirturiasetuksella</i>
+                                     tieliikenteessä käytettävistä ajopiirtureista, tieliikenteen valvontalaitteista annetun neuvoston asetuksen (ETY) N:o 3821/85 kumoamisesta sekä tieliikenteen sosiaalilainsäädännön yhdenmukaistamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 561/2006 muuttamisesta annettua Euroopan parlamentin ja neuvoston asetusta (EU) N:o 165/2014.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Ajopiirturikortin hakeminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ajopiirturikorttihakemus on tehtävä kirjallisesti tai sähköisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Korjaamokorttia ja yrityskorttia haettaessa on esitettävä kaupparekisteriote.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Kuljettajakorttia haettaessa hakemukseen on liitettävä valokuva, josta hakijan hyvin tunnistaa, jollei hakijasta ole aiemmin talletettu valokuvaa ajoneuvoliikennerekisteriin tai liikenneasioiden rekisteriin. Jos kuljettajakortin hakijalla ei ole Suomessa myönnettyä ajokorttia, hakijan on esitettävä ulkomailla myönnetty ajokortti sekä liitettävä hakemukseen siitä jäljennös.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Ennen kuin kuljettajakortti luovutetaan, hakijan on todistettava henkilöllisyytensä. Jos hakemus on tehty toisessa jäsenvaltiossa myönnetyn kuljettajakortin vaihtamiseksi ajopiirturiasetuksen 30 artiklan mukaisesti tai Suomessa aiemmin myönnetyn kortin uusimiseksi, aiemmin myönnetty kuljettajakortti on palautettava ajopiirturikorttien myöntäjälle ennen kuin uusi kortti luovutetaan hakijalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20181188" finlex:originalVersion="@20181188" finlex:originalVersionLabel="19.12.2018/1188">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20181188__headingv20181188">Ajopiirturikortin haltijan ilmoitusvelvollisuus ja kortin uusiminen</heading>
+                    <subsection eId="sec_4v20181188__subsec_1v20181188">
+                        <content>
+                            <p>Jos kuljettajakortti vioittuu, katoaa tai varastetaan, kortin haltijan on ilmoitettava asiasta ajopiirturikorttien myöntäjälle tai Liikenne- ja viestintävirastolle noudattaen, mitä ajopiirturiasetuksessa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181188__subsec_2v20181188">
+                        <content>
+                            <p>Jos korjaamokortti, valvontakortti tai yrityskortti vioittuu, katoaa tai varastetaan, asiasta on ilmoitettava ajopiirturikorttien myöntäjälle tai Liikenne- ja viestintävirastolle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181188__subsec_3v20181188">
+                        <content>
+                            <p>Jos ajopiirturikorttiin talletetut kortin haltijan tiedot muuttuvat kortin voimassaoloaikana, kortti on uusittava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20181188" finlex:originalVersion="@20181188" finlex:originalVersionLabel="19.12.2018/1188">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20181188__headingv20181188">Peruutetun ajopiirturikortin palauttaminen</heading>
+                    <subsection eId="sec_5v20181188__subsec_1v20181188">
+                        <content>
+                            <p>Jos Liikenne- ja viestintävirasto peruuttaa ajopiirturikortin, kortin haltijan on viipymättä toimitettava peruutettu kortti Liikenne- ja viestintävirastolle, jollei tutkinnallisista syistä muuta johdu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Ajopiirturikortin voimassaoloaika</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Korjaamokortin voimassaoloaika on yksi vuosi ja kuljettajakortin, valvontakortin ja yrityskortin viisi vuotta, jollei 2 momentista muuta johdu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Vioittuneen, kadonneen ja varastetun ajopiirturikortin tilalle myönnettävän korvaavan kortin voimassaoloajan pituudesta säädetään ajopiirturiasetuksen 29 artiklassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20210431" finlex:originalVersion="@20210431" finlex:originalVersionLabel="27.5.2021/431">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20210431__headingv20210431">Poikkeukset ajopiirturin käytöstä</heading>
+                    <subsection eId="sec_7v20210431__subsec_1v20210431">
+                        <intro eId="sec_7v20210431__subsec_1v20210431__introv20210431">
+                            <p>Ajo- ja lepoaika-asetuksen 5–9 artiklaa ei tarvitse noudattaa eikä ajopiirturia käyttää:</p>
+                        </intro>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_1v20210431">
+                            <num>1)</num>
+                            <content>
+                                <p>maanviljelyä, puutarhaviljelyä, metsätaloutta, kotieläintaloutta tai kalastusta harjoittavan yrityksen käyttämässä tai ilman kuljettajaa vuokratussa ajoneuvossa, jota käytetään tavarankuljetukseen sen omassa yritystoiminnassa enintään 100 kilometrin etäisyydellä yrityksen sijaintipaikasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_2v20210431">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    ajoneuvossa ja ajoneuvoyhdistelmässä, jonka suurin sallittu massa on enintään 7,5 tonnia ja jota käytetään postilaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/415">(415/2011)</ref>
+                                     tarkoitettuun postin jakeluun tai sellaisten materiaalien tai laitteiden kuljetukseen, joita kuljettaja tarvitsee työnsä yhteydessä, jos ajoneuvoa tai ajo neuvoyhdistelmää käytetään enintään 100 kilometrin etäisyydellä yrityksen sijaintipaikasta ja ajoneuvojen kuljettaminen ei ole kuljettajan päätyö;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_3v20210431">
+                            <num>3)</num>
+                            <content>
+                                <p>ajoneuvossa, jota käytetään yksinomaan pinta-alaltaan enintään 2 300 neliökilometrin suuruisella saarella, jota moottoriajoneuvoliikenteen käytettävissä oleva silta, kahlaamo tai tunneli ei yhdistä mantereeseen,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_4v20210431">
+                            <num>4)</num>
+                            <content>
+                                <p>ajokortin tai ammattitaitoa osoittavan todistuksen saamiseksi annettavaan ajo-opetukseen ja suoritettavaan tutkintoon käytettävässä ajoneuvossa edellyttäen, ettei sitä käytetä kaupallisessa kuljetuksessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_5v20210431">
+                            <num>5)</num>
+                            <content>
+                                <p>ajoneuvossa, jota käytetään viemäriverkon, tulvantorjunnan, vesi-, kaasu- ja sähkölaitoksen toiminnassa, maanteiden kunnossapidossa ja valvonnassa, ovelta ovelle tapahtuvassa talousjätteiden keruussa ja kuljetuksessa, sähke- ja puhelinpalvelussa, radio- ja televisiolähetyksissä sekä radio- ja televisiolähettimien tai -vastaanottimien tunnistamisessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_6v20210431">
+                            <num>6)</num>
+                            <content>
+                                <p>ajoneuvossa, jossa on 10–17 paikkaa ja jota ei käytetä kaupalliseen liikenteeseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_7v20210431">
+                            <num>7)</num>
+                            <content>
+                                <p>opetustarkoituksiin varustetussa ajoneuvossa, jossa opetus tapahtuu pysäköitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_8v20210431">
+                            <num>8)</num>
+                            <content>
+                                <p>ajoneuvossa, joka on tarkoitettu maidon keräämiseen maatiloilta ja maidonkuljetusastioiden tai eläinten ravinnoksi tarkoitettujen maitovalmisteiden palauttamiseen maatiloille;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_9v20210431">
+                            <num>9)</num>
+                            <content>
+                                <p>ajoneuvossa, joka on tarkoitettu, ja jota käytetään yksinomaan rahan ja arvoesineiden kuljettamiseen taikka rahan tai arvoesineiden kuljettamiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_10v20210431">
+                            <num>10)</num>
+                            <content>
+                                <p>ajoneuvossa, jota käytetään eläinjätteiden tai muiksi kuin elintarvikkeiksi käytettävien ruhojen kuljetukseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_11v20210431">
+                            <num>11)</num>
+                            <content>
+                                <p>ajoneuvossa, jota käytetään yksinomaan teillä, jotka sijaitsevat satamissa, satamien ja muiden liikennemuotojen yhdistämiseksi perustetuissa terminaaleissa ja rautatieterminaaleissa sekä muilla maanteiden solmukohtiin liittyvillä alueilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_12v20210431">
+                            <num>12)</num>
+                            <content>
+                                <p>ajoneuvossa, jota käytetään elävien eläinten kuljetukseen 100 kilometrin säteellä maatiloilta paikallisille markkinoille ja päinvastaiseen suuntaan tai paikallisilta markkinoilta paikallisiin teurastamoihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_13v20210431">
+                            <num>13)</num>
+                            <content>
+                                <p>sirkuksen tai huvipuiston erikoisajoneuvossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_14v20260358" finlex:originalVersion="@20260358" finlex:originalVersionLabel="13.5.2026/358">
+                            <num>14)</num>
+                            <content>
+                                <p>ajoneuvossa, joka on tarkoitettu valmisbetonin kuljetukseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20210431__subsec_1v20210431__para_15v20260358" finlex:originalVersion="@20260358" finlex:originalVersionLabel="13.5.2026/358">
+                            <num>15)</num>
+                            <content>
+                                <p>sellaisessa tavaraliikenteessä käytettävässä ajoneuvossa tai ajoneuvoyhdistelmässä, jonka käyttövoimana on sähkö, maakaasu tai nestekaasu, jonka suurin sallittu massa on enintään 4,25 tonnia ja jota käytetään enintään 100 kilometrin etäisyydellä yrityksen sijaintipaikasta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20210431" finlex:originalVersion="@20210431" finlex:originalVersionLabel="27.5.2021/431">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20210431__headingv20210431">Ajo- ja lepoaikojen noudattamista koskevat eräät poikkeukset</heading>
+                    <subsection eId="sec_8v20210431__subsec_1v20210431">
+                        <intro eId="sec_8v20210431__subsec_1v20210431__introv20210431">
+                            <p>Sen estämättä, mitä ajo- ja lepoaika-asetuksessa säädetään:</p>
+                        </intro>
+                        <paragraph eId="sec_8v20210431__subsec_1v20210431__para_1v20210431">
+                            <num>1)</num>
+                            <content>
+                                <p>reittiliikenteessä olevien linja-autojen tauot voidaan jakaa 15 minuutin jaksoihin; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20210431__subsec_1v20210431__para_2v20210431">
+                            <num>2)</num>
+                            <content>
+                                <p>7 §:n 1 kohdassa tarkoitetuissa kuljetuksissa vuorokautista ajoaikaa saadaan pidentää enintään kahdella tunnilla mainitun asetuksen 6 artiklassa säädetystä ja vuorokautista lepoaikaa lyhentää enintään yhdellä tunnilla 8 artiklassa säädetystä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8v20210431__subsec_2v20210431">
+                        <content>
+                            <p>Edellä 1 momentin 1 kohdassa tarkoitettu poikkeus koskee vain ajoneuvoja, joita käytetään Lapin, Pohjois-Pohjanmaan tai Kainuun maakunnassa taikka sellaisissa kunnissa, joiden asukastiheys on pienempi kuin viisi asukasta neliökilometrillä. Lisäksi poikkeus koskee ajoneuvoja, joita käytetään matkoilla, joiden alku- tai päätepiste on jollakin mainituista alueista. Poikkeukset eivät kuitenkaan koske Oulun kaupungissa tai Kajaanin kaupungissa käytettäviä ajoneuvoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20210431__subsec_3v20210431">
+                        <intro eId="sec_8v20210431__subsec_3v20210431__introv20210431">
+                            <p>Ajo- ja lepoaika-asetuksesta voidaan poiketa myös elävien kalojen kuljetuksissa huhtikuun 15 päivän ja kesäkuun 30 päivän sekä elokuun 15 päivän ja lokakuun 31 päivän välisenä aikana seuraavasti:</p>
+                        </intro>
+                        <paragraph eId="sec_8v20210431__subsec_3v20210431__para_1v20210431">
+                            <num>1)</num>
+                            <content>
+                                <p>päivittäistä enimmäisajoaikaa pidennetään enintään 2 tunnilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20210431__subsec_3v20210431__para_2v20210431">
+                            <num>2)</num>
+                            <content>
+                                <p>keskimääräistä viikoittaista 45 tunnin ajoaikaa pidennetään enintään 10 tunnilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20210431__subsec_3v20210431__para_3v20210431">
+                            <num>3)</num>
+                            <content>
+                                <p>kahden peräkkäisen viikon yhteenlaskettua ajoaikaa pidennetään enintään 20 tunnilla.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="507/2018">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2018.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan ajopiirturikorteista annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/415">(415/2005)</ref>
+                                 ja ajoneuvojen käytöstä tiellä annetun asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1257#sec_7">(1257/1992) 7 §</ref>
+                                 sellaisena kuin se on asetuksissa 1221/20017 ja 476/2012.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20181188" name="entryIntoForce">
+                    <heading>19.12.2018/1188:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20210431" name="entryIntoForce">
+                    <heading>27.5.2021/431:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 31 päivänä toukokuuta 2021.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260358" name="entryIntoForce">
+                    <heading>13.5.2026/358:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä toukokuuta 2026.</p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EY) N:o 561/2006; EUVL L-sarja, 11.4.2006, s. 1.</p>
+                        <block eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                            Esityöviite 
+                            <ref href="/akn/fi/act/statute/2026/358">(358/2026)</ref>
+                             on lisätty oikaisuna.
+                        </block>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

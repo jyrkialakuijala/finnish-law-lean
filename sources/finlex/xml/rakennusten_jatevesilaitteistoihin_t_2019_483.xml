@@ -1,0 +1,612 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/483/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/483"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/483/ajantasa"/>
+                    <FRBRdate date="2019-04-09" name="dateIssued"/>
+                    <FRBRdate date="2019-04-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="483"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/483/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/483/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/483/ajantasa/2019-04-09/fin"/>
+                    <FRBRdate date="2019-04-09" name="dateIssued"/>
+                    <FRBRdate date="2019-04-09" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20190483"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/483/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/483/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/483/ajantasa/2019-04-09/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-04-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>483/2019</docNumber>
+                <docTitle>Ympäristöministeriön asetus rakennusten jätevesilaitteistoihin tarkoitettujen lattiakaivojen olennaisista teknisistä vaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117c">(132/1999) 117 c §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2012/958">(958/2012)</ref>
+                    :
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämä asetus koskee rakennuksen ja kiinteistöllä sijaitsevien jätevesilaitteistoissa käytettäväksi tarkoitettujen lattiakaivojen olennaisia teknisiä vaatimuksia. Tämä asetus kattaa rakennuksiin asennettavat lattiakaivot, joiden vesilukon sulkeva syvyys on vähintään 50 millimetriä. Tämä asetus on sovellettavissa myös lattiakaivoihin, joissa ei ole vesilukkoa, eli kuivakaivoihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>Lattiakaivolla</i>
+                                     viemärilaitetta, joka viemäröi vedet lattialta lattiakaivon kannen aukkojen kautta viemäriin. Vesilukollisessa lattiakaivossa voi olla yksi tai useampi sivuliitäntä. Vesilukoton lattiakaivo on viemäröitävä aina vesilukollisen lattiakaivon sivuliitäntään.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>Vesilukolla</i>
+                                     irrotettavaa tai kiinteää lattiakaivon rungon osaa, joka estää vesipatsaan avulla viemärihajun ja -kaasujen pääsyn lattiakaivon kautta viemäröityyn tilaan.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>Korokerenkaalla</i>
+                                     lattiakaivon lisäosaa, jolla korotetaan kannen korkeutta lattiakaivon rungosta.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Yleiset vaatimukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Lattiakaivon on kestettävä talousjätevesiä sekä normaaleja mekaanisia rasituksia ja lämpörasituksia. Lattiakaivon on oltava helposti puhdistettavissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Lattiakaivon sivuliitäntäyhteen sisäpinnan alimman kohdan on oltava kaivon vedenpinnan yläpuolella. Lattiakaivon poistoputkeen ja sivuliitäntään on oltava liitettävissä viemäriputket mitoiltaan vastaavilla viemäriputkilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Lattiakaivon on oltava liitettävissä tiiviisti lattian vedeneristykseen. Lattiakaivon on oltava asennettavissa lattiarakenteeseen niin, että lattiakaivon ja lattian välinen liikkuminen ei ole mahdollista. Lattiakaivolla on oltava asennus- ja huolto-ohjeet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Pintojen ominaisuudet</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Lattiakaivon sisä- ja ulkopinnoissa ei saa olla vikoja tai teräviä reunoja, jotka voivat heikentää lattiakaivon toimintaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Rakenne ja mitat</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Lattiakaivon poistoyhteen ja sivuliitäntäyhteiden mittojen on vastattava viemäriputkiyhteissä käytettäviä mittoja. Sivuliitäntöjen putkiliitosten alin kohta on oltava vesilukon vedenpinnan yläpuolella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Lattiakaivon kannen aukkojen koko on oltava taulukon yksi mukainen. Jos lattiakaivossa on liitoslaippa siveltävään vedeneristykseen liittämistä varten, on sen leveyden oltava vähintään 30 millimetriä.</p>
+                            <table>
+                                <caption>Taulukko 1. Kannen aukkojen koko.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-39">
+                                        <p>Luokka</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>H 1,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>K 3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>L 15</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>R 50</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-12">
+                                        <p>M 125</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-39">
+                                        <p>Aukkojen vähimmäisleveys, mm</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-12">
+                                        <p>4</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-39">
+                                        <p>Aukkojen enimmäisleveys, mm</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>15</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>10</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>15</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-12">
+                                        <p>25</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-12">
+                                        <p>25</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-39">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-12">
+                                        <p>–</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top" colspan="3">
+                                        <p>max. 8 mm kylpyhuoneissa tms.</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-12">
+                                        <p>–</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Vesilukko</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Lattiakaivon vesilukon sulkevan syvyyden on oltava vähintään 50 millimetriä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Vesilukko ei saa tyhjentyä jätevesilaitteistossa esiintyvien paineenvaihteluiden (±400 pascalia) takia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tukkeutumisen estäminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Lattiakaivon virtauskanavien on oltava muotoiltu niin, etteivät ne ole alttiita tukkeutumaan. Lattiakaivon kautta on oltava mahdollista päästä puhdistamaan mekaanisesti kaivon poistoviemäri ja kaivoon tulevat sivuliitännät. Lattiakaivon on oltava varustettu irrotettavalla vesilukko-osalla tai tulpatulla viemärin puhdistusaukolla. Puhdistusaukon vapaan aukon on oltava halkaisijaltaan vähintään 32 millimetriä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Materiaalit</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Lattiakaivon materiaalien on kestettävä asennuksen ja käytön aikaisia rasituksia sekä sovelluttava talousjätevesille. Lattiakaivo on valmistettava korroosionkestävästä materiaalista tai se on pinnoitettava korroosionkestävällä pinnoitteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Lattiakaivon materiaalien on kestettävä ajoittaista jäteveden lämpötilaa 95 celsiusastetta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Mekaaninen lujuus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Lattiakaivon kannen on kestettävä vaurioitumatta lattiakaivon käyttökohteen mukainen kuormitus. Tämän mukaisesti lattiakaivot jaotellaan taulukossa kaksi esitettyihin luokkiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Korokerenkaalla varustetun lattiakaivon liitoksen korokerenkaan on kestettävä vähintään sadan newtonmetrin taivutusmomentti niin, että liitos pysyy vesitiiviinä.</p>
+                            <table>
+                                <caption>Taulukko 2. Lattiakaivon luokat ja niitä vastaavat kuormitusvoimat testattaessa kannen lujuus.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>Luokka</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>Kuormitusvoima kN</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-62">
+                                        <p>Lattiakaivon käyttöalue kuormituksen mukaan</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>H 1,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>1,5</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-62">
+                                        <p>Ei kuormitusta (jalankulku ja muu kuormitus estetty)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>K 3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>3</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-62">
+                                        <p>Ei ajoneuvoliikennettä, kuten asunnot ja liikerakennukset</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>L 15</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>15</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-62">
+                                        <p>Kevyen ajoneuvoliikenteen alue, kuten liiketilat ja yleiset alueet</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>R 50</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-19">
+                                        <p>50</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-62">
+                                        <p>Ajoneuvoliikenteen alue, kuten liiketilat ja tehtaat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-19">
+                                        <p>M 125</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-19">
+                                        <p>125</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-62">
+                                        <p>Ajoneuvoliikenteen alue, kuten pysäköintialueet ja tehtaat</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tiiviys</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Lattiakaivon on oltava ilmatiivis jätevesilaitteistossa esiintyvillä ylipaineilla (0–400 pascalia). Tiiviyden on säilyttävä vesilukon irrotettavien osien uudelleenasennuksen jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Lattiakaivon putkiyhteisiin on oltava liitettävissä vastaavankokoiset viemäriputket tiiviisti ja kestävästi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Lattiakaivon ja sen korokerenkaan liitoksen on oltava tiivis vesipaineella 0–10 kilopascalia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Lattiakaivon tai sen korokerenkaan on oltava liitettävissä tiiviisti ja kestävästi vedeneristykseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Virtaamat</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Lattiakaivon virtaamavaatimukset säädetään taulukossa kolme.</p>
+                            <table>
+                                <caption>Taulukko 3. Lattiakaivon virtaamavaatimukset virtaamatestausaltaassa.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            Nimelliskoko DN/OD 
+                                            <sup>1)</sup>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="4">
+                                        <p>Vähimmäisvirtaama, l/s</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            Kannen kautta 
+                                            <sup>2)</sup>
+                                            q
+                                            <sub>kansi</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="3">
+                                        <p>Yksi tai useampi sivuliitäntä</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            Sivuliitännästä q
+                                            <sub>sivu</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            Kannen kautta 
+                                            <sup>2)</sup>
+                                             kun q
+                                            <sub>sivu</sub>
+                                            = 0,8 l/s
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>Useampi sivuliitäntä</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            32 
+                                            <sup>3)</sup>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>–</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>–</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>–</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>
+                                            40 
+                                            <sup>3)</sup>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>–</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>–</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>50</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,3</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>
+                                            q
+                                            <sub>sivu1 ja</sub>
+                                             q
+                                            <sub>sivu2</sub>
+                                             0,8+0,3
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>75, 90</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,6</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>110</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>1,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                        <p>0,6</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="5">
+                                        <p>1) Lattiakaivon poistoputken ulkohalkaisijaan liittyvä nimelliskoko</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="5">
+                                        <p>2) Virtaama kannen kautta, vedenpinnan korkeus 20 mm koealtaassa</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="5">
+                                        <p>3) Vesilukoton lattiakaivo (kuivakaivo)</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Merkintä</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Lattiakaivon on oltava yksilöitävissä ja jäljitettävissä sen pysyvän merkinnän perusteella. Valmistajan on merkittävä lattiakaivot pysyvästi siten, että merkinnöistä on luettavissa vähintään valmistajan nimi tai tunnus, valmistusajankohta ja poistoyhteen koko.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Teknisten ominaisuuksien kokeellinen määrittäminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Valmistajan on määritettävä tekniset ominaisuudet kokeellisesti. Kokeellinen määrittäminen on tehtävä Euroopan talousalueen jäsenmaassa tai Turkissa yleisesti hyväksyttyä menetelmää käyttäen. Selvitys teknisten ominaisuuksien määrittämisessä käytetyistä menetelmistä ja koetuloksista on toimitettava pyydettäessä rakennushankkeeseen ryhtyvälle sekä rakennus- ja markkinavalvontaviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="483/2019">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Voimaantulo</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2020.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

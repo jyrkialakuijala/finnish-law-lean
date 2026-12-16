@@ -1,0 +1,161 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/810/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/810"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/810/ajantasa"/>
+                    <FRBRdate date="2000-09-20" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="810"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/810/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/810/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/810/ajantasa/2000-09-20/fin"/>
+                    <FRBRdate date="2000-09-20" name="dateIssued"/>
+                    <FRBRdate date="2000-09-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20000810"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/810/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/810/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/810/ajantasa/2000-09-20/fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2000</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2000-10-02"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/358">358/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>810/2000</docNumber>
+                <docTitle>Valtiovarainministeriön asetus Aleksis Kiven ja kirjallisuuden juhlarahasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Valtiovarainministeriön päätöksen mukaisesti säädetään 16 päivänä huhtikuuta 1993 annetun rahalain (358/1993) 7 §:n 2 momentin nojalla:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Aleksis Kiven päivän 50-vuotisjuhlan ja Seitsemän veljestä -teoksen 130-vuotisjuhlan johdosta lyödään Aleksis Kiven ja suomalaisen kirjallisuuden 100 markan juhlaraha.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Juhlaraha on hopeaseosta, jonka painosta 925 promillea on hopeaa ja 75 promillea kuparia. Pitoisuudet saavat vaihdella enintään ± 10 promilleyksikköä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Juhlarahan halkaisija on 35,0 ± 0,1 millimetriä ja paino 22,00 ± 0,40 grammaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Enintään 5 prosenttia rahoista saa poiketa halkaisijastaan enemmän kuin ± 0,1 millimetriä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Juhlarahat ovat ympyrän muotoisia. Kuvat ja kirjoitukset laakapinnoilla on sijoitettu siten, että rahoja kirjan lehden tavoin käännettäessä kumpikin puoli on oikein päin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Rahassa on sen suunnitelleen taiteilijan ja Rahapaja Oy:n toimitusjohtajan sukunimien alkukirjaimet T ja M.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Juhlarahojen leimat ovat seuraavan selitelmän ja kuvien mukaiset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Rahan tunnuspuolen vasemmalla on kaaren muotoisena kohokuviona alhaalta ylös teksti ALEKSIS KIVI. Sanojen välillä vaakasuoraan on vuosiluku 2000. Oikealla on kohokuviona vasemmalle katsova Aleksis Kiven kasvokuva.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Rahan arvopuolella vasemmalla ylhäällä ja keskellä alhaalla on kohokuviona tyylitelty kirjahylly, oikealla kaaren muotoisena kohokuviona ylhäältä alas teksti SUOMI FINLAND ja vasemmalla alhaalla vaakasuoraan arvomerkintä 100 MK.</p>
+                            <block name="image">
+                                <img alt="" height="142" src="media/2957.gif" width="294"/>
+                            </block>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Osa 100 markan juhlarahan lyöntimäärästä lyödään erikoislyöntinä, jolloin rahoissa on peilikiiltoinen pohja ja mattapintainen kuvio.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Juhlarahan leimojen tarkemmat yksityiskohdat ilmenevät Rahapaja Oy:n hallussa olevista perusmalleista ja -työkaluista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 2 päivänä lokakuuta 2000.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

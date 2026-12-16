@@ -1,0 +1,236 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/89/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/89"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/89/ajantasa"/>
+                    <FRBRdate date="2002-01-31" name="dateIssued"/>
+                    <FRBRdate date="2002-02-07" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="89"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/89/fin@20030239/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/89/fin@20030239"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/89/ajantasa/2003-03-19/fin"/>
+                    <FRBRdate date="2002-01-31" name="dateIssued"/>
+                    <FRBRdate date="2003-03-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20030239"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/89/fin@20030239/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/89/fin@20030239.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/89/ajantasa/2003-03-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-02-07" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konsernitilinpäätös" value="/akn/ontology/concept/statute-keyword.2084"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rahoituslaitos" value="/akn/ontology/concept/statute-keyword.3269"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tilinpäätös" value="/akn/ontology/concept/statute-keyword.3888"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Vakuutuslaitos" value="/akn/ontology/concept/statute-keyword.4183"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-02-15"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1-2</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/44">44/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2003/239">239/2003</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2003-03-27">27.3.2003</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 2 §, muutt. 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>89/2002</docNumber>
+                <docTitle>Valtioneuvoston asetus rahoitus- ja vakuutusryhmittymän konsernitilinpäätöksestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty valtiovarainministeriön esittelystä, säädetään rahoitus- ja vakuutusryhmittymien valvonnasta 25 päivänä tammikuuta 2002 annetun lain 
+                    <ref href="/akn/fi/act/statute/2002/44">(44/2002) 19 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tätä asetusta sovelletaan rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 
+                                <ref href="/akn/fi/act/statute/2002/44">(44/2002) 19 §:ssä</ref>
+                                 tarkoitetun rahoitus- ja vakuutusryhmittymän konsernitilinpäätöksen laatimiseen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20030239" finlex:originalVersion="@20030239" finlex:originalVersionLabel="19.3.2003/239">
+                    <num>2 §</num>
+                    <content>
+                        <p>
+                            2 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20030239">19.3.2003/239</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Konsernituloslaskelman ja konsernitaseen kaava</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Konsernituloslaskelma laaditaan liitteen 1 ja konsernitase liitteen 2 mukaisesti. Konsernituloslaskelmaan ja konsernitaseeseen ei sovelleta, mitä kirjanpitoasetuksen 3 luvussa säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Esittämistavan jatkuvuus ja esittämistä koskevat poikkeukset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Edellä 2 §:ssä tarkoitettu koordinoiva viranomainen voi antaa luvan yhdistellä konsernituloslaskelman ja konsernitaseen eriä taikka käyttää 3 §:stä poiketen niissä säädettyjen kaavojen mukaisista eristä toiminnan luonnetta paremmin vastaavia nimikkeitä. Konsernituloslaskelman ja taseen esittämiseen sovelletaan muuten soveltuvin osin, mitä kirjanpitoasetuksen 1 luvun 8–11 §:ssä säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Toimintakertomuksessa ilmoitettavat yleiset tiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Toimintakertomuksessa on annettava konsernista</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kirjanpitolain 3 luvun 1 §:n 1 momentin 4 kohdan ja kirjanpitoasetuksen 2 luvun 1 §:n 1 momentin 1 ja 2 kohdassa tarkoitetut tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jos emoyritys on osakeyhtiö, osakeyhtiölain 11 luvun 11 §:n 1 momentissa tarkoitetut tiedot, sekä, jos emoyritys on osuuskunta, osuuskuntalain 6 luvun 8 §:n 3 momentin 2 kohdassa tarkoitetut tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys ryhmittymän riskienhallinnassa sovellettavista periaatteista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Yksittäisen yrityksen liitetietoja vastaavat liitetiedot</heading>
+                    <subsection eId="sec_6__subsec_1v20030239" finlex:originalVersion="@20030239" finlex:originalVersionLabel="19.3.2003/239">
+                        <content>
+                            <p>
+                                Konsernituloslaskelmaan sisältyvän luottolaitos- ja sijoituspalvelutoiminnan laskelman sekä konsernitaseeseen sisältyvien luottolaitos- ja sijoituspalvelutoiminnan varojen ja velkojen sekä luottolaitos- ja sijoituspalvelutoimintaan liittyvien taseen ulkopuolisten sitoumusten osalta konsernituloslaskelman ja konsernitaseen liitetietona on ilmoitettava soveltuvin osin luottolaitoksen ja sijoituspalveluyrityksen tilinpäätöksestä ja konsernitilinpäätöksestä annetun valtiovarainministeriön asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/1259#sec_14">(1259/2000) 14–24 §:ssä</ref>
+                                 tarkoitetut tiedot konsernista. Korkotuottojen erittelyssä on erikseen ilmoitettava niihin sisältyvien leasingvuokrien ja leasingkohteiden suunnitelman mukaisten poistojen erotus (leasingkate).
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2v20030239" finlex:originalVersion="@20030239" finlex:originalVersionLabel="19.3.2003/239">
+                        <content>
+                            <p>
+                                Konsernituloslaskelmaan sisältyvien vahinko- ja henkivakuutuksen vakuutusteknisten laskelmien ja vakuutustoimen muun laskelman sekä konsernitaseeseen sisältyvien vakuutustoiminnan varojen ja velkojen samoin kuin vakuutustoimintaan liittyvien taseen ulkopuolisten sitoumusten osalta konsernituloslaskelman ja konsernitaseen liitetietoina on ilmoitettava soveltuvin osin vakuutusyrityksen tilinpäätöksestä ja konsernitilinpäätöksestä annetun sosiaali- ja terveysministeriön asetuksen 
+                                <ref href="/akn/fi/act/statute/2002/1340">(1340/2002)</ref>
+                                 8–10, 12, 13 ja 15 §:ssä tarkoitetut tiedot konsernista
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Muut kuin 1 ja 2 momentissa tarkoitetut yksittäisen konserniyrityksen liitetietoja vastaavat liitetiedot ilmoitetaan kirjanpitoasetuksen 4 luvun 1 §:n sekä, jos emoyritys on osakeyhtiö tai osuuskunta, osakeyhtiölain 11 luvun 10 §:n tai osuuskuntalain 6 luvun 8 §:n mukaisesti. Jos omistusyhteisön tilinpäätökseen sovelletaan rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 18 §:n nojalla luottolaitostoiminnasta annettua lakia, konsernituloslaskelmaan sisältyvän omistusyhteisön laskelman eriin ja konsernitaseeseen sisältyvien omistusyhteisön varojen ja velkojen eriin liittyvät liitetiedot ilmoitetaan kuitenkin 1 momentin mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Muut liitetiedot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Konsernituloslaskelman ja -taseen liitetietoina on sen lisäksi, mitä 6 §:ssä säädetään, esitettävä kirjanpitoasetuksen 4 luvun 2–4 §:n mukaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Liitetietona on lisäksi annettava selostus siitä, miten konserniin kuuluvan vakuutusyhtiön tytär- ja osakkuusyritysten osakkeisiin ja osuuksiin tehtyjä arvonkorotuksia on käsitelty konsernitilinpäätöksessä, samoin kuin tieto rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 20 §:ssä tarkoitetusta luvasta poiketa konsernitilinpäätöksen laatimista koskevista säännöksistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Mitä kirjanpitoasetuksen 4 luvun 3 §:n 2 ja 3 kohdassa säädetään ei sovelleta tytär- tai osakkuusyrityksiin, jotka ovat asunto- tai kiinteistöosakeyhtiöitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="89/2002">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 15 päivänä helmikuuta 2002, ja sitä sovelletaan ensimmäisen kerran 31 päivänä joulukuuta 2002 päättyvältä tilikaudelta.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/4322.pdf">Liite 1-2 (PDF-tiedostona)</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20030239" name="entryIntoForce">
+                    <heading>19.3.2003/239:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 27 päivänä maaliskuuta 2003.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

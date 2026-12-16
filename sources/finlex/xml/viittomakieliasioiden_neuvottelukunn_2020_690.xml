@@ -1,0 +1,196 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/690/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/690"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/690/ajantasa"/>
+                    <FRBRdate date="2020-10-08" name="dateIssued"/>
+                    <FRBRdate date="2020-10-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="690"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/690/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/690/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/690/ajantasa/2020-10-08/fin"/>
+                    <FRBRdate date="2020-10-08" name="dateIssued"/>
+                    <FRBRdate date="2020-10-08" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200690"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/690/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/690/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/690/ajantasa/2020-10-08/fin/xml"/>
+                    <FRBRdate date="2026-12-03" name="dateProduced"/>
+                    <FRBRdate date="2020-10-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex"/>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-11-01"/>
+                    <finlex:dateInForceEnd date="2026-12-31"/>
+                </finlex:inForce>
+                <finlex:repealedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2026/1083">1083/2026</finlex:ref>
+                        <finlex:noteEditorial/>
+                    </finlex:statuteReference>
+                </finlex:repealedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>690/2020</docNumber>
+                <docTitle>Valtioneuvoston asetus viittomakieliasioiden neuvottelukunnasta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumottu A:lla 
+                <ref href="/akn/fi/act/statute-consolidated/2026/1083">26.11.2026/1083</ref>, joka on voimassa 1.1.2027 alkaen.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Viittomakielilain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/359">(359/2015)</ref>
+                                 tavoitteiden toteutumisen arvioimista varten ja suomalaista ja suomenruotsalaista viittomakieltä käyttävien yhdenvertaisuuden, osallisuuden ja perusoikeuksien edistämiseksi on oikeusministeriön yhteydessä viittomakieliasioiden neuvottelukunta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Valtioneuvosto asettaa neuvottelukunnan neljäksi vuodeksi kerrallaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Neuvottelukunnan tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>edistää vuoropuhelua ja yhteistyötä viittomakieltä käyttävien ja viranomaisten välillä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>edistää viittomakieltä käyttävien yhdenvertaisuuden, osallisuuden ja muiden perusoikeuksien toteutumista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toimia asiantuntijaelimenä antamalla lausuntoja sekä tekemällä esityksiä ja aloitteita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>seurata ja arvioida viittomakielilain sekä viittomakieltä käyttävien yhdenvertaisuuden, osallisuuden ja muiden perusoikeuksien toteutumista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kokoonpano</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa on puheenjohtaja, varapuheenjohtaja ja vähintään kuusi muuta jäsentä. Kullakin jäsenellä puheenjohtajaa ja varapuheenjohtajaa lukuun ottamatta on henkilökohtainen varajäsen. Jos neuvottelukunnan puheenjohtaja, varapuheenjohtaja, jäsen tai varajäsen eroaa kesken toimikauden, oikeusministeriö nimeää hänen tilalleen jäljellä olevaksi toimikaudeksi uuden jäsenen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Neuvottelukunta koostuu ministeriöiden, muiden viranomaisten ja kansalaisyhteiskunnan edustajista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Neuvottelukunnassa on kansalaisyhteiskunnan edustajia suomalaista viittomakieltä käyttävien järjestöistä ja suomenruotsalaista viittomakieltä käyttävien järjestöistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Neuvottelukunta voi kutsua pysyviä tai tilapäisiä asiantuntijoita sekä tarpeen mukaan kuulla myös muita asiantuntijoita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Toiminnan järjestäminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta kokoontuu puheenjohtajan tai, jos tämä on estynyt, varapuheenjohtajan kutsusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Neuvottelukunta on päätösvaltainen, kun saapuvilla on puheenjohtaja tai varapuheenjohtaja sekä vähintään puolet muista jäsenistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Neuvottelukunnalla on pääsihteeri, jonka oikeusministeriö määrää. Neuvottelukunnalla voi olla myös muita sihteereitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Neuvottelukunta laatii toimintasuunnitelman ja toimintakertomuksen vuosittain. Neuvottelukunta päättää muista toimintansa järjestämistä koskevista menettelytavoistaan. Neuvottelukunnalla voi olla jaostoja asioiden valmistelua varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_5">
+                        <content>
+                            <p>Asiat päätetään jäsenten yksinkertaisella äänten enemmistöllä. Jos äänet menevät tasan, asian ratkaisee se mielipide, jota puheenjohtaja on kannattanut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="690/2020">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2020.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

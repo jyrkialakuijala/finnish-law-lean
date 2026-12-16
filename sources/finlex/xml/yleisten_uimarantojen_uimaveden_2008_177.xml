@@ -1,0 +1,835 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/177/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/177"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/177/ajantasa"/>
+                    <FRBRdate date="2008-03-28" name="dateIssued"/>
+                    <FRBRdate date="2008-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="177"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/177/fin@20140711/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/177/fin@20140711"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/177/ajantasa/2014-09-01/fin"/>
+                    <FRBRdate date="2008-03-28" name="dateIssued"/>
+                    <FRBRdate date="2014-09-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20140711"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/177/fin@20140711/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/177/fin@20140711.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/177/ajantasa/2014-09-01/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2008-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-04-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet I-V</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2014/711">711/2014</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-09-10">10.9.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 ja 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/763">763/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/292">292/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2014/711/swe@">
+                        <finlex:datePublished date="2014-11-03">3.11.2014</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20140711_1.pdf">711/2014</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>177/2008</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus yleisten uimarantojen uimaveden laatuvaatimuksista ja valvonnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 19 päivänä elokuuta 1994 annetun terveydensuojelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/763#sec_32">(763/1994) 32 §:n</ref>
+                     2 momentin, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2008/164">(164/2008)</ref>, nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan uimaveden laadun seurantaan, valvontaan, luokitukseen ja hallintaan sekä uimaveden laadusta tiedottamiseen yleisillä uimarannoilla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1v20140711" finlex:originalVersion="@20140711" finlex:originalVersionLabel="1.9.2014/711">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>yleisellä uimarannalla</i>
+                                     mitä tahansa pintaveden osaa, jossa kunnan terveydensuojeluviranomainen odottaa huomattavan määrän ihmisiä uivan ja jolle tämä viranomainen ei ole antanut vähintään yhtä kokonaista uimakautta koskevaa uimakieltoa tai vastaavalle ajanjaksolle annettua ohjetta, jonka mukaan uiminen ei ole suositeltavaa, sekä josta on tehtävä terveydensuojelulain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/763#sec_13">(763/1994) 13 §:n</ref>
+                                     1 momentin 3 kohdan mukainen ilmoitus;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2v20140711" finlex:originalVersion="@20140711" finlex:originalVersionLabel="1.9.2014/711">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>uimakaudella</i>
+                                     15.6. ja 31.8. välistä ajanjaksoa, jonka aikana yleisellä uimarannalla on odotettavissa huomattava määrä uimareita, paitsi Lapin maakunnassa sekä Kuusamon ja Taivalkosken kunnissa, joissa vastaava ajanjakso on 25.6. ja 15.8. välisenä aikana;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>saastumisella </i>
+                                    liitteen I taulukoissa 1–3 määriteltyjen muuttujien avulla todettua uimaveden laadun huononemista, joka voi aiheuttaa uimareille terveydellistä haittaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>lyhytkestoisella saastumisella</i>
+                                     normaalitilanteesta poikkeavaa suolistoperäistä saastumista, jonka syyt ovat tunnistettavissa ja jonka ei yleensä odoteta vaikuttavan uimaveden laatuun kauemmin kuin kolmen vuorokauden ajan ja jota varten on määritelty liitteen II mukaiset ennakointi- ja käsittelymenettelyt;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>uimavesiprofiililla</i>
+                                     kuvausta uimaveden ominaisuuksista sekä sen laatuun haitallisesti vaikuttavista tekijöistä ja niiden merkityksestä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>epätavanomaisella tilanteella</i>
+                                     tapahtumaa, joka vaikuttaa haitallisesti uimaveden laatuun ja jonka ei odoteta tapahtuvan useammin kuin keskimäärin kerran neljässä vuodessa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <intro eId="sec_2__subsec_1__para_7__intro">
+                                <p>
+                                    <i>hallintatoimenpiteillä</i>
+                                    :
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>seurantakalenterin laatimista;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>uimaveden laadun seurantaa ja valvontaa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>uimaveden laadun arviointia;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>uimaveden luokitusta;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>uimavesiprofiilin laatimista ja ylläpitoa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_f">
+                                <num>f)</num>
+                                <content>
+                                    <p>niiden uimaveden saastumisen syiden määrittämistä ja arviointia, jotka saattavat vaikuttaa uimaveteen ja heikentää uimareiden terveyttä;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_g">
+                                <num>g)</num>
+                                <content>
+                                    <p>uimareiden altistumisen ehkäisyä saastuneelle uimavedelle;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_h">
+                                <num>h)</num>
+                                <content>
+                                    <p>uimaveden saastumisriskin vähentämistä; sekä</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_7__subpara_i">
+                                <num>i)</num>
+                                <content>
+                                    <p>yleisölle tiedottamista.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8v20140711" finlex:originalVersion="@20140711" finlex:originalVersionLabel="1.9.2014/711">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>huomattavalla määrällä uimareita</i>
+                                     määrää, jonka kunnan terveydensuojeluviranomainen katsoo olevan huomattava ottaen erityisesti huomioon aikaisemmat kehityssuuntaukset tai käytettävissä oleva infrastruktuuri tai käytettävissä olevat tilat tai muut uinnin edistämiseksi toteutetut toimenpiteet;
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Uimaveden laatuvaatimukset ja -suositukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Uimavedestä ei saa aiheutua terveyshaittaa uimareille. Uimaveden laadun tulee täyttää vähintään liitteen I taulukon 1 muuttujien tyydyttävän uimavesiluokan vaatimukset liitteen II menettelyn mukaisesti arvioituna ja luokiteltuna. Lisäksi yksittäisille valvontatutkimustuloksille ja syanobakteerihavainnoille on määritelty toimenpiderajat liitteessä I olevassa taulukossa 2.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Uimaveden on oltava myös muuten käyttötarkoitukseensa soveltuvaa. Käyttökelpoisuuteen perustuvat laatusuositukset on määritelty liitteessä I olevassa taulukossa 3.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Uimaveden laadun säännöllinen seuranta ja valvonta</heading>
+                    <subsection eId="sec_4__subsec_1v20140711" finlex:originalVersion="@20140711" finlex:originalVersionLabel="1.9.2014/711">
+                        <content>
+                            <p>Kunnan terveydensuojeluviranomaisen on määritettävä vuosittain uimakauden pituus ja kaikki tämän asetuksen soveltamisalaan kuuluvat yleiset uimarannat sekä laadittava näistä uimarantaluettelo ennen uimakauden alkua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Kunnan terveydensuojeluviranomaisen on valvottava näiden uimarantojen uimaveden laatua säännöllisin väliajoin tehtävin tutkimuksin, jotka sisältävät liitteessä I olevien taulukoiden määritykset ja aistinvaraiset havainnot ja jotka toteutetaan liitteen III mukaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Uimarannan omistajan tai haltijan on yhteistyössä kunnan terveydensuojeluviranomaisen kanssa laadittava uimarannan uimaveden laadun säännöllistä seurantaa ja valvontaa varten seurantakalenteri ennen kunkin uimakauden alkua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Seurantakalenteriin merkitään ennen uimakauden alkua otettavan näytteen ottoajankohta sekä uimakauden aikana otettavien näytteiden ottoajankohdat. Uimaveden laadun seuranta on toteutettava viimeistään neljän päivän kuluessa seurantakalenteriin merkitystä ajankohdasta. Seurantakalenteri on laadittava ensimmäisen kerran vuoden 2008 uimakautta varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_5">
+                        <content>
+                            <p>Epätavanomaisissa tilanteissa kunnan terveydensuojeluviranomainen voi keskeyttää toistaiseksi seurantakalenterin mukaisen uimaveden laadun seurannan. Seurantaa jatketaan seurantakalenterin mukaisesti niin pian kuin mahdollista epätavanomaisen tilanteen päätyttyä ja ottamatta jääneet näytteet korvataan uusilla näytteillä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading"> Näytteenotto</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Uimavesinäyte otetaan uimarannan osasta, jossa suurin osa uimareista käy uimassa tai jossa uimavesiprofiilin mukaan on odotettavissa suurin saastumisen riski.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Jos näytteenottaja on muu kuin kunnan terveydensuojeluviranomainen, kunnan terveydensuojeluviranomaisen on varmistuttava, että näytteenottaja tuntee näytteenottoon liittyvät yleiset periaatteet. Valvontatutkimustulokset ja tiedot uimavedestä tehdyistä aistinvaraisista havainnoista on toimitettava välittömästi kunnan terveydensuojeluviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Lyhytkestoisen saastumisen aikana otettu seurantakalenterin mukainen näyte voidaan jättää huomioimatta, mutta se on korvattava liitteen III mukaisesti otetulla näytteellä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Uimaveden laadun arviointi ja luokitus</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Uimakauden päätyttyä kunnan terveydensuojeluviranomainen arvioi ja luokittelee kunkin uimarannan uimaveden laadun liitteessä I olevassa taulukossa 1 määriteltyjen muuttujien valvontatutkimustulosten perusteella. Arviointi ja luokitus on toteutettava liitteessä II määritellyn laskentamenettelyn mukaisesti ensimmäisen kerran vuoden 2011 uimakauden päätyttyä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Uimaveden laadun arviointi ja luokitus perustuvat neljän viimeisimmän uimakauden seurantakalenterien mukaan otettujen näytteiden valvontatutkimustuloksiin. Ensimmäisen luokituksen jälkeen uuden uimakauden päätyttyä vanhimman uimakauden valvontatutkimustulokset jätetään huomioon ottamatta, jolloin arviointiin ja luokitukseen otetaan mukaan viimeisimmän uimakauden valvontatutkimustulokset. Näytteiden määrän tulee olla vähintään 16 näytettä ja Lapin läänissä sekä Kuusamon ja Taivalkosken kunnissa vähintään 12 näytettä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Jos kohteena on uusi yleinen uimaranta tai jos uimarannan läheisyydessä on ryhdytty toimenpiteisiin, jotka todennäköisesti parantavat uimaveden luokitusta, uimaveden laadun arviointiin ja luokitukseen voidaan käyttää vähemmän kuin neljän uimakauden seurantakalenterien mukaan otettujen näytteiden valvontatutkimustuloksia. Uimaveden laadun arviointiin ja luokitukseen käytetään tällöin vain tehtyjen toimenpiteiden jälkeen saatuja valvontatutkimustuloksia. Näytteiden määrän tulee olla vähintään 16 näytettä ja Lapin läänissä sekä Kuusamon ja Taivalkosken kunnissa vähintään 8 näytettä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Yksittäisten valvontatutkimustulosten ja syanobakteerihavaintojen arviointiin käytetään liitteen I taulukossa 2 määriteltyjä toimenpiderajoja. Uimaveden laadun arviointi perustuu ainoastaan yksittäisten valvontatutkimustulosten ja syanobakteerihavaintojen toimenpiderajoihin, kunnes ensimmäinen uimaveden luokitus saadaan tehtyä liitteen II mukaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_5">
+                        <content>
+                            <p>Uimaveden on saavutettava vähintään tyydyttävä luokitus vuoden 2015 uimakauden päättyessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_6">
+                        <content>
+                            <p>Uimavesi voidaan tilapäisesti luokitella huonoksi. Tällöin on käynnistettävä 7 §:n 1–3 momenttien mukaiset toimenpiteet uimareiden altistumisen ehkäisemiseksi, saastumisen syiden selvittämiseksi ja saastumisen ehkäisemiseksi, vähentämiseksi tai poistamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Valvontaviranomaisen velvoitteet</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos uimavesi luokitellaan huonoksi, kunnan terveydensuojeluviranomaisen on yhdessä uimarannan omistajan tai haltijan kanssa selvitettävä syyt uimaveden huonoon laatuun ja annettava uimarannan omistajalle tai haltijalle tarvittaessa terveydensuojelulain 51 §:n mukainen määräys korjaaviin toimenpiteisiin ryhtymisestä. Uimaveden huonoon luokkaan liittyvät hallintatoimenpiteet on käynnistettävä viimeistään luokituksen jälkeisen uimakauden alussa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Pilaantumisen syiden ehkäisemisestä, vähentämisestä ja poistamisesta säädetään vesi- ja ympäristönsuojelulainsäädännössä. Saastumisen syiden käsittelemiseen on tarvittaessa käytettävä ympäristönsuojeluviranomaisen asiantuntemusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Jos uimavesi on luokiteltu huonoksi, kunnan terveydensuojeluviranomaisen on annettava uimisen välttämistä koskeva ohje tai uiminen on kiellettävä kyseisellä uimarannalla joko määräaikaisesti tai pysyvästi, vähintään yhden uimakauden ajaksi saastuneelle uimavedelle altistumisen ehkäisemiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Jos uimavesi luokitellaan huonoksi viitenä peräkkäisenä vuotena tai jos syy on sellainen, ettei tyydyttävän uimaveden luokkaa ole käytännössä tai kohtuullisin kustannuksin mahdollista saavuttaa, kunnan terveydensuojeluviranomaisen on asetettava uimaranta pysyvään, vähintään yhden uimakauden kestävään uimakieltoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_5">
+                        <content>
+                            <p>Jos yksittäinen valvontatutkimustulos tai syanobakteerihavainto ylittää liitteessä I olevassa taulukossa 2 määritellyn toimenpiderajan tai jos uimavedestä tehty aistinvarainen havainto ylittää liitteessä I olevassa taulukossa 3 määritellyn laatusuosituksen, kunnan terveydensuojeluviranomaisen on selvitettävä, liittyykö ylitykseen terveyshaittoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_6">
+                        <content>
+                            <p>Jos ylitykseen voi liittyä terveyshaittoja, kunnan terveydensuojeluviranomaisen on annettava uimarannan omistajalle tai haltijalle tarvittaessa terveydensuojelulain 51 §:n mukainen määräys korjaaviin toimenpiteisiin ryhtymisestä sekä tarpeelliset ohjeet ja määräykset terveyshaittojen ehkäisemiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_7">
+                        <content>
+                            <p>Liitteessä I olevassa taulukossa 2 määritellyn toimenpiderajan ylittyessä kyseisen muuttujan pitoisuutta on seurattava uimavedestä otetuilla lisänäytteillä. Syanobakteerien esiintymistä on seurattava aistinvaraisilla havainnoilla. Lisänäytteiden tuloksia ei käytetä 6 §:n 1 momentin mukaiseen uimaveden laadun arviointiin ja luokitukseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Uimavesiprofiili</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Uimarannan omistajan tai haltijan on yhteistyössä kunnan terveydensuojeluviranomaisen kanssa laadittava tämän asetuksen soveltamisalaan kuuluvalle yleiselle uimarannalle uimavesiprofiili liitteen IV mukaisesti. Uimavesiprofiilin laatimisessa on tarvittaessa käytettävä ympäristönsuojeluviranomaisen asiantuntemusta. Yhteinen uimavesiprofiili voidaan laatia useammalle vierekkäiselle uimarannalle, jos niiden uimaveden laatu ja laatuun vaikuttavat olosuhteet ovat samanlaiset. Uimavesiprofiilin on oltava valmis viimeistään 1 päivänä maaliskuuta 2011.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Uimavesiprofiili tarkistetaan ja saatetaan ajan tasalle liitteen IV mukaisesti. Uimavesiprofiilin tarkistamisen aikataulu riippuu siitä, onko uimavesi luokiteltu hyväksi, tyydyttäväksi vai huonoksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>
+                                Uimavesiprofiilin laatimisessa, tarkistamisessa ja ajan tasalle saattamisessa on käytettävä asianmukaisella tavalla vesienhoidon järjestämisestä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2004/1299">(1299/2004)</ref>
+                                 nojalla hankittuja, tämän asetuksen kannalta merkityksellisiä arviointi- ja seurantatietoja.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Yhteistyö rajat ylittävillä vesillä</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Suomen ja Ruotsin valtakunnan rajan ylittäviin vesiin liittyvässä yhteistyössä toimitaan siten, kuin siitä erikseen valtioiden välisellä sopimuksella määrätään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Yleisön osallistuminen</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Kunnan terveydensuojeluviranomaisen on huolehdittava siitä, että yleisölle annetaan mahdollisuus saada tietoja sekä tehdä ehdotuksia ja huomautuksia tämän asetuksen täytäntöönpanoon liittyvistä asioista sekä tehdä erityisesti 4 §:n 1 momentissa tarkoitetun uimarantaluettelon laatimista, tarkistamista ja ajan tasalle saattamista koskevia ehdotuksia ja huomautuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Yleisölle tiedottaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <intro eId="sec_11__subsec_1__intro">
+                            <p>Uimarannan omistajan tai haltijan on yhteistyössä kunnan terveydensuojeluviranomaisen kanssa huolehdittava siitä, että uimarannalla on yleisön nähtävillä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_11__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>voimassa oleva uimavesiluokitus sekä uimisen välttämistä koskeva ohje tai uimakielto sekä niihin kuuluvat uimaveden laadun hallinnasta ja direktiivin 76/160/ETY kumoamisesta annetun Euroopan parlamentin ja neuvoston direktiivin 2006/7/EY 16 artiklan mukaisen uimavesikomitean hyväksymät selkeät ja yksinkertaiset merkit tai symbolit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>syyt uimisen välttämistä koskevan ohjeen tai uimakiellon antamiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>uimavesiprofiilin perusteella laadittu yleiskuvaus uimavedestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>varoitus, jos uimarannalla on meneillään tai uimarannalle on odotettavissa lyhytkestoinen saastuminen sekä tieto siitä, kuinka monena päivänä edellisen uimakauden aikana uiminen ei ollut suositeltavaa tai uiminen oli kielletty lyhytkestoisen saastumisen vuoksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tiedot epätavanomaisen tilanteen luonteesta ja sen arvioidusta kestosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>7 §:n 4 momentin perusteella annettu pysyvä uimakielto ja syyt siihen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>uimarannan omistajan tai haltijan sekä kunnan terveydensuojeluviranomaisen yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>lähteet 2 momentissa mainittujen tietojen saamiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <intro eId="sec_11__subsec_2__intro">
+                            <p>Asianmukaisia tiedotusvälineitä käyttäen, internet mukaan lukien on huolehdittava, että yleisöllä on tämän pykälän 1 momentissa mainittujen tietojen lisäksi mahdollisuus saada seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_11__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kunkin uimarannan osalta uimavesiluokitukset kolmen edeltävän vuoden ajalta, uimavesiprofiili sekä kuluvan uimakauden aikana tehtyjen valvontatutkimusten ja aistinvaraisten havaintojen tulokset tulkintoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>huonoiksi luokiteltujen uimarantojen osalta tiedot 7 §:n 1–3 momenttien perusteella käynnistetyistä toimenpiteistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_2__para_3">
+                            <num>3)</num>
+                            <intro eId="sec_11__subsec_2__para_3__intro">
+                                <p>lyhytkestoisen saastumisen osalta uimarantakohtaiset yleiset tiedot:</p>
+                            </intro>
+                            <subparagraph eId="sec_11__subsec_2__para_3__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>saastumiseen todennäköisesti johtavista olosuhteista;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_11__subsec_2__para_3__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>saastumisen todennäköisyydestä ja arvioidusta kestosta;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_11__subsec_2__para_3__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>saastumisen syistä ja toteutetuista toimenpiteistä saastumisen syiden ehkäisemiseksi, vähentämiseksi tai poistamiseksi;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_11__subsec_2__para_3__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>toteutetuista toimenpiteistä, joilla on ehkäisty uimareiden altistuminen uimaveden saastumiselle.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Edellä 1 ja 2 momentissa tarkoitetuista asioista on tiedotettava viivytyksettä. Tiedot on annettava viimeistään vuoden 2012 uimakauden alusta alkaen. Kunnan terveydensuojeluviranomaisen 7 §:n 3 momentin mukaan antamasta ohjeesta tai uimakiellosta on kuitenkin tiedotettava ennen luokitusta seuraavaa uimakautta sekä sen aikana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Raportointi</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Kunnan terveydensuojeluviranomaisen on toimitettava asianomaiselle lääninhallitukselle viimeistään kunkin vuoden 30 päivänä huhtikuuta 4 §:n 1 momentin mukainen uimarantaluettelo sekä tiedot syistä, joiden perusteella luetteloa on muutettu edellisvuoteen verrattuna.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Lääninhallitus tarkastaa uimarantaluettelon viipymättä ja toimittaa sen Kansanterveyslaitokselle, joka ennen kunkin uimakauden alkua huolehtii uimarantaluettelon julkaisemisesta asianmukaisia tiedotusvälineitä käyttäen internet mukaan lukien.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>Uimarantaluettelon raportointi on toteutettava ensimmäisen kerran vuoden 2008 uimakautta varten ja uimarantaluettelon julkaiseminen viimeistään ennen vuoden 2012 uimakautta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_4">
+                        <content>
+                            <p>Kunnan terveydensuojeluviranomaisen on toimitettava seurantakalenterin mukaan otettujen näytteiden valvontatutkimusten ja aistinvaraisten havaintojen tulokset, uimaveden laadun arvioinnin ja luokituksen tulokset, kuvaus toteutetuista merkittävistä hallintatoimenpiteistä ja tiedot seurantakalenterin väliaikaiseen keskeytykseen johtaneen epätavanomaisen tilanteen syistä asianomaiselle lääninhallitukselle kuukauden kuluessa uimakauden päättymisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_5">
+                        <content>
+                            <p>Lääninhallitus tarkastaa kunnan terveydensuojeluviranomaisten toimittamat tiedot viipymättä ja toimittaa ne Kansanterveyslaitokselle. Raportointi on toteutettava ensimmäisen kerran vuoden 2008 uimakauden päättyessä. Uimaveden luokitusta koskevat tulokset on raportoitava ensimmäisen kerran ensimmäisen uimavesiluokituksen valmistuttua uimakauden 2011 päätyttyä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Määritysmenetelmät</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Uimaveden laatua koskevissa mikrobiologisissa valvontatutkimuksissa on käytettävä liitteessä I olevassa taulukossa 1 määriteltyjä määritysmenetelmiä tai sellaisia menetelmiä, jotka standardin SFS-EN ISO 17994 mukaan testattuna vastaavat liitteessä 1 olevassa taulukossa 1 määriteltyjä standardoituja määritysmenetelmiä. Näytteiden käsittelyssä on noudatettava liitteessä V määriteltyjä vaatimuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="177/2008">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Voimaantulo</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2008.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan yleisten uimarantojen veden laatuvaatimuksista ja valvontatutkimuksista 25 päivänä huhtikuuta 1996 annettu sosiaali- ja terveysministeriön päätös 
+                                <ref href="/akn/fi/act/statute/1996/292">(292/1996)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5516.pdf">Liite I PDF-tiedostona.</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <heading>Liite II</heading>
+                    <content>
+                        <p>
+                            <b>UIMAVEDEN LAADUN ARVIOINTI JA LUOKITUS
+</b>
+                        </p>
+                        <p>
+                            <b>1. Erinomainen laatu</b>
+                        </p>
+                        <p>
+                            Uimavesi on luokiteltava erinomaiseksi, jos viimeisimmän arviointijakson
+                            <sup>1)</sup>
+                             valvontatutkimustuloksista lasketut 95. prosenttipisteet
+                            <sup>2)</sup>
+                             ovat samat tai pienemmät kuin liitteen I taulukon 1 erinomaista laatua osoittavat arvot, ja
+                        </p>
+                        <p>jos uimavesi on altis lyhytkestoiselle saastumiselle:</p>
+                        <p>i) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä seuranta, valvonta ja ennakkovaroitusjärjestelmät mukaan lukien uimareiden altistumisen ehkäisemiseksi varoituksella tai tarvittaessa uimakiellolla;</p>
+                        <p>ii) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä saastumisen syiden ehkäisemiseksi, vähentämiseksi tai poistamiseksi;</p>
+                        <p>iii) lyhytkestoisen saastumisen aikana huomioimatta jääneiden näytteiden määrä on enintään 15 % arviointijakson seurantakalentereissa esitettyjen näytteiden kokonaismäärästä tai enintään yksi näyte uimakautta kohti.</p>
+                        <p>
+                            <b>2. Hyvä laatu</b>
+                        </p>
+                        <p>
+                            Uimavesi on luokiteltava hyväksi, jos viimeisimmän arviointijakson
+                            <sup>1)</sup>
+                             valvontatutkimustuloksista lasketut 95. prosenttipisteet
+                            <sup>2)</sup>
+                             ovat samat tai pienemmät kuin liitteen I taulukon 1 hyvää laatua osoittavat arvot, mutta eivät kuitenkaan saavuta erinomaista laatua, ja
+                        </p>
+                        <p>jos uimavesi on altis lyhytkestoiselle saastumiselle:</p>
+                        <p>i) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä seuranta, valvonta ja ennakkovaroitusjärjestelmät mukaan lukien uimareiden altistumisen ehkäisemiseksi varoituksella tai tarvittaessa uimakiellolla;</p>
+                        <p>ii) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä saastumisen syiden ehkäisemiseksi, vähentämiseksi tai poistamiseksi;</p>
+                        <p>iii) lyhytkestoisen saastumisen aikana huomioimatta jääneiden näytteiden määrä on enintään 15 % arviointijakson seurantakalentereissa esitettyjen näytteiden kokonaismäärästä tai enintään yksi näyte uimakautta kohti.</p>
+                        <p>
+                            <b>3. Tyydyttävä laatu</b>
+                        </p>
+                        <p>
+                            Uimavesi on luokiteltava tyydyttäväksi, jos viimeisimmän arviointijakson
+                            <sup>1)</sup>
+                             valvontatutkimustuloksista lasketut 90. prosenttipisteet
+                            <sup>2)</sup>
+                             ovat samat tai pienemmät kuin liitteen I taulukon 1 tyydyttävää laatua osoittavat arvot, mutta eivät kuitenkaan saavuta hyvää laatua, ja
+                        </p>
+                        <p>jos uimavesi on altis lyhytkestoiselle saastumiselle:</p>
+                        <p>i) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä seuranta, valvonta ja ennakkovaroitusjärjestelmät mukaan lukien uimareiden altistumisen ehkäisemiseksi varoituksella tai tarvittaessa uimakiellolla;</p>
+                        <p>ii) parhaillaan ollaan toteuttamassa asianmukaisia hallintatoimenpiteitä saastumisen syiden ehkäisemiseksi, vähentämiseksi tai poistamiseksi;</p>
+                        <p>iii) lyhytkestoisen saastumisen aikana huomioimatta jääneiden näytteiden määrä on enintään 15 % arviointijakson seurantakalentereissa esitettyjen näytteiden kokonaismäärästä tai enintään yksi näyte uimakautta kohti.</p>
+                        <p>
+                            <b>4. Huono laatu</b>
+                        </p>
+                        <p>
+                            Uimavesi on luokiteltava huonoksi, jos viimeisimmän arviointijakson
+                            <sup>1)</sup>
+                             valvontatutkimustuloksista lasketut 90. prosenttipisteet
+                            <sup>2)</sup>
+                             ovat suuremmat kuin liitteen I taulukon 1 tyydyttävää laatua osoittavat arvot.
+                        </p>
+                        <p>Huomautukset:</p>
+                        <p>
+                            <sup>1)</sup>
+                            Viimeisimmällä arviointijaksolla tarkoitetaan neljää viimeisintä uimakautta tai 6 §:n 3 momentissa tarkoitettua ajanjaksoa.
+                        </p>
+                        <p>
+                            <sup>2)</sup>
+                            Prosenttipiste perustuu uimaveden mikrobiologisten valvontatutkimustulosten log
+                            <sub>10</sub>
+                            -arvon normaalin todennäköisyystiheysfunktion prosenttipisteen arviointiin ja se johdetaan seuraavasti:
+                        </p>
+                        <p>
+                            i) otetaan log
+                            <sub>10</sub>
+                            -arvo kaikista valvontatutkimustuloksista. (Jos bakteeripitoisuus on nolla, log
+                            <sub>10</sub>
+                            -arvo otetaan käytetyn määritysmenetelmän havaitsemisrajasta.)
+                        </p>
+                        <p>
+                            ii) Lasketaan log
+                            <sub>10</sub>
+                            -arvojen aritmeettinen keskiarvo (µ).
+                        </p>
+                        <p>
+                            iii) Lasketaan log
+                            <sub>10</sub>
+                            -arvojen standardipoikkeama (σ).
+                        </p>
+                        <p>Prosenttipisteet saadaan seuraavista yhtälöistä:</p>
+                        <p>90. prosenttipiste = antilog (µ + 1,282 σ)</p>
+                        <p>95. prosenttipiste = antilog (µ + 1,65 σ)</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_3" name="attachment">
+                    <heading>Liite III</heading>
+                    <content>
+                        <p>
+                            <b>UIMAVEDEN LAADUN SEURANTA JA VALVONTA
+</b>
+                        </p>
+                        <p>Yksi uimavesinäyte otetaan noin kaksi viikkoa ennen kunkin uimakauden alkua. Tämän näytteen lisäksi on aina otettava ja analysoitava vähintään kolme näytettä uimakauden aikana, paitsi Lapin läänissä sekä Kuusamon ja Taivalkosken kunnissa, jossa uimakauden aikana on otettava ja analysoitava vähintään kaksi näytettä. </p>
+                        <p>Näytteenottopäivät on jaettava tasaisesti uimakauden ajalle siten, että näytteenottopäivien väli ei koskaan ylitä yhtä kuukautta.</p>
+                        <p>
+                            <b>Lyhytkestoinen saastuminen</b>
+                        </p>
+                        <p>Lyhytkestoisen saastumisen päättyminen ja uimaveden laadun palautuminen normaalille tasolle varmistetaan tilanteen jälkeen otetulla yhdellä tai useammalla ylimääräisellä näytteellä, joita ei käytetä 6 §:n 1 momentin mukaiseen uimaveden laadun arviointiin ja luokitukseen. Jos on tarpeen korvata seurantakalenterin mukainen, lyhytkestoisen saastumisen aikana huomiotta jätetty näyte, otetaan lisänäyte viikon kuluessa lyhytkestoisen saastumisen päättymisestä.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_4" name="attachment">
+                    <heading>Liite IV</heading>
+                    <content>
+                        <p>
+                            <b>UIMAVESIPROFIILIN LAATIMINEN JA TARKISTAMINEN
+</b>
+                        </p>
+                        <p>Uimavesiprofiiliin on sisällytettävä vähintään seuraavat asiat:</p>
+                        <p>
+                            1) kuvaus uimarannan uimaveden ja kyseisen uimaveden valuma-alueella olevien muiden pintavesien fysikaalisista, maantieteellistä ja hydrologisista ominaisuuksista, jotka voisivat olla saastumisen aiheuttajia ja jotka ovat merkityksellisiä tämän asetuksen tavoitteen kannalta ja vesienhoidon järjestämisestä annetun lain 
+                            <ref href="/akn/fi/act/statute-consolidated/2004/1299">(1299/2004)</ref>
+                             mukaisesti;
+                        </p>
+                        <p>2) sellaisten saastumisen syiden määrittäminen ja arviointi, jotka saattavat vaikuttaa uimaveden laatuun ja heikentää uimareiden terveyttä;</p>
+                        <p>3) todennäköisyys sille, että syanobakteerit silminhavaittavasti kasautuvat uimaveden pinnalle tai uimarantaan;</p>
+                        <p>4) makrolevän ja/tai kasviplanktonin haitallisen lisääntymisen todennäköisyys;</p>
+                        <p>5) 2 kohdan mukaan arvioidun lyhytkestoisen saastumisriskin osalta</p>
+                        <p>i) odotettavissa olevan lyhytkestoisen saastumisen ennakoitu luonne, syyt, esiintymistiheys ja kesto,</p>
+                        <p>ii) lyhytkestoisen saastumisen aikana toteutetut hallintatoimenpiteet ja aikataulu syiden poistamiseksi sekä toimenpiteistä vastaavien viranomaisten yhteystiedot;</p>
+                        <p>6) uimaveden laadun seurantakohdan sijainti.</p>
+                        <p>Jos uimavesi on luokiteltu luokkaan hyvä, tyydyttävä tai huono, uimavesiprofiili on tarkistettava säännöllisesti ja tarvittaessa saatettava ajan tasalle. Tarkistusten vähimmäistiheys määräytyy alla olevan taulukon mukaisesti: </p>
+                        <p>
+                            <b>Taulukko 1. Uimavesiprofiilin tarkistustiheys</b>
+                        </p>
+                        <table>
+                            <tr>
+                                <td class="align-left valign-top width-24">
+                                    <p/>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>Hyvä </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>Tyydyttävä </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>Huono</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left valign-top width-24">
+                                    <p/>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>uimavesiluokka </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>uimavesiluokka </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>uimavesiluokka</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left valign-top width-24">
+                                    <p>Tarkastusten </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>neljän vuoden </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>kolmen vuoden </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>kahden vuoden</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left valign-top width-24">
+                                    <p>vähimmäistiheys </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>välein </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>välein </p>
+                                </td>
+                                <td class="align-left valign-top width-25">
+                                    <p>välein</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Jos uimavesi on luokiteltu luokkaan erinomainen, uimavesiprofiili on tarkistettava ja tarvittaessa saatettava ajan tasalle ainoastaan silloin, jos luokka muuttuu hyväksi, tyydyttäväksi tai huonoksi.</p>
+                        <p>Jos uimarannalla tai sen läheisyydessä tehdään uimaveteen merkittävästi vaikuttavia rakennus- tai muutostöitä, uimavesiprofiili on saatettava ajan tasalle ennen seuraavan uimakauden alkua.</p>
+                        <p>Edellä kohtien 1 ja 2 tiedot on esitettävä yksityiskohtaisen kartan muodossa aina, kun se on käytännössä mahdollista.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_5" name="attachment">
+                    <heading>Liite V</heading>
+                    <content>
+                        <p>
+                            <b>MIKROBIOLOGISIA TUTKIMUKSIA VARTEN OTETTAVIEN NÄYTTEIDEN KÄSITTELYÄ KOSKEVAT VAATIMUKSET
+</b>
+                        </p>
+                        <p>
+                            <b>1. Seurantakohta</b>
+                        </p>
+                        <p>Uimavesinäytteet on otettava, jos mahdollista, 30 cm:n syvyydeltä ja vähintään 1 metrin syvyisestä kohdasta.</p>
+                        <p>
+                            <b>2. Näytepullojen sterilointi</b>
+                        </p>
+                        <p>Näytepullot on</p>
+                        <p>- streriloitava autoklavoimalla vähintään 15 minuutin ajan lämpötilassa 121 °C, tai</p>
+                        <p>- steriloitava kuumailmasteriloinnilla vähintään 1 tunnin ajan lämpötilassa 160 - 170 °C, tai</p>
+                        <p>- käytettävä suoraan valmistajalta saatuja steriilejä näyteastioita.</p>
+                        <p>
+                            <b>3. Näytteenotto</b>
+                        </p>
+                        <p>Näytepullon tai -astian tilavuus määräytyy kutakin analysoitavaa muuttujaa varten tarvittavan vesimäärän mukaan. Vähimmäistilavuus on yleensä 250 ml.</p>
+                        <p>Näyteastioiden on oltava läpinäkyvää tai väritöntä materiaalia (lasi, polyeteeni tai polypropeeni).</p>
+                        <p>Näytteenotto suoritetaan aseptisesti. </p>
+                        <p>Näytteen tiedot on merkittävä pysyvällä musteella näytepulloon tai -astiaan ja näytteenottolomakkeeseen.</p>
+                        <p>
+                            <b>4. Näytteiden säilytys ja kuljetus ennen analysointia</b>
+                        </p>
+                        <p>Uimavesinäytteet on kuljetettava valolta suojattuina.</p>
+                        <p>Uimavesinäytteet on säilytettävä noin 4 °C:n lämpötilassa kylmälaukussa tai jääkaapissa. Jos kuljetus kestää todennäköisesti yli neljä tuntia, näytteet on kuljetettava jäähdytettyinä.</p>
+                        <p>Näytteet on analysoitava mahdollisimman pian näytteenoton jälkeen, mieluiten saman työpäivän aikana. Näytteenoton ja analysoinnin välinen aika ei saa ylittää 24 tuntia ja tällä välin näytteet on säilytettävä pimeässä 4 ± 3 °C:n lämpötilassa. </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20140711" name="entryIntoForce">
+                    <heading>1.9.2014/711:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 10 päivänä syyskuuta 2014.</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2006/7/EY  (32006L0007); EUVL L 64, 4.3.2006, s. 37</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

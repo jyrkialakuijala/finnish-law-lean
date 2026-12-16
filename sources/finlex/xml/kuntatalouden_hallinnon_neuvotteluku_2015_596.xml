@@ -1,0 +1,170 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/596/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/596"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/596/ajantasa"/>
+                    <FRBRdate date="2015-05-13" name="dateIssued"/>
+                    <FRBRdate date="2015-05-19" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="596"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/596/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/596/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/596/ajantasa/2015-05-13/fin"/>
+                    <FRBRdate date="2015-05-13" name="dateIssued"/>
+                    <FRBRdate date="2015-05-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150596"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/596/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/596/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/596/ajantasa/2015-05-13/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2015-05-19" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2015</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-05-22"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2015/410">410/2015</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>596/2015</docNumber>
+                <docTitle>Valtioneuvoston asetus kuntatalouden ja -hallinnon neuvottelukunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään kuntalain 
+                    <ref href="/akn/fi/act/statute-consolidated/2015/410#sec_13">(410/2015) 13 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 § </num>
+                    <heading eId="sec_1__heading">Jäsenet</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa on oltava vähintään 10 ja enintään 14 jäsentä, joista jokaisella on henkilökohtainen varajäsen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Valtioneuvosto määrää puolet jäsenistä ja heidän varajäsenensä siten, että ainakin valtiovarainministeriö, opetus- ja kulttuuriministeriö sekä sosiaali- ja terveysministeriö ovat neuvottelukunnassa edustettuina. Suomen Kuntaliitto nimeää puolet jäsenistä ja heidän varajäsenensä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Valtioneuvosto nimeää jäsenistä neuvottelukunnan puheenjohtajan ja varapuheenjohtajan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Jäsenten ja varajäsenten toimikausi on kolme vuotta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 § </num>
+                    <heading eId="sec_2__heading">Tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Neuvottelukunnan tehtävänä on käsitellä: </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valmisteluvaiheessa kuntien taloutta ja hallintoa koskevia kehittämissuunnitelmia ja lainsäädäntöhankkeita; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valtion talousarvioehdotusta kuntataloutta koskevilta osilta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kuntien taloutta ja hallintoa koskevia hallituksen esityksiä ennen niiden käsittelyä valtioneuvostossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valtion ja kuntien välistä kustannustenjakoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>muita merkittäviä kuntien taloutta ja hallintoa koskevia asioita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Jaostot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta voi asettaa asioiden valmistelua varten jaostoja ja kutsua jaoston jäseneksi neuvottelukuntaan kuulumattomia henkilöitä. Näillä jaoston jäsenillä on kokouksessa sama asema kuin muilla jaoston jäsenillä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Päätösvaltaisuus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta ja sen jaosto on päätösvaltainen, jos puheenjohtaja tai varapuheenjohtaja ja vähintään puolet sekä valtioneuvoston että Suomen Kuntaliiton nimeämistä jäsenistä on läsnä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="596/2015">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 22 päivänä toukokuuta 2015.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

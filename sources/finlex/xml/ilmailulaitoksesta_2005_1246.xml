@@ -1,0 +1,218 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/1246/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/1246"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/1246/ajantasa"/>
+                    <FRBRdate date="2005-12-29" name="dateIssued"/>
+                    <FRBRdate date="2005-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1246"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/1246/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/1246/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/1246/ajantasa/2005-12-29/fin"/>
+                    <FRBRdate date="2005-12-29" name="dateIssued"/>
+                    <FRBRdate date="2005-12-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20051246"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/1246/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/1246/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/1246/ajantasa/2005-12-29/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2006-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 877/2009 10 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/1245">1245/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1246/2005</docNumber>
+                <docTitle>Valtioneuvoston asetus Ilmailulaitoksesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2010 alkaen. Ks. L Ilmailulaitoksen muuttamisesta osakeyhtiöksi 
+                <ref href="/akn/fi/act/statute-consolidated/2009/877#sec_10">877/2009 10 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty liikenne- ja viestintäministeriön esittelystä, säädetään Ilmailulaitoksesta 29 päivänä joulukuuta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/1245#sec_9">(1245/2005) 9 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ilmailulaitoksen hallitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Ilmailulaitoksen hallituksessa on puheenjohtaja sekä vähintään neljä ja enintään kuusi muuta jäsentä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Hallituksen jäsenillä tulee olla liikenteen tai liikkeenjohdon asiantuntemusta, ja heidän tulee olla kilpailutilanteen edellyttämällä tavalla riippumattomia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Hallituksen tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>
+                                Hallituksen tehtävänä on sen lisäksi, mitä valtion liikelaitoksista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/1185#sec_10">(1185/2002) 10 §:ssä</ref>
+                                 säädetään, liikelaitokselle kuuluvan toimivallan rajoissa:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>päättää tuotteiden ja palveluiden hinnoittelun perusteista ja näihin liittyvistä yleisistä periaatteista sekä määrätä hinnoittelua koskevan päätösvallan käyttämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>päättää merkittävän liiketoiminnan aloittamisesta ja lopettamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>päättää merkittävistä sitoumuksista ja merkittävien osakkuuksien hankinnasta ja luovutuksesta sekä niihin liittyvien oikeuksien käytöstä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>nimittää ja irtisanoa toimitusjohtajan alaiset johtajat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>määrätä toimitusjohtajan sijainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>päättää henkilöstöä koskevista työehtosopimuksista ja virkaehtosopimuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>määrätä virkojen perustamisesta, lakkauttamisesta ja nimien muuttamisesta, sekä päättää sellaisen viran lakkauttamisesta, jossa on vakinainen virkamies;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>päättää liikelaitoksen sisäisestä valvonnasta ja riskienhallinnasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>määrätä kiinteistövarallisuuden vuokrausta, hankintaa ja luovutusta koskevan päätösvallan käyttämisestä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>määrätä investointeja koskevan päätösvallan käyttämisestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Hallituksen kokoontuminen ja päätöksenteko</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Hallitus on päätösvaltainen, kun kokouksen puheenjohtaja ja vähintään puolet muista jäsenistä on läsnä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Asiat ratkaistaan hallituksessa yksinkertaisella äänten enemmistöllä. Jos äänet jakaantuvat tasan, ratkaisuksi tulee puheenjohtajan kannattama mielipide.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Palkkiot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Liikenne- ja viestintäministeriö määrää hallituksen jäsenten ja tilintarkastajien palkkiot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Toimitusjohtaja</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Toimitusjohtajalla on pääjohtajan arvonimi. Toimitusjohtajalta vaaditaan ylempi korkeakoulututkinto, käytännössä osoitettua johtamistaitoa, johtamiskokemusta ja hyvää perehtyneisyyttä liikennealaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="1246/2005">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2006.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin voidaan ryhtyä ennen asetuksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

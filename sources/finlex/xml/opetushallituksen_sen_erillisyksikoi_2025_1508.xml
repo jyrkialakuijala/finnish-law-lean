@@ -1,0 +1,658 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1508/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1508"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1508/ajantasa"/>
+                    <FRBRdate date="2025-12-30" name="dateIssued"/>
+                    <FRBRdate date="2025-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1508"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1508/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1508/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1508/ajantasa/2025-12-30/fin"/>
+                    <FRBRdate date="2025-12-30" name="dateIssued"/>
+                    <FRBRdate date="2025-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251508"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1508/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1508/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1508/ajantasa/2025-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-01-01"/>
+                    <finlex:dateInForceEnd date="2027-12-31"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/621">621/1999</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/1209">1209/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1508/2025</docNumber>
+                <docTitle>Opetus- ja kulttuuriministeriön asetus Opetushallituksen ja sen erillisyksiköiden suoritteiden maksullisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Opetus- ja kulttuuriministeriön päätöksen mukaisesti säädetään valtion maksuperustelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_8">(150/1992) 8 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 348/1994 sekä viranomaisten toiminnan julkisuudesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_34">(621/1999) 34 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 495/2005:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Maksullisia julkisoikeudellisia suoritteita, joista Opetushallitus perii kiinteän maksun, ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>lupa sellaisen perusopetusta, lukiota ja ammatillista koulutusta koskevan kokeilun järjestämiseen, jossa poiketaan Opetushallituksen antamista määräyksistä 1 220 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kelpoisuustodistuksen antaminen muussa Pohjoismaassa suoritetun opettajankoulutuksen perusteella perusopetuksen ja lukion aineenopettajan kelpoisuutta varten 400 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kelpoisuustodistuksen antaminen muussa Pohjoismaassa suoritetun opettajankoulutuksen perusteella ammatillisen koulutuksen yhteisten opintojen opettajan kelpoisuutta varten 400 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>päätös riittävistä opinnoista antaa vieraskielistä opetusta, ulkomailla järjestettävää opetusta, steinerpedagogiikkaan perustuvaa opetusta tai montessoripedagogiikkaan perustuvaa esiopetusta 395 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>päätös steinerpedagogiikkaan perustuvaa perusopetusta ja lukiokoulutusta järjestävän koulun tai oppilaitoksen rehtorin riittävistä opinnoista 395 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    vapaasta sivistystyöstä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1998/632#sec_5">(632/1998) 5 §:ssä</ref>
+                                     tarkoitettu erivapauspäätös rehtorin tai opettajan kelpoisuusvaatimuksista 550 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tutkintomaksu opetushallinnon tutkintoon osallistumisesta 315 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>edellä 7 kohdassa mainitun tutkinnon osan uusiminen 105 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_9">
+                            <num>9)</num>
+                            <intro eId="sec_1__subsec_1__para_9__intro">
+                                <p>
+                                    osallistuminen suomen ja ruotsin kielen taidon osoittamisesta valtionhallinnossa annetun valtioneuvoston asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/481#sec_1">(481/2003) 1 §:n</ref>
+                                     1 momentin 1–3 kohdassa tarkoitettuun kielitutkintoon, josta suoritetaan;
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_1__para_9__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>hyvän ja tyydyttävän taidon tutkinnosta tutkintomaksu 280 euroa, jos suullisen ja kirjallisen taidon tutkinnot suoritetaan samalla kertaa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_9__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>hyvän ja tyydyttävän taidon tutkinnosta tutkintomaksu 140 euroa, jos suoritetaan joko suullisen taidon tutkinto, kirjallisen taidon tutkinto, ymmärtämisen taidon tutkinto tai yksittäinen osakoe;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_9__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>erinomaisen taidon tutkinnosta tutkintomaksu 554 euroa, jos suullisen ja kirjallisen taidon tutkinnot suoritetaan samalla kertaa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_9__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>erinomaisen taidon tutkinnosta tutkintomaksu 277 euroa, jos suoritetaan joko suullisen taidon tutkinto, kirjallisen taidon tutkinto, ymmärtämisen taidon tutkinto tai yksittäinen osakoe;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    julkisyhteisöjen henkilöstöltä vaadittavasta kielitaidosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/424#sec_14">(424/2003) 14 §:ssä</ref>
+                                     tarkoitettu todistus vastaavasta kielitaidosta 280 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>kopio kadonneesta tai tuhoutuneesta kohdassa 1–11, 14–16 ja 2 §:n 1 momentin 1–6 kohdassa tarkoitetusta luvasta, todistuksesta tai päätöksestä taikka vahvistus suoritetusta tutkinnosta 50 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>
+                                    ammattipätevyyden tunnustamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/1384#sec_11">(1384/2015) 11 §:ssä</ref>
+                                     tarkoitettu todistus Suomessa harjoitetun ammattitoiminnan lajista ja kestosta 160 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>ammattipätevyyden tunnustamisesta annetun lain 18 ja 20 §:ssä tarkoitettu eurooppalainen ammattikortti 232 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>ammattipätevyyden tunnustamisesta annetun lain 18 §:ssä tarkoitetun ammattikortin uusiminen ja sen laajentaminen muihin jäsenvaltioihin henkilöille, joilla on jo ammattikortti 116 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>ammattipätevyyden tunnustamisesta annetun lain 19 ja 21 §:ssä tarkoitettu eurooppalainen ammattikortti 208 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>ammattipätevyyden tunnustamisesta annetun lain 4 §:ssä tarkoitettu hiihdonopettajan pätevyystodistus 208 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>
+                                    päätös ammatillisesta koulutuksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2017/531#sec_15b">(531/2017) 15 b §:n</ref>
+                                     1 momentissa tarkoitetusta luvasta soveltaa mainitun lain 15 a §:n nojalla tutkinnon perusteisiin 33 ja 35 §:ssä tarkoitettua koulutusta varten tehtyjä poikkeuksia 975 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>
+                                    yliopistolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/558#sec_8a">(558/2009) 8 a §:ssä</ref>
+                                     ja ammattikorkeakoululain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/932#sec_12a">(932/2014) 12 a §:ssä</ref>
+                                     tarkoitettu hakemusmaksu 100 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>yleisiä kielitutkintosuorituksia arvioimaan oikeutetun henkilön merkitseminen arvioijarekisteriin 75 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>
+                                    yleisistä kielitutkinnoista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/964#sec_13">(964/2004) 13 §:n</ref>
+                                     3 momentissa tarkoitettu oikaisuvaatimusmaksu 108 euroa, joka kuitenkin palautetaan, jos vaatimus hyväksytään. Oikaisuvaatimuksesta ei peritä maksua, jos oikaisua haetaan päätökseen, joka on säädetty maksuttomaksi.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_21">
+                            <num>21)</num>
+                            <intro eId="sec_1__subsec_1__para_21__intro">
+                                <p>yleisistä kielitutkinnoista annetun lain 11 §:n 1 momentissa tarkoitettu tutkintomaksu, joka on:</p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_1__para_21__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>perustason tutkinnosta 165 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_21__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>keskitason tutkinnosta 190 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_21__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>ylimmän tason tutkinnosta 216 euroa;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_22">
+                            <num>22)</num>
+                            <intro eId="sec_1__subsec_1__para_22__intro">
+                                <p>yleisistä kielitutkinnoista annetun lain 11 §:n 1 momentissa tarkoitettu osakoemaksu, joka on:</p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_1__para_22__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>tekstin ymmärtäminen 43 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_22__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>puheen ymmärtäminen 43 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_22__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>kirjoittaminen 70 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_1__subsec_1__para_22__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>puhuminen 84 euroa;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_23">
+                            <num>23)</num>
+                            <content>
+                                <p>käsittelymaksu 1 §:n 1 momentin 4–5 kohdassa ja 2 §:n 1 momentin 1–3 kohdassa tarkoitetusta hakemuksesta 100 euroa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Maksu 1 momentissa tarkoitetuissa asioissa peritään myös silloin, kun asiassa annetaan kielteinen päätös.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 4 ja 5 kohdassa tarkoitettujen päätösten yhteydessä voidaan hakijalle antaa lisäksi päätös, jossa rinnastetaan tutkinnon taso ulkomailla suoritettujen korkeakouluopintojen tuottamasta virkakelpoisuudesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/1385">(1385/2015)</ref>
+                                 nojalla. Tutkinnon tasoa koskeva päätös on näissä tapauksissa maksuton.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Edellä 1 momentin 9 kohdassa tarkoitetun suomen tai ruotsin kielen erinomaista taitoa osoittavan kielitutkinnon maksun perimättä jättämisestä säädetään julkisyhteisöjen henkilöstöltä vaadittavasta kielitaidosta annetun lain 12 §:n 2 ja 3 momentissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_5">
+                        <content>
+                            <p>Edellä 1 momentin 21 ja 22 kohdassa tarkoitetun suomen ja ruotsin kielen ylimmän taitotason tutkinnon tai sen osakokeen maksun perimättä jättämisestä säädetään yleisistä kielitutkinnoista annetun lain 11 §:n 2 ja 3 momentissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Maksullisia julkisoikeudellisia suoritteita, joista Opetushallitus perii koulutustoimintaan ja oikeudenhoitoon liittyvistä syistä niiden omakustannusarvoa alemman kiinteän maksun, ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <intro eId="sec_2__subsec_1__para_1__intro">
+                                <p>ulkomailla suoritettujen korkeakouluopintojen tuottamasta virkakelpoisuudesta annetun lain mukaiset päätökset seuraavasti:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>2 §:n 1 momentissa tarkoitettu päätös tutkinnon tason rinnastamisesta 395 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>2 §:n 2 momentissa tarkoitettu päätös ulkomailla suoritettujen korkeakouluopintojen tuottaman virkakelpoisuuden rinnastamisesta tiettyyn tutkintoon tai tiettyihin opintoihin 395 euroa;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ammattipätevyyden tunnustamisesta annetun lain 13 §:n 1 momentissa tarkoitettu tunnustamispäätös 395 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jos edellä 1 ja 2 kohdassa tarkoitettu päätös on ollut ehdollinen siten, että hakija on ohjattu suorittamaan täydentäviä opintoja tai muita lisävaatimuksia, maksu jatkohakemuksen perusteella tehtävästä päätöksestä ei peritä erillistä päätösmaksua, jos siitä perittävä käsittelymaksu on maksettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    osallistuminen auktorisoiduista kääntäjistä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/1231#sec_7">(1231/2007) 7 §:ssä</ref>
+                                     tarkoitettuun auktorisoidun kääntäjän tutkintoon 570 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <intro eId="sec_2__subsec_1__para_5__intro">
+                                <p>todistus auktorisoinnista</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_5__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>auktorisoiduista kääntäjistä annetun lain 2 §:n 2 momentissa tarkoitetussa tapauksessa, 315 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_5__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>auktorisoiduista kääntäjistä annetun lain 3 §:n 1 momentissa tarkoitetussa tapauksessa 150 euroa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_5__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>auktorisoiduista kääntäjistä annetun lain 3 §:n 2 momentissa tarkoitetussa tapauksessa 200 euroa;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>auktorisoiduista kääntäjistä annetun lain 21 §:n 2 momentissa tarkoitetun oikaisuvaatimuksen käsittelymaksu 135 euroa, joka kuitenkin palautetaan, jos vaatimus hyväksytään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    oikeustulkkirekisteristä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/1590#sec_5">(1590/2015) 5 §:n</ref>
+                                     1 momentissa tarkoitettu hakemuksen käsittely 450 euroa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>oikeustulkkirekisterin rekisterimerkinnän uusiminen 225 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>ensimmäistä rekisteriin merkittyä kieliparia seuraavien kieliparien rekisteröintimaksu 225 euroa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Maksu 1 momentissa tarkoitetuissa asioissa peritään myös silloin, kun asiassa annetaan kielteinen päätös.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentin 1 kohdan b alakohdassa ja 2 kohdassa tarkoitettujen päätösten yhteydessä voidaan hakijalle antaa lisäksi päätös, jossa rinnastetaan tutkinnon taso ulkomailla suoritettujen korkeakouluopintojen tuottamasta virkakelpoisuudesta annetun lain nojalla. Tutkinnon tasoa koskeva päätös on näissä tapauksissa hakijalle maksuton.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Kansallinen koulutuksen arviointikeskus perii kiinteän julkisoikeudellisen maksun yliopistolain 87 §:ssä ja ammattikorkeakoululain 62 §:ssä tarkoitetusta laatujärjestelmän arvioinnista. Arvioinnista perittävät maksut ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>42 400 euroa, jos korkeakoulun opiskelijamäärä on vähintään 20 000;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>36 400 euroa, jos korkeakoulun opiskelijamäärä on alle 20 000;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>18 100 euroa, jos kyseessä on uusinta-arviointi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>
+                                Ylioppilastutkintolautakunta perii koulutustoimintaan liittyvistä syistä omakustannusarvoa alemman kiinteän julkisoikeudellisen maksun ylioppilastutkinnosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/502#sec_20">(502/2019) 20 §:n</ref>
+                                 mukaisesti seuraavista suoritteista:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>41 euron koekohtainen maksu ylioppilastutkintoon ja sen kokeisiin osallistumisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>60 euroa koesuorituksen arvostelua koskevan oikaisuvaatimuksen käsittelystä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 1 kohdassa tarkoitetun maksun perimättä jättämisestä oppivelvollisuuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2020/1214#sec_16">(1214/2020) 16 §:ssä</ref>
+                                 tarkoitetulta maksuttomaan koulutukseen oikeutetulta kokelaalta säädetään ylioppilastutkinnosta annetun lain 20 §:n 4 momentissa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Ylioppilastutkintolautakunta palauttaa 1 momentin 2 kohdassa tarkoitetun maksun, jos oikaisuvaatimus johtaa pistemäärän tai arvosanan korottumiseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Suoritteita, jotka Opetushallitus ja sen erillisyksikköinä toimivat Kansallinen koulutuksen arviointikeskus, Ylioppilastutkintolautakunta ja Jatkuvan oppimisen ja työllisyyden palvelukeskus hinnoittelevat liiketaloudellisin perustein, ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>koulutus- ja konsultointipalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>oppimateriaalien ja julkaisujen tuottaminen sekä niihin liittyvä kustannustoiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kansainvälisten ja kotimaisten vierailujen järjestäminen, koulutusvientipalvelut sekä arviointi- ja asiantuntijalausunnot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Opetushallituksen ja sen erillisyksiköiden rekistereihin ja tietokantoihin perustuvat tietojärjestelmäpalvelut, tietopalvelut sekä näihin liittyvä konsultointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sähköisten julkaisujen lisensiointi kaupallisille toimijoille;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>korkeakoulujen tekniikan sekä tietojenkäsittelyn ja tietoliikenteen koulutusalojen tutkintoon johtavan koulutuksen akkreditointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tilauksesta tehdyt selvitykset, tutkimukset ja tiedonkeruupalvelut sekä muut kuin 3 §:ssä tarkoitetut arvioinnit ja julkaisut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>Opetushallituksen ja sen erillisyksiköiden toimitilojen ja laitteiden käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>kopiot- ja muut jäljennökset sekä niiden käännökset lukuun ottamatta 1 §:n 1 momentin 11 kohdassa tarkoitettuja suoritteita ja 6 §:ssä tarkoitettuja kopioita ja tulosteita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>asiakirjojen ja muun aineiston lähettäminen ja postitus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>muut tilatut palvelusuoritteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentin 2, 3 ja 4 kohdassa tarkoitetut suoritteet ovat kuitenkin maksuttomia silloin, kun ne koskevat Opetushallituksen toimialaan liittyvän tiedotuksen ja neuvonnan järjestämistä ja tukemista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentin 9 kohdassa tarkoitetuista suoritteista voidaan hinta määrätä myös omakustannusarvon perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Maksullista on myös 1 momentissa mainittujen suoritteiden käyttöoikeuksien ja muiden oikeuksien väliaikainen luovuttaminen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Viranomaisen toiminnan julkisuudesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_34">(621/1999) 34 §:n</ref>
+                                 2 momentissa tarkoitetusta tiedon esille hakemisesta sekä mainitun pykälän 3 momentissa tarkoitettujen kopioiden ja tulosteiden antamisesta perittävistä maksuista päättää Opetushallitus ottaen huomioon, mitä mainitussa pykälässä säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="1508/2025">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026 ja on voimassa 31 päivään joulukuuta 2027.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan opetus- ja kulttuuriministeriön asetus Kotimaisten kielten keskuksen suoritteiden maksullisuudesta 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/1209">(1209/2016)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Suoritteesta, jota koskeva asia on tullut vireille tai toimeksianto- tai muu sopimus on allekirjoitettu ennen tämän asetuksen voimaantuloa, perittävä maksu määräytyy ennen tämän asetuksen voimaantuloa voimassa olleiden säännösten mukaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Ylioppilastutkintolautakunnan ylioppilastutkinnosta annetun lain 20 §:n nojalla ylioppilastutkintoon ja sen kokeisiin osallistumisesta perimät maksut määräytyvät kokeisiin ilmoittautumisen määräajan päättyessä voimassa olleiden säännösten nojalla. Samoin perustein määräytyy myös näitä kokeita koskevan oikaisuvaatimuksen käsittelymaksu.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

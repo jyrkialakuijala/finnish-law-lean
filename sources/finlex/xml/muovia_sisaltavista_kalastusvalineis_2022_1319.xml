@@ -1,0 +1,465 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1319/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1319"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1319/ajantasa"/>
+                    <FRBRdate date="2022-12-29" name="dateIssued"/>
+                    <FRBRdate date="2022-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1319"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1319/fin@20251316/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1319/fin@20251316"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1319/ajantasa/2025-12-18/fin"/>
+                    <FRBRdate date="2022-12-29" name="dateIssued"/>
+                    <FRBRdate date="2025-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251316"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1319/fin@20251316/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1319/fin@20251316.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1319/ajantasa/2025-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kalastus" value="/akn/ontology/concept/statute-keyword.1814"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Muovi" value="/akn/ontology/concept/statute-keyword.2784"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1316">1316/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4, 6 ja 7 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/646">646/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1319/2022</docNumber>
+                <docTitle>Valtioneuvoston asetus muovia sisältävistä kalastusvälineistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään jätelain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/646">(646/2011)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään tiettyjen muovituotteiden ympäristövaikutuksen vähentämisestä annetun Euroopan parlamentin ja neuvoston direktiivin (EU) 2019/904 täytäntöön panemiseksi tarpeellisista jätelakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/646">(646/2011)</ref>
+                                 täydentävistä muovia sisältäviä kalastusvälineitä koskevista vaatimuksista.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kalastusvälinejätteen erilliskeräystavoite </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Muovia sisältävien kalastusvälineiden tuottajien on yhdessä huolehdittava siitä, että muovia sisältävää kalastusvälinejätettä erilliskerätään kierrätystä varten vähintään määrä, joka vastaa kymmentä painoprosenttia tuottajien vuosittain markkinoille saattamien muovia sisältävien kalastusvälineiden määrästä. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kalastusvälinejätteen vastaanoton yleiset vähimmäisvaatimukset </heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Jätelain 48 §:n 1 momentin 11 kohdassa tarkoitetun muovia sisältävän kalastusvälineen tuottajan on järjestettävä muovia sisältävän kalastusvälinejätteen vastaanotto siten, että palvelutasoa ja saavutettavuutta koskevat seuraavat vähimmäisvaatimukset täyttyvät:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>jätteen toimittaminen vastaanottopaikkaan on maksutonta ja vaivatonta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vastaanottopaikkoja on syntyvän kalastusvälinejätteen määrä huomioon ottaen alueittain tasapuolisesti koko maassa. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Erilaisten kalastusvälinejätteiden vastaanoton järjestäminen </heading>
+                    <subsection eId="sec_4__subsec_1v20251316" finlex:originalVersion="@20251316" finlex:originalVersionLabel="18.12.2025/1316">
+                        <content>
+                            <p>
+                                Tuottajan on järjestettävä kalastuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/379#sec_4">(379/2015) 4 §:n</ref>
+                                 15 kohdassa tarkoitetuista seisovista pyydyksistä sekä muista havaspyydyksistä ja näiden pyydysten yhteydessä käytettävistä köysistä ja kohoista syntyvän muovia sisältävän jätteen erilliskeräystä varten vähintään 150 vastaanottopaikkaa. Tuottaja voi korvata vastaanottopaikan siirrettävällä vastaanottopaikalla, noutopalvelulla tai muulla vastaavalla keräysjärjestelyllä, joka täyttää 3 §:ssä säädetyt yleiset vaatimukset. Lupa- ja valvontavirasto voi myöntää poikkeuksen tämän momentin vaatimuksista, jos tuottaja myy tuotteitaan ainoastaan kaupallisille kalastajille.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Tuottajan on järjestettävä viehekalastuksessa, onginnassa ja pilkkimisessä syntyvälle kalastusvälinejätteelle erilliskeräystä varten siirrettävä vastaanottopaikka, noutopalvelu tai muu toimiva keräysjärjestely. Keräys voidaan kohdistaa erikseen ja erilaisena uudelleenkäytettäville, kierrätettäville ja ympäristöhaittoja aiheuttaville kalastusvälineille. Keräyksen järjestämisessä voidaan ottaa huomioon kalastuksen kausiluonteisuus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Tuottajan on järjestettävä muovia sisältävien vesiviljelyvälineiden vastaanotto osoittamalla tällaisen laitteen haltijalle ja muulle toimittajalle 3 §:ssä säädetyt yleiset vaatimukset täyttävät vastaanottojärjestelyt.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Omavalvonta</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Tuottajan jätelain 53 a §:ssä tarkoitetussa omavalvontaa koskevassa suunnitelmassa on oltava:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys tämän asetuksen 6 §:ssä tarkoitettujen seurantatietojen kokoamisesta ja arvio tietojen luotettavuudesta sekä suunnitelma tietojen luotettavuuden kehittämiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>arvio jätelain 46 §:ssä tarkoitetun tuottajan kustannusvastuun täyttymisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys jätelain 63 a §:ssä tarkoitetuista tuottajien maksuosuuksista ja niiden mukauttamisen perusteista sekä niiden seurannasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>menettelyt tämän momentin 3 kohdassa tarkoitettujen maksuosuuksien ja niiden mukauttamisen perusteiden säännönmukaisesta uudelleenarvioimisesta ja kehittämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>suunnitelma omavalvonnan toteuttamisesta ja organisoinnista sekä omavalvonnan tueksi tehtävistä tarkastuksista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Omavalvonnan tueksi tehtävässä tarkastuksessa on käytettävä tarkastajaa, joka on tuottajaan, tuottajayhteisöön ja sen omistajiin nähden riippumaton ja puolueeton kolmas osapuoli. Tarkastajalla tulee olla tehtävän suorittamiseen tarvittavat tiedot, taidot ja muu pätevyys. Tarkastus voidaan suorittaa useammassa osassa tarkastajan erityisosaaminen huomioon ottaen tai liittää muuhun vastaavaan tuottajayhteisön toimintaan kohdistuvaan ulkopuoliseen tarkastukseen. Jos tuottajalla on käytössään sertifioitu hallintajärjestelmä, voidaan tarkastus kytkeä osaksi mainittua järjestelmää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Seurantatietojen ilmoittaminen </heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__introv20251316" finlex:originalVersion="@20251316" finlex:originalVersionLabel="18.12.2025/1316">
+                            <p>Tuottajan tai tuottajayhteisön siihen kuuluvien tuottajien puolesta on vuosittain kesäkuun loppuun mennessä ilmoitettava jätelain 54 §:n 2 momentissa tarkoitetussa kirjanpitotietoihin perustuvassa tiivistelmässä Lupa- ja valvontavirastolle edellisen vuoden toimintaansa koskevat seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Suomessa markkinoille saatettujen muovia sisältävien kalastusvälineiden määrä tonneina jaoteltuna tämän asetuksen 4 §:ssä tarkoitettuihin eri keräysjärjestelmiin kuuluviin kalastusvälineisiin; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Suomessa erilliskerätyn muovia sisältävän kalastusvälineiden määrä tonneina jaoteltuna eri keräysjärjestelmien mukaisesti; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>uudelleenkäytettyjen, kierrätettyjen ja muulla tavoin hyödynnettyjen sekä loppukäsiteltyjen kalastusvälineiden määrä tonneina eriteltynä käsittelylaitoksen mukaan sekä käsittelylaitoksen nimi ja sijaintipaikka;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys tämän asetuksen 4 §:ssä tarkoitetusta vastaanoton järjestämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys jätelain 51 §:n 1 momentissa tarkoitetusta tiedotuksesta ja neuvonnasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tiedot jätelain 53 a §:ssä tarkoitetussa omavalvontaa koskevassa suunnitelmassa edellytetyistä toimista ja tarkastuksista. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tietojen kokoaminen seurantaa ja valvontaa varten </heading>
+                    <subsection eId="sec_7__subsec_1v20251316" finlex:originalVersion="@20251316" finlex:originalVersionLabel="18.12.2025/1316">
+                        <content>
+                            <p>Lupa- ja valvontaviraston on tässä asetuksessa säädettyjen velvoitteiden noudattamisen seuraamiseksi ja valvomiseksi vuosittain tarkastettava ja koottava 6 §:ssä tarkoitetut seurantatiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2v20251316" finlex:originalVersion="@20251316" finlex:originalVersionLabel="18.12.2025/1316">
+                        <content>
+                            <p>Lupa- ja valvontaviraston on toimitettava 6 §:n 1 momentin 1 ja 2 kohdassa tarkoitetut tiedot Euroopan komissiolle 18 kuukauden kuluessa sen kalenterivuoden päättymisestä, jolta tiedot on koottu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Tiedot on toimitettava sellaisessa muodossa, jota markkinoille saatettuja kalastusvälineitä ja jäsenvaltioissa kerättyä kalastusvälinejätettä koskevien, Euroopan parlamentin ja neuvoston direktiivin (EU) 2019/904 13 artiklan 1 kohdan d alakohdan ja 13 artiklan 2 kohdan mukaisten tietojen toimittamismuodon vahvistamisesta annetussa komission täytäntöönpanopäätöksessä (EU) 2021/958 edellytetään. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Tuottajien maksuosuudet</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tuottajien maksuosuuksien ja niiden mukauttamisen perusteista säädetään jätelain 63 a §:ssä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Hallinnolliset maksut tulee määrittää siten, ettei niiden osuus ole kohtuuttoman suuri verrattuna tuottajan markkinoille saattamien kalastusvälineiden määrään ja niiden jätehuollosta ja muista tuottajavastuuvelvoitteista johtuviin maksuihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Valtuutetun edustajan velvollisuus tiedottaa</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Valtuutetun edustajan, joka on saanut valtuutuksensa sellaiselta toiseen valtioon sijoittautuneelta toimijalta, joka toimittaa muovia sisältäviä kalastusvälineitä Suomen markkinoille muutoin kuin etäkaupalla suoraan loppukäyttäjälle, on viivytyksettä tiedotettava saamastaan valtuutuksesta ja hyväksymisestään tuottajarekisteriin tai liittymisestään tuottajayhteisöön sekä valtuutuksen tai hyväksymisen muuttamisesta tai peruuttamisesta sellaiselle tuottajalle, joka ilman saatua valtuutusta vastaisi näiden tuotteiden tuottajavastuuvelvoitteista. Jos edellä mainittu tuottaja, jonka sijasta valtuutettu edustaja hoitaa kyseisten tuotteiden tuottajavastuuvelvoitteet, on tuottajayhteisön jäsen, valtuutetun edustajan on lisäksi viipymättä tiedotettava saamastaan valtuutuksesta ja valtuutuksen ajankohdasta kyseiselle tuottajayhteisölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun tiedottamisen on sisällettävä tiedot valtuutuksen antajasta, markkinoille toimitettujen tuotteiden lajista, laadusta ja määrästä sekä siitä, miten tuottajavastuuvelvoitteiden täyttäminen on järjestetty. Tuottajayhteisölle on lisäksi tiedotettava, kuka olisi ilman saatua valtuutusta vastannut tuottajavastuuvelvoitteista mainittujen tuotteiden osalta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tuottajan hakemus tuottajarekisteriin hyväksymiseksi</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Tuottajan tekemässä jätelain 101 §:n 1 momentissa tarkoitetussa hakemuksessa tuottajarekisteriin hyväksymiseksi on oltava:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuottajan ja yhteyshenkilön nimi ja yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tuottajan yritys- ja yhteisötunnus ja tuottajan eurooppalainen tai kansallinen verotunnistenumero;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tiedot tuottajan markkinoille saattamista muovia sisältävistä kalastusvälineistä sekä arvio niiden määrästä tonneina vuodessa jaoteltuna sen mukaan, miten tämän asetuksen 4 §:ssä tarkoitettu vastaanotto on tarkoitus järjestää;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys uudelleenkäytön valmisteluun ja jätehuollon järjestämiseen liittyvistä sopimuksista sekä sopimuskumppaneiden ympäristöluvista ja mahdollisista ympäristöasioiden hallintajärjestelmistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>suunnitelma jätelain 51 §:ssä tarkoitetun tiedotus- ja neuvontavelvollisuuden toteuttamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>luettelo niistä jäsenvaltioista, joihin tuottaja myy tuotteita etäkaupalla suoraan käyttäjille sekä valtuutetun edustajan nimi kyseisissä jäsenvaltioissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>omavalvontaa koskeva suunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>vakuutus annettujen tietojen paikkansapitävyydestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>päivämäärä, jolloin hakemus on tehty.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Valtuutetun edustajan hakemuksessa on 1 momentissa tarkoitettujen tietojen lisäksi oltava tiedot valtuutuksen antajasta sekä niistä tuottajista, jotka ilman valtuutusta vastaisivat tuottajavastuuvelvoitteista valtuutusta koskevien tuotteiden osalta. Hakemuksessa tulee lisäksi olla vakuutus siitä, että valtuutettu edustaja on nimetty kirjallisella valtuutuksella jätelain 66 b §:n 1 momentissa säädetyn mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Tuottajayhteisön hakemus tuottajarekisteriin hyväksymiseksi</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <intro eId="sec_11__subsec_1__intro">
+                            <p>Tuottajayhteisön hakemuksessa tuottajarekisteriin hyväksymiseksi on oltava:</p>
+                        </intro>
+                        <paragraph eId="sec_11__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>10 §:n 1 momentin 1, 2, 4, 5 ja 7–9 kohtaa sekä 2 momenttia vastaavat tiedot tuottajayhteisöstä ja tämän toiminnasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiedot tuottajayhteisöön kuuluvien tuottajien markkinoille saattamista muovia sisältävistä kalastusvälineistä sekä arvio niiden määrästä tonneina vuodessa jaoteltuna sen mukaan, miten 4 §:ssä tarkoitettu vastaanotto on tarkoitus järjestää; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tuottajayhteisön kunkin perustajan nimi, yritys- ja yhteisötunnus ja toimiala;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tuottajayhteisöön kuuluvien tuottajien nimi, yritys- ja yhteisötunnus sekä tuottajayhteisöön liittymispäivämäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tuottajayhteisöön kuuluvien valtuutettujen edustajien nimi, yritys- ja yhteisötunnus sekä tuottajayhteisöön liittymispäivämäärä sekä tiedot valtuutuksen antajasta ja niistä tuottajista, jotka ilman valtuutusta vastaisivat tuottajavastuuvelvoitteista valtuutusta koskevien tuotteiden osalta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvitys siitä, miten velvoitteet jaetaan tuottajien kesken ja miten uusi tuottaja voi sopia tuottajavastuun hoitamisesta tuottajayhteisön kanssa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>luettelo niistä jäsenvaltioista, joihin tuottajayhteisöön kuuluva tuottaja myy tuotteita etäkaupalla suoraan käyttäjille sekä valtuutetun edustajan nimi kyseisissä jäsenvaltioissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>selvitys tuottajayhteisön riittävistä taloudellisista järjestelyistä toimintansa asianmukaiseksi järjestämiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Ilmoitus toiminnassa tapahtuneista muutoksista</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Jätelain 106 §:ssä tarkoitettu ilmoitus toiminnassa tapahtuneista olennaisista muutoksista sekä tuottajayhteisön jäsenten muuttumisesta on tehtävä kuukauden kuluessa muutoksesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Riittävien taloudellisten järjestelyiden osoittamista ja toiminnan turvaamista koskevan selvityksen ja suunnitelman antamisen ajankohdasta tuottajayhteisön toiminnan muuttuessa olennaisesti säädetään jätelain 64 §:ssä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13" finlex:entryIntoForce="true" finlex:vsId="1319/2022">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Voimaantulo </heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Tuottajan on toimitettava ensimmäisen kerran 6 §:n 1 momentin 1 kohdassa tarkoitetut tiedot kesäkuun 2024 loppuun mennessä ja mainitun momentin 2–6 kohdassa tarkoitetut tiedot kesäkuun 2026 loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2019/904  (32019L0904); EUVL L 155, 12.6.2019, s. 1</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2018/851  (32018L0851); EUVL L 150, 14.6.2018, s. 109</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20251316" name="entryIntoForce">
+                    <heading>18.12.2025/1316:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

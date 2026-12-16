@@ -1,0 +1,181 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/25/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/25"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/25/ajantasa"/>
+                    <FRBRdate date="2025-01-23" name="dateIssued"/>
+                    <FRBRdate date="2025-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="25"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/25/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/25/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/25/ajantasa/2025-01-23/fin"/>
+                    <FRBRdate date="2025-01-23" name="dateIssued"/>
+                    <FRBRdate date="2025-01-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250025"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/25/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/25/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/25/ajantasa/2025-01-23/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-01-31"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2021/611">611/2021</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/480">480/2022</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>25/2025</docNumber>
+                <docTitle>Valtioneuvoston asetus hyvinvointialueneuvottelukunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään hyvinvointialueesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2021/611#sec_13">(611/2021) 13 §:n</ref>
+                     4 momentin nojalla, sellaisena kuin se on laissa 468/2024:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Kokoonpano</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa on puheenjohtaja ja kaksi varapuheenjohtajaa sekä 30 muuta jäsentä. Kullakin jäsenellä puheenjohtajaa ja varapuheenjohtajaa lukuun ottamatta on henkilökohtainen varajäsen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnan puheenjohtaja edustaa valtiovarainministeriötä. Varapuheenjohtajat edustavat sosiaali- ja terveysministeriötä ja sisäministeriötä. Neuvottelukunnan muista jäsenistä kaksi edustaa valtiovarainministeriötä, kaksi sosiaali- ja terveysministeriötä, yksi sisäministeriötä, yksi työ- ja elinkeinoministeriötä ja yksi opetus- ja kulttuuriministeriötä. Kukin hyvinvointialue, Helsingin kaupunki ja HUS-yhtymä nimeää neuvottelukuntaan jäsenen ja tälle varajäsenen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Neuvottelukuntaan nimettävien varsinaisten jäsenten tulee olla henkilöitä, jotka johtavat edustamansa organisaation operatiivista toimintaa neuvottelukunnan tehtäväalalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Toimikausi</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Valtioneuvosto päättää neuvottelukunnan toimikaudesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Toiminnan järjestäminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta kokoontuu puheenjohtajan tai tämän estyneenä ollessa varapuheenjohtajan kutsusta. Neuvottelukunta on kutsuttava koolle myös, jos vähintään puolet neuvottelukunnan muista jäsenistä on sitä ilmoittamansa asian käsittelyä varten pyytänyt.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnalla on valtiovarainministeriön määräämä pääsihteeri. Neuvottelukunnalla voi tarvittaessa olla myös muita sihteereitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Neuvottelukunta voi kutsua pysyviä tai tilapäisiä asiantuntijoita sekä tarpeen mukaan kuulla myös muita asiantuntijoita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Jaostot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta voi asettaa asioiden valmistelua varten jaostoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Jaoston jäseniksi voidaan kutsua myös henkilöitä, jotka eivät ole neuvottelukunnan jäseniä. Näillä jaoston jäsenillä on kokouksessa sama asema kuin muilla jaoston jäsenillä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Päätösvaltaisuus</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta on päätösvaltainen, jos puheenjohtaja tai varapuheenjohtaja sekä vähintään puolet ministeriöitä edustavista ja puolet hyvinvointialueiden, Helsingin kaupungin ja HUS-yhtymän nimeämistä jäsenistä on läsnä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Jäsenen eroaminen kesken toimikauden</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Jos neuvottelukunnan jäsen tai varajäsen eroaa tai hänet katsotaan eronneeksi kesken toimikauden, valtiovarainministeriö määrää hänen tilalleen jäljellä olevaksi toimikaudeksi uuden jäsenen tai varajäsenen sen tahon esityksestä, jota eroava tai eronneeksi katsottu jäsen edusti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="25/2025">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 31 päivänä tammikuuta 2025.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan hyvinvointialuetalouden ja -hallinnon neuvottelukunnasta annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/480">(480/2022)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

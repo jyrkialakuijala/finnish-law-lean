@@ -1,0 +1,273 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1437/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1437"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1437/ajantasa"/>
+                    <FRBRdate date="2016-12-21" name="dateIssued"/>
+                    <FRBRdate date="2016-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1437"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1437/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1437/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1437/ajantasa/2016-12-21/fin"/>
+                    <FRBRdate date="2016-12-21" name="dateIssued"/>
+                    <FRBRdate date="2016-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20161437"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1437/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1437/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1437/ajantasa/2016-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Sähkölaite" value="/akn/ontology/concept/statute-keyword.3433"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Sähköturvallisuus" value="/akn/ontology/concept/statute-keyword.3441"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2017-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/1135">1135/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1437/2016</docNumber>
+                <docTitle>Valtioneuvoston asetus sähkölaitteiden turvallisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään sähköturvallisuuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2016/1135#sec_12">(1135/2016) 12 §:n</ref>
+                     3 momentin, 13 §:n 6 momentin ja 28 §:n 3 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään tietyllä jännitealueella toimivien sähkölaitteiden asettamista saataville markkinoilla koskevan jäsenvaltioiden lainsäädännön yhdenmukaistamisesta annetun Euroopan parlamentin ja neuvoston direktiivin 2014/35/EU, jäljempänä 
+                                <i>pienjännitedirektiivi</i>, soveltamisalaan kuuluvien sähkölaitteiden olennaisista turvallisuusvaatimuksista, vaatimustenmukaisuuden arviointimenettelystä, teknisistä asiakirjoista, EU-vaatimustenmukaisuusvakuutuksesta sekä sähkölaitteen vaatimustenmukaisuusolettaman antavista standardeista ja niiden soveltamisjärjestyksestä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Soveltamisalan rajaukset </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tätä asetusta ei sovelleta:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    sähkölaitteisiin, jotka kuuluvat räjähdysvaarallisissa tiloissa käytettäväksi tarkoitettujen laitteiden ja suojausjärjestelmien vaatimustenmukaisuudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/1139">(1139/2016)</ref>
+                                     soveltamisalaan;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    sähkölaitteisiin, joka kuuluvat terveydenhuollon laitteista ja tarvikkeista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/629">(629/2010)</ref>
+                                     soveltamisalaan;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    sähkölaitteisiin, joka kuuluvat hissiturvallisuuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/1134">(1134/2016)</ref>
+                                     soveltamisalaan;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sähköenergiamittareihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sähköpaimeniin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kotitalouskäyttöön tarkoitettuihin pistotulppiin ja -rasioihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>sellaisiin vesikulkuneuvoihin, ilma-aluksiin ja rautateille tarkoitettuihin erikoissähkölaitteisiin, jotka täyttävät sellaisen kansainvälisen järjestön valmistelemat turvallisuusvaatimukset, jonka työskentelyyn Suomi osallistuu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>ammattilaisten käyttämiin asiakaskohtaisesti valmistettuihin arviointialustoihin, joita käytetään ainoastaan tutkimus- ja kehitysyksiköissä tällaista tarkoitusta varten.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Olennaiset turvallisuusvaatimukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Sähkölaitteen olennaista turvallisuusvaatimuksista säädetään liitteessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Vaatimustenmukaisuuden arviointimenettelyt</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Valmistajan on suoritettava tai suoritutettava sähköturvallisuuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/1135#sec_13">(1135/2016) 13 §:ssä</ref>
+                                 tarkoitettu pienjännitedirektiivin liitteen III mukainen vaatimustenmukaisuuden arviointimenettely (moduuli A, sisäinen tuotannonvalvonta).
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tekniset asiakirjat</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Sähköturvallisuuslain 13 §:ssä tarkoitettujen sähkölaitetta koskevien teknisten asiakirjojen perusteella on voitava arvioida, onko tuote sovellettavien vaatimusten mukainen, ja niihin on sisällyttävä asianmukainen analyysi ja arviointi riskistä tai riskeistä. Teknisten asiakirjojen sisällölle asetettaviin vaatimuksiin sovelletaan, mitä pienjännitedirektiivin liitteessä III säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">EU-vaatimustenmukaisuusvakuutus</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Sähköturvallisuuslain 13 §:ssä tarkoitetussa EU-vaatimustenmukaisuusvakuutuksessa on ilmoitettava, että liitteen mukaisten olennaisten turvallisuusvaatimusten täyttyminen on osoitettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>EU-vaatimustenmukaisuusvakuutuksen on noudatettava rakenteeltaan pienjännitedirektiivin liitteessä IV olevaa mallia, sen on sisällettävä pienjännitedirektiivin liitteessä III tarkoitetuissa vaatimustenmukaisuuden arviointimenettelyssä (moduuli A, sisäinen tuotannonvalvonta) eritellyt tekijät, ja se on pidettävä jatkuvasti ajan tasalla. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Jos sähkölaitteeseen sovelletaan useampia Euroopan unionin säädöksiä, joissa edellytetään EU-vaatimustenmukaisuusvakuutusta, kaikkien kyseisten unionin säädösten osalta laaditaan ainoastaan yksi EU-vaatimustenmukaisuusvakuutus. Vakuutuksessa on mainittava sovellettavien säädösten tunnistetiedot, sekä niiden julkaisuviitteet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Vaatimustenmukaisuusolettama kansainvälisten standardien perusteella</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Milloin sähköturvallisuuslain 28 §:n 1 momentissa tarkoitettuja yhdenmukaistettuja standardeja ei ole vielä laadittu ja julkaistu, katsotaan sähkölaitteen täyttävän sähköturvallisuuslain 12 §:ssä ja tämän asetuksen liitteessä tarkoitetut olennaiset turvallisuusvaatimukset, jos sähkölaite on sellaisten kansainvälisen standardisointijärjestön (IEC) vahvistamien kansainvälisten standardien turvallisuussäädösten mukainen, joiden osalta on sovellettu pienjännitedirektiivin 13 artiklan 2 ja 3 kohdassa säädettyä julkaisumenettelyä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Vaatimustenmukaisuusolettama kansallisen standardien suhteen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Milloin sähköturvallisuuslain 28 §:n 1 momentissa tai edellä tai 7 §:ssä tarkoitettuja standardeja ei ole vielä laadittu ja julkaistu, voidaan sähkölaitteen katsoa täyttävän sähköturvallisuuslain 12 §:ssä ja tämän asetuksen liitteessä tarkoitetut olennaiset turvallisuusvaatimukset, jos se on valmistettu ETA-sopimuksen sopimuspuolena olevassa valtiossa ja valmistuksessa on noudatettu sellaisia valmistajamaassa voimassa olevia standardeja, joilla taataan vastaava turvallisuuden taso, kuin mitä Suomessa vaaditaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="1437/2016">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2014/35/EU (32014L0035) EUVL N:o L 96, 29.3.2014, s. 357</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading>Liite</heading>
+                    <content>
+                        <p>TIETYLLÄ JÄNNITEALUEELLA TOIMIVIEN SÄHKÖLAITTEIDEN OLENNAISET TURVALLISUUSVAATIMUKSET</p>
+                        <p>1. Yleiset ehdot</p>
+                        <p>a) Olennaiset seikat, joiden tunteminen ja noudattaminen varmistavat sähkölaitteen turvallisen käytön niissä käyttötarkoituksissa, joita varten se on tehty, on merkittävä sähkölaitteeseen tai, jos tämä ei ole mahdollista, mukana seuraavaan asiakirjaan;</p>
+                        <p>b) Sähkölaite siihen kuuluvine osineen on valmistettava siten, että se voidaan koota ja liittää sähköverkkoon turvallisesti ja oikein;</p>
+                        <p>c) Sähkölaitteen on suunniteltava ja valmistettava siten, että suojaus 2 ja 3 kohdassa lueteltujen vaarojen varalta on varmistettu, kun sähkölaitetta käytetään käyttötarkoituksensa mukaisesti ja huolletaan asianmukaisesti.</p>
+                        <p>2. Suojaus sähkölaitteen aiheuttamien vaarojen varalta</p>
+                        <p>Teknisillä toimenpiteillä on varmistettava sähkölaitteen aiheuttamien vaarojen varalta, että</p>
+                        <p>a) ihmiset ja kotieläimet ovat riittävästi suojattuja ruumiinvammalta tai muulta vahingolta, joka voisi aiheutua suorasta tai välillisestä kosketuksesta;</p>
+                        <p>b) vaaraa aiheuttavia lämpötiloja, valokaaria tai säteilyä ei synny;</p>
+                        <p>c) ihmiset, kotieläimet ja omaisuus ovat riittävästi suojattuja sähkölaitteen aiheuttamien kokemusperäisesti havaittujen, muiden kuin sähköisten vaarojen varalta;</p>
+                        <p>d) eristys on sopiva ennalta arvioitavissa olosuhteissa.</p>
+                        <p>3. Suojaus sellaisilta vaaroilta, jotka voivat aiheutua ulkoisten tekijöiden vaikutuksesta sähkölaitteeseen</p>
+                        <p>Teknisillä toimenpiteillä on varmistettava sellaisten vaarojen varalta, jotka voivat aiheutua ulkoisten tekijöiden vaikutuksesta sähkölaitteeseen, että</p>
+                        <p>a) sähkölaite kestää ennakoitavissa olevat mekaaniset rasitukset siten, ettei ihmisille, kotieläimille tai omaisuudelle aiheudu vaaraa;</p>
+                        <p>b) sähkölaite kestää muut kuin mekaaniset vaikutukset odotettavissa olevissa ympäristöolosuhteissa siten, ettei ihmisille, kotieläimille tai omaisuudelle aiheudu vaaraa;</p>
+                        <p>c) sähkölaitteen ennalta arvioitavissa oleva ylikuormittuminen ei aiheuta ihmisille, kotieläimille tai omaisuudelle vaaraa.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

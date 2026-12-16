@@ -1,0 +1,219 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/591/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/591"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/591/ajantasa"/>
+                    <FRBRdate date="2010-06-10" name="dateIssued"/>
+                    <FRBRdate date="2010-06-24" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="591"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/591/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/591/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/591/ajantasa/2010-06-10/fin"/>
+                    <FRBRdate date="2010-06-10" name="dateIssued"/>
+                    <FRBRdate date="2010-06-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20100591"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/591/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/591/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/591/ajantasa/2010-06-10/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-06-24" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2010-07-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 693/2023 119 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/247">247/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/194">194/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>591/2010</docNumber>
+                <docTitle>Valtioneuvoston asetus tarhattavien biisonien suojelusta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2023/693#sec_119">693/2023 119 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministeriön esittelystä, säädetään eläinsuojelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/1996/247#sec_4">(247/1996) 4 §:n</ref>
+                     2 momentin, 5 §:n 2 momentin ja 6 §:n 2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään eläinsuojeluvaatimuksista, joita on noudatettava tarhattaessa amerikanbiisoneita (<i>bison bison</i>) muualla kuin eläintarhassa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Sen lisäksi, mitä tässä asetuksessa säädetään, biisonien tarhaamisesta säädetään eläinsuojeluasetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/396">(396/1996)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Pitopaikan yleiset vaatimukset</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Biisonitarhan maaston, kasvillisuuden ja maapohjan on oltava biisonien tarhaukseen sopiva. Tarhassa on oltava maastokohtia tai rakenteita, jotka antavat riittävästi suojaa epäsuotuisia sääolosuhteita vastaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Biisonien lukumäärän on oltava sopivassa suhteessa tarhan kokoon, maastoon ja kasvillisuuteen. Kutakin alkavaa kolmen täysikasvuisen eläimen ryhmää kohden tarhassa on oltava tilaa vähintään yksi hehtaari.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Biisonitarhassa lauman sosiaalisessa arvoasteikossa alempana olevalla biisonilla on oltava mahdollisuus paeta arvoasteikossa ylempänä olevaa biisonia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Biisonitarhassa tai sen yhteydessä on oltava turvalliset ja asianmukaiset tilat biisonien tutkimista, käsittelyä ja muuta hoitoa sekä eristämistä varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tarhan aitaaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Biisonitarhan aidan on estettävä tehokkaasti kaikkina vuodenaikoina biisonien karkaaminen tarhasta sekä tarhan ulkopuolella olevien hirvien, koirien ja muiden vastaavien eläinten pääsy tarhaan. Aidan ja aidan rakenteiden on oltava sellaisia, että biisonit eivät vahingoita itseään. Aitauksessa ei saa olla liian ahtaita tai teräviä kulmia. Tarhan aitauksen on oltava helposti eläinten havaittavissa. Sähköistettyä aitaa käytettäessä eläimet on ensin totutettava siihen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Aidan pystytolppien on oltava kestävästä materiaalista. Aitamateriaalin tai pystytolppien käsittelyyn ei saa käyttää puunsuoja-aineita, maaleja tai muita aineita siten, että ne voivat aiheuttaa biisoneille myrkytyksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Aidat ja niihin liittyvät rakenteet on pidettävä hyvässä kunnossa siten, että ne eivät vahingoita biisoneita tai vaaranna niiden terveyttä ja hyvinvointia. Aidan kunto on tarkastettava säännöllisesti ja havaitut viat on korjattava viivytyksettä. Aidan läheisyydestä on poistettava sellaiset puut, jotka kuntonsa vuoksi voivat muodostaa oleellisen riskin kaatua aidan päälle ja rikkoa sen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Hyvinvoinnin seuranta</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Biisoneiden hyvinvointi on tarkastettava riittävän usein, kuitenkin vähintään kerran päivässä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Biisonien terveyden ja hyvinvoinnin tarkastukseen on kiinnitettävä erityistä huomiota tiineyden loppupuolella, poikimisaikana ja kun olosuhteissa tapahtuu oleellisia muutoksia. Biisoni on tarkastettava yksilöllisesti, jos se on yleistarkastuksen perusteella tarpeen. Jos tarkastuksessa havaitaan jotakin tavanomaisesta poikkeavaa, on ryhdyttävä välittömiin toimenpiteisiin tilanteen selvittämiseksi ja korjaamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Biisonien juotto ja ruokinta</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Biisonien ruokinta on järjestettävä siten, että samassa ryhmässä liikkuvat eläimet voivat syödä samanaikaisesti. Sosiaalisessa arvoasteikossa ylempänä oleva biisoni ei saa päästä hallitsemaan koko ruokinta-aluetta. Tarhan jokaisella biisonilla on oltava mahdollisuus rauhalliseen syömiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Biisonien saatavilla on oltava päivittäin riittävästi juomavettä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Biisoneille annettavan rehun on oltava sopivan ravitsevaa ja tasapainotettua sekä tarvittaessa kivennäisillä täydennettyä. Biisonien saatavilla on oltava päivittäin riittävästi korsirehua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Biisonien ruokinnassa on vältettävä rehun koostumuksen tai määrän äkillisiä muutoksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_5">
+                        <content>
+                            <p>Biisonien rehu ei saa tarpeettomasti likaantua. Biisonien ruokinta- ja juottoastiat on pidettävä puhtaina.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="591/2010">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2010.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan biisonien tarhaamiselle asetettavista eläinsuojeluvaatimuksista annettu maa- ja metsätalousministeriön päätös 
+                                <ref href="/akn/fi/act/statute/1999/194">(194/1999)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Neuvoston direktiivi 98/58/EY  (31998L0058); EYVL N:o L 221, 8.8.1998, s. 23</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

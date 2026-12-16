@@ -1,0 +1,206 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/77/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/77"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/77/ajantasa"/>
+                    <FRBRdate date="2013-01-24" name="dateIssued"/>
+                    <FRBRdate date="2013-01-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="77"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/77/fin@20190268/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/77/fin@20190268"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/77/ajantasa/2019-02-28/fin"/>
+                    <FRBRdate date="2013-01-24" name="dateIssued"/>
+                    <FRBRdate date="2019-02-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20190268"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/77/fin@20190268/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/77/fin@20190268.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/77/ajantasa/2019-02-28/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2013-01-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-defence" href="/akn/ontology/organization/fi.ministry-of-defence" showAs="Puolustusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2013</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-defence"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-02-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/268">268/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-04-01">1.4.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 ja 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/288">288/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>77/2013</docNumber>
+                <docTitle>Valtioneuvoston asetus Turvallisuuskomiteasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1§</num>
+                    <heading eId="sec_1__heading">Turvallisuuskomitea</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Puolustusministeriön yhteydessä toimii Turvallisuuskomitea, joka avustaa valtioneuvostoa ja ministeriöitä. Komitea on kokonaisturvallisuuden alalla toimiva varautumisen pysyvä yhteistoimintaelin ja tarvittaessa häiriötilanteissa asiantuntijaelin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Komitean tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Komitean tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>avustaa kokonaisturvallisuuden hallintaan tähtäävässä varautumisessa ja varautumisen yhteen sovittamisessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>seurata ja arvioida Suomen turvallisuus- ja puolustuspoliittisen ympäristön ja yhteiskunnan muutosten vaikutuksia kokonaisturvallisuuden järjestelyihin; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>seurata hallinnon eri alojen ja tasojen toimia kokonaisturvallisuuteen liittyvien varautumisjärjestelyjen ylläpitämiseksi ja kehittämiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sovittaa tarvittaessa yhteen laajoja ja tärkeitä varautumista koskevia asiakokonaisuuksia, kuten valtakunnallisen varautumisen yhteensovittaminen sekä yhteistyömuotojen, toimintamallien, tutkimuksen ja harjoitustoiminnan kehittäminen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Komitea voi tehtävänsä toteuttamiseksi antaa lausuntoja ja tehdä aloitteita kokonaisturvallisuuteen liittyvissä asioissa ennakoivaa varautumista koskevien laajojen ja tärkeiden asiakokonaisuuksien yhteensovittamista koskevista kysymyksistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kokoonpano</heading>
+                    <subsection eId="sec_3__subsec_1v20190268" finlex:originalVersion="@20190268" finlex:originalVersionLabel="28.2.2019/268">
+                        <content>
+                            <p>Komitean jäseninä ovat tasavallan presidentin kanslian kansliapäällikkö, pääministerin toimikaudeksi nimitetty valtiosihteeri, ulkoministeriön, oikeusministeriön, sisäministeriön, puolustusministeriön, valtiovarainministeriön, opetus- ja kulttuuriministeriön, maa- ja metsätalousministeriön, liikenne- ja viestintäministeriön, työ- ja elinkeinoministeriön, sosiaali- ja terveysministeriön ja ympäristöministeriön kansliapäälliköt, Rajavartiolaitoksen päällikkö, poliisiylijohtaja, pelastusylijohtaja, Tullin pääjohtaja, pääesikunnan päällikkö, suojelupoliisin päällikkö, sekä Huoltovarmuuskeskuksen toimitusjohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Komitean puheenjohtajan ja varapuheenjohtajan asettaa valtioneuvoston yleisistunto puolustusministeriön esittelystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Valtioneuvosto voi lisäksi kutsua komitean jäseniksi muita henkilöitä enintään neljän vuoden toimikaudeksi kerrallaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Komitean pysyvinä asiantuntijoina toimivat valtioneuvoston kanslian EU-asioiden osaston päällikkö ja viestintäosaston päällikkö. Komitea voi kutsua tilapäisiä asiantuntijoita tarvitsemassaan laajuudessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>Turvallisuuskomitealle asetetaan puolustusministeriön yhteydessä toimiva päätoiminen sihteeristö, jossa on edustettuna monipuolisesti yhteiskunnan eri alojen varautumisen asiantuntemus. Lisäksi komitealla voi olla sivutoimisia sihteereitä. Valtioneuvoston yleisistunto nimittää komitean pääsihteerin ja muut päätoimiset sihteerit.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Toiminnan järjestäminen</heading>
+                    <subsection eId="sec_4__subsec_1v20190268" finlex:originalVersion="@20190268" finlex:originalVersionLabel="28.2.2019/268">
+                        <content>
+                            <p>Komitea kokoontuu puheenjohtajan tai hänen estyneenä ollessaan varapuheenjohtajan tai 3 §:n 1 momentissa mainitun jäsenen kutsusta ja on päätösvaltainen, kun vähintään puolet jäsenistä on saapuvilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Komitea laatii toimintaansa varten järjestyssäännön.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Komitean puheenjohtajalle, varapuheenjohtajalle, jäsenelle ja sihteerille ei makseta palkkiota.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="77/2013">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2013.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan turvallisuus- ja puolustusasiain komiteasta annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/288">(288/2003)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20190268" name="entryIntoForce">
+                    <heading>28.2.2019/268:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

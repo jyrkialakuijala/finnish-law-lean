@@ -1,0 +1,464 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1178/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1178"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1178/ajantasa"/>
+                    <FRBRdate date="2025-12-11" name="dateIssued"/>
+                    <FRBRdate date="2025-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1178"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1178/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1178/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1178/ajantasa/2025-12-11/fin"/>
+                    <FRBRdate date="2025-12-11" name="dateIssued"/>
+                    <FRBRdate date="2025-12-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251178"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1178/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1178/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1178/ajantasa/2025-12-11/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-01-01"/>
+                    <finlex:dateInForceEnd date="2026-12-31"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2025/531">531/2025</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1178/2025</docNumber>
+                <docTitle>Valtioneuvoston asetus elinvoimakeskusten sekä Työllisyys-, kehittämis- ja hallintokeskuksen maksuista vuonna 2026</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään valtion maksuperustelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_8">(150/1992) 8 §:n</ref>
+                     ja elinvoimakeskuksista sekä Työllisyys-, kehittämis- ja hallintokeskuksesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2025/531#sec_25">(531/2025) 25 §:n</ref>
+                     nojalla: 
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Omakustannusarvon mukaiset maksulliset julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen maksullisia julkisoikeudellisia suoritteita, joista peritään omakustannusarvon mukainen kiinteä maksu tai viraston työmäärän mukainen aikaperusteinen maksu, ovat liitteessä olevassa maksutaulukossa luetellut suoritteet lukuun ottamatta 2 ja 3 §:ssä tarkoitettuja suoritteita. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Muita maksullisia julkisoikeudellisia elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen suoritteita, joiden maksu määrätään suoritteen omakustannusarvon mukaan, ovat: </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>viranomaisen tai muun hakijan pyynnöstä tekemä erillinen tarkastus, lukuun ottamatta elinvoimakeskukselle lain mukaan kuuluvia yleisiä valvonta- ja tarkastustehtäviä ja tarkastus- ja valvontatehtäviä, joiden maksuista säädetään liitteessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valtion edun ja oikeuden valvonta tuomioistuimessa taikka muussa viranomaisessa tai toimituksessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    alkuperäistä erillistä päätöstä, todistusta tai vastaavaa asiakirjaa korvaavat jäljennökset elinvoimakeskuksessa säilytettävistä asiakirjoista lukuun ottamatta suoritteita, jotka ovat valtion maksuperustelain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1992/150">(150/1992)</ref>
+                                     5 tai 6 §:n nojalla maksuttomia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>muu kuin 3 §:n 2, 6 ja 7 kohdissa tarkoitettu päätös, joka on tehty hakemuksesta; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys tai lausunto, joka annetaan muun viranomaisen omakustannusarvon mukaisesti maksullisessa asiassa ja josta ei aiheudu ainoastaan vähäisiä kustannuksia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitettujen suoritteiden omakustannusarvoa määrättäessä suoritteen tuottamisen omakustannushintana käytetään 83 euroa tunnilta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Alennetun omakustannusarvon mukaiset maksulliset julkisoikeudelliset suoritteet</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Valtion maksuperustelain 6 §:n 3 momentissa tarkoitettuja maksullisia julkisoikeudellisia suoritteita, joista elinvoimakeskus perii liitteen maksutaulukon mukaisen omakustannusarvoa alemman maksun, ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <intro eId="sec_2__subsec_1__para_1__intro">
+                                <p>seuraavat liikennesuoritteet:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>
+                                        lupa suorittaa tiealueella muita kuin viestintä- ja sähköjohtojen, maakaasu- ja kaukolämpöputkien tai vesihuoltoputkien sijoittamiseen liittyviä liikennejärjestelmästä ja maanteistä annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2005/503#sec_42">(503/2005) 42 §:ssä</ref>
+                                         tarkoitettuja töitä sekä sijoittaa tiealueelle muita rakenteita, rakennelmia ja laitteita kuin viestintä- ja sähköjohtoja, maakaasu- ja kaukolämpöputkia sekä näihin liittyviä rakenteita, rakennuksia ja laitteita;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>lupa asettaa maantielle pysyväisluontoinen liikenteenohjauslaite;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>liikennejärjestelmästä ja maanteistä annetun lain 37 ja 38 §:n mukainen liittymälupa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_1__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>
+                                        kielteinen lupapäätös liikennejärjestelmästä ja maanteistä annetun lain 37, 38, 42, 44–47, 52 §:n tai tieliikennelain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2018/729#sec_70">(729/2018) 70–72 §</ref>
+                                         mukaisessa asiassa; 
+                                    </p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <intro eId="sec_2__subsec_1__para_2__intro">
+                                <p>
+                                    seuraavat kalastuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/379">(379/2015)</ref>
+                                     mukaiset suoritteet:
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>53 §:ssä tarkoitettu päätös kalastuksen rajoittamisesta;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>54 §:ssä tarkoitettu päätös yleiskalastusoikeuksien rajoittamisesta;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>57 §:ssä tarkoitettu päätös pyyntimittojen poikkeamista koskevassa asiassa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>67 §:ssä tarkoitettu päätös kalaväylän määräämistä koskevassa asiassa; ja</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>71 §:ssä tarkoitettu päätös kalastuksen kieltämisestä padon läheisyydessä; </p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <intro eId="sec_2__subsec_1__para_3__intro">
+                                <p>seuraavat maaseututehtäviin liittyvät suoritteet:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>
+                                        tiettyjen Euroopan unionin ja kansallisten maatalouden tukien toimeenpanosta annetussa laissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2022/1334">(1334/2022)</ref>
+                                         ja riistavahinkolaissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2009/105">(105/2009)</ref>
+                                         tarkoitetusta kunnan maaseutuelinkeinoviranomaisen päätöksestä tehdyn oikaisuvaatimuksen johdosta annettu päätös, jos päätöstä ei muuteta oikaisua vaativan eduksi;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>
+                                        porotalouden ja luontaiselinkeinojen rakennetuista annetussa laissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2011/986">(986/2011)</ref>
+                                         ja kolttalaissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/1995/253">(253/1995)</ref>
+                                         tarkoitetun ennakkotiedon antamiseen, luovutuslupiin ja luovutusrajoituksista vapauttamiseen liittyvät suoritteet;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    vesilaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/587">(587/2011)</ref>
+                                     tarkoitetut suoritteet, jos suoritetta hakee luonnollinen henkilö taikka yleishyödyllinen yhteisö muuta kuin taloudellista toimintaa varten; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yhteisölainsäädäntöön kuuluva erityistä tarkastusta koskeva päätös;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvitys tai lausunto, joka annetaan muun viranomaisen alennetun omakustannusarvon mukaisesti maksullisessa asiassa ja josta ei aiheudu ainoastaan vähäisiä kustannuksia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Maksuttomat suoritteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Maksuttomia elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen suoritteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuomioistuimen pyytämät asiantuntijalausunnot ja muun valtion viranomaisen maksullisessa asiassaan pyytämät asiantuntijalausunnot, joista aiheutuu ainoastaan vähäisiä kustannuksia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    valtionavustuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/688">(688/2001)</ref>
+                                     tai muun lain mukaiset valtionavustuspäätökset;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p> lupaviranomaisten ja tuomioistuinten antamien päätösten ja lain tai valtioiden välisten sopimusten perusteella valtion maksettavaksi määrättyjen tai sovittujen korvausten, kustannusten ja päätösmaksujen sekä niitä koskevien korkojen ja viivästyskorkojen maksaminen, sekä lunastustoimitusmenojen ja käyttöoikeuskorvausten maksaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>elinvoimakeskusta tai Työllisyys-, kehittämis- ja hallintokeskusta ohjaavan ministeriön toimeksiannosta annettava tietopalvelu lukuun ottamatta osuutta, jonka elinvoimakeskus tai Työllisyys-, kehittämis- ja hallintokeskus hankkii ulkopuoliselta palvelujen tuottajalta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>laillisuuden tai yleisen edun valvontatehtävää suorittaessa aiheutuneet kustannukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    hallintolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434#chp_7a">(434/2003) 7 a luvussa</ref>
+                                     tarkoitettu elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen omaa päätöstä koskeva oikaisuvaatimukseen annettu päätös;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>päätökset muuhun oikaisuvaatimukseen, jos elinvoimakeskus tai Työllisyys-, kehittämis- ja hallintokeskus muuttaa päätöstä oikaisua vaatineen eduksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Eräitä julkisoikeudellisen suoritteen maksun perintää koskevia säännöksiä</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Myönteisestä ja kielteisestä julkisoikeudellisesta päätöksestä peritään samansuuruinen maksu, jollei liitteenä olevassa maksutaulukossa toisin säädetä. Jos elinvoimakeskus antaa yhden asiakirjan, joka sisältää useita tässä asetuksessa erikseen maksullisiksi säädettyjä päätöksiä tai muita suoritteita, peritään niistä kustakin maksu tämän asetuksen mukaisesti, jollei liitteenä olevassa maksutaulukossa toisin säädetä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Peruutetusta tai täydentämättä jätetystä hakemuksesta, ilmoituksesta taikka muusta kesken jääneestä asiasta sekä tutkimatta jättämistä koskevasta päätöksestä peritään tehtyä työmäärää vastaava osuus liitteen mukaisesta maksusta, jollei liitteenä olevassa maksutaulukossa toisin säädetä. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Muutoksenhaun vuoksi tuomioistuimen uudelleen käsiteltäväksi palauttaman asian maksusta vähennetään, mitä samassa asiassa elinvoimakeskuksessa aikaisemmin annetusta päätöksestä on peritty.  </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Julkisoikeudellisesta päätöksestä ei peritä erikseen kuulutus- eikä käsittelymaksua, ellei liitteen maksutaulukossa toisin säädetä. Sähköisesti lähetettävästä asiakirjasta peritään sama maksu kuin asiakirjasta muutoin. Kun liitteessä tarkoitettu todistus lähetetään postitse asiakkaalle, postimaksua ei peritä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_5">
+                        <content>
+                            <p>Elinvoimakeskuksen suoritteesta perittävään maksuun voidaan lisätä maksu, jonka muu viranomainen tai ulkopuolinen asiantuntija perii elinvoimakeskukselta osallistumisestaan elinvoimakeskuksen maksullisen suoritteen tuottamiseen. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Liiketaloudellisin perustein hinnoitellut suoritteet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p> Valtion maksuperustelain 7 §:ssä tarkoitettuja suoritteita, jotka hinnoitellaan liiketaloudellisin perustein, ovat elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimeksiantoon perustuvat lausunnot sekä koulutus- ja muut palvelut; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jäljennösten ottaminen ja lähettäminen, lukuun ottamatta 6 §:ssä tarkoitettuja kopioita ja tulosteita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tilauksesta tehdyt selvitykset, tutkimukset, julkaisut ja sähköiset tietotuotteet sekä tiedonhaut rekistereistä ja tietokannoista; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>ilmoitusten ja tiedotteiden julkaiseminen elinvoimakeskusten julkaisuissa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>elinvoimakeskuksen hallinnassa olevien toimitilojen, kiinteistöjen ja laitteiden käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>hallinnossa tuotettujen menetelmien, tietojärjestelmien, ohjelmien, testien ja vastaavien myynti, käyttöoikeuden tai muiden oikeuksien luovuttaminen sekä käyttö- ja tukipalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <intro eId="sec_5__subsec_1__para_7__intro">
+                                <p>muut 1–6 kohdassa tarkoitettuja suoritteita vastaavat suoritteet. </p>
+                            </intro>
+                            <subparagraph eId="sec_5__subsec_1__para_7__subpara_7__subpara_a">
+                                <content>
+                                    <p>Tietojen ja julkaisujen kansainvälisestä luovutuksesta ja tietojen kansallisesta luovutuksesta tutkimus- tai opetustarkoituksiin ei peritä maksua, jos maksuttomuus perustuu vastavuoroisuuteen tai yleiseen kansainväliseen tai kansalliseen käytäntöön ja käyttö on elinvoimakeskuksen tai Työllisyys-, kehittämis- ja hallintokeskuksen määrittelemien käyttöehtojen mukaista.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Julkisuuslain perusteella annettavat suoritteet</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Viranomaisten toiminnan julkisuudesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_34">(621/1999) 34 §:n</ref>
+                                 2 momentissa tarkoitetusta tiedon esille hakemisesta sekä 3 momentissa tarkoitettujen kopioiden ja tulosteiden antamisesta perittävistä maksuista päättää elinvoimakeskus tai Työllisyys-, kehittämis- ja hallintokeskus noudattaen, mitä mainitussa pykälässä säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="1178/2025">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026 ja on voimassa 31 päivään joulukuuta 2026. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevista asioista sekä maksamattomista suoritteista elinvoimakeskus tai Työllisyys-, kehittämis- ja hallintokeskus perivät maksun tämän asetuksen voimaan tullessa voimassa olleiden elinkeino-, liikenne- ja ympäristökeskusten ja Elinkeino-, liikenne- ja ympäristökeskusten kehittämis- ja hallintokeskuksen suoritteiden maksuja koskevien säännösten mukaan. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Muutoksenhaun vuoksi tuomioistuimen uudelleen käsiteltäväksi palauttaman asian maksusta vähennetään, asian käsittelystä aiemmin elinkeino-, liikenne- ja ympäristökeskuksessa peritty maksu, jos asia on ennen 1 päivää tammikuuta 2026 kuulunut viraston toimivaltaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/8376.pdf">Liite: Vna elinvoimakeskusten sekä Työllisyys-, kehittämis- ja hallintokeskuksen maksuista vuonna 2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

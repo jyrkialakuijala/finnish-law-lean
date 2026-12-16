@@ -1,0 +1,241 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1146/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1146"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1146/ajantasa"/>
+                    <FRBRdate date="2004-12-16" name="dateIssued"/>
+                    <FRBRdate date="2004-12-21" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1146"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1146/fin@20160847/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1146/fin@20160847"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1146/ajantasa/2016-10-13/fin"/>
+                    <FRBRdate date="2004-12-16" name="dateIssued"/>
+                    <FRBRdate date="2016-10-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20160847"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/1146/fin@20160847/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/1146/fin@20160847.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/1146/ajantasa/2016-10-13/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2004-12-21" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2004</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/644">644/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/1243">1243/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-01">1.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3-5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/847">847/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 § ja 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1146/2004</docNumber>
+                <docTitle>Valtioneuvoston asetus valtion varoista suoritettavasta eläkkeen korvaamisesta alle kolmivuotiaan lapsen hoidon tai opiskelun ajalta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään valtion varoista suoritettavasta eläkkeen korvaamisesta alle kolmivuotiaan lapsen hoidon tai opiskelun ajalta 27 päivänä kesäkuuta 2003 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2003/644#sec_2">(644/2003) 2, 3 ja 6 §:n</ref>, sellaisina kuin niistä ovat 2 ja 3 § laissa 895/2004, nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Alle kolmivuotiaan lapsen hoidon ajalta karttuvaa etuutta laskettaessa otetaan huomioon etuuspäivät enintään lapsen kolmen vuoden iän täyttämispäivään saakka. Tällöin vajailta kuukausilta karttuva etuus lasketaan siten, että laskennallinen tulo jaetaan kahdellakymmenelläviidellä ja kerrotaan etuuspäivien lukumäärällä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20160847" finlex:originalVersion="@20160847" finlex:originalVersionLabel="13.10.2016/847">
+                    <num>2 §</num>
+                    <subsection eId="sec_2v20160847__subsec_1v20160847">
+                        <content>
+                            <p>
+                                Opiskeluajalta karttuvaa etuutta laskettaessa valtion varoista suoritettavasta eläkkeen korvaamisesta alle kolmivuotiaan lapsen hoidon tai opiskelun ajalta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/644#sec_3">(644/2003) 3 §:ssä</ref>
+                                 tarkoitettu aika jaksotetaan tutkinnon suorittamiskuukaudelle ja sitä edeltäville kalenterikuukausille. Etuutta ei kuitenkaan kartu 18 vuoden iän täyttämistä seuraavaa kuukautta edeltävältä ajalta. Etuuteen oikeuttaa tutkinto, joka on suoritettu viimeistään vakuuttamisvelvollisuuden yläikärajan täyttämiskuukautena.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1v20160847" finlex:originalVersion="@20160847" finlex:originalVersionLabel="13.10.2016/847">
+                        <intro eId="sec_3__subsec_1v20160847__introv20160847">
+                            <p>Edellä 2 §:ssä mainitun lain 3 §:ssä tarkoitettuja korkeakoulututkintoja ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1v20160847__para_1v20160847">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    yliopistolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/558">(558/2009)</ref>
+                                     tarkoitetuissa yliopistoissa ja Maanpuolustuskorkeakoulussa suoritetut ylemmät ja alemmat korkeakoulututkinnot;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1v20160847__para_2v20160847">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    ammattikorkeakoululaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/932">(932/2014)</ref>
+                                     ja Poliisiammattikorkeakoulusta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/1164">(1164/2013)</ref>
+                                     tarkoitetuissa ammattikorkeakouluissa sekä Högskolan på Åland -nimisessä oppilaitoksessa suoritetut ammattikorkeakoulututkinnot;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1v20160847__para_3v20160847">
+                            <num>3)</num>
+                            <content>
+                                <p>ulkomailla suoritetut 1 ja 2 kohdassa tarkoitettuja tutkintoja vastaavat tutkinnot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2v20160847" finlex:originalVersion="@20160847" finlex:originalVersionLabel="13.10.2016/847">
+                        <content>
+                            <p>
+                                Edellä 2 §:ssä mainitun lain 3 §:n mukaisia ammatillisia perustutkintoja ovat ammatillisesta peruskoulutuksesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1998/630">(630/1998)</ref>
+                                 tarkoitetut ammatilliset perustutkinnot, muut julkisen valvonnan alaisissa oppilaitoksissa suoritetut ammatilliset perustutkinnot ja edellä tarkoitettuja tutkintoja vastaavat ulkomailla suoritetut ammatilliset tutkinnot.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Jos ulkomailla suoritetun tutkinnon tasoa ei voida määritellä 1 ja 2 momentissa säädetyllä tavalla, oikeus etuuteen määräytyy opintojen opetusohjelman mukaisen keston perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4v20071243" finlex:originalVersion="@20071243" finlex:originalVersionLabel="13.12.2007/1243">
+                        <content>
+                            <p>
+                                <i>
+                                    4 momentti on kumottu A:lla 
+                                    <ref href="#entryIntoForce_20071243">13.12.2007/1243</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Oppilaitos on velvollinen ilmoittamaan Kansaneläkelaitokselle tiedot henkilöistä, jotka ovat suorittaneet 3 §:ssä tarkoitetun tutkinnon. Lisäksi oppilaitos ilmoittaa tutkinnon tason sekä tutkinnon suorittamiseen johtaneen opiskelun aloitus- ja päättymispäivän.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2v20071243" finlex:originalVersion="@20071243" finlex:originalVersionLabel="13.12.2007/1243">
+                        <content>
+                            <p>
+                                Jos henkilö on saanut opintotukilain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/65">(65/1994)</ref>
+                                 mukaista tukea ulkomailla opiskelua varten, hänen on 3 §:ssä tarkoitetun tutkinnon suoritettuaan ilmoitettava Kansaneläkelaitokselle sen määräämällä tavalla 1 momentissa tarkoitetut tiedot ulkomailla suoritetusta tutkinnosta. Jos henkilö on saanut Ahvenanmaan maakuntalainsäädännön mukaista opintotukea ulkomailla opiskelua varten, hänen on kuitenkin ilmoitettava edellä tarkoitetut tiedot ulkomailla suoritetusta tutkinnosta tasavallan presidentin asetuksessa säädetylle viranomaiselle sen määräämällä tavalla.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1v20071243" finlex:originalVersion="@20071243" finlex:originalVersionLabel="13.12.2007/1243">
+                        <content>
+                            <p>Kansaneläkelaitos ja Ahvenanmaan kotihoidon tukea maksanut kunta on velvollinen viipymättä ilmoittamaan Eläketurvakeskukselle hallussaan olevat tiedot edellä 2 §:ssä mainitun lain 2 §:ssä tarkoitetuista kotihoidontukea saavista vanhemmista, jotka ovat ilmoittaneet olevansa estyneitä tekemään ansiotyötä alle kolmivuotiaan lapsen hoidon vuoksi. Lisäksi Kansaneläkelaitos on velvollinen ilmoittamaan Eläketurvakeskukselle hallussaan olevat 4 §:ssä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Eläketurvakeskus on velvollinen rekisteröimään etuuden määräämiseksi tarvittavat tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Eläketurvakeskus antaa hakemuksesta 2 §:ssä mainitun lain 7 §:ssä tarkoitetun päätöksen alle kolmivuotiaan lapsen hoidon ajalta karttuvasta etuudesta sen jälkeen, kun lapsi on täyttänyt kolme vuotta ja tiedot lapsen kotihoidon perusteella maksetuista tuista ovat Eläketurvakeskuksen rekisterissä. Eläketapahtuman yhteydessä päätös voidaan antaa ennen lapsen kolmen vuoden iän täyttämistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Eläketurvakeskuksen on päätöksen antamista varten tarvittaessa pyydettävä lausunto Kansaneläkelaitokselta 5 §:n 1 momentissa tarkoitetuista tiedoista. Eläketurvakeskuksen pyynnöstä päätöstä hakeneen henkilön on ilmoitettava tutkinnon suorittamispäivä sekä oppilaitos, jossa hän on suorittanut tutkinnon. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="1146/2004">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2005.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20071243" name="entryIntoForce">
+                    <heading>13.12.2007/1243:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20160847" name="entryIntoForce">
+                    <heading>13.10.2016/847:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

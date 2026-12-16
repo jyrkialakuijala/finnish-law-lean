@@ -1,0 +1,552 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/745/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/745"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/745/ajantasa"/>
+                    <FRBRdate date="2017-11-10" name="dateIssued"/>
+                    <FRBRdate date="2017-11-17" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="745"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/745/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/745/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/745/ajantasa/2017-11-10/fin"/>
+                    <FRBRdate date="2017-11-10" name="dateIssued"/>
+                    <FRBRdate date="2017-11-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170745"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/745/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/745/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/745/ajantasa/2017-11-10/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2017-11-17" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2018-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>745/2017</docNumber>
+                <docTitle>Ympäristöministeriön asetus savupiippujen rakenteista ja paloturvallisuudesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117b">(132/1999) 117 b §:n</ref>
+                     3 momentin nojalla sellaisena kuin se on laissa 958/2012:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämä asetus koskee savupiippujen, joihin liittyviin tulisijoihin viety lämpöteho on yhteensä enintään 120 kilowattia, suunnittelua, rakentamista ja ylläpitoa sekä niiden ja niihin vaikuttavien korjaus- ja muutostöiden suunnittelua ja rakentamista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Korjaus- ja muutostöitä ovat savupiipun jälkiasentaminen, savupiipun tai savuhormin korjaaminen tai pinnoittaminen, tulisijan vaihtaminen tai muuttaminen sekä uuden savuhormin asentaminen savupiippuun tai muussa käytössä olleeseen rakennusosaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan: </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>A1 luokan tarvikkeella </i>
+                                    rakentamisessa käytettävää rakennustuotetta, materiaalia tai komponenttia, joka ei osallistu lainkaan paloon,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>happokastepisteellä lämpötilaa</i>, jossa rikkiyhdisteitä tai klorideja sisältävästä palokaasusta alkaa tiivistyä syövyttävää happoa savuhormin sisäpinnalle, 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>jälkisaumauksella </i>
+                                    muurauksen yhteydessä vajaaksi jätetyn sauman täyttämistä laastilla,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>järjestelmäsavupiipulla,</i>
+                                     savupiippua, joka on määritelty Euroopan virallisessa lehdessä julkaistussa harmonisoidussa tuotestandardissa,  
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>kaasutulisijalla </i>
+                                    maa- tai nestekaasua käyttävää taikka kaasupolttimella varustettua tulisijaa,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>laastilla </i>
+                                    sideaineiden, runkoaineiden, veden ja ilman seosta, joka voi sisältää myös lisä-, väri- ja täyteaineita,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>liitinhormilla </i>
+                                    erillistä tulisijaan kuuluvaa kanavaa, joka liittää tulisijan yhdyshormin kautta tai suoraan savuhormiin,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>lämmityslaitteella</i>
+                                     rakennukseen kuuluvaa tai sen ulkopuolella olevaa laitetta, jossa poltetaan kiinteitä, nestemäisiä tai kaasumaisia aineita, ja joka on yhdistetty rakennuksen savupiippuun tai erilliseen savupiippuun,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>lämpötilaluokalla (T-luokka) </i>
+                                    luokkaa, joka ilmaisee CE-merkityistä savuhormituotteista rakennettuun savupiippuun johdettavien palokaasujen korkeimman sallitun lämpötilan tuotekohtaisesti,  
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>muuratulla tulisijalla </i>
+                                    pääasiassa muurauskappaleista ja -laastista paikalla rakennettua kiinteää polttoainetta käyttävää laitetta, jossa voi olla myös metallisia tai muita tulenkestäviä osia taikka eri tavoin toisiinsa liitettyjä tulenkestäviä muurauskappaleita, 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>
+                                    <i>muurauskappaleella </i>
+                                    määrätyn muotoista kappaletta, joka on tarkoitettu käytettäväksi muuratussa rakenteessa,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>
+                                    <i>nokipalolla </i>
+                                    tilannetta, jossa savuhormiin kertyneen noen palaminen aiheuttaa hormiin kuumuuden, joka voi vaurioittaa savupiippua, 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>
+                                    <i>nokipalonkestävyydellä G,</i>
+                                     savuhormille CE-merkintään liittyvän nokipalotestin perusteella annettua luokkaa (G=nokipalonkestävä), jossa nokipalonkestävyys testataan johtamalla savupiippuun lämpötilaltaan 1 000 astetta Celsiusta olevaa kaasua 30 minuutin ajan,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>
+                                    <i>paikalla muuratulla savupiipulla </i>
+                                    pääasiassa tiilistä ja laastista paikalla muurattua savupiippua,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>
+                                    <i>paikalla metallista rakennetulla savupiipulla </i>
+                                    pääasiassa metallisista tarvikkeista ja A1 luokan lämmöneristeestä paikalla rakennettua savupiippua,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>
+                                    <i>poltetulla tiilellä </i>
+                                    muurauskappaletta, joka on valmistettu savesta tai savipitoisista materiaaleista, mahdollisesti myös hiekasta, polttoaineesta tai muista lisäaineista ja joka on poltettu riittävän korkeassa lämpötilassa keraamisen sidoksen aikaansaamiseksi,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>
+                                    <i>savilaastilla </i>
+                                    pääasiassa savea, vettä ja hiekkaa sisältävää laastia, joka voi sisältää myös lisäaineita,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>
+                                    <i>savuhormilla </i>
+                                    tulisijassa syntyvien palokaasujen poistamiseen käytettävää kanavaa seinämineen, mitä pitkin palamistuotteet kuljetetaan ulkoilmaan. Tulisija voidaan liittää savuhormiin erillisillä yhdys- tai liitinhormeilla,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>
+                                    <i>savupiipulla </i>
+                                    yleensä pystysuoraa rakennusosaa, jossa on yksi tai useampi savuhormi ja johon liittyviin tulisijoihin viety lämpöteho on yhteensä enintään 120 kilowattia; savupiippu voi olla tehdasvalmisteinen tai järjestelmäsavupiippu tai paikalla muurattu tai metallista rakennettu tai yksittäiskappaleena (ei sarjavalmisteinen) paikalla tai muualla valmistettu,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>
+                                    <i>sulkupellillä </i>
+                                    laitetta, jolla voidaan sulkea savuhormin muodostama palokaasujen ja ilman virtausreitti,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_21">
+                            <num>21)</num>
+                            <content>
+                                <p>
+                                    <i>sääsuojalla </i>
+                                    savupiipun yläpäässä olevaa rakennetta, joka suojaa savupiippua sään vaikutuksilta,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_22">
+                            <num>22)</num>
+                            <content>
+                                <p>
+                                    <i>tehdasvalmisteisella savupiipulla, </i>
+                                    savupiippua joka on määritelty Euroopan virallisessa lehdessä julkaistussa harmonisoidussa tuotestandardissa, 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_23">
+                            <num>23)</num>
+                            <content>
+                                <p>
+                                    <i>tulisijalla </i>
+                                    rakennuksessa olevaa kiinteiden, nestemäisten tai kaasumaisten aineiden polttamiseen tarkoitettua laitetta, jonka palokaasut johdetaan savupiipun kautta ulkoilmaan. Tämän asetuksen määritelmän mukainen lämmityslaite on tulisija,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_24">
+                            <num>24)</num>
+                            <content>
+                                <p>
+                                    <i>tulisijaan viedyllä lämpöteholla </i>
+                                    tulisijan aikayksikössä käyttämän polttoainemäärän eli massavirran (kilogrammaa/sekuntia) ja polttoaineen alemman eli tehollisen lämpöarvon (kilojoulea/kilogrammaa) tuloa (kilowattia),
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_25">
+                            <num>25)</num>
+                            <content>
+                                <p>
+                                    <i>tulitiilellä </i>
+                                    korkeita lämpötiloja ja lämpötilan vaihteluja kestävää, erityissavesta ja lisäaineista polttamalla valmistettua keraamista muurauskappaletta,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_26">
+                            <num>26)</num>
+                            <content>
+                                <p>
+                                    <i>vedolla </i>
+                                    savupiipulle ominaista kykyä johtaa palokaasut ulkoilmaan. Vetoon vaikuttavat tulisija, liitinhormin pituus ja muoto sekä koko, savupiipun korkeus, savuhormin virtausvastus, savupiipun pään virtaustekniset ominaisuudet ja sijoitus sekä vallitsevat lämpötilaerot ja paikalliset rakennuksista ja maastonmuodoista johtuvat ilmavirtausolosuhteet, 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_27">
+                            <num>27)</num>
+                            <content>
+                                <p>
+                                    <i>vesikastepisteellä </i>
+                                    lämpötilaa, jossa palokaasujen sisältämä vesihöyry alkaa tiivistyä vedeksi,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_28">
+                            <num>28)</num>
+                            <content>
+                                <p>
+                                    <i>yhdyshormilla </i>
+                                    erillistä, savupiippuun kuulumatonta tulisijan ja savupiipun välistä savuhormin osaa. 
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Savupiipun suunnittelu</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Pääsuunnittelijan, rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti suunniteltava savupiippu läpivienteineen, sen perustus tai muu alusrakenne, kannatus ja pystysuoruus sekä puhdistusluukut ja yhdys- sekä liitinhormit ja lisälaitteet siten, että saavutetaan siihen liitetyn tulisijan toiminnan tarvitsema veto, rakenteellinen kestävyys, tiiveys ja käyttöikä. Savupiipusta ei saa aiheutua palo- tai räjähdysvaaraa ottaen huomioon siihen liitettävät tulisijat ja tulisijoissa käytettävät polttoaineet. Savupiipun on kestettävä siihen kohdistuvat kuormat, säärasitus, jäätymisestä ja sulamisesta sekä lämpötilan muutoksista ja happokastepisteessä muodostuvista yhdistelmistä aiheutuvat muodonmuutokset ja rasitukset. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Savupiippu ja sitä ympäröivä tila on suunniteltava ja rakennettava sellaiseksi, että savupiippu hormeineen voidaan puhdistaa sekä sen eheys ja kunto tarkastaa. Savupiipun korjauksen suunnittelussa on otettava huomioon korjattavan savupiipun kunto sekä sen rakentamisessa käytetyt tarvikkeet ja siihen johdettavien palokaasujen ominaisuudet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Suunnitelmassa on esitettävä rakentamisessa käytettävät tarvikkeet, savupiipun ja siihen kytkettävän tulisijan asennusohjeet, käyttö- ja huolto-ohjeessa tarvittavat tiedot sekä yhteensopivuus tulisijasta savupiippuun johdettavien palokaasujen lämpötilan kanssa, periaatteet läpivientien tekemisestä liitoskohtien tiivistämisineen sekä suojaetäisyydet ja puhdistus. Vesikastepisteessä tiivistyvän kondensaatin poisjohtaminen on esitettävä suunnitelmissa, jos kondensaattia voi muodostua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Paikalla muurattu savupiippu</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tiilistä paikalla muurattavan savupiipun seinämän paksuus on oltava vähintään 120 millimetriä, kun yhteen savuhormiin kytkettyihin tulisijoihin viety lämpöteho on yhteensä enintään 60 kilowattia ja vähintään 230 millimetriä kun yhteen savuhormiin kytkettyihin tulisijoihin viety lämpöteho on yhteensä enintään 60–120 kilowattia. Ulkopinta on pinnoitettava A1 luokan tasoitteella rakennuksen sisäpuolisilta osilta katteen tasoon asti. Savupiipun huonetiloihin näkyvät osat, jotka on muurattu täyteen saumaan, voidaan jättää pinnoittamatta. Kun savupiipun yhteen savuhormiin kytkettyihin tulisijoihin viety lämpöteho on yhteensä enintään 60 kilowattia, voidaan täyteen saumaan muurauksen sijasta käyttää jälkisaumausta. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Savupiipun osien, joissa palokaasujen lämpötila voi nousta yli 350 Celsius asteen, muurauksessa on käytettävä joustavaa laastia, joka kestää saumaan kohdistuvat kuormat sekä lämpötilan muutoksista aiheutuvat rasitukset. Savupiipun ulkopuolisien osien muurauksessa on käytettävä säänkestävää laastia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Muuratun savupiipun yläpää on suojattava sään vaikutukselta. Sääsuoja on valmistettava A1 luokan tarvikkeista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Paikalla metallista rakennettu savupiippu </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Paikalla metallista rakennetun savupiipun savuhormin materiaalina on käytettävä terästä tai valurautaa, jonka seinämäpaksuus on vähintään neljä millimetriä ja savuhormin lämmöneristeen ulkopuolisena ulkokuorena vähintään 0,5 millimetriä paksua terästä, jos muunlaisten tarvikkeiden kelpoisuutta aiottuun käyttötarkoitukseen ei ole osoitettu suunnitelmassa. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Savupiipun sisäkuoren ympärillä on käytettävä yhtenäistä, vähintään kahtena kerroksena limittäen tehtyä 100 millimetrin paksuista A1 luokan lämmöneristettä, jonka korkein käyttölämpötila on vähintään 600 astetta Celsiusta ja lämmönjohtavuus 600 Celsiusasteen keskilämpötilassa on korkeintaan 0,19 Wattia/metriä ⋅ Kelviniä (W/(m ⋅ K)).</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Paikalla muurattujen ja rakennettujen sekä muiden ei sarjavalmisteisten savupiippujen suojaetäisyydet ja läpiviennit </heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Paikalla muuratun tai rakennetun tai muualla valmistetun ei sarjavalmisteisen savupiipun ja rakennusosan välissä on oltava vähintään 20 millimetrin liikuntaväli, joka on täytettävä tarkoitukseen sopivalla A1 luokan tarvikkeella. Liikuntavälin leveyttä määritettäessä on rakennesuunnittelussa otettava huomioon viereisten rakenteiden käyttötilan mukaiset muodonmuutokset suhteessa savupiippuun. Lämmöneristetyn seinän ja savupiipun väliin on jätettävä vähintään 50 millimetrin tuulettuva väli vaikka tarvittava suojaetäisyys tai liikuntaväli olisi pienempi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Muiden kuin A1 luokan tarvikkeista valmistettujen rakennusosien ja tarvikkeiden on oltava vähintään 100 millimetrin etäisyydellä savupiipun ulkopinnasta. Väli- tai yläpohjan tai seinän läpimenokohtaan sekä seinän liittymäkohtaan on asennettava vähintään 100 millimetriä paksu lämpöä eristävä kerros soveltuvaa A1 luokan tarviketta. Jos savupiipun muuratun seinämän paksuus on vähintään 230 millimetriä ja yhteen savuhormiin kytkettyihin tulisijoihin viety lämpöteho on yhteensä enintään 60 kilowattia, edellä mainittua 100 millimetrin etäisyyttä ja A1 luokan tarvikkeesta tehtyä lämpöä eristävää kerrosta ei tarvita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Lämmöneristeen on läpiviennin kohdalla oltava A1 luokan tarviketta ja sen paksuus 200 millimetrin leveydeltä enintään 200 millimetriä, jos muunlaisen ratkaisun kelpoisuutta ei osoiteta koetuloksilla tai laskentamenetelmällä, joka on verifioitu kokeiden perusteella. Leveys on mitattava toisen momentin mukaisen lämmöneristeen ulkopinnasta. Alueen on oltava roskilta ja muulta palavalta irtonaiselta materiaalilta suojattu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Ei sarjavalmisteisen metallisen tai käyttötarkoitukseen kelpoisesta A1 luokan tarvikkeesta rakennettavan savupiipun suunnitteluun sovelletaan lisäksi 4 ja 5 §:ää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Sulkupelti</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Savupiipun on oltava sulkupellillä varustettu, jos siihen kytketty tulisija ei ole kaasutulisija tai tulisija, jossa on jatkuva polttoaineen syöttö. Jos savupiippuun liitetyssä tulisijassa tai sen liitinhormissa tai yhdyshormissa on sulkupelti, savupiippu voi olla sulkupellillä varustamaton.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Sulkupellin on oltava vaihdettavissa tai sen käyttöiän on oltava sama kuin savupiipulla. Tulisijassa syntyvien häkäkaasujen on päästävä poistumaan savupiipun kautta ulkoilmaan myös tilanteessa, jossa sulkupelti on suljettu tulisijan käytön jälkeen. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Savuhormi ei saa toimia sisäilman tuloilmareittinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Nokipalo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Savuhormien, joihin johdettavat palokaasut voivat aiheuttaa nokeentumista tai pikeentymistä, on kestettävä kertyneen noen ja pien poistava puhdistus. Savupiipun on oltava nokipalonkestävä. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen mukaisesti poltetuista tiilistä paikalla muuratun tai 5 §:n mukaisesti paikalla metallista rakennetun tai muualla valmistetun ei sarjavalmisteisen savupiipun nokipalonkestävyyttä ei tarvitse osoittaa erikseen, kun metallisen savupiipun savuhormin materiaalina on käytetty valurautaa tai terästä, jonka seinämäpaksuus on vähintään neljä millimetriä. CE-merkityn savupiipun ja savuhormin on oltava nokipalonkestävyydeltään luokkaa G.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Nokipalontilanteen jälkeen rakennuksen omistajan on huolehdittava, että savupiipun ja tulisijan rakenne ja palo- sekä henkilöturvallisuus tarkastetaan ja tarvittavat korjaustoimenpiteet tehdään ennen käytön jatkamista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tulisijan ja savupiipun yhteensopivuus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Savupiipun sekä siihen liitettävän tulisijan liitin- ja yhdyshormien on liitoksineen muodostettava palo- ja henkilöturvallinen ja toimiva kokonaisuus. Rakennushankkeeseen ryhtyvän on huolehdittava, että savupiippu rakennetaan ja korjataan suunnitelman mukaisesti. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Savupiipun ja tulisijan yhteensopivuuden varmistamiseksi suunnitelmissa on ilmoitettava tulisijasta savupiippuun tulevien palokaasujen korkein lämpötila. Kiinteää polttoainetta käyttävän tulisijan sekä saunankiukaan savupiipun sekä liitin- ja yhdyshormin palokaasujen lämpötilankestävyyden on oltava vähintään lämpötilaluokan T600 mukainen. Savupiippuun liitettävä tulisija voi olla tehdasvalmisteinen tai paikalla muurattu tai valmistettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>T600-luokan mukainen lämpötilankestävyys voidaan osoittaa muuraamalla savupiippu tämän asetuksen mukaisesti poltetuista tiilistä tai rakentamalla paikalla 5 §:n mukainen metallinen savupiippu, jonka savuhormin materiaalina käytetään valurautaa tai terästä, jonka seinämäpaksuus on vähintään neljä millimetriä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Pintalämpötilat ja sijoittelu</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Savupiippu sekä siihen liitettävän tulisijan liitin- ja yhdyshormit sekä puhdistusluukut on suunniteltava siten, ettei niiden pintalämpötila aiheuta vaaraa palo- tai henkilöturvallisuudelle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Tehdasvalmisteisten savupiippujen ja hormituotteiden suojaetäisyydet on määriteltävä testaamalla tai laskentamenetelmällä, joka on verifioitu kokeiden perusteella. Savupiippuelementtien välisiä limittämättömiä liitoksia ei saa sijoittaa rakenteiden läpivientikohtiin rakenteiden sisälle. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Savupiipun sijoittelu tai suojaus on esitettävä suunnitelmissa siten, ettei irtaimiston sijoittaminen sen välittömään läheisyyteen erityisesti varastossa tai vaatehuoneessa ole mahdollista. Savupiipun korkeuden katteesta mitattuna on oltava vesikaton harjalla vähintään 0,8 m. Broof (t2) luokkaan kuulumattomilla katteilla korkeuden on oltava vähintään 1,5 m. Lappeella olevan savupiipun korkeuteen on lisättävä 0,1 metriä jokaista lapemetriä kohden harjalta laskettuna, mikäli muunlaisen ratkaisun kelpoisuutta ei osoiteta suunnitelmissa. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Savupiippuun ei saa tukea tai kiinnittää muita rakenteita eikä sijoittaa putkia, johtimia tai muita savupiipun toimintaan kuulumattomia laitteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Käyttöönotto sekä käyttö- ja huolto-ohje</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Ennen savupiipun käyttöönottoa rakennushankkeeseen ryhtyvän on varmistettava, että savupiipun ja tulisijan kelpoisuus ja yhteensopivuus sekä asennusten suunnitelmien mukaisuus on tarkastettu. Tarkastuksen tekijän on tehtävä yhteensopivuudesta sekä asennusten suunnitelmien mukaisuudesta merkintä rakennustyön tarkastusasiakirjaan sekä sen yhteenvetoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Pääsuunnittelijan on varmistettava, että savupiipun ja siihen kytkettävän tulisijan käytön- ja huollon kannalta oleelliset tiedot on siirretty rakennuksen käyttö- ja huolto-ohjeeseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="745/2017">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2018. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

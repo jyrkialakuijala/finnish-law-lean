@@ -1,0 +1,332 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/850/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/850"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/850/ajantasa"/>
+                    <FRBRdate date="2002-10-08" name="dateIssued"/>
+                    <FRBRdate date="2002-10-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="850"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/850/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/850/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/850/ajantasa/2002-10-08/fin"/>
+                    <FRBRdate date="2002-10-08" name="dateIssued"/>
+                    <FRBRdate date="2002-10-08" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20020850"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/850/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/850/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/850/ajantasa/2002-10-08/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-10-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-11-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kum. 3.9.1992 tehty OMp; kumoutunut, ks. L 953/2009</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/135">135/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>850/2002</docNumber>
+                <docTitle>Oikeusministeriön asetus vankeinhoitolaitoksen virkamiesten virkapuvusta sekä suoja- ja erityisvaatetuksesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2010 alkaen. Ks. L Rikosseuraamuslaitoksesta 
+                <ref href="/akn/fi/act/statute-consolidated/2009/953#sec_13">953/2009 13 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministeriön päätöksen mukaisesti säädetään rangaistusten täytäntöönpanon hallinnosta 16 päivänä helmikuuta 2001 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2001/135#sec_8">(135/2001) 8 §:n</ref>
+                     1 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Vankeinhoitolaitoksen virkamiehet ovat virantoimituksessa ollessaan velvollisia käyttämään virkapukua. Rangaistuslaitoksen johtaja voi virkatehtävien luonteeseen liittyvistä syistä määrätä tai sallia virkamiehen esiintyvän muussa asussa kuin virkapuvussa tai suojavaatetuksessa. Suojavaatetuksen tulee olla laitoksittain yhdenmukainen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Esimiestehtävissä toimivien vankeinhoitolaitoksen virkamiesten on huolehdittava siitä, että heidän alaisensa virkamiehet käyttävät virantoimituksessa tämän asetuksen mukaista asianmukaisessa kunnossa olevaa virkapukua tai rangaistuslaitoksen johtajan 1 §:n nojalla antaman määräyksen taikka luvan mukaista asiallista muuta vaatetusta tai suojavaatteita.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Virkapukuun kuuluvien asusteiden sekä niissä käytettävien tunnusten ja merkkien tulee olla tässä asetuksessa olevan malliston mukaisia. Asusteiden tulee olla valmistettu rikosseuraamusviraston hyväksymistä kangaslaaduista, materiaaleista, väreistä ja tarvikkeista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Virka-asusteet</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <intro eId="chp_2__sec_4__subsec_1__intro">
+                                <p>Vankeinhoitolaitoksen virkamiesten virkapukuun kuuluvat seuraavat vaatekappaleet:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>virkatakki naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>talvi- ja kesävirkahousut naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>virkahame naisille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>virkaliivi naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>pitkä virkaliivi naisille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>päällystakki naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>päällystakin irtovuori naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>pitkähihainen ja lyhythihainen virkapaita naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>jerseytakki naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>solmio.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <intro eId="chp_2__sec_4__subsec_2__intro">
+                                <p>Kenttävaatteeseen kuuluvat seuraavat vaatekappaleet:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kenttäpusero naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kenttätakki naisille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kenttähousut naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>virkahaalari naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>villapaita;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>pikeepaita naisille ja miehille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>kesälippalakki;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>talvilippalakki;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>pipo;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_2__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>varustevyö.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Virkapuvussa käytettävä nimikyltti ja vankeinhoitolaitoksen tunnus</heading>
+                    <section eId="chp_3__sec_5">
+                        <num>5 §</num>
+                        <subsection eId="chp_3__sec_5__subsec_1">
+                            <content>
+                                <p>
+                                    Päällystakin, virkapaidan, jerseytakin, kenttäpuseron, virkahaalarin, villapaidan ja pikeepaidan molempiin hihoihin olkavarren kohdalle sekä kesä- ja talvilippalakkien etuosaan kiinnitetään kankainen brodeerattu vankeinhoitolaitoksen tunnuskuva, joka on halkaisijaltaan 6,5 senttimetriä. Sen pohjaväri on tummansininen. Tunnuskuvaa ympäröi kirkkaansininen kehä sekä kullanvärinen reunus, jonka jatkeena on teksti 
+                                    <i>vankeinhoitolaitos</i>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_5__subsec_2">
+                            <content>
+                                <p>Virkatakin vasempaan hihaan ranteen kohdalle sekä pipon etuosaan kiinnitetään kankainen, brodeerattu vankeinhoitolaitoksen tunnuskuva, joka on halkaisijaltaan 4 senttimetriä. Sen pohjaväri on tummansininen. Tunnuskuvaa ympäröi kullanvärinen reunus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_6">
+                        <num>6 §</num>
+                        <subsection eId="chp_3__sec_6__subsec_1">
+                            <content>
+                                <p>Virkapaidan, virkaliivin, jerseytakin, kenttäpuseron, virkahaalarin, villapaidan ja pikeepaidan etuosan vasemmalle puolelle kiinnitetään 10,5 x 3 senttimetrin kokoinen kankainen brodeerattu nimikyltti, jossa on kirkkaansinisen reunuksen ympäröimä, tummansiniselle pohjalle kullanvärisillä kirjaimilla kirjoitettu virkamiehen virkanimike sekä etunimen etukirjain ja sukunimi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_6__subsec_2">
+                            <content>
+                                <p>Virkatakin, suojavaatetuksen, erityisvaatetuksen ja 1 §:ssä tarkoitetun johtajan määräyksen tai luvan nojalla käytettävän muun asun yhteydessä käytetään rikosseuraamusviraston hyväksymää vankeinhoitolaitoksen irrallista nimikilpeä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäisiä säännöksiä</heading>
+                    <section eId="chp_4__sec_7">
+                        <num>7 §</num>
+                        <subsection eId="chp_4__sec_7__subsec_1">
+                            <content>
+                                <p>Virkamiesten henkilökohtaisessa käytössä olevan suojavaatetuksen lisäksi tulee olla työpaikkakohtaisena yhteisessä käytössä oleva suojavaatetus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_8">
+                        <num>8 §</num>
+                        <subsection eId="chp_4__sec_8__subsec_1">
+                            <content>
+                                <p>Määräaikaisessa virkasuhteessa vankeinhoitolaitokseen olevalle henkilölle voidaan antaa lainaksi virkapuku.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_9">
+                        <num>9 §</num>
+                        <subsection eId="chp_4__sec_9__subsec_1">
+                            <content>
+                                <p>Rikosseuraamusvirasto antaa määräyksiä virkapukujen hankinnasta ja käytöstä poistettavien virkapukujen hävittämisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_10">
+                        <num>10 §</num>
+                        <subsection eId="chp_4__sec_10__subsec_1">
+                            <content>
+                                <p>Rikosseuraamusvirasto voi antaa tarkempia määräyksiä tämän asetuksen täytäntöönpanosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_11" finlex:entryIntoForce="true" finlex:vsId="850/2002">
+                        <num>11 §</num>
+                        <subsection eId="chp_4__sec_11__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2002.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_11__subsec_2">
+                            <content>
+                                <p>Tällä asetuksella kumotaan oikeusministeriön 3 päivänä syyskuuta 1992 tekemä päätös virka- ja palveluspuvusta vankeinhoitolaitoksessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

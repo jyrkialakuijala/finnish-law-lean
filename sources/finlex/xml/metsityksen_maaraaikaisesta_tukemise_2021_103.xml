@@ -1,0 +1,407 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/103/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/103"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/103/ajantasa"/>
+                    <FRBRdate date="2021-12-21" name="dateIssued"/>
+                    <FRBRdate date="2021-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="103"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/103/fin@20231266/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/103/fin@20231266"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/103/ajantasa/2023-12-28/fin"/>
+                    <FRBRdate date="2021-12-21" name="dateIssued"/>
+                    <FRBRdate date="2023-12-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20231266"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/103/fin@20231266/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/103/fin@20231266.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/103/ajantasa/2023-12-28/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2021-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2021</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-02-01"/>
+                    <finlex:dateInForceEnd date="2038-12-31"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>voimassaoloa jatkettu L:lla 1266/2023</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/1266">1266/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-12-31">31.12.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää ja 11 § (voimaantulosäännös)</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/1114">1114/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>103/2021</docNumber>
+                <docTitle>Valtioneuvoston asetus metsityksen määräaikaisesta tukemisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään metsityksen määräaikaisesta tukemisesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2020/1114">(1114/2020)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Maatila- tai metsätalouden harjoittaminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Yhteisön katsotaan harjoittavan pääasiallisesti maatila- tai metsätaloutta, kun yhteisön liikevaihdosta ja tasearvosta yli puolet on muodostunut maatila- tai metsätaloudesta metsitystuen hakemista välittömästi edeltävällä päättyneellä tilikaudella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Maatila- tai metsätalouden harjoittamisen katsotaan muodostavan pääosan säätiön toiminnasta, kun säätiön liikevaihdosta ja tasearvosta yli puolet on muodostunut maatila- tai metsätaloudesta metsitystuen hakemista välittömästi edeltävällä päättyneellä tilikaudella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535#sec_4">(1535/1992) 4 §:n</ref>
+                                 1 momentin 2 kohdassa tarkoitetun verotusyhtymän katsotaan harjoittavan pääasiallisesti maatila- tai metsätaloutta, kun sille on viimeksi toimitetussa verotuksessa vahvistettu maatalouden tai metsätalouden puhdas tulo ja kun maatila- tai metsätalouden voidaan verovelvollisen ilmoittamista varten pitämien muistiinpanojen perusteella arvioida muodostaneen pääosan verotusyhtymän toiminnasta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Tässä pykälässä maatilataloudella tarkoitetaan maa- ja metsätalouden harjoittamista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Luontaisesti ja vesitaloudeltaan metsänkasvatukseen sopivat alueet</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kun metsityksen toteuttamiseen valitaan puulaji tai -lajeja, on otettava huomioon luontainen levinneisyysalue, jolloin kasvupaikan lämpösumman voidaan katsoa olevan riittävä. Erityisesti jalojen lehtipuiden ja tervalepän osalta kasvatuskelpoisuutta ja käytettävän metsänviljelyaineiston alkuperän soveltuvuutta arvioitaessa on otettava huomioon luontainen levinneisyysalue.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Alue katsotaan vesitaloudeltaan metsitykseen sopivaksi, kun korkea vedenpinta tai vesistötulvat eivät haittaa merkittävästi puuston kasvua. Turvetuotannosta poistettu alue tai sen osa ei ole vesitaloudeltaan metsänkasvatukseen sopiva, jos metsitettäväksi haetulta alueelta ei voida johtaa pois puuston kasvua haittaavaa vettä olemassa olevaa tai sitä täydentävää ojastoa käyttäen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Alueelliset seikat metsitystuen myöntämisen edellytysten arvioinnissa</heading>
+                    <subsection eId="sec_3__subsec_1v20231266" finlex:originalVersion="@20231266" finlex:originalVersionLabel="28.12.2023/1266">
+                        <content>
+                            <p>
+                                Metsitystuen myöntämisen edellytysten arvioinnissa on valtakunnallisen perinnebiotooppien inventointi 2019–2021 -ohjelman tietokantatietojen tai asiakirjojen ja maisema-alueista ja maisemanhoidon kehittämisestä vuonna 1995 tehdyn valtioneuvoston periaatepäätöksen vuosina 2010–2014 tehdyn päivitysinventoinnin tietokantatietojen tai asiakirjojen taikka muiden vastaavien kartoitus-, selvitys- ja paikkatietoaineistojen avulla selvitettävä sisältyykö metsityshakemuksen kohteena olevaan alueeseen tai sen osaan arvokas maisema-alue tai kulttuuriympäristö, arvokas perinnebiotooppi tai muu vastaava tärkeä monimuotoisuuskohde, luonnonsuojelulain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/9#sec_64">(9/2023) 64 §:ssä</ref>
+                                 tarkoitettujen suojeltujen luontotyyppien mahdollinen esiintymä taikka mainitun lain 75, 77 tai 78 §:ssä tarkoitetun suojelua vaativan lajin elinympäristö. Lisäksi on selvitettävä, liittyykö metsityshakemuksen kohteena olevaan alueeseen tai sen osaan jokin muu alueellinen maisema-, kulttuuri- tai luontoarvoihin liittyvä kartoitus tai selvitys, jolla voi olla merkitystä metsitystuen myöntämisen edellytysten arvioinnissa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2v20231266" finlex:originalVersion="@20231266" finlex:originalVersionLabel="28.12.2023/1266">
+                        <content>
+                            <p>Metsitystuen myöntämisen edellytysten arvioinnissa on otettava huomioon metsitystuen hakemuksen kohteena olevan alueen läheisyydessä olevat soidensuojelualueet ja luonnonsuojelulain 34 §:ssä säädetty kielto heikentää Natura 2000 -verkostoon kuuluvan alueen luonnonarvoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Avoimen maaseutumaiseman säilyttämistä koskevan edellytyksen arvioinnissa on otettava huomioon valtioneuvoston 5 päivänä tammikuuta 1995 tekemä periaatepäätös valtakunnallisesti arvokkaista maisema-alueista ja maisemanhoidon kehittämisestä. Metsitystuen myöntämisen edellytysten arvioinnissa on otettava lisäksi huomioon maakunnallisesti tai paikallisesti arvokkaat maisema-alueet sekä muut sellaiset kohteet ja alueet, joita koskee maakunta-, yleis- tai asemakaavaan merkitty suunnittelumääräys, suojelumääräys tai muu alueen käyttöön liittyvä kaavaan sisältyvä merkintä taikka kaavamääräys. Myös keskeisiä avointen kylämaisema-alueiden kokonaisuuksia on arvioitava suhteessa avoimen maaseutumaiseman säilyttämiseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Käytettävät puulajit</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Metsityksessä hyväksytään käytettäviksi metsälain 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/1093#sec_8a">(1093/1996) 8 a §:ssä</ref>
+                                 tarkoitetut puulajit. Metsityksessä käytettävä puulaji tai käytettävät puulajit on valittava siten, että ne soveltuvat kasvupaikalle ottaen huomioon viljavuuden ja maalajin sekä kosteus- ja lämpöolot. Puulajien valinnassa on mahdollisuuksien mukaan otettava huomioon tuulesta, hallasta, hyönteisistä ja muista eläimistä, tuhosienistä ja muista ympäristötekijöistä mahdollisesti aiheutuvat tuhoriskit metsitettävällä alueella.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Metsityksessä voidaan käyttää samalla kohteella useita puulajeja, jos kasvupaikka soveltuu näiden käyttöön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Puulajin soveltuvuus tietyille kasvupaikoille</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Viljelykäytöstä poistettujen alueiden ja muista syistä puuttomien alueiden metsitykseen saa käyttää eri puulajeja, jos alueet soveltuvat kyseisille puulajeille kasvupaikaltaan ja ympäristöolosuhteiltaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Kuusta voidaan käyttää viljelykäytöstä poistetuilla alueilla. Kuusta ei saa käyttää pääpuulajina entisillä turvetuotantoalueilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Mäntyä voidaan käyttää viljavuudeltaan heikoimmilla viljelykäytöstä poistetuilla alueilla sekä entisillä turvetuotantoalueilla. Rauduskoivua voidaan käyttää kivennäismailla ja entisillä turvetuotantoalueilla, joilla turvekerroksen paksuus on korkeintaan 30 senttimetriä. Rauduskoivua ei saa käyttää savimaalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Siperianlehtikuusta, hybridihaapaa, tervaleppää ja 7 §:ssä tarkoitettuja jaloja lehtipuita voidaan käyttää kivennäismaapohjaisilla viljelykäytöstä poistetuilla alueilla. Tervaleppää voidaan lisäksi käyttää turvepohjaisilla viljelykäytöstä poistetuilla alueilla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Metsänviljelyaineiston alkuperä</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Metsityksessä on käytettävä alkuperältään kasvupaikalle soveltuvia siemeniä ja taimia, joista on oltava käytettävissä alkuperätiedot. Puulajien kasvatuskelpoisuudesta ja alkuperän soveltuvuudesta metsitettävän alueen olosuhteisiin on tarvittaessa esitettävä alkuperätietojen lisäksi selvitys. Kylvöön on käytettävä siemenviljelyssiementä aina, jos se on mahdollista. Istutettavina taimina on käytettävä kasvupaikalle sopivaa taimityyppiä. Kylväen uudistettaessa ei saa käyttää kuusen siementä. Jos metsitettävän alueen pintakasvillisuus on rehevää, on mahdollisuuksien mukaan käytettävä kookkaita taimia. Metsänviljelyaineiston luokkiin ”alustavasti testattu” ja ”testattu” kuuluvan metsänviljelyaineiston osalta käytetään Ruokaviraston hyväksymiä käyttöalueita. Luokkiin ”siemenlähde tunnettu” ja ”valikoitu” kuuluvan metsänviljelyaineiston osalta käytetään metsätaloudessa vakiintuneen käytännön mukaisia siirtosuosituksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Metsitykseen liittyvät metsänviljelyaineiston tiedot siementen ja taimien laadusta ja alkuperästä on säilytettävä kymmenen vuotta metsitystuen viimeisen erän maksamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Taimi- ja siemenmäärät</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Puuntaimien kasvatustiheyden on oltava hehtaaria kohden eri puulajeilla vähintään seuraava:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>mänty 2 000 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kuusi 1 800 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>rauduskoivu 1 600 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>siperianlehtikuusi 1 300 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>hybridihaapa 1 300 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tervaleppä 1 600 taimea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tammi ja muut jalot lehtipuut 1 600 taimea.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Jos metsitettävälle alueelle tehdään sekapuuston muodostamiseksi useamman kuin yhden puulajin viljely, 1 momentin mukainen kasvatustiheyden vähimmäistaimimäärä hehtaaria kohden määräytyy pääpuulajin mukaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Siperianlehtikuusen, hybridihaavan, tervalepän ja jalojen lehtipuiden metsänviljelyaineistona saa käyttää vain taimia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>
+                                Jos metsitettävällä alalla on istutettavien puulajien luontaista taimiainesta, se voidaan laskea mukaan kasvatustiheyteen kuitenkin niin, että luontaisen taimiaineksen lisäksi on aina istutettava vähintään metsityksen määräaikaisesta tukemisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2020/1114#sec_9">(1114/2020) 9 §:n</ref>
+                                 1 momentin mukainen määrä metsälain 8 a §:ssä tarkoitettujen puulajien taimia.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_5">
+                        <content>
+                            <p>Männynsiemeniä konelevityksellä kylvettäessä on siemeniä käytettävä vähintään 300 grammaa hehtaaria kohden. Käsikylvössä koivunsiemeniä on käytettävä vähintään 150 grammaa hehtaaria kohden. Koivunsiemenet on levitettävä kosteassa sahanpurussa tai muussa vastaavassa sidosaineessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Ennen metsityksen toteuttamista tehtävät toimenpiteet</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Metsitettävän alueen pintakasvillisuuden kilpailun torjunnassa on käytettävä alueelle soveltuvaa menetelmää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Maanpinta on tarvittaessa muokattava ennen metsänviljelyä viilukynnöllä, laikuttamalla, mätästämällä tai äestämällä taikka näitä menetelmiä yhdistämällä. Muokkausmenetelmä on valittava kasvupaikan, vesitalouden ja metsänviljelymenetelmän perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Tarvittaessa alue on lannoitettava ennen metsänviljelyn toteuttamista. Viljelykäytöstä poistetuilla turvepohjaisilla alueilla on varmistettava kaliumin ja boorin ravinnetasapaino ja kivennäismaa-alueilla boorin ravinnetasapaino. Entisillä turvetuotantoalueilla on varmistettava kaliumin, boorin ja fosforin riittävyys puuston kasvua varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Metsitystä edeltävien vesitalouden järjestelyiden on perustuttava olemassa olevien ojien kunnostukseen ja siihen liittyviin vesitalouden järjestelyihin. Järjestelyn tarve ja tehtävät toimenpiteet on tarvittaessa selvitettävä suunnitelman ja kartan tai muun vastaavan aineiston avulla. Metsitettävää aluetta ei saa uudisojittaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Taimikon jälkihoito</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Taimikon kasvun varmistamiseksi pintakasvillisuuden kilpailua on tarvittaessa torjuttava metsitetyltä alueelta mekaanisesti tai kemiallisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Tarvittaessa alue on lannoitettava ravinne-epätasapainon korjaamiseksi. Ravinne-epätasapaino voidaan todeta neulasanalyysin perusteella tai silmämääräisesti taimista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Taimikon kasvua on seurattava ja tarvittaessa on tehtävä täydennysistutus tai -kylvö. Taimikon täydennysistutuksen tai -kylvön tarvetta arvioitaessa otetaan huomioon selkeät vähintään 0,1 hehtaarin suuruiset heikosti uudistuneet alueet. Täydennysistutus tai -kylvö on tehtävä, jos taimikossa on noin 20 prosenttia vähemmän taimia kuin mikä taimikon 7 §:ssä tarkoitettu kasvatustiheys on. Tarvittava täydennysistutus on toteutettava taimille sopivana istutusaikana viipymättä sen jälkeen, kun täydennystarve on todettu. Täydennysistutus on tehtävä kookkailla taimilla taimikon kasvun varmistamiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Taimikon jälkihoitona on tehtävä tarvittaessa taimikon varhaisperkaus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Kustannuskorvauksen ja hoitopalkkion määrä</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Metsitystuen kustannuskorvaus on metsitettyä hehtaaria kohden:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>2 000 euroa turvepohjaisilla alueilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>1 500 euroa kivennäismailla, jollei 5 kohdasta muuta johdu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>1 500 euroa entisillä turvetuotantoalueilla, kun metsitys toteutetaan istuttamalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>1 000 euroa entisillä turvetuotantoalueilla, kun metsitys toteutetaan kylvämällä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>1 800 euroa, kun metsityksessä käytetään kivennäismailla jaloa lehtipuuta tai tervaleppää joko pääpuulajina taikka täydentävänä puulajina siten, että sen määrä on vähintään 25 prosenttia laskettuna pääpuulajin 7 §:n 1 momentissa tarkoitetusta vähimmäiskasvatustiheydestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Metsitystuen hoitopalkkio on metsitettyä hehtaaria kohden 900 euroa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Metsitystuki maksetaan vallitsevan maalajin perusteella. Vallitsevaksi maalajiksi katsotaan kivennäismaa tai turvepohjainen maa sen mukaan, kumpaa maalajia yli puolet metsitystukihakemuksen kohteena olevasta alueesta on. Mitä tässä asetuksessa säädetään kivennäismaasta, koskee myös multamaata.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11v20231266" finlex:entryIntoForce="true" finlex:originalVersion="@20231266" finlex:originalVersionLabel="28.12.2023/1266" finlex:vsId="103/2021">
+                    <num>11 §</num>
+                    <heading eId="sec_11v20231266__headingv20231266">Voimaantulo</heading>
+                    <subsection eId="sec_11v20231266__subsec_1v20231266">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2021 ja on voimassa 31 päivään joulukuuta 2038. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11v20231266__subsec_2v20231266">
+                        <content>
+                            <p>Metsitystuen toimeenpanoon sovelletaan asetusta myös sen voimassaolon päätyttyä. </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20231266" name="entryIntoForce">
+                    <heading>28.12.2023/1266:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 31 päivänä joulukuuta 2023.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

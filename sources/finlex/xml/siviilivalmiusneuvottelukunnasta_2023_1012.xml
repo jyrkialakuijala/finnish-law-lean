@@ -1,0 +1,193 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/1012/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/1012"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/1012/ajantasa"/>
+                    <FRBRdate date="2023-11-09" name="dateIssued"/>
+                    <FRBRdate date="2023-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1012"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/1012/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/1012/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/1012/ajantasa/2023-11-09/fin"/>
+                    <FRBRdate date="2023-11-09" name="dateIssued"/>
+                    <FRBRdate date="2023-11-09" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20231012"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/1012/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/1012/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/1012/ajantasa/2023-11-09/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2024-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/379">379/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1012/2023</docNumber>
+                <docTitle>Valtioneuvoston asetus siviilivalmiusneuvottelukunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään pelastuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/379#sec_23a">(379/2011) 23 a §:n</ref>
+                     2 momentin nojalla, sellaisena kuin se on laissa 436/2023: 
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Siviilivalmiusneuvottelukunta</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Siviilivalmiusneuvottelukunta edistää sisäministeriön, muiden ministeriöiden ja eri toimialojen yhteistoimintaa sekä pelastustoimen kokonaisvaltaista suunnittelua, kehittämistä ja seurantaa. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Valtioneuvosto asettaa neuvottelukunnan sisäministeriön esityksestä enintään neljäksi vuodeksi kerrallaan. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Neuvottelukunnan tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>seurata kansallisen ja kansainvälisen toimintaympäristön muutosten vaikutuksia pelastustoimen viranomaisten ja pelastusalan järjestöjen toimintaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>seurata pelastustoimen varautumista kansainvälisiin tehtäviin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tehdä aloitteita pelastustoimen kehittämiseksi; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>antaa lausuntoja pelastustoimea koskevista suunnitelmista ja muista pelastustoimeen liittyvistä asioista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Lisäksi neuvottelukunta voi käsitellä muita ministeriöiden, viranomaisten ja muiden toimijoiden yhteistoimintaa ja työnjakoa koskevia kansallisia ja kansainvälisiä pelastustoimen asioita. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kokoonpano</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa on puheenjohtaja, varapuheenjohtaja ja enintään 35 muuta jäsentä, joista jokaisella puheenjohtajaa ja varapuheenjohtajaa lukuun ottamatta on henkilökohtainen varajäsen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jäseniksi nimitetään enintään kuusi sisäministeriön edustajaa sekä yksi edustaja puolustusministeriöstä, yksi valtiovarainministeriöstä, yksi liikenne- ja viestintäministeriöstä, yksi työ- ja elinkeinoministeriöstä, yksi sosiaali- ja terveysministeriöstä, yksi ympäristöministeriöstä, yksi aluehallintovirastojen pelastustoimi- ja varautuminen -vastuualueilta, yksi Hätäkeskuslaitoksesta, yksi Pelastusopistosta, yksi Poliisihallituksesta, yksi Rajavartiolaitoksesta, yksi hyvinvointialueiden yhteinen edustaja, yksi edustaja kustakin pelastustoiminnan yhteistyön järjestämisestä vastaavasta pelastuslaitoksesta, yksi Huoltovarmuuskeskuksesta, yksi Turvallisuus- ja kemikaalivirastosta, yksi Säteilyturvakeskuksesta, yksi Terveyden ja hyvinvoinnin laitoksesta, yksi Siviilipalvelukeskuksesta, yksi Suomen Ympäristökeskuksesta, yksi Pääesikunnasta, yksi Liikenne- ja viestintävirastosta, yksi Väylävirastosta, yksi Ilmatieteen laitoksesta, yksi Suomen Kuntaliitto ry:stä ja yksi Suomen Pelastusalan Keskusjärjestö – Räddningsbranschens Centralorganisation i Finland ry:stä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Puheenjohtajan ja varapuheenjohtajan tulee olla sisäministeriön virkamiehiä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Jos neuvottelukunnan puheenjohtaja, varapuheenjohtaja, jäsen tai varajäsen eroaa kesken toimikauden, sisäministeriö määrää vaihtuvan henkilön edustaman tahon esityksestä hänen tilalleen uuden, samaa tahoa edustavan jäsenen tai varajäsenen jäljellä olevaksi toimikaudeksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Neuvottelukunnan kokoontuminen, sihteerit ja asiantuntijat</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta kokoontuu puheenjohtajan tai tämän estyneenä ollessa varapuheenjohtajan kutsusta taikka milloin vähintään puolet muista jäsenistä on sitä ilmoittamansa asian käsittelyä varten pyytänyt.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnalla on pääsihteeri, jonka sisäministeriö määrää. Neuvottelukunnalla voi tarvittaessa olla myös muita sihteerejä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Neuvottelukunta voi kutsua pysyviä ja tilapäisiä asiantuntijoita sekä tarpeen mukaan kuulla asiantuntijoita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Jaostot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta voi asettaa asioiden valmistelua varten jaostoja. Jaostojen jäseninä voi olla myös neuvottelukunnan varajäseniä ja neuvottelukuntaan kuulumattomia asiantuntijoita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="1012/2023">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

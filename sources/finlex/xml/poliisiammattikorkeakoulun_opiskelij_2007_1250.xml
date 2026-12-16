@@ -1,0 +1,204 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1250/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1250"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1250/ajantasa"/>
+                    <FRBRdate date="2007-12-13" name="dateIssued"/>
+                    <FRBRdate date="2007-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1250"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1250/fin@20091113/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1250/fin@20091113"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1250/ajantasa/2009-12-17/fin"/>
+                    <FRBRdate date="2007-12-13" name="dateIssued"/>
+                    <FRBRdate date="2009-12-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20091113"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/1250/fin@20091113/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/1250/fin@20091113.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/1250/ajantasa/2009-12-17/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2007-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2007</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 1164/2013 50 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/68">68/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1113">1113/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/286">286/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1250/2007</docNumber>
+                <docTitle>Sisäasiainministeriön asetus Poliisiammattikorkeakoulun opiskelijan opintososiaalisista eduista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2014 alkaen. ks. L Poliisiammattikorkeakoulusta 
+                <ref href="/akn/fi/act/statute-consolidated/2013/1164#sec_50">1164/2013 50 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään poliisikoulutuksesta 4 päivänä helmikuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/68#sec_18">(68/2005) 18 §:n</ref>
+                     2 momentin nojalla, sellaisena kuin se on laissa 103/2007:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Palkkaus ja päiväraha</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Poliisiammattikorkeakoulu maksaa poliisikokelaalle opiskelun lähiopetusjaksojen päiviltä 3,60 euron päivärahan. Poliisiyksikkö, jossa nuorempi konstaapeli suorittaa työharjoittelun tai ammattiopintoihin kuuluvan kenttätyöjakson, maksaa tälle työharjoittelun ja kenttätyöjakson ajalta poliisitoimen palkkauksesta tehdyn tarkentavan virkaehtosopimuksen mukaisen palkkauksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Poliisiyksikkö maksaa Poliisiammattikorkeakoulussa opiskelevalle virkamiehelleen opiskeluajalta poliisitoimen palkkauksesta tehdyn tarkentavan virkaehtosopimuksen mukaisen palkkauksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Poliisiyksikkö maksaa Poliisiammattikorkeakoulussa opiskelijana olevalle virkamiehelleen päivärahaa ja kurssipäivärahaa matkakustannusten korvaamisesta tehdyn virka- ja työehtosopimuksen mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Majoitus ja ruoka</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Poliisiammattikorkeakoulu järjestää virkatutkintokoulutuksessa olevalle maksuttoman majoituksen ja ruokailun tutkintoon kuuluvien lähiopetusjaksojen ajaksi. Majoitusta ja ruokailua ei järjestetä opiskelun kesä-, joulu- ja pääsiäistaukojen aikana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20091113" finlex:originalVersion="@20091113" finlex:originalVersionLabel="17.12.2009/1113">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20091113__headingv20091113">Varusteet</heading>
+                    <subsection eId="sec_3v20091113__subsec_1v20091113">
+                        <content>
+                            <p>
+                                Poliisiammattikorkeakoulu hankkii poliisikokelaalle virkapuvun. Virkapuvun hankinnasta aiheutuvien kustannusten jako poliisikokelaan ja Poliisiammattikorkeakoulun välillä määräytyy valtion virkapukuavustuksista annetussa asetuksessa 
+                                <ref href="/akn/fi/act/statute/1969/850">(850/1969)</ref>
+                                 säädettyjen periaatteiden ja Poliisihallituksen poliisin virkapuvusta antaman määräyksen mukaisesti.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Terveydenhoito</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Poliisiammattikorkeakoulu järjestää virkatutkintokoulutuksen lähiopetusjaksojen opiskelijoille maksuttoman yleislääkäritasoisen terveydenhuollon sekä kiireellisessä tapauksessa sairaanhoitopalvelut, johon opiskelijalla on oikeus poliisikoulutuksesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/68">(68/2005)</ref>
+                                 säädetyin edellytyksin.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Poliisiammattikorkeakoulu järjestää tarvittaessa terveystarkastuksista erityistä sairastumisen vaaraa aiheutuvissa töissä annetussa valtioneuvoston asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/1485">(1485/2001)</ref>
+                                 ja työturvallisuuslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/738">(738/2002)</ref>
+                                 tarkoitetun terveystarkastuksen henkilön soveltuvuudesta erityistä tapaturman tai sairauden vaaraa aiheuttavaan työhön ennen perustutkintokoulutukseen sisältyvän työharjoittelujakson alkamista.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>
+                                Vamman tai sairauden korvaamisesta säädetään opiskeluun liittyvissä työhön rinnastettavissa olosuhteissa syntyneen vamman tai sairauden korvaamisesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/1318">(1318/2002)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="1250/2007">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan poliisioppilaitosten opiskelijoiden opintososiaalisista eduista 12 päivänä toukokuuta 2005 annettu sisäasiainministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/286">(286/2005)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20091113" name="entryIntoForce">
+                    <heading>17.12.2009/1113:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,250 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/436/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/436"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/436/ajantasa"/>
+                    <FRBRdate date="2011-05-12" name="dateIssued"/>
+                    <FRBRdate date="2011-05-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="436"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/436/fin@20251127/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/436/fin@20251127"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/436/ajantasa/2025-12-04/fin"/>
+                    <FRBRdate date="2011-05-12" name="dateIssued"/>
+                    <FRBRdate date="2025-12-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251127"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/436/fin@20251127/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/436/fin@20251127.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/436/ajantasa/2025-12-04/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2011-05-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2011</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-05-16"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/722">722/2010</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1127">1127/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/348">348/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-05-16">16.5.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1–4 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/237">237/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-04-29">29.4.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 4 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/237">237/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-05-26">26.5.2025</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>436/2011</docNumber>
+                <docTitle>Valtioneuvoston asetus Tornionjoen kalastusalueella sovellettavista kansallisista kalastusmääräyksistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministerin esittelystä, säädetään Suomen ja Ruotsin välillä tehdyn rajajokisopimuksen lainsäädännön alaan kuuluvien määräysten voimaansaattamisesta, sopimuksen soveltamisesta ja eräiden lakien kumoamisesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2010/722#sec_4">(722/2010) 4 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20170237" finlex:originalVersion="@20170237" finlex:originalVersionLabel="27.4.2017/237">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20170237__headingv20170237">Lohen kaupallinen kalastus meressä Tornionjoen kalastusalueella </heading>
+                    <subsection eId="sec_1v20170237__subsec_1v20170237">
+                        <intro eId="sec_1v20170237__subsec_1v20170237__introv20170237">
+                            <p>
+                                Kalastuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/379#sec_88">(379/2015) 88 §:ssä</ref>
+                                 tarkoitettu ryhmään I kuuluva kaupallinen kalastaja saa kalastaa lohta Suomen ja Ruotsin välillä tehdyn rajajokisopimuksen (SopS 91/2010) kalastussäännön 2 §:n 1 momentin d kohdassa määritellyllä Suomen puoleisella vesialueella: 
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1v20170237__subsec_1v20170237__para_1v20170237">
+                            <num>1)</num>
+                            <content>
+                                <p>17 päivästä kesäkuuta kello 12.00 alkaen 1 päivään heinäkuuta samanaikaisesti enintään kahdella kiinteällä pyydyksellä; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v20170237__subsec_1v20170237__para_2v20170237">
+                            <num>2)</num>
+                            <content>
+                                <p>2 päivästä heinäkuuta samanaikaisesti enintään neljällä kiinteällä pyydyksellä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1v20170237__subsec_2v20250237" finlex:originalVersion="@20250237" finlex:originalVersionLabel="22.5.2025/237">
+                        <content>
+                            <p>Ryhmään II kuuluva kaupallinen kalastaja saa kalastaa lohta kesäkuun 25 päivästä samanaikaisesti enintään kahdella kiinteällä pyydyksellä ja heinäkuun 2 päivästä samanaikaisesti enintään neljällä kiinteällä pyydyksellä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20170237__subsec_3v20170237">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 1 kohdassa tarkoitetussa kalastuksessa on ennen kesäkuun 25 päivää sallittua ottaa saaliiksi enintään 25 prosenttia Euroopan unionin yhteisen kalastuspolitiikan kansallisesta täytäntöönpanosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/1048#sec_20">(1048/2016) 20 §:ssä</ref>
+                                 tarkoitetusta lohen toimijakohtaisesta kalastuskiintiöstä kiintiön haltijaa kohti. Sallitun enimmäismäärän täytyttyä on lohen pyytäminen isorysällä estettävä johtoaidan ja ensimmäisen välipesän esteeksi asetettavalla verkolla tai avaamalla isorysän kalapesä kesäkuun 24 päivään saakka.  
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20170237__subsec_4v20251127" finlex:originalVersion="@20251127" finlex:originalVersionLabel="4.12.2025/1127">
+                        <content>
+                            <p>Kaupallisen kalastajan tulee viimeistään seitsemän vuorokautta ennen 1 ja 2 momentissa tarkoitetun lohenkalastuksen aloittamista ilmoittaa pyyntiin asetettavien isorysien sijainnit Lounais-Suomen elinvoimakeskukselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20160348" finlex:originalVersion="@20160348" finlex:originalVersionLabel="12.5.2016/348">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20160348__headingv20160348">Kaupallisten kalastajien harjoittama muiden lajien kuin lohen ja taimenen kalastus kiinteillä pyydyksillä</heading>
+                    <subsection eId="sec_2v20160348__subsec_1v20160348">
+                        <content>
+                            <p>Ryhmään 1 kuuluvat kaupalliset kalastajat saavat kesäkuun 11 päivästä vesialueella kalastaa muikkua, silakkaa ja muita lajeja kuin lohta ja taimenta samanaikaisesti enintään kahdella kiinteällä pyydyksellä kaupallista kalastajaa kohden. Tämän momentin mukaisessa kalastuksessa kiinteän pyydyksen hapaassa tulee johtoaitaa lukuun ottamatta olla enintään 80 millimetrin silmäkoko ja pyydyksen kalapesän tulee olla umpinainen sekä tehty enintään 24 millimetrin silmäkoon hapaasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20160348__subsec_2v20160348">
+                        <content>
+                            <p>Ryhmään 1 ja 2 kuuluvat kaupalliset kalastajat saavat heinäkuun 2 päivästä vesialueella kalastaa muita lajeja kuin lohta ja taimenta rajoittamattomalla määrällä kiinteitä pyydyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20160348" finlex:originalVersion="@20160348" finlex:originalVersionLabel="12.5.2016/348">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20160348__headingv20160348">Muiden kuin kaupallisten kalastajien harjoittama kalastus kiinteillä pyydyksillä</heading>
+                    <subsection eId="sec_3v20160348__subsec_1v20160348">
+                        <content>
+                            <p>Muut kuin kaupalliset kalastajat saavat heinäkuun 16 päivästä elokuun 31 päivään kalastaa vesialueella muita lajeja kuin lohta ja taimenta samanaikaisesti enintään yhdellä kiinteällä pyydyksellä kalastajaa kohden.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20170237" finlex:originalVersion="@20170237" finlex:originalVersionLabel="27.4.2017/237">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20170237__headingv20170237">Kiinteiden pyydysten käyttö ja siitä ilmoittaminen</heading>
+                    <subsection eId="sec_4v20170237__subsec_1v20170237">
+                        <intro eId="sec_4v20170237__subsec_1v20170237__introv20251127" finlex:originalVersion="@20251127" finlex:originalVersionLabel="4.12.2025/1127">
+                            <p>Edellä 2 §:n 1 momentissa tarkoitettua kalastusta harjoittava kaupallinen kalastaja saa kokea pyydykset ainoastaan kello 06.00–10.00 tai 18.00–22.00 välisenä aikana. Hänen tulee ilmoittaa Lounais-Suomen elinvoimakeskukselle:</p>
+                        </intro>
+                        <paragraph eId="sec_4v20170237__subsec_1v20170237__para_1v20170237">
+                            <num>1)</num>
+                            <content>
+                                <p>suunniteltu saaliin purkusatama viimeistään 1 päivänä kesäkuuta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20170237__subsec_1v20170237__para_2v20170237">
+                            <num>2)</num>
+                            <content>
+                                <p>aikomus kokea pyydykset vähintään kolme tuntia ennen pyydysten kokemisen aloittamista; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20170237__subsec_1v20170237__para_3v20170237">
+                            <num>3)</num>
+                            <content>
+                                <p>purkusatama ja purun ajankohta vähintään kaksi tuntia ennen saaliin purkamista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Kiinteän pyydyksen rakenne</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa tarkoitettuun yhteen kiinteään pyydykseen saa kuulua enintään yksi kalapesä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="436/2011">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 16 päivänä toukokuuta 2011.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20160348" name="entryIntoForce">
+                    <heading>12.5.2016/348:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä toukokuuta 2016.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20170237" name="entryIntoForce">
+                    <heading>27.4.2017/237:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 29 päivänä huhtikuuta 2017.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250237" name="entryIntoForce">
+                    <heading>22.5.2025/237:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 26 päivänä toukokuuta 2025. Asetuksen 1 §:n 5 ja 6 momentit ovat voimassa joulukuun 31 päivään 2025.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20251127" name="entryIntoForce">
+                    <heading>4.12.2025/1127:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

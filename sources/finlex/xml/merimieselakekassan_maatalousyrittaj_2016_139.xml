@@ -1,0 +1,260 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/139/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/139"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/139/ajantasa"/>
+                    <FRBRdate date="2016-02-17" name="dateIssued"/>
+                    <FRBRdate date="2016-02-24" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="139"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/139/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/139/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/139/ajantasa/2016-02-17/fin"/>
+                    <FRBRdate date="2016-02-17" name="dateIssued"/>
+                    <FRBRdate date="2016-02-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20160139"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/139/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/139/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/139/ajantasa/2016-02-17/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-02-24" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-02-24"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2006/1280">1280/2006</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2006/1290">1290/2006</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2016/139/fin@">
+                        <finlex:datePublished date="2016-03-17">17.3.2016</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20160139_1.pdf">139/2016</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2016/139/swe@">
+                        <finlex:datePublished date="2016-03-17">17.3.2016</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20160139_1.pdf">139/2016</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2016/139/fin@">
+                        <finlex:datePublished date="2016-03-17">17.3.2016</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20160139_1.pdf">139/2016</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>139/2016</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus Merimieseläkekassan ja Maatalousyrittäjien eläkelaitoksen tilinpäätöksestä ja konsernitilinpäätöksestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään maatalousyrittäjän eläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/2006/1280#sec_127">(1280/2006) 127 §:n</ref>
+                     ja merimieseläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/2006/1290#sec_197">(1290/2006) 197 §:n</ref>
+                     nojalla, sellaisina kuin niistä edellinen on laissa 1668/2015 ja jälkimmäinen laissa 1667/2015:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Maatalousyrittäjien eläkelaitoksen ja Merimieseläkekassan tilinpäätöksen ja konsernitilinpäätöksen laatimisessa sovelletaan vakuutusyrityksen tilinpäätöksestä ja konsernitilinpäätöksestä annettua sosiaali- ja terveysministeriön asetusta 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/614">(614/2008)</ref>
+                                 (<i>ministeriön asetus</i>), jollei tässä asetuksessa toisin säädetä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Pykälän 
+                            <ref href="/akn/fi/act/statute-consolidated/2016/139">(139/2016)</ref>
+                             sanamuotoa on oikaistu.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tuloslaskelmaa koskevat poikkeukset</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Maatalousyrittäjien eläkelaitoksen ja Merimieseläkekassan tuloslaskelmassa noudatetaan lakisääteisen eläketurvan toimeenpanoa koskevan toiminnan osalta lakisääteistä eläkevakuutusta koskevaa vakuutusteknistä laskelmaa ja muuta kuin vakuutusteknistä laskelmaa seuraavin poikkeuksin:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Merimieseläkekassa esittää erikseen valtion osuuden maksetuista korvauksista tuloslaskelman pääryhmässä "Korvauskulut";</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Maatalousyrittäjien eläkelaitos esittää vakuutusmaksutulon ja lakisääteiset rahoitusosuudet eriteltyinä vakuutusmaksutuloon sekä valtion ja Kansaneläkelaitoksen osuuteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Merimieseläkekassan vastuuvelan muutosta ei eritellä vakuutusmaksuvastuun ja korvausvastuun muutokseen; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>eläkelaitosten vastuuvelan muutos esitetään korvauskulujen jälkeen erillisenä eränä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Taseen vastattavaa koskevat poikkeukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Maatalousyrittäjien eläkelaitoksen vastuuvelkana esitetään maatalousyrittäjän eläkelain 
+                                <ref href="/akn/fi/act/statute-consolidated/2006/1280#sec_125">(1280/2006) 125 §:n</ref>
+                                 1 momentissa tarkoitettu vastuuvelka ja Merimieseläkekassan vastuuvelkana merimieseläkelain 
+                                <ref href="/akn/fi/act/statute-consolidated/2006/1290#sec_200">(1290/2006) 200 §:ssä</ref>
+                                 tarkoitettu vastuuvelka.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Merimieseläkekassa ei erittele vastuuvelkaa vakuutusmaksuvastuuseen ja korvausvastuuseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tilinpäätöksen laatimista koskevat liitetiedot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos ja Merimieseläkekassa saavat jättää esittämättä ministeriön asetuksen 7 §:n 4–13 kohdan mukaiset liitetiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Liitetietoina esitetään selvitys vastuuvelan laskentaperiaatteista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tuloslaskelmaa koskevat liitetiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos ja Merimieseläkekassa saavat jättää ilmoittamatta tuloslaskelman liitetietoina ministeriön asetuksen 8 §:n 1 momentin 1, 3–6 ja 10 kohdan mukaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <intro eId="sec_5__subsec_2__intro">
+                            <p>Tuloslaskelmaa koskevina liitetietoina esitetään:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutusmaksutulo ja maksetut korvaukset eriteltyinä vakuutuslajeittain;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>liikekulut eriteltyinä vakuutusten hankintamenoihin, vakuutusten hoitokuluihin ja hallintokuluihin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Merimieseläkekassa esittää vakuutusmaksutulon lisäksi eriteltynä työnantajan ja työntekijän osuuteen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Taseen vastaavia koskevat liitetiedot</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos ja Merimieseläkekassa saavat jättää ilmoittamatta taseen vastaavia koskevina liitetietoina ministeriön asetuksen 9 §:n 1 momentin 13 kohdan mukaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Taseen vastattavia koskevat liitetiedot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos ja Merimieseläkekassa saavat jättää ilmoittamatta taseen vastattavia koskevina liitetietoina ministeriön asetuksen 10 §:n 1 momentin 1 ja 3 kohdan mukaiset tiedot sekä 3 ja 4 momentissa tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Taloudellista kehitystä kuvaavat tunnusluvut ja vakavaraisuutta kuvaavat liitetiedot</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos saa jättää ilmoittamatta tilinpäätöksen liitetietoina ministeriön asetuksen 11 §:n 3–6 momentissa ja 14 §:ssä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="139/2016">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 24 päivänä helmikuuta 2016.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Tätä asetusta sovelletaan ensimmäisen kerran Maatalousyrittäjien eläkelaitoksen ja Meri-mieseläkekassan kirjanpitoon siltä tilikaudelta, joka alkaa 1 päivänä tammikuuta 2016.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

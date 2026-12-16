@@ -1,0 +1,928 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/654/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/654"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/654/ajantasa"/>
+                    <FRBRdate date="2005-08-25" name="dateIssued"/>
+                    <FRBRdate date="2005-08-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="654"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/654/fin@20181159/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/654/fin@20181159"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/654/ajantasa/2018-12-19/fin"/>
+                    <FRBRdate date="2005-08-25" name="dateIssued"/>
+                    <FRBRdate date="2018-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20181159"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/654/fin@20181159/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/654/fin@20181159.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/654/ajantasa/2018-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-08-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-09-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/577">577/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2006/261">261/2006</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-04-15">15.4.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 11 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2010/896">896/2010</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-01-01">1.1.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 11 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1159">1159/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3, 4ja 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/1282">1282/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-01-01">1.1.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää sekä 8 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/223">223/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-03-25">25.3.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 10 §, muutt. 2-4, 6, 8 ja 11 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>654/2005</docNumber>
+                <docTitle>Sisäasiainministeriön asetus rajavartiolaitoksen virkapuvusta ja rajavartiomiehen tunnuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään rajavartiolaitoksen hallinnosta 15 päivänä heinäkuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/577#sec_23">(577/2005) 23 §:n</ref>
+                     2 momentin ja 36 §:n 3 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan rajavartiomiehen tunnukseen sekä rajavartiolaitoksen virkapukuna käytettävien ja muiden rajavartiolaitoksen asusteiden kokoonpanoon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20130223" finlex:originalVersion="@20130223" finlex:originalVersionLabel="19.3.2013/223">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20130223__headingv20130223">Määritelmät</heading>
+                    <subsection eId="sec_2v20130223__subsec_1v20130223">
+                        <intro eId="sec_2v20130223__subsec_1v20130223__introv20130223">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_1v20131282" finlex:originalVersion="@20131282" finlex:originalVersionLabel="30.12.2013/1282">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>rajavartiopukineella</i>
+                                     rajavartiolaitoksen virkamiehelle ja rajavartiolaitoksen sotilasvirkaan koulutettavalle vahvistettua, määrätyn kuosista, laatuista ja väristä asustetta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_2v20130223">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>virkapukineella</i>
+                                     rajavartiolaitoksen muulle kuin sotilasvirassa palvelevalle virkamiehelle vahvistettua, määrätyn kuosista, laatuista ja väristä asustetta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_3v20130223">
+                            <content>
+                                <p>
+                                    3
+                                    <i>) kenttävaatetuksella</i>
+                                     rajavartiolaitoksen operatiivisissa tehtävissä käytettäviä rajavartiomiehelle vahvistettuja asustekokonaisuuksia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_4v20130223">
+                            <content>
+                                <p>
+                                    4
+                                    <i>) palveluspuvulla</i>
+                                     tarkoitetaan muissa kuin operatiivisissa tehtävissä käytettäviä rajavartiomiehelle vahvistettuja asustekokonaisuuksia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_5v20130223">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>sotilaspukineella</i>
+                                     puolustusvoimista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/551#sec_45">(551/2007) 45 §:ssä</ref>
+                                     ja sen nojalla annetuissa tarkemmissa määräyksissä tarkoitettua sotilaspukinetta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_6v20130223">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>suojapukineella</i>
+                                     rajavartiolaitoksen virkamiehelle vahvistettua, määrätyn kuosista, laatuista ja väristä asustetta, jota työtehtävien tai olosuhteiden sitä edellyttäessä käytetään virkamiehen tai tämän asusteiden suojaamiseen muiden asusteiden taikka varusteiden sijasta tai niiden lisäksi;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_7v20131282" finlex:originalVersion="@20131282" finlex:originalVersionLabel="30.12.2013/1282">
+                            <num>7) </num>
+                            <content>
+                                <p>
+                                    <i>rajavartiomiehen tunnuksella</i>
+                                     kenttävaatetukseen tai suojapukineeseen kiinnitettävää rajavartiomiehen asemaa osoittavaa merkkiä, jossa rajavartiolaitoksen tunnuskuvaa ympäröi teksti ”RAJAVARTIOLAITOS – GRÄNSBEVAKNINGSVÄSENDET” tai Ahvenanmaalla teksti "GRÄNSBEVAKNINGSVÄSENDET";
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_8v20130223">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>arvomerkillä</i>
+                                     sotilasarvoa tai palvelusarvoa osoittavaa merkkiä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_9v20130223">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>rajajoukkomerkillä</i>
+                                     merkkiä, jossa tunnuskuvana on karhunpää, jonka saatteena on sitä vasten painautuneina kuusen havu ja miekka;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_10v20130223">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>erikoismerkillä</i>
+                                     asusteessa käytettävää muuta kuin kohdassa 7–9 tarkoitettua merkkiä tai tunnusta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130223__subsec_1v20130223__para_11v20131282" finlex:originalVersion="@20131282" finlex:originalVersionLabel="30.12.2013/1282">
+                            <num>11) </num>
+                            <content>
+                                <p>
+                                    <i>rintamerkillä </i>
+                                    rajavartiopukineeseen kiinnitettävää merkkiä, jossa on Suomen lippu, henkilön sukunimi sekä teksti "RAJAVARTIOLAITOS", "GRÄNSBEVAKNINGSVÄSENDET", "RÁDJEGOZÁHUSLÁGÁDUS" tai "BORDER GUARD".
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20181159" finlex:originalVersion="@20181159" finlex:originalVersionLabel="19.12.2018/1159">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20181159__headingv20181159">Rajavartiopukineet</heading>
+                    <subsection eId="sec_3v20181159__subsec_1v20181159">
+                        <content>
+                            <p>Rajavartiopukineisiin kuuluvat seuraavat asustekokonaisuudet:</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_2v20181159">
+                        <content>
+                            <p>
+                                <i>1. Palveluspuku</i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_3v20181159">
+                        <intro eId="sec_3v20181159__subsec_3v20181159__introv20181159">
+                            <p>Palveluspukuun kuuluvia asusteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_1v20181159">
+                            <num>1) </num>
+                            <content>
+                                <p>pusero, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_2v20181159">
+                            <num>2) </num>
+                            <content>
+                                <p>housut, yhteiskäytössä vierailupuvun kanssa, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_3v20181159">
+                            <num>3) </num>
+                            <content>
+                                <p>päällystakki, 3/4-malli, yhteiskäytössä vierailupuvun kanssa, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_4v20181159">
+                            <num>4) </num>
+                            <content>
+                                <p>hame, yhteiskäytössä vierailupuvun kanssa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_5v20181159">
+                            <num>5) </num>
+                            <content>
+                                <p>paitapusero, valkoinen lyhythihainen ja pitkähihainen, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_6v20181159">
+                            <num>6) </num>
+                            <content>
+                                <p>tummanvihreä solmio;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_7v20181159">
+                            <num>7) </num>
+                            <content>
+                                <p>palveluspuvun lippalakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_8v20181159">
+                            <num>8) </num>
+                            <content>
+                                <p>suikkalakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_9v20181159">
+                            <num>9) </num>
+                            <content>
+                                <p>nahkapäällysteinen turkislakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_10v20181159">
+                            <num>10) </num>
+                            <content>
+                                <p>mustat puolikengät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_3v20181159__para_11v20181159">
+                            <num>11) </num>
+                            <content>
+                                <p>musta vyö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_4v20181159">
+                        <content>
+                            <p>Palveluspukuun kiinnitetään rajajoukkomerkki, rintamerkki sekä erikoismerkkejä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_5v20181159">
+                        <content>
+                            <p>Palveluspuvun kanssa voidaan käyttää tarvittaessa kenttävaatetukseen kuuluvaa kylmäsuojapuvun takkia ja housuja sekä kuoripuvun takkia ja housuja sekä sadepukua samoin kuin suojavaatetuksen erityisasusteita kyseisen tehtävän keston ajan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_6v20181159">
+                        <content>
+                            <p>
+                                <i>2. Kenttävaatetus</i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_7v20181159">
+                        <intro eId="sec_3v20181159__subsec_7v20181159__introv20181159">
+                            <p>Kenttävaatetukseen kuuluvia asusteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_1v20181159">
+                            <num>1) </num>
+                            <content>
+                                <p>pipo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_2v20181159">
+                            <num>2) </num>
+                            <content>
+                                <p>turkislakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_3v20181159">
+                            <num>3) </num>
+                            <content>
+                                <p>suikkalakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_4v20181159">
+                            <num>4) </num>
+                            <content>
+                                <p>lippalakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_5v20181159">
+                            <num>5) </num>
+                            <content>
+                                <p>haalari, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_6v20181159">
+                            <num>6) </num>
+                            <content>
+                                <p>reisitaskuhousut, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_7v20181159">
+                            <num>7) </num>
+                            <content>
+                                <p>shortsit, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_8v20181159">
+                            <num>8) </num>
+                            <content>
+                                <p>pusero;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_9v20181159">
+                            <num>9) </num>
+                            <content>
+                                <p>välitakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_10v20181159">
+                            <num>10) </num>
+                            <content>
+                                <p>poolopaita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_11v20181159">
+                            <num>11) </num>
+                            <content>
+                                <p>partiopoolo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_12v20181159">
+                            <num>12) </num>
+                            <content>
+                                <p>pikeepaita, lyhythihainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_13v20181159">
+                            <num>13) </num>
+                            <content>
+                                <p>pikeekauluspaita, pitkähihainen, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_14v20181159">
+                            <num>14) </num>
+                            <content>
+                                <p>pikeekauluspaita, lyhythihainen, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_15v20181159">
+                            <num>15) </num>
+                            <content>
+                                <p>T-paita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_16v20181159">
+                            <num>16) </num>
+                            <content>
+                                <p>kylmäsuojapuvun takki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_17v20181159">
+                            <num>17) </num>
+                            <content>
+                                <p>kylmäsuojapuvun housut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_18v20181159">
+                            <num>18) </num>
+                            <content>
+                                <p>kuoripuvun takki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_19v20181159">
+                            <num>19) </num>
+                            <content>
+                                <p>kuoripuvun housut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_20v20181159">
+                            <num>20) </num>
+                            <content>
+                                <p>sadepuku;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_21v20181159">
+                            <num>21) </num>
+                            <content>
+                                <p>partiopuvun housut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_22v20181159">
+                            <num>22) </num>
+                            <content>
+                                <p>partiopuvun takki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_23v20181159">
+                            <num>23) </num>
+                            <content>
+                                <p>partiopuvun lierihattu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_24v20181159">
+                            <num>24) </num>
+                            <content>
+                                <p>partiohaalari, miesten ja naisten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_25v20181159">
+                            <num>25) </num>
+                            <content>
+                                <p>varusteliivi, vihreä ja päiväloistevärit keltainen, oranssi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_26v20181159">
+                            <num>26) </num>
+                            <content>
+                                <p>ajopuku;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_27v20181159">
+                            <num>27) </num>
+                            <content>
+                                <p>villapaita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_28v20181159">
+                            <num>28) </num>
+                            <content>
+                                <p>alusvyö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_29v20181159">
+                            <num>29) </num>
+                            <content>
+                                <p>partiojalkineet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_7v20181159__para_30v20181159">
+                            <num>30) </num>
+                            <content>
+                                <p>huivikauluri.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_8v20181159">
+                        <intro eId="sec_3v20181159__subsec_8v20181159__introv20181159">
+                            <p>Kenttävaatetukseen kiinnitetään pukukohtaisesti:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181159__subsec_8v20181159__para_1v20181159">
+                            <num>1) </num>
+                            <content>
+                                <p>rajavartiomiehen tunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_8v20181159__para_2v20181159">
+                            <num>2) </num>
+                            <content>
+                                <p>arvomerkit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_8v20181159__para_3v20181159">
+                            <num>3) </num>
+                            <content>
+                                <p>erikoismerkit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_8v20181159__para_4v20181159">
+                            <num>4) </num>
+                            <content>
+                                <p>rintamerkki.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_9v20181159">
+                        <content>
+                            <p>Kenttävaatetuksen kanssa voidaan käyttää tarvittaessa palvelus- tai vierailupukuun kuuluvaa turkislakkia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_10v20181159">
+                        <content>
+                            <p>
+                                <i>3. Vierailupuku</i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_11v20181159">
+                        <intro eId="sec_3v20181159__subsec_11v20181159__introv20181159">
+                            <p>Vierailupukuun kuuluvia asusteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_1v20181159">
+                            <num>1) </num>
+                            <content>
+                                <p>päältä valkoinen lippalakki (merivartiostot, Vartiolentolaivue);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_2v20181159">
+                            <num>2) </num>
+                            <content>
+                                <p>päältä vihreä lippalakki (rajavartiostot, Vartiolentolaivue);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_3v20181159">
+                            <num>3) </num>
+                            <content>
+                                <p>musta nahkapäällysteinen turkislakki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_4v20181159">
+                            <num>4) </num>
+                            <content>
+                                <p>päällystakki, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_5v20181159">
+                            <num>5) </num>
+                            <content>
+                                <p>päällystakki, 3/4-malli, yhteiskäytössä palveluspuvun kanssa, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_6v20181159">
+                            <num>6) </num>
+                            <content>
+                                <p>musta kaulahuivi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_7v20181159">
+                            <num>7) </num>
+                            <content>
+                                <p>vihreä, musta tai sininen solmio;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_8v20181159">
+                            <num>8) </num>
+                            <content>
+                                <p>takki, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_9v20181159">
+                            <num>9) </num>
+                            <content>
+                                <p>housut, yhteiskäytössä palveluspuvun kanssa, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_10v20181159">
+                            <num>10) </num>
+                            <content>
+                                <p>hame, yhteiskäytössä palveluspuvun kanssa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_11v20181159">
+                            <num>11) </num>
+                            <content>
+                                <p>vihreä solmukeliina, naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_12v20181159">
+                            <num>12) </num>
+                            <content>
+                                <p>valkoinen paitapusero, lyhythihainen ja pitkähihainen, miesten ja naisten malli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_13v20181159">
+                            <num>13) </num>
+                            <content>
+                                <p>mustat sileät nahkasormikkaat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_14v20181159">
+                            <num>14) </num>
+                            <content>
+                                <p>musta vyö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_15v20181159">
+                            <num>15) </num>
+                            <content>
+                                <p>mustat puolikengät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_16v20181159">
+                            <num>16) </num>
+                            <content>
+                                <p>mustat sukat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181159__subsec_11v20181159__para_17v20181159">
+                            <num>17) </num>
+                            <content>
+                                <p>naisilla lisäksi ihonväriset sukkahousut sekä avokkaat tai talvisaapikkaat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_12v20181159">
+                        <content>
+                            <p>Käytettäessä vierailupukua paraatipukuna kiinnitetään siihen tarvittavat kunniamerkit sekä yleisesikuntaupseerin olkanauhat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_13v20181159">
+                        <content>
+                            <p>
+                                <i>4. Juhlapuku</i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181159__subsec_14v20181159">
+                        <content>
+                            <p>Rajavartiolaitoksen sotilasvirassa palvelevan virkamiehen juhlapukuna on puolustusvoimista annetun lain 45 §:n ja sen nojalla annettujen määräysten mukainen juhlapuku, pieni juhlapuku tai messipuku. Raja- ja merivartijan juhlapuku on vierailupuku. Kenraalit ja amiraalit käyttävät valkoista turkislakkia juhla- ja paraatipuvuissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20181159" finlex:originalVersion="@20181159" finlex:originalVersionLabel="19.12.2018/1159">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20181159__headingv20181159">Virkapukineet</heading>
+                    <subsection eId="sec_4v20181159__subsec_1v20181159">
+                        <content>
+                            <p>Virkapukine on muille kuin sotilasvirassa palveleville Rajavartiolaitoksen virkamiehille tarkoitettu rajavartiopukine ilman rajavartiomiehen tunnusta tai arvomerkkejä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181159__subsec_2v20181159">
+                        <content>
+                            <p>Virkapukineeseen kiinnitetään pukukohtaisesti rintamerkki. Virkapukineiden päähineissä käytetään lakkimerkkejä ja kokardeja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Sotilaspukineet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Rajavartiolaitoksessa asevelvollisuuttaan suorittavan ja naisten vapaaehtoisessa asepalveluksessa olevan sotilaspukuna on puolustusvoimien sotilaspuku, jossa voi olla rajavartiolaitoksen päällikön vahvistamat erikoismerkit ja tunnukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Paraatipukuna varusmiesyksiköissä käytetään maastopukua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20181159" finlex:originalVersion="@20181159" finlex:originalVersionLabel="19.12.2018/1159">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20181159__headingv20181159">Suojapukineet</heading>
+                    <subsection eId="sec_6v20181159__subsec_1v20181159">
+                        <intro eId="sec_6v20181159__subsec_1v20181159__introv20181159">
+                            <p>Suojapukineisiin kuuluvia asustekokonaisuuksia ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_1v20181159">
+                            <num>1) </num>
+                            <content>
+                                <p>suojaliivit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_2v20181159">
+                            <num>2) </num>
+                            <content>
+                                <p>luotisuojapuvut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_3v20181159">
+                            <num>3) </num>
+                            <content>
+                                <p>merellinen suoja-asu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_4v20181159">
+                            <num>4) </num>
+                            <content>
+                                <p>sadepuku;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_5v20181159">
+                            <num>5) </num>
+                            <content>
+                                <p>valmiusjoukkueiden ja erityisryhmien henkilöstön erityissuojapuvut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_6v20181159">
+                            <num>6) </num>
+                            <content>
+                                <p>lentohenkilöstön erityissuojapuvut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_7v20181159">
+                            <num>7) </num>
+                            <content>
+                                <p>heijastinliivi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_8v20181159">
+                            <num>8) </num>
+                            <content>
+                                <p>viiltosuojahansikkaat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_9v20181159">
+                            <num>9) </num>
+                            <content>
+                                <p>suoja- ja turvajalkineet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_10v20181159">
+                            <num>10) </num>
+                            <content>
+                                <p>suojakypärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_11v20181159">
+                            <num>11) </num>
+                            <content>
+                                <p>pelastuspukineet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_12v20181159">
+                            <num>12) </num>
+                            <content>
+                                <p>siviilitehtävissä palvelevien suojapuvut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20181159__subsec_1v20181159__para_13v20181159">
+                            <num>13) </num>
+                            <content>
+                                <p>suojapuvut ja -haalarit.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6v20181159__subsec_2v20181159">
+                        <content>
+                            <p>Suojapukineeseen voidaan tarvittaessa kiinnittää rajavartiomiehen tunnus, arvomerkit ja erikoismerkkejä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Asusteiden ja pukineiden kuosi ja väri</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Rajavartiolaitoksen päällikkö antaa tarkemmat määräykset tässä asetuksessa mainittujen muiden asusteiden kuin sotilaspukineiden kokoonpanosta, kuosista ja väristä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Rajavartiolaitoksen virkavaatetukseen kuuluvien asusteiden ja pukineiden sekä niissä käytettävien tunnusten ja merkkien on oltava valmistettu rajavartiolaitoksen esikunnan hyväksymistä kangaslaaduista, materiaaleista ja tarvikkeista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Rajavartio-, virka- ja suojapukineiden väri- ja laatunäytteet sekä yksityiskohtaiset valmistusmääräykset säilytetään rajavartiolaitoksen esikunnassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20131282" finlex:originalVersion="@20131282" finlex:originalVersionLabel="30.12.2013/1282">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20131282__headingv20131282">Rajavartiomiehen tunnus ja rintamerkki</heading>
+                    <subsection eId="sec_8v20131282__subsec_1v20131282">
+                        <content>
+                            <p>Rajavartiomiehen tunnus on kenttävaatetukseen tai suojapukineeseen kiinnitetty tai kirjailtu rajavartiolaitoksen tunnuskuva, joka on taustaltaan vihreä ja kuvioltaan kultainen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20131282__subsec_2v20131282">
+                        <content>
+                            <p>Rajavartiomiehen tunnus sijoitetaan hihaan tai rintaan. Rajavartiolaitoksen sotilasvirkaan koulutettavan rajavartiomiehen toimivaltuuksia koskeva rajoitus merkitään asusteeseen kiinnitettävällä sanaparilla "HARJOITTELIJA – PRAKTIKANT" tai Ahvenanmaalla tekstillä "PRAKTIKANT".</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20131282__subsec_3v20131282">
+                        <content>
+                            <p>Rintamerkki on rajavartiopukineeseen kiinnitetty merkki, joka on taustaltaan vihreä. Rintamerkissä on Suomen lippu, henkilön sukunimi sekä teksti "RAJAVARTIOLAITOS", "GRÄNSBEVAKNINGSVÄSENDET", "RÁDJEGOZÁHUSLÁGÁDUS" tai "BORDER GUARD" virkamiehen tehtävien ja toimialueiden mukaisesti. Rintamerkki kiinnitetään rintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Arvomerkit</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Rajavartiolaitoksessa käytetään samoja arvomerkkejä kuin puolustusvoimien sotilaspuvussa jollei muuta säädetä tai määrätä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>
+                                Nuoremman ja vanhemman rajavartijan, ylirajavartijan ja rajavartiomestarin (<i>rajavartija</i>) sekä nuoremman ja vanhemman merivartijan, ylimerivartijan ja merivartiomestarin (<i>merivartija</i>) palvelusarvot osoitetaan merkillä, jossa on nuoremmalla raja- tai merivartijalla yksi, vanhemmalla raja- tai merivartijalla kaksi, yliraja- tai ylimerivartijalla kolme sekä rajavartio- tai merivartiomestarilla neljä 35 millimetriä pitkää ja kuusi millimetriä leveää, taustaansa nähden poikittain olevaa nauhaa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Rajavartijan palvelusarvomerkin tausta on vihreä ja nauhat rajavartiomestaria lukuun ottamatta oranssin väriset. Merivartijan palvelusarvomerkin tausta on musta ja nauhat merivartiomestaria lukuun ottamatta siniset. Raja- tai merivartiomestarin palvelusarvomerkin nauhat ovat kultaiset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20130223" finlex:originalVersion="@20130223" finlex:originalVersionLabel="19.3.2013/223">
+                    <num>10 §</num>
+                    <content>
+                        <p>
+                            10 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20130223">19.3.2013/223</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_11v20130223" finlex:originalVersion="@20130223" finlex:originalVersionLabel="19.3.2013/223">
+                    <num>11 §</num>
+                    <heading eId="sec_11v20130223__headingv20130223">Siirtymäsäännös</heading>
+                    <subsection eId="sec_11v20130223__subsec_1v20130223">
+                        <content>
+                            <p>Rajavartiolaitoksen asustetta, joka ei täytä tässä asetuksessa säädettyjä vaatimuksia, saa käyttää virkapukuna 31 päivään joulukuuta 2017 saakka.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <heading>Voimaantulo ja soveltaminen</heading>
+                <content>
+                    <p finlex:vsId="654/2005">Tämä asetus tulee voimaan 1 päivänä syyskuuta 2005.</p>
+                </content>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20060261" name="entryIntoForce">
+                    <heading>6.4.2006/261:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä huhtikuuta 2006.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20100896" name="entryIntoForce">
+                    <heading>22.10.2010/896:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20130223" name="entryIntoForce">
+                    <heading>19.3.2013/223:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 25 päivänä maaliskuuta 2013.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20131282" name="entryIntoForce">
+                    <heading>30.12.2013/1282:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2014.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20181159" name="entryIntoForce">
+                    <heading>19.12.2018/1159:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

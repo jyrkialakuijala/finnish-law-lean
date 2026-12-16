@@ -1,0 +1,456 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1115/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1115"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1115/ajantasa"/>
+                    <FRBRdate date="2001-11-23" name="dateIssued"/>
+                    <FRBRdate date="2001-12-04" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1115"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1115/fin@20021227/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1115/fin@20021227"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1115/ajantasa/2002-12-16/fin"/>
+                    <FRBRdate date="2001-11-23" name="dateIssued"/>
+                    <FRBRdate date="2002-12-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20021227"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1115/fin@20021227/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1115/fin@20021227.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1115/ajantasa/2002-12-16/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-12-04" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1-2; jätetty edelleen voimaan, ks. L 777/1996 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/763">763/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/1227">1227/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2003-01-01">1.1.2003</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää sekä liite 2</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2002/1227/fin@">
+                        <finlex:ref href="corrigenda/sk20021227_1.pdf">1227/2002</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1115/2001</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus elintarvikehuoneistossa työskentelevältä vaadittavasta elintarvikehygieenisestä osaamisesta ja osaamisen testaamisesta (hygieniaosaamisasetus)</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 19 päivänä elokuuta 1994 annetun terveydensuojelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/763#sec_40">(763/1994) 40 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 691/2001:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa säädetään elintarvikehuoneistossa työskentelevältä, helposti pilaantuvia elintarvikkeita siellä käsittelevältä henkilöltä vaadittavasta elintarvikehygieenisestä osaamisesta. Lisäksi asetuksessa säädetään osaamisen testaamisesta, osaamistodistuksesta, osaamistestaajan kelpoisuudesta ja tehtävistä sekä Elintarvikeviraston oikeudesta antaa tarkempia määräyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Elintarvikehygieeninen osaaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Toiminnanharjoittajan on varmistuttava siitä, että elintarvikehuoneistossa työskentelevällä, helposti pilaantuvia elintarvikkeita käsittelevällä henkilöllä on tehtäviensä suorittamisen kannalta riittävät perustiedot mikrobiologiasta, ruokamyrkytyksistä, hygieenisistä työtavoista, henkilökohtaisesta hygieniasta, puhtaanapidosta, omavalvonnasta ja elintarvikehygieniaan liittyvästä lainsäädännöstä. Elintarvikehygieenisen osaamisen asia-alueet on tarkemmin määritelty liitteessä 1.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Toiminnanharjoittajan on osana omavalvontaa pidettävä kirjaa elintarvikehuoneistossa työskentelevien henkilöiden elintarvikehygieenisestä osaamisesta ja esitettävä nämä tiedot pyydettäessä kunnalliselle terveydensuojeluviranomaiselle tai eläimistä saatavien elintarvikkeiden elintarvikehygieniasta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/1195">(1195/1996)</ref>
+                                 mukaiselle laitosta valvovalle viranomaiselle.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Elintarvikehygieenisen osaamisen osoittaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Toiminnanharjoittajan on varmistettava, että elintarvikehuoneistossa työskentelevällä, pakkaamattomia helposti pilaantuvia elintarvikkeita käsittelevällä henkilöllä on 4 §:ssä tarkoitettu osaamistodistus. Todistus on oltava henkilöllä, joka on yhdessä tai useammassa elintarvikehuoneistossa työskennellyt pakkaamattomien helposti pilaantuvien elintarvikkeiden käsittelyä edellyttävissä tehtävissä vähintään kolme kuukautta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Todistus on oltava myös toiminnanharjoittajalla, joka omassa elintarvikehuoneistossaan käsittelee pakkaamattomia helposti pilaantuvia elintarvikkeita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <intro eId="sec_3__subsec_3__intro">
+                            <p>Henkilöllä, joka työskentelee elintarvikehuoneistossa pelkästään</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kassalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valmiiden annosten tarjoilijana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    rangaistusten täytäntöönpanosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_3__sec_5">(39/1889) 3 luvun 5 §:n</ref>
+                                     velvoittamana vankina;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_4v20021227" finlex:originalVersion="@20021227" finlex:originalVersionLabel="16.12.2002/1227">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    asevelvollisuuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1950/452">(452/1950)</ref>
+                                     nojalla varusmiespalvelussa tai aseettomassa palveluksessa, naisten vapaaehtoisesta asepalveluksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/194">(194/1995)</ref>
+                                     mukaisessa asepalvelussa, taikka siviilipalveluslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1991/1723">(1723/1991)</ref>
+                                     tarkoitettuna siviilipalvelusmiehenä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_5v20021227" finlex:originalVersion="@20021227" finlex:originalVersionLabel="16.12.2002/1227">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    sosiaalihuollon asiakkaan asemasta ja oikeuksista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2000/812">(812/2000)</ref>
+                                     tarkoittamana asiakkaana kehitysvammaisten erityishuollosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1977/519">(519/1977)</ref>
+                                     mukaisessa työtoiminnassa taikka vammaisuuden perusteella järjestettävistä palveluista ja tuki toimista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1987/380">(380/1987)</ref>
+                                     tarkoittamassa suojatyössä; tai
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_6v20021227" finlex:originalVersion="@20021227" finlex:originalVersionLabel="16.12.2002/1227">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    yhdyskuntapalvelusta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1996/1055">(1055/1996)</ref>
+                                     tarkoittamana tuomittuna;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_7">
+                            <content>
+                                <p>ei kuitenkaan tarvitse olla osaamistodistusta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Osaamistodistus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Osaamistestaaja myöntää Elintarvikeviraston vahvistaman mallin mukaisen osaamistodistuksen osaamistestin hyväksyttävästi suorittaneelle tai liitteen 2 kohdan 2 mukaisen rinnastettavan koulutuksen suorittaneelle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Osaamistodistuksena pidetään myös liitteen 2 kohdassa 1 mainittua tutkintoa koskevaa tutkintotodistusta tai tällaiseen tutkintoon johtavia opintoja koskevaa opintosuoritusrekisterin otetta, josta ilmenee henkilön suorittaneen hygieniaosaamisvaatimusten mukaiset opinnot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Osaamistestaaja voi pyydettäessä myöntää Elintarvikeviraston vahvistaman mallin mukaisen osaamistodistuksen edellä 2 momentissa tarkoitetulle henkilölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Osaamistesti</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Osaamistestin tarkoituksena on arvioida henkilön elintarvikehygieenisiä perustietoja liitteessä 1 mainituilla asia-alueilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Osaamistestin kysymykset laatii Elintarvikevirasto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Osaamistesti on kirjallinen. Elintarvikevirasto voi yksittäistapauksessa antaa osaamistestaajalle oikeuden järjestää suullinen testi, mikäli kirjalliseen testiin osallistuminen aiheuttaisi testattavalle kohtuuttomia vaikeuksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Osaamistestien ylläpitämisestä ja kehittämisestä vastaa Elintarvikevirasto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Osaamistestaajat</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Elintarvikevirasto pitää luetteloa osaamistestaajista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <intro eId="sec_6__subsec_2__intro">
+                            <p>Luetteloon merkitään hakemuksestaan henkilö, joka</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    täyttää terveydensuojeluasetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/1280#sec_43">(1280/1994) 43 §:n</ref>
+                                     1 tai 2 momentissa mainitut kelpoisuusehdot;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>on kelpoinen korkeakoulun tai Opetushallituksen toimialaan kuuluvan oppilaitoksen elintarvikehygieniaan liittyvän lehtorin tai opettajan virkaan tai toimeen tutkinnon ja aineenhallinnan osalta; taikka</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>suorittamalla 5 §:ssä tarkoitetun testin sekä muun antamansa selvityksen mukaan on kykenevä hoitamaan testaajan tehtäviä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Hakemuksessa on myös selvitettävä, miten osaamistestaaja aikoo täyttää tämän asetuksen 7 ja 8 §:n mukaiset velvoitteet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Merkintä luettelossa on voimassa kolme vuotta. Elintarvikevirasto uudistaa merkinnän, jos hakija on ylläpitänyt taitoaan ottamalla vastaan osaamistestejä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_5v20021227" finlex:originalVersion="@20021227" finlex:originalVersionLabel="16.12.2002/1227">
+                        <content>
+                            <p>Elintarvikevirasto luetteloi osaamistestaajia laajuudessa, joka mahdollistaa osaamistestaajien alueellisesti tasapuolisen saavutettavuuden ja osaamistestaajien riittävän valvonnan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_6">
+                        <content>
+                            <p>Elintarvikevirasto voi poistaa merkinnän määräajan kuluessakin, mikäli osaamistestaajan tämän asetuksen mukaisessa toiminnassa ilmenee olennaisia epäkohtia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_7">
+                        <content>
+                            <p>
+                                Muutoin luetteloon sovelletaan, mitä henkilötietolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/523">(523/1999)</ref>
+                                 säädetään tai sen nojalla määrätään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Osaamistestien järjestäminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Osaamistestaajalla on oikeus järjestää osaamistestejä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Osaamistestaajan käytettävissä tulee olla testien asianmukaisen järjestämisen edellyttämä tila ja välineet sekä testin valvonnan kannalta riittävä henkilöstö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Osaamistestaajan velvollisuudet</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Osaamistestaajan tulee:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>järjestää testitilaisuudet ja tiedottaa niistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>myöntää osaamistodistus siten kuin siitä 4 §:ssä säädetään; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toimittaa Elintarvikevirastolle sen tarvitsemat tiedot testeihin osallistuneista henkilöistä ja annetuista osaamistodistuksista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <intro eId="sec_8__subsec_2__intro">
+                            <p>Testien järjestämisen valvontaa varten osaamistestaajan tulee lisäksi:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ilmoittaa Elintarvikevirastolle 7 §:n 2 momentissa mainituissa edellytyksissä tapahtuneista olennaisista muutoksista; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Elintarvikeviraston tai testiin osallistuneen niin vaatiessa toimittaa testisuoritus tarkistusarvosteluun Elintarvikevirastoon.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tarkemmat määräykset</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Elintarvikevirasto voi antaa tarkempia määräyksiä:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>osaamistestissä käytettävistä muista kuin kotimaisista kielistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>osaamistestin perusteista ja testin laatimisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>osaamistestin hyväksyttävästä suorittamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>osaamistodistuksen sisällöstä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tämän asetuksen liitteessä 2 tarkoitetuista tutkinnoista ja niihin rinnastettavista koulutuksista; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tämän asetuksen 6 §:n 2 momentin 3 kohdassa tarkoitetusta muusta selvityksestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="1115/2001">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2002. Asetuksen 3 §:ää sovelletaan kuitenkin vasta 1 päivästä tammikuuta 2003. Asetuksen voimaantullessa elintarvikehuoneistossa työskentelevän henkilön, joka ei täytä tämän asetuksen mukaista elintarvikehygieenisen osaamisen vaatimusta, tulee hankkia tässä asetuksessa tarkoitettu osaamistodistus 1 päivä tammikuuta 2005 mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voi Elintarvikevirasto aloittaa 7 §:ssä tarkoitetun osaamistestaajien luettelon pitämisen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/4228.pdf">Liitteet 1 ja 2 PDF-tiedostona</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/4466.pdf">Liite 2 (16.12.2002/1227) PDF-tiedostona.</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20021227" name="entryIntoForce">
+                    <heading>16.12.2002/1227:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2003.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

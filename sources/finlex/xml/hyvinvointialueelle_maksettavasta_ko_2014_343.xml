@@ -1,0 +1,198 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/343/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/343"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/343/ajantasa"/>
+                    <FRBRdate date="2014-04-24" name="dateIssued"/>
+                    <FRBRdate date="2014-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="343"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/343/fin@20221060/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/343/fin@20221060"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/343/ajantasa/2022-12-15/fin"/>
+                    <FRBRdate date="2014-04-24" name="dateIssued"/>
+                    <FRBRdate date="2022-12-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20221060"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/343/fin@20221060/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/343/fin@20221060.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/343/ajantasa/2022-12-15/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-04-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-05-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>nimike muutettu A:lla 1087/2019 ja A:lla 1060/2022</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/1060">1060/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-01-01">1.1.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. nimike sekä 1–5 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/1087">1087/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-12-01">1.12.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. nimike ja 1-3 sekä 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1983/361">361/1983</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>343/2014</docNumber>
+                <docTitle>Valtioneuvoston asetus hyvinvointialueelle maksettavasta korvauksesta asiantuntija-avustajan käyttämisestä huoltoriitojen tuomioistuinsovittelussa ja lapsen kuulemisessa tuomioistuimessa</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu A:lla 
+                <ref href="/akn/fi/act/statute/2022/1060">1060/2022</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään lapsen huollosta ja tapaamisoikeudesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1983/361#sec_17d">(361/1983) 17 d §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 315/2014:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20221060" finlex:originalVersion="@20221060" finlex:originalVersionLabel="15.12.2022/1060">
+                    <num>1 §</num>
+                    <subsection eId="sec_1v20221060__subsec_1v20221060">
+                        <content>
+                            <p>
+                                Lapsen huollosta ja tapaamisoikeudesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1983/361#chp_3a">(361/1983) 3 a luvussa</ref>
+                                 tarkoitettujen asiantuntijapalveluiden järjestämisestä vastuussa olevalle hyvinvointialueelle maksetaan asiantuntija-avustajan käyttämisestä huoltoriidan sovitteluistunnossa ja lapsen kuulemisessa tuomioistuimessa lapsen huoltoa tai tapaamisoikeutta koskevassa asiassa 300 euroa istuntopäivältä. Korvaus sisältää asiantuntija-avustajan perehtymisen asiaan ja avustamisen sovitteluistunnossa tai lapsen kuulemisessa tuomioistuimessa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20221060" finlex:originalVersion="@20221060" finlex:originalVersionLabel="15.12.2022/1060">
+                    <num>2 §</num>
+                    <subsection eId="sec_2v20221060__subsec_1v20221060">
+                        <content>
+                            <p>Jos asiantuntija-avustaja suorittaa sovittelijan tai tuomioistuimen kanssa sovittuja, sovitteluun tai lapsen kuulemiseen tuomioistuimessa liittyviä toimenpiteitä istunnon ulkopuolella, hyvinvointialueelle maksetaan siitä korvauksena 40 euroa jokaiselta alkavalta tunnilta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20221060" finlex:originalVersion="@20221060" finlex:originalVersionLabel="15.12.2022/1060">
+                    <num>3 §</num>
+                    <subsection eId="sec_3v20221060__subsec_1v20221060">
+                        <content>
+                            <p>Hyvinvointialueelle sovittelusta ja lapsen kuulemisesta tuomioistuimessa aiheutuvat matka- ja majoituskustannukset sekä asiantuntijalle maksettava päiväraha korvataan valtion matkustussäännön mukaisina.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20221060" finlex:originalVersion="@20221060" finlex:originalVersionLabel="15.12.2022/1060">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v20221060__subsec_1v20221060">
+                        <content>
+                            <p>Tämän asetuksen mukaiset korvaukset eivät sisällä arvonlisäveroa. Jos asiantuntijapalvelun tuottaja on arvonlisäverovelvollinen, hyvinvointialueelle korvataan sen palveluntuottajalle maksama arvonlisäveron osuus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20221060" finlex:originalVersion="@20221060" finlex:originalVersionLabel="15.12.2022/1060">
+                    <num>5 §</num>
+                    <subsection eId="sec_5v20221060__subsec_1v20221060">
+                        <intro eId="sec_5v20221060__subsec_1v20221060__introv20221060">
+                            <p>Sovittelun tai lapsen kuulemisen päätyttyä asiantuntijapalvelun järjestämisestä vastuussa olevan hyvinvointialueen on toimitettava asiantuntijapalvelua käyttäneelle tuomioistuimelle lasku, josta on ilmettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_5v20221060__subsec_1v20221060__para_1v20221060">
+                            <num>1)</num>
+                            <content>
+                                <p>asia, johon korvausvaatimus liittyy;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20221060__subsec_1v20221060__para_2v20221060">
+                            <num>2)</num>
+                            <content>
+                                <p>päiväkohtainen korvaus istuntopäivittäin yksilöitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20221060__subsec_1v20221060__para_3v20221060">
+                            <num>3)</num>
+                            <content>
+                                <p>korvaus istunnon ulkopuolella tehdystä toimenpiteestä, sen peruste ja siihen käytetty tuntimäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20221060__subsec_1v20221060__para_4v20221060">
+                            <num>4)</num>
+                            <content>
+                                <p>kulukorvaukset eriteltyinä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20221060__subsec_1v20221060__para_5v20221060">
+                            <num>5)</num>
+                            <content>
+                                <p>maksatusta varten tarvittavat tiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="343/2014">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2014.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20191087" name="entryIntoForce">
+                    <heading>21.11.2019/1087:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä joulukuuta 2019.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20221060" name="entryIntoForce">
+                    <heading>15.12.2022/1060:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

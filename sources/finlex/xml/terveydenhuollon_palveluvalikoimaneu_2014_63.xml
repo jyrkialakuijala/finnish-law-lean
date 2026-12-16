@@ -1,0 +1,220 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/63/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/63"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/63/ajantasa"/>
+                    <FRBRdate date="2013-12-30" name="dateIssued"/>
+                    <FRBRdate date="2014-01-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="63"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/63/fin@20190995/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/63/fin@20190995"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/63/ajantasa/2019-09-26/fin"/>
+                    <FRBRdate date="2013-12-30" name="dateIssued"/>
+                    <FRBRdate date="2019-09-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20190995"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/63/fin@20190995/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/63/fin@20190995.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/63/ajantasa/2019-09-26/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-01-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-02-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/718">718/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-11-15">15.11.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 ja 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/995">995/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-10-01">1.10.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/1326">1326/2010</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2019/995/fin@">
+                        <finlex:datePublished date="2019-10-01">1.10.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20190995_1.pdf">995/2019</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>63/2014</docNumber>
+                <docTitle>Valtioneuvoston asetus terveydenhuollon palveluvalikoimaneuvostosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään terveydenhuoltolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2010/1326#sec_78a">(1326/2010) 78 a §:n</ref>
+                     5 momentin nojalla, sellaisena kuin se on laissa 1202/2013:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Neuvoston tehtävät</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Sen lisäksi, mitä terveydenhuoltolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2010/1326#sec_78a">(1326/2010) 78 a §:ssä</ref>
+                                 säädetään, terveydenhuollon palveluvalikoimaneuvoston tehtävänä on:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>antaa Kansaneläkelaitoksen ja muiden viranomaisten pyynnöstä lausuntoja palveluvalikoiman soveltamisesta ja sen määrittelyssä käytettävistä periaatteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>osallistua palveluvalikoimaa koskevaan julkiseen keskusteluun ja yhteistyöhön;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>seurata kansainvälistä kehitystä ja osallistua kansainväliseen yhteistyöhön;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käsitellä muut sosiaali- ja terveysministeriön sille osoittamat asiat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Neuvoston toiminta</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Asiat ratkaistaan neuvostossa esittelystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v20170718" finlex:originalVersion="@20170718" finlex:originalVersionLabel="2.11.2017/718">
+                        <content>
+                            <p>Neuvoston on kuultava asiantuntijoita sekä hankittava lausuntoja ja selvityksiä. Neuvosto voi asettaa asioiden valmistelua varten jaostoja, joiden jäseninä voi olla myös neuvostoon kuulumattomia asiantuntijoita. Jaoston puheenjohtajan on oltava neuvoston jäsen tai varajäsen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Neuvosto vahvistaa itselleen vuosittaisen työsuunnitelman sekä luettelon terveydenhuollon palveluvalikoiman määrittelytyöhön osallistuvista pysyvistä ja määräaikaisista asiantuntijoista. Työsuunnitelma ja asiantuntijaluettelo ovat julkisia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Toiminnan järjestäminen</heading>
+                    <subsection eId="sec_3__subsec_1v20190995" finlex:originalVersion="@20190995" finlex:originalVersionLabel="26.9.2019/995">
+                        <content>
+                            <p>Sosiaali- ja terveysministeriö määrää enintään kolme jäsentä neuvoston varapuheenjohtajiksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Neuvostolla on päätoiminen pääsihteeri, joka toimii neuvoston pysyvän sihteeristön päällikkönä. Lisäksi neuvostolla voi olla sivutoimisia sihteereitä, jotka sosiaali- ja terveysministeriö määrää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Neuvosto kokoontuu puheenjohtajan tai hänen estyneenä ollessaan varapuheenjohtajan kutsusta tai silloin, kun vähintään kaksi jäsentä on sitä ilmoittamansa asian käsittelyä varten kirjallisesti pyytänyt. Neuvosto on päätösvaltainen, kun läsnä on puheenjohtajan tai puheenjohtajana toimivan varapuheenjohtajan lisäksi vähintään kymmenen muuta jäsentä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Jos neuvoston jäsen tai varajäsen eroaa tai kuolee kesken toimikauden, sosiaali- ja terveysministeriö määrää jäljellä olevaksi toimikaudeksi hänen tilalleen uuden jäsenen tai varajäsenen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>Työskentelyn järjestämisestä neuvostossa määrätään tarkemmin neuvoston työjärjestyksessä, jonka sosiaali- ja terveysministeriö vahvistaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Palkkiot ja korvaukset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvoston jäsenille ja varajäsenille sekä asiantuntijoille maksettavien palkkioiden ja korvausten perusteista päättää sosiaali- ja terveysministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="63/2014">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2014.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20170718" name="entryIntoForce">
+                    <heading>2.11.2017/718:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 marraskuuta 2017.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190995" name="entryIntoForce">
+                    <heading>26.9.2019/995:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

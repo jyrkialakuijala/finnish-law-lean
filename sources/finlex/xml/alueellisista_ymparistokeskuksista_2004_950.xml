@@ -1,0 +1,300 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/950/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/950"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/950/ajantasa"/>
+                    <FRBRdate date="2004-11-04" name="dateIssued"/>
+                    <FRBRdate date="2004-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="950"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/950/fin@20060902/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/950/fin@20060902"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/950/ajantasa/2006-10-19/fin"/>
+                    <FRBRdate date="2004-11-04" name="dateIssued"/>
+                    <FRBRdate date="2006-10-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20060902"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/950/fin@20060902/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/950/fin@20060902.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/950/ajantasa/2006-10-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2004-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2004</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2004-11-15"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 903/2009 2 §</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/57">57/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/55">55/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2006/902">902/2006</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-11-01">1.11.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 2, 5 ja 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>950/2004</docNumber>
+                <docTitle>Valtioneuvoston asetus alueellisista ympäristökeskuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2010 alkaen. Ks. L valtion aluehallinnon uudistamista koskevan lainsäädännön voimaanpanosta 
+                <ref href="/akn/fi/act/statute-consolidated/2009/903#sec_2">903/2009 2 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty ympäristöministeriön esittelystä, säädetään ympäristöhallinnosta 24 päivänä tammikuuta 1995 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/55#sec_9">(55/1995) 9 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 931/2004:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Toimintayksiköt</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Alueellisen ympäristökeskuksen organisaatio muodostuu toimintayksiköistä, joiden järjestämisestä ja tehtävistä määrätään tarkemmin työjärjestyksessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20060902" finlex:originalVersion="@20060902" finlex:originalVersionLabel="19.10.2006/902">
+                        <content>
+                            <p>Etelä-Savon ympäristökeskuksessa toimiva ympäristöhallinnon palveluyksikkö tuottaa henkilöstö- ja taloushallinnon tukipalveluja sekä muita tukipalveluja ympäristöhallinnon virastoille ympäristöministeriön päätöksen mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Johto ja henkilöstö</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Johtajan lisäksi alueellisessa ympäristökeskuksessa on muuta virkasuhteessa ja työsopimussuhteessa olevaa henkilöstöä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v20060902" finlex:originalVersion="@20060902" finlex:originalVersionLabel="19.10.2006/902">
+                        <content>
+                            <p>Välittömästi ympäristökeskuksen johtajan alaisen toimintayksikön päällikkönä toimii johtajan tehtävään määräämä henkilö. Ympäristöhallinnon palveluyksikön päällikön nimittämisestä säädetään jäljempänä 6 §:n 2 momentissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Johtajan tehtävät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Johtaja johtaa ja kehittää alueellisen ympäristökeskuksen toimintaa sekä vastaa toiminnan tuloksellisuudesta ja tavoitteiden saavuttamisesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Johtaja ratkaisee asiat, jotka koskevat:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>alueellisen ympäristökeskuksen toimintalinjoja ja niihin rinnastettavia muita merkittäviä asioita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminta- ja taloussuunnitelmaa ja talousarvioehdotusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tulostavoitteita ja alueellisen ympäristökeskuksen tulosjohtamista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toimintakertomusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sisäistä valvontaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>muita alueellisen ympäristökeskuksen toiminnan kannalta laajakantoisia ja merkittäviä asioita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Ympäristölupa-asioiden käsittely</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Ympäristölupa-asiat käsitellään ja ratkaistaan erillisessä toimintayksikössä, jolla ei saa olla ympäristölupa-asioiden kanssa ristiriidassa olevia tehtäviä. Ympäristölupa-asioissa ratkaisuvaltaa ei saa siirtää yksikön virkamieheltä ympäristökeskuksen johtajalle tai muulle yksikön ulkopuoliselle virkamiehelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Virkojen kelpoisuusvaatimukset</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Kelpoisuusvaatimuksena on:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>johtajalla ylempi korkeakoulututkinto, perehtyneisyys alueellisen ympäristökeskuksen toimialaan sekä käytännössä osoitettu johtamistaito ja johtamiskokemus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2v20060902" finlex:originalVersion="@20060902" finlex:originalVersionLabel="19.10.2006/902">
+                            <num>2)</num>
+                            <content>
+                                <p>välittömästi johtajan alaisen toimintayksikön päälliköllä ja ympäristöhallinnon palveluyksikön päälliköllä korkeakoulututkinto, perehtyneisyys yksikön tehtäväalaan ja käytännössä osoitettu johtamistaito.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Virkojen täyttäminen ja muun henkilöstön ottaminen</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Johtajan nimittää valtioneuvosto. Ennen esittelyä asiasta on pyydettävä maa- ja metsätalousministeriön lausunto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2v20060902" finlex:originalVersion="@20060902" finlex:originalVersionLabel="19.10.2006/902">
+                        <content>
+                            <p>Ympäristöhallinnon palveluyksikön päällikön nimittää ympäristöministeriö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Muun henkilöstön nimittää tai ottaa johtaja, jollei työjärjestyksessä toisin määrätä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Sijaisuudet</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Ympäristökeskuksen johtajan ollessa estynyt hänen sijaisenaan toimii johtajan määräämä ympäristökeskuksen virkamies. Muista sijaisuuksista määrätään työjärjestyksessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Alueelliset suunnitelmat ja ohjelmat</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Ympäristökeskus osallistuu alueiden kehittämiseen ja Euroopan yhteisön rakennerahastojen tuella toteutettavien suunnitelmien ja ohjelmien valmisteluun ja toimeenpanoon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Valtion edustaminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Ympäristökeskuksen johtajalla tai hänen valtuuttamallaan on oikeus ympäristökeskukselle kuuluvissa asioissa valvoa valtion etua ja oikeutta tuomioistuimissa, muissa viranomaisissa ja toimituksissa sekä käyttää puhevaltaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Jos ympäristökeskuksen toimialaan kuuluvan asian vaikutukset ulottuvat oleellisesti kahden tai useamman ympäristökeskuksen toimialueelle, ministeriö ratkaisee tarvittaessa, mikä ympäristökeskus käyttää puhevaltaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Ympäristökeskus voi toimia valtion puolesta hakijana ympäristölupavirastossa, jos hankkeesta valtiolle aiheutuvat kustannukset kokonaisuutena ovat vähäiset tai jos ympäristökeskus on saanut oikeutuksen hakijana toimimiseen ministeriöltä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="950/2004">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 15 päivänä marraskuuta 2004.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan alueellisista ympäristökeskuksista 24 päivänä tammikuuta 1995 annettu asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/57">(57/1995)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Ympäristökeskuksen palveluksessa oleva henkilö, jolla on asetuksen voimaan tullessa kelpoisuus tehtäväänsä, säilyttää kelpoisuuden tähän tai vastaavaan ympäristökeskuksen tehtävään myös asetuksen tultua voimaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin voidaan ryhtyä ennen asetuksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20060902" name="entryIntoForce">
+                    <heading>19.10.2006/902:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2006.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

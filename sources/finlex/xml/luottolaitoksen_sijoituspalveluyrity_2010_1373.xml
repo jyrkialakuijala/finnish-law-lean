@@ -1,0 +1,507 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1373/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1373"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1373/ajantasa"/>
+                    <FRBRdate date="2010-12-31" name="dateIssued"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1373"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1373/fin@20121023/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1373/fin@20121023"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1373/ajantasa/2012-12-20/fin"/>
+                    <FRBRdate date="2010-12-31" name="dateIssued"/>
+                    <FRBRdate date="2012-12-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20121023"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1373/fin@20121023/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1373/fin@20121023.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1373/ajantasa/2012-12-20/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2010-12-31"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite; kumoutunut, ks. L 610/2014 23 luvun 1 § ja L 622/2014 johtolause</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2007/121">121/2007</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/699">699/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2012/1023">1023/2012</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-01-01">1.1.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2012/1023/fin@">
+                        <finlex:ref href="corrigenda/sk20121023_1.pdf">1023/2012</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2012/1023/swe@">
+                        <finlex:ref href="corrigenda/fs20121023_1.pdf">1023/2012</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2012/1023/fin@">
+                        <finlex:ref href="corrigenda/sk20121023_1.pdf">1023/2012</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1373/2010</docNumber>
+                <docTitle>Valtiovarainministeriön asetus luottolaitoksen ja sijoituspalveluyrityksen sekä rahoitus- ja vakuutusryhmittymän omien varojen vähimmäismäärän ja suuria asiakasriskejä koskevien rajoitusten laskemisesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 15.8.2014 alkaen. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2014/610">610/2014</ref>
+                 23 luvun 1 § ja L 
+                <ref href="/akn/fi/act/statute/2014/622">622/2014</ref>
+                 johtolause.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksellä säädetään luottolaitostoiminnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2007/121#sec_92">(121/2007) 92 §:n</ref>
+                     nojalla sekä rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2004/699#sec_22">(699/2004) 22 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1v20121023" finlex:originalVersion="@20121023" finlex:originalVersionLabel="20.12.2012/1023">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20121023__headingv20121023">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1v20121023__subsec_1v20121023">
+                            <content>
+                                <p>
+                                    Tässä asetuksessa säädetään luottolaitostoiminnasta annetun lain (121/2007, jäljempänä 
+                                    <i>laki</i>) 55 §:ssä säädetyn luottolaitoksen omien varojen vähimmäismäärän ja lain 69 §:ssä säädettyjen asiakasriskejä koskevien rajoitusten laskemisesta sekä rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/699#sec_22">(699/2004) 22 §:ssä</ref>
+                                     säädettyjen asiakasriskejä koskevien rajoitusten laskemisesta. Mitä tässä asetuksessa säädetään luottolaitoksesta, sovelletaan vastaavasti sijoituspalvelulaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2012/747">(747/2012)</ref>
+                                     tarkoitettuun muuhun kuin mainitun lain 6 luvun 2 §:n 2 momentissa tarkoitettuun sijoituspalveluyritykseen.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Tarkemmat määräykset</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Finanssivalvonta voi antaa lain 93 §:n nojalla tarkempia määräyksiä tämän asetuksen soveltamisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Omien varojen vähimmäismäärä</heading>
+                    <section eId="chp_2__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3__heading">Luottoriskin kattamiseksi vaadittavan omien varojen vähimmäismäärän laskemiseen sovellettavat riskikertoimet</heading>
+                        <subsection eId="chp_2__sec_3__subsec_1">
+                            <content>
+                                <p>Käytettäessä lain 58 §:ssä tarkoitettua vakiomenetelmää omien varojen vähimmäismäärän laskemiseen sovelletaan joko kiinteitä riskikertoimia tai ulkoisten luottoluokitusten perusteella määräytyviä riskikertoimia niin kuin tämän asetuksen liitteessä säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_2">
+                            <content>
+                                <p>Ulkoisten luottoluokitusten soveltamista varten Finanssivalvonnan on jaettava kunkin lain 58 §:n 3 momentissa tarkoitetun luottoluokituslaitoksen käyttämät luokitukset tämän asetuksen liitteenä olevasta taulukosta ilmeneviin riskiluokkiin, joiden perusteella sovellettava riskikerroin määräytyy käytettäessä ulkoisia luottoluokituksia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_3">
+                            <content>
+                                <p>Varoihin ja taseen ulkopuolisiin sitoumuksiin, joihin ei sovelleta liitteen mukaisesti määräytyvää riskikerrointa, sovelletaan 100 prosentin riskikerrointa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Riskikertoimia koskevat poikkeukset</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>
+                                    Sovellettaessa lain 55 §:n 1 momenttia 0 prosentin riskikerrointa saadaan, poiketen siitä, mitä jäljempänä tässä asetuksessa säädetään, soveltaa 2 momentissa säädetyin edellytyksin saamisiin ja taseen ulkopuolisiin sitoumuksiin, joiden vastapuolena on luottolaitoksen kanssa samaan konsolidointiryhmään kuuluva suomalainen yritys taikka, jos luottolaitos kuuluu talletuspankkien yhteenliittymään, sen keskusyhteisö, toinen jäsenluottolaitos tai niiden suomalainen tytäryritys. Mitä tässä momentissa sanotaan luottolaitoksen kanssa samaan konsolidointiryhmään kuuluvasta yrityksestä, sovelletaan vastaavasti luottolaitoksen kanssa samaan rahoitus- ja vakuutusryhmittymään kuuluvaan luottolaitokseen ja sijoituspalveluyritykseen, jos rahoitus- ja vakuutusryhmittymän vakavaraisuus lasketaan valtioneuvoston asetuksen 1193/2004 liitteen 1 mukaisesti. Mitä tässä momentissa sanotaan konsolidointiryhmästä, ei sovelleta konsolidointiryhmään, jonka emoyritys sijaitsee muussa kuin Euroopan talousalueeseen kuuluvassa valtiossa (<i>ETA-valtio</i>).
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitetun riskikertoimen soveltamisen edellytyksenä on sen lisäksi, mitä 1 momentissa säädetään, että luottolaitokseen ja sen vastapuoleen sovelletaan yhtenäisiä riskien arviointi-, mittaamis- ja valvontaperiaatteita ja että omien varojen siirrolle tai velkojen takaisinmaksulle vastapuolelta luottolaitokselle ei ole ennakoitavissa olevia käytännöllisiä tai oikeudellisia esteitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Taseen ulkopuolisiin sitoumuksiin sovellettavat luottovasta-arvot</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>Lain 58 §:n 2 momentissa tarkoitettujen luottovasta-arvojen määräämistä varten taseen ulkopuoliset sitoumukset, jaetaan seuraaviin ryhmiin:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <intro eId="chp_2__sec_5__subsec_1__para_1__intro">
+                                    <p>I ryhmä (täysi riski):</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_1__subpara_1">
+                                    <content>
+                                        <p>Takaussitoumukset, luottojohdannaissopimukset ja muut suorat luoton vastineet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_1__subpara_2">
+                                    <content>
+                                        <p>Varojen termiiniostot</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_1__subpara_3">
+                                    <content>
+                                        <p>Talletuksentekosopimukset</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_1__subpara_4">
+                                    <content>
+                                        <p>Myydyt arvopaperit, joihin liittyy takaisinmyyntioptio</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_1__subpara_5">
+                                    <content>
+                                        <p>Muut niihin rinnastettavat sitoumukset</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <intro eId="chp_2__sec_5__subsec_1__para_2__intro">
+                                    <p>II ryhmä (keskisuuri riski):</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_2__subpara_1">
+                                    <content>
+                                        <p>Urakka-, toimitus- ja vientitakuusitoumukset</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_2__subpara_2">
+                                    <content>
+                                        <p>Merkintäsitoumukset ja niihin liittyvät lisäluottojärjestelyt</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_2__subpara_3">
+                                    <content>
+                                        <p>Sitovat luottolupaukset ja -järjestelyt, joiden alkuperäinen voimassaoloaika on yli vuoden</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_2__subpara_4">
+                                    <content>
+                                        <p>Muut niihin rinnastettavat sitoumukset</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_3">
+                                <intro eId="chp_2__sec_5__subsec_1__para_3__intro">
+                                    <p>III ryhmä (pieni riski):</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_3__subpara_1">
+                                    <content>
+                                        <p>Remburssit ja muut lyhytaikaisiin kauppatapahtumiin liittyvät sitoumukset</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_3__subpara_2">
+                                    <content>
+                                        <p>Sitovat luottolupaukset, joiden alkuperäinen voimassaoloaika on enintään vuosi</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_4">
+                                <intro eId="chp_2__sec_5__subsec_1__para_4__intro">
+                                    <p>IV ryhmä (erittäin pieni riski):</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_4__subpara_1">
+                                    <content>
+                                        <p>Ehdoitta irtisanottavissa olevat luottolupaukset</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_5__subsec_1__para_4__subpara_2">
+                                    <content>
+                                        <p>Sitoumuksen luottovasta-arvo lasketaan kertomalla sitoumuksen nimellisarvo, tai milloin sitoumus koskee arvopaperin hankkimista, arvopaperin markkina-arvo ryhmässä I kertoimella 1, ryhmässä II kertoimella 0,5 ja ryhmässä III kertoimella 0,2. Ryhmään IV kuuluvien sitoumusten luottovasta-arvo on 0.</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Sisäisten luottoluokitusten menetelmän soveltaminen</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Jos luottolaitos on lain 59 §:n 1 momentin nojalla saanut luvan laskea valtioihin ja keskuspankkeihin, luottolaitoksiin ja yrityksiin kohdistuvan luottoriskin kattamiseksi vaadittavan omien varojen vaatimuksen soveltaen omia tappio-osuus- tai luottovasta-arvokertoimia, juoksuaika lasketaan soveltaen direktiivin liitteen VII osan 2 kohtia 13 ja 15. Muussa tapauksessa sovelletaan mainitun liitteen ja osan kohtaa 12.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Käytettäessä lain 59 §:n 1 momentissa tarkoitettua menetelmää julkisyhteisö sekä vähittäissaamisen vastapuoli saamisryhmästä riippumatta katsotaan maksukyvyttömäksi, kun saaminen on ollut erääntyneenä 90 päivää tai, jos vastapuolena on toisessa Euroopan talousalueeseen kuuluvassa valtiossa oleva asiakas, kun saamisen pääoma tai korko on ollut maksamatta asiakkaan kotivaltion lainsäädännössä säädetyn ajan, kuitenkin enintään 180 päivää.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_3">
+                            <content>
+                                <p>Lain 59 §:n 1 momentissa tarkoitettu lupa voidaan myöntää luottolaitokselle, joka ei käytä omia tappio-osuus- ja luottovasta-arvokerroinestimaatteja valtioihin, keskuspankkeihin luottolaitoksiin ja yrityksiin, jos luottolaitoksen käytettävissä on mainitussa pykälässä tarkoitettujen menetelmien soveltamisen edellytyksenä olevat tiedot vähintään kahden vuoden ajalta. Luvan ehdoksi on asetettava, että luvan myöntämistä seuraavan vuoden kuluttua luottolaitoksen käytettävissä on tiedot kolmelta vuodelta, sitä seuraavan vuoden kuluttua neljältä vuodelta ja sen jälkeen viideltä vuodelta. Luvan ehtona on, että direktiivin VII liitteen 4 osan 49, 54 ja 63 kappaleen edellyttämä varovaisuus lyhyttä ajanjaksoa koskevien tietojen soveltamisessa on otettu huomioon riittävällä tavalla riskiparametrien määrittämisessä. Lisäksi käytettävien tietoja tulee olla niin pitkältä ajalta, että voidaan varmistua siitä, että omia varoja koskeva laskelma on riittävän luotettava.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Luottoriskin vähentämismenetelmien soveltaminen</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Sovellettaessa lain 60 §:ää noudatetaan sen lisäksi, mitä direktiivin 90–93 artiklassa ja VIII liitteessä määrätään, mitä jäljempänä tässä pykälässä säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>
+                                    Asuinkiinteistövakuus saadaan ottaa huomioon luottoriskiä vähentävänä sen estämättä, että velallisen maksukyky riippuu vakuuden tuotosta. Asuinkiinteistövakuudella tarkoitetaan tätä asetusta sovellettaessa pääasiassa asumiskäyttöön tarkoitettuun, maakaaren 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/540#chp_16__sec_1">(540/1995) 16 luvun 1 §:n</ref>
+                                     tai 19 luvun 1 §:n mukaan kiinnityskelpoiseen kohteeseen vahvistettuja kiinnityksiä ja asunto-osakeyhtiölain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/1599#chp_1__sec_2">(1599/2009) 1 luvun 2 §:ssä</ref>
+                                     tarkoitetun osakeyhtiön osakkeita, osuuksia ja asumisoikeuksia.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Liikekiinteistövakuus saadaan ottaa huomioon luottoriskiä vähentävänä ainoastaan käytettäessä lain 59 §:n 1 momentissa tarkoitettuja sisäisten luottoluokitusten menetelmiä ja edellyttäen, että velallisen maksukyky ei olennaisesti riipu kiinteistövakuuden tuotosta. Edellä sanotun estämättä liikekiinteistövakuus, joka sijaitsee toisessa ETA-valtiossa, saadaan ottaa huomioon soveltaen mainitussa valtiossa voimassa olevia säännöksiä. Keskinäisten kiinteistöyhtiöiden osakkeet ja osuudet saadaan rinnastaa asunto-osakeyhtiöiden osakkeisiin ja osuuksiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_4">
+                            <content>
+                                <p>Käytettäessä lain 59 §:n 1 momentissa tarkoitettua sisäisen luottoluokituksen menetelmää myös vakuutena olevat saamiset sekä panttioikeuden kohteena olevat muutkin esineet kuin kiinteistöt, arvopaperit, saamiset, käteinen raha ja kulta saadaan ottaa huomioon luottoriskiä vähentävänä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_5">
+                            <content>
+                                <p>Käytettäessä sisäisten luottoluokitusten menetelmää tappio-osuuden laskemiseen ei sovelleta, mitä direktiivin VIII liitteen 3 osan 74 kappaleessa säädetään. Myöskään mainitun osan 72 kappaleessa tarkoitettua määräaikaista poikkeusta, joka koskee pääsääntöä alhaisempia tappio-osuuksia, ei sovelleta, lukuun ottamatta mainitun kappaleen toisen alakappaleen kohdassa b tarkoitettuja kone- ja laiteleasingsopimuksia. Edellä sanotun estämättä vakuus, joka sijaitsee toisessa ETA-valtiossa, saadaan ottaa huomioon soveltaen mainitussa valtiossa voimassa olevia säännöksiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_6">
+                            <content>
+                                <p>Takaukset ja niihin rinnastettavat sitoumukset, jotka ETA-valtio tai sen keskuspankki on antanut sen kansallisen valuutan määräiselle ja kansallisessa valuutassa rahoitetulle saamiselle, rinnastetaan kyseiseltä valtiolta oleviin saamisiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Kaupankäyntivarastoon liittyvien riskien kattamiseksi vaadittavien omien varojen vähimmäismäärän laskeminen</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Laskettaessa lain 64 §:n 1 momentissa tarkoitettujen kaupankäyntivarastoon liittyvien riskien kattamiseksi vaadittavaa omien varojen vähimmäismäärää kansallisen valuutan määräisiin, kansallisella valuutalla rahoitettuihin saamisiin ETA-valtiolta ja sen keskuspankilta sovelletaan riskikerrointa 0.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Tämän asetuksen liitteen kohdassa 21 tarkoitetut katetut joukkolainat, joihin sovelletaan mainitun kohdan mukaista alennettua riskikerrointa, saadaan ottaa vastaavalla tavalla huomioon laskettaessa lain 64 §:n 1 momentin 2 kohdassa tarkoitetun kaupankäyntivaraston erityisriskin kattamiseksi vaadittavaa omien varojen määrää. Tätä momenttia sovellettaessa joukkolainan jäljellä oleva juoksuaika otetaan huomioon laskettaessa erityisriskin kattamiseksi vaadittavaa omien varojen vähimmäismäärää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Asiakasriskit</heading>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Suurille asiakasriskeille asetettujen rajojen ulkopuolelle jäävät asiakasriskit</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <intro eId="chp_3__sec_9__subsec_1__intro">
+                                <p>Asiakasriskeihin ei lueta lain 69 §:ää ja rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 22 §:ää sovellettaessa</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>asiakasriskejä, joiden vastapuoleen sovelletaan asetuksen liitteen mukaan 0 prosentin riskikerrointa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>luottolaitosten liikkeeseen laskemia, tämän asetuksen liitteen I osan kohdassa 21 tarkoitettuja katettuja joukkolainoja 90 prosenttiin asti niiden nimellisarvosta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_3">
+                                <num>3)</num>
+                                <intro eId="chp_3__sec_9__subsec_1__para_3__intro">
+                                    <p>asiakasriskejä, jotka kohdistuvat luottolaitoksen 2 momentissa tarkoitettuun keskusluottolaitokseen tai keskusluottolaitoksen kanssa samaan lain 16 §:ssä tarkoitettuun konsolidointiryhmään kuuluvaan toiseen luottolaitokseen, seuraavin edellytyksin:</p>
+                                </intro>
+                                <subparagraph eId="chp_3__sec_9__subsec_1__para_3__subpara_a">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>luottolaitos on lain 7 luvussa tarkoitetun vakuusrahaston sekä vakuusrahaston jäsenenä olevia luottolaitoksia yhteisesti edustavan yhdistyksen tai yhteisön jäsen;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_3__sec_9__subsec_1__para_3__subpara_b">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>luottolaitoksen säännöistä tai yhtiöjärjestyksestä käy ilmi, minkä a kohdassa tarkoitetun vakuusrahaston ja yhdistyksen tai yhteisön jäsen luottolaitos on; lisäksi säännöistä tulee ilmetä, että luottolaitoksen keskusluottolaitoksena toimii edellä mainitun vakuusrahaston, yhdistyksen tai yhteisön hyväksymä keskusluottolaitos;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_3__sec_9__subsec_1__para_3__subpara_c">
+                                    <num>c)</num>
+                                    <content>
+                                        <p>asiakasriski perustuu keskusluottolaitoksen tai keskusluottolaitoksen kanssa samaan lain 16 §:ssä tarkoitettuun konsolidointiryhmään kuuluvan toisen luottolaitoksen 2 momentissa tarkoitettuun tehtävään;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_3__sec_9__subsec_1__para_3__subpara_d">
+                                    <num>d)</num>
+                                    <content>
+                                        <p>vakuusrahaston sääntöjen mukaan vakuusrahasto sitoutuu antamaan lain 7 luvussa säädetyin edellytyksin tukea tässä kohdassa tarkoitetuista, säännöissä tarkemmin yksilöidyistä asiakasriskeistä aiheutuvien tappioiden kattamiseksi, jos se on välttämätöntä jäsenluottolaitoksen toiminnan turvaamiseksi;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>emission järjestämisestä tai muusta yritysjärjestelyihin liittyvästä neuvontapalvelusta asiakkaan kanssa sovittua kertaluonteista palkkiosaamista, joka erääntyy viimeistään 10 pankkipäivän kuluttua laskun lähettämisestä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>saamisia muulta kuin 1 kohdassa tarkoitetulta keskuspankilta, jotka perustuvat keskuspankkiin sen kotivaltion valuutassa tehtyyn kassavarantotalletukseen.</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>5 §:n 1 momentin IV ryhmässä tarkoitettuja sitoumuksia, jos sitoumuksen ehtojen mukaan siitä ei aiheudu suoritusvelvollisuutta, joka voi johtaa lain 69 §:ssä tai rahoitus- ja vakuutusryhmittymien valvonnasta annetun lain 22 §:ssä säädettyjen rajojen ylitykseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>
+                                        vakuutusyhtiön myöntämää asuntokauppalain 
+                                        <ref href="/akn/fi/act/statute-consolidated/1994/843#sec_19">(843/1994) 19 §:ssä</ref>
+                                         tarkoitettua vakuutusta.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_2">
+                            <intro eId="chp_3__sec_9__subsec_2__intro">
+                                <p>Edellä 1 momentin 3 kohdassa tarkoitettuna keskusluottolaitoksena pidetään luottolaitosta, joka täyttää seuraavat edellytykset:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_9__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>keskusluottolaitos hoitaa, yksin tai yhdessä samaan lain 16 §:ssä tarkoitettuun konsolidointiryhmään kuuluvan toisen luottolaitoksen kanssa, kaikkien samaan lain 7 luvussa tarkoitettuun vakuusrahastoon kuuluvien luottolaitosten puolesta tehtäviä, jotka perustuvat näiden luottolaitosten, niiden yhteisen vakuusrahaston tai niitä yhteisesti edustavan yhdistyksen tai yhteisön sääntöihin tai yhtiöjärjestykseen taikka niiden välillä tehtyyn kirjalliseen sopimukseen; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>keskusluottolaitoksen säännöistä tai yhtiöjärjestyksestä käy ilmi mihin vakuusrahastoon kuuluvien luottolaitosten yhteisenä keskusluottolaitoksena se toimii.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_3">
+                            <content>
+                                <p>
+                                    Talletuspankkien yhteenliittymästä annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/599">(599/2010)</ref>
+                                     tarkoitetun yhteenliittymän jäsenluottolaitoksen asiakasriskiin, joka perustuu yhteenliittymään kuuluvien jäsenluottolaitosten maksuvalmiuden keskitettyyn hoitamiseen yhteenliittymässä ja kohdistuu yhteenliittymän ulkopuoliseen luottolaitokseen, saadaan keskusyhteisön suostumuksella jättää kokonaan tai osittain soveltamatta, mitä mainitun lain 21 §:n 3 momentissa säädetään asiakasriskiä koskevista rajoituksista. Keskusyhteisön suostumukseen sovelletaan, mitä mainitun pykälän 1 momentissa säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_4">
+                            <content>
+                                <p>Sen lisäksi, mitä edellä tässä pykälässä säädetään, Finanssivalvonta voi luottolaitoksen hakemuksesta myöntää luottolaitokselle luvan jättää lukematta sen asiakasriskeihin luottolaitosdirektiivin 2006/48/EY 113 artiklan 4 kohdan f alakohdassa tarkoitetut erät.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4" finlex:entryIntoForce="true" finlex:vsId="1373/2010">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Voimaantulo- ja siirtymäsäännökset</heading>
+                    <section eId="chp_4__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_4__sec_10__heading">Voimaantulo</heading>
+                        <subsection eId="chp_4__sec_10__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 31 päivänä joulukuuta 2010.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_4__sec_11__heading">Siirtymäsäännös</heading>
+                        <subsection eId="chp_4__sec_11__subsec_1">
+                            <content>
+                                <p>Luottolaitos saa 9 §:n 1 momentin 3 kohdassa säädetyn estämättä soveltaa kohdassa tarkoitettuihin asiakasriskeihin tämän asetuksen voimaan tullessa voimassa olleita säännöksiä vuoden 2011 loppuun asti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5908.pdf">Liite PDF-tiedostona</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20121023" name="entryIntoForce">
+                    <heading>20.12.2012/1023:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2013.</p>
+                        <block eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                            Direktiiviviittaus 
+                            <ref href="/akn/fi/act/statute/2012/1023">(1023/2012)</ref>
+                             on poistettu oikaisuna.
+                        </block>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

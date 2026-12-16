@@ -1,0 +1,651 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/130/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/130"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/130/ajantasa"/>
+                    <FRBRdate date="2001-02-15" name="dateIssued"/>
+                    <FRBRdate date="2001-02-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="130"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/130/fin@20130175/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/130/fin@20130175"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/130/ajantasa/2013-02-27/fin"/>
+                    <FRBRdate date="2001-02-15" name="dateIssued"/>
+                    <FRBRdate date="2013-02-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20130175"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/130/fin@20130175/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/130/fin@20130175.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/130/ajantasa/2013-02-27/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-02-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Asunto" value="/akn/ontology/concept/statute-keyword.1177"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kuluttajansuoja" value="/akn/ontology/concept/statute-keyword.2190"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2001-05-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1983/847">847/1983</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1978/38">38/1978</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/175">175/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-06-01">1.6.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2, 3 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/795">795/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2009-01-01">1.1.2009</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>130/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus asuntojen markkinoinnissa annettavista tiedoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti, joka on tehty oikeusministeriön esittelystä,</p>
+                <p>
+                    <i>säädetään</i>
+                     20 päivänä tammikuuta 1978 annetun kuluttajansuojalain 
+                    <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_2__sec_6">(38/1978) 2 luvun 6 §:n</ref>
+                     1 ja 2 kohdan nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Soveltamisala</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään, mitä tietoja elinkeinonharjoittajan on annettava markkinoidessaan kiinteistöä tai sen osaa, rakennusta tai huoneistoa asumistarkoitukseen tai vastaista asumiskäyttöä varten (<i>asunto</i>) kuluttajille.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Tätä asetusta ei sovelleta kuluttajansuojalain 
+                                <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_10">(38/1978) 10 luvussa</ref>
+                                 tarkoitettujen aikaosuusasuntojen markkinointiin.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Ilmoittaminen</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Ilmoitettaessa myytävästä asunnosta lehti-ilmoituksessa, kuluttajille jaettavassa tai kuluttajien saatavilla olevassa mainoksessa taikka muulla vastaavalla tavalla on ilmoituksesta käytävä ilmi ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asunnon tyyppi, kuten pientalo-, kerrostalo- tai vapaa-ajan asunto taikka rakentamaton maa-alue;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>asunnon sijaintikunta sekä kylä, kaupunginosa tai muu asunnon sijaintia vastaavalla tavalla tarkemmin ilmaiseva tieto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>asumiskäyttöön myytävästä rakennuksesta ja huoneistosta asuintilojen pinta-ala ja huoneluku sekä rakentamattomasta maa-alueesta ja vapaa-ajan asunnosta maa-alueen pinta-ala;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>suunnitteilla tai rakenteilla olevan asunnon arvioitu valmistumisaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>markkinoinnista vastaavan elinkeinonharjoittajan nimi ja yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Sen lisäksi, mitä 1 momentissa säädetään, on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>osaomistusasunnosta ensi vaiheessa myytävän osuuden suuruus ja hinta, onko loppuosuus mahdollista myöhemmin ostaa sekä asunnon käyttöoikeudesta perittävät maksut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>asumisoikeusasunnosta asumisoikeusmaksu ja käyttövastike;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>muusta myytävästä asunnosta myyntihinta sekä velaton hinta, jos se poikkeaa myyntihinnasta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Osaomistusasunnolla tarkoitetaan asuntoa, jonka hallinnan saaminen edellyttää osakkeiden tai osuuksien osan ostamista ja vuokra- tai muun sopimuksen tekemistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4v20130175" finlex:originalVersion="@20130175" finlex:originalVersionLabel="27.2.2013/175">
+                        <content>
+                            <p>
+                                Rakennuksen energiatodistuksesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/50">(50/2013)</ref>
+                                 säädetään rakennuksen energiatehokkuutta kuvaavan tunnuksen mainitsemisesta ilmoituksessa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Ilmoitettaessa vuokrattavasta asunnosta 2 §:n 1 momentissa mainitulla tavalla ilmoituksesta on käytävä ilmi ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asunnon sijainti, tyyppi ja huoneluku sekä vuokralaisen yksinomaisessa käytössä olevien asuintilojen pinta-ala;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vuokra sekä mahdollinen ennakkovuokra ja vakuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>määräaikaisen vuokrasopimuksen kesto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>markkinoinnista vastaavan elinkeinonharjoittajan nimi ja yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2v20130175" finlex:originalVersion="@20130175" finlex:originalVersionLabel="27.2.2013/175">
+                        <content>
+                            <p>Rakennuksen energiatodistuksesta annetussa laissa säädetään rakennuksen energiatehokkuutta kuvaavan tunnuksen mainitsemisesta ilmoituksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Jos asunto on keskeneräinen tai sen varustus on olennaisesti puutteellinen siihen verrattuna, mitä vastaavanlaiseen asuntoon samalla paikkakunnalla tavanmukaisesti kuuluu, ilmoituksessa on mainittava siitä. Jos asunto on vuokrattu taikka jos myytävänä oleva pientaloasunto tai vapaa-ajan asunto on vuokramaalla, myös siitä on mainittava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Esittely</crossHeading>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>
+                                Kun kuluttajille annetaan tilaisuus tutustua asuntoon joko asunnossa tai muualla (<i>esittely</i>), nähtävänä on oltava esite asunnosta. Esitteeksi asunnosta katsotaan myös yhdistelmä, jossa yhtenä tai useampana luettelona esitetään tiedot useasta samanaikaisesti markkinoitavasta asunnosta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v20130175" finlex:originalVersion="@20130175" finlex:originalVersionLabel="27.2.2013/175">
+                        <content>
+                            <p>Esittelyssä on oltava nähtävillä rakennuksen energiatodistus, jos se on asetettava nähtäville rakennuksen energiatodistuksesta annetun lain nojalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Myytävää asuntoa koskevassa esitteessä on mainittava ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asunnon tyyppi, kuten pientalo-, kerrostalo- tai vapaa-ajan asunto taikka rakentamaton maa-alue;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>onko myytävänä kiinteistö, kiinteistön määräosa tai määräala, vuokramaalla oleva rakennus, asunnon hallintaan oikeuttavat osakkeet tai osuudet, osaomistusasunto vai asumisoikeusasunto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>miten asunto vapautuu ostajan käyttöön tai mikä on asunnon arvioitu valmistumisaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>asuinalueen kaavoitustilanne ja viranomainen, jolta voi saada siitä lisätietoja, jollei näiden mainitsemista voida asunnon sijainti huomioon ottaen pitää tarpeettomana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>keskeiset liikenneyhteydet ja alueen palvelut, jollei näiden mainitsemista asunnon sijainti huomioon ottaen voida pitää tarpeettomana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>2 §:n 2 momentissa mainitut hintatiedot ja suunnitteilla tai rakenteilla olevan asunnon maksuaikataulu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>markkinoinnista vastaavan elinkeinonharjoittajan nimi ja yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Kiinteistöä tai sen osaa taikka vuokramaalla olevaa rakennusta myytäessä esitteessä on 6 §:ssä säädetyn lisäksi mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <intro eId="sec_7__subsec_1__para_1__intro">
+                                <p>maa-alueesta</p>
+                            </intro>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>sijaintikunta sekä kaupunginosa tai kylä, kiinteistötunnus ja lähiosoite;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>pinta-ala;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>rakennusoikeus;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>alueella sijaitsevat rakennukset ja rakennelmat;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>alueen käyttöä tai luovutusta koskevat rajoitukset sekä vuokramaasta vuokranantaja, jäljellä oleva vuokra-aika, vuokran suuruus ja vuokraoikeuden siirtoa koskevat rajoitukset;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_1__subpara_f">
+                                <num>f)</num>
+                                <content>
+                                    <p>kiinnitykset, ostajan maksettaviksi tulevat maksut sekä muut rasitukset ja rasitteet;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <intro eId="sec_7__subsec_1__para_2__intro">
+                                <p>asumiskäyttöön myytävästä rakennuksesta</p>
+                            </intro>
+                            <subparagraph eId="sec_7__subsec_1__para_2__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>käyttöönottovuosi tai, jollei se ole selvitettävissä, arvio siitä;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_2__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>pääasiallinen rakennusmateriaali, kattotyyppi ja katon päällystemateriaali;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_2__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>lämmitysjärjestelmä;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_2__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>huoneluku ja pinta-ala eriteltyinä asuintiloihin ja muihin tiloihin;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_7__subsec_1__para_2__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>jos rakennus myydään vakituiseen asumiskäyttöön, keskimääräiset lämmityskustannukset tai sähkölämmitteisestä rakennuksesta keskimääräiset kustannukset kokonaissähkönkulutuksesta taikka, jos kyseessä on suunnitteilla tai rakenteilla oleva rakennus, arvio niistä.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <intro eId="sec_7__subsec_2__intro">
+                            <p>Esittelyssä on oltava nähtävinä:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kartta ja selvitys myytävän alueen rajoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>maa-alueen vuokrasopimus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>suunnitteilla tai rakenteilla olevan rakennuksen kalusteita, varusteita ja pinnoitteita koskeva seloste;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>asumiskäyttöön myytävän rakennuksen pohjapiirros.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Asunnon hallintaan oikeuttavia osakkeita tai osuuksia, osaomistusasuntoa tai asumisoikeusasuntoa myytäessä esitteessä on 6 §:ssä säädetyn lisäksi mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asunnon osoite ja kerrostaloasunnosta asuinkerros;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yhteisön nimi ja myytävinä olevien osakkeiden tai osuuksien numerot tai muut yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>isännöitsijän tai muun vastaavassa asemassa olevan henkilön nimi ja yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>asunnon huoneluku sekä pinta-alat eriteltyinä asuintiloihin ja muihin tiloihin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yhteisön hallitseman maa-alueen pinta-ala ja vuokramaasta vuokranantajan nimi, jäljellä oleva vuokra-aika ja vuokran suuruus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>rakennuksen käyttöönottovuosi tai, jollei se ole selvitettävissä, arvio siitä, kerrosluku, pääasiallinen rakennusmateriaali ja lämmitysjärjestelmä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>pientaloasunnosta kattotyyppi ja katon päällystemateriaali;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>yhteisön kaikkien huoneistojen lukumäärä ja muut tilat sekä asuinhuoneistojen ja liikehuoneistojen pinta-alat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>yhteisölle kuuluvat asukkaiden käytössä olevat pysäköintitilat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>yhteisöllä tai sen osakkaalla oleva oikeus lunastaa uudelle omistajalle siirtyvä osake tai osuus ja muut asunnon käyttöä tai luovutusta koskevat rajoitukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>onko ostajalla mahdollisuus myöhemmin ostaa loppuosa osaomistusasunnosta ja loppuosan hinta tai sen määräytymisperusteet sekä muut kaupan keskeiset ehdot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>asumiskustannukset, kuten vastikkeet, vesimaksut ja muut asunnon käytöstä perittävät korvaukset, taikka, jos esitellään suunnitteilla tai rakenteilla olevaa asuntoa, arvio niistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>asunnon osalle tuleva osuus yhteisön veloista ja mahdollisuus maksaa tämä osuus pois;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>yhteisön velvoitteet, jotka voivat myöhemmin aiheuttaa ostajalle kustannuksia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>yhteisön päättämät tai muutoin varmuudella tiedossa olevat rakennuksen tai kiinteistön huomattavat korjaukset ja perusparannukset sekä arvio niiden toteuttamisajankohdasta ja niistä ostajalle aiheutuvista kustannuksista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <intro eId="sec_8__subsec_2__intro">
+                            <p>Esittelyssä on oltava nähtävinä:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>yhtiöjärjestys taikka osuuskunnan tai asumisoikeusyhdistyksen säännöt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yhteisön viimeinen tilinpäätös sekä yhteisön taloudellisen aseman arvioimiseksi mahdollisesti tarvittavat muut selvitykset taikka, jos esitellään suunnitteilla tai rakenteilla olevaa asuntoa, yhteisön taloussuunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>suunnitteilla tai rakenteilla olevan asunnon rakennustapaseloste;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>asunnon pohjapiirros;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>jos asunnon hallintaan saanti edellyttää kauppakirjan lisäksi muita sopimuksia, malli sopimuksista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Vuokrattavaa asuntoa koskevassa esitteessä on mainittava 3 §:ssä säädetyn lisäksi ainakin seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vuokrasuhteen tyyppi, jos kyseessä on alivuokrasuhde tai jälleenvuokrasuhde;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>miten asunto vapautuu vuokralaisen hallintaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vuokralaisen käytettävissä olevat asunnon ulkopuoliset tilat, kuten pesutupa ja sauna;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>keskeiset liikenneyhteydet ja alueen palvelut, jollei näiden mainitsemista voida asunnon sijainti huomioon ottaen pitää tarpeettomana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yhteisön päättämät tai muutoin varmuudella tiedossa olevat rakennuksen tai kiinteistön huomattavat korjaukset ja perusparannukset sekä arvio niiden toteuttamisajankohdasta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Jos asunto poikkeaa olennaisesti siitä, mitä kuluttajalla on kohtuudella aihetta olettaa, on esitteessä mainittava siitä. Tällainen tieto on annettava erityisesti, jos vakituiseen asumiskäyttöön tarkoitetussa asunnossa ei ole vesijohtoa, viemäriä, keskuslämmitystä, sähköä tai muuta siihen verrattavaa perusvarustusta, joka vastaavanlaiseen asuntoon samalla paikkakunnalla tavanomaisesti kuuluu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Jos elinkeinonharjoittaja markkinoidessaan suunnitteilla tai rakenteilla olevaa asuntoa varaa itselleen mahdollisuuden muuttaa asunnon ominaisuuksia taikka kauppakirjan tai muun markkinoitavaa asuntoa koskevan sopimuksen ehtoja, esitteessä on näkyvästi mainittava siitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4" finlex:entryIntoForce="true" finlex:vsId="130/2001">Voimaantulo</crossHeading>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="130/2001">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2001.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan asuntojen markkinoinnissa annettavista tiedoista 18 päivänä marraskuuta 1983 annettu asetus 
+                                <ref href="/akn/fi/act/statute/1983/847">(847/1983)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20080795" name="entryIntoForce">
+                    <heading>4.12.2008/795:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2009.</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi  2002/91/EY (32002L0091); EUVL N:o L 1, 4.1.2003, s. 65</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20130175" name="entryIntoForce">
+                    <heading>27.2.2013/175:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2013.</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2010/31/EU  (32010L0031); EUVL N:o L 153, 18.6.2010, s.13</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

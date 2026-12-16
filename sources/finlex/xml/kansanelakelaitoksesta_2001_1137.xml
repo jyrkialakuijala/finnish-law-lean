@@ -1,0 +1,203 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1137/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1137"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1137/ajantasa"/>
+                    <FRBRdate date="2001-11-29" name="dateIssued"/>
+                    <FRBRdate date="2001-12-05" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1137"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1137/fin@20180461/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1137/fin@20180461"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1137/ajantasa/2018-06-13/fin"/>
+                    <FRBRdate date="2001-11-29" name="dateIssued"/>
+                    <FRBRdate date="2018-06-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20180461"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1137/fin@20180461/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1137/fin@20180461.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1137/ajantasa/2018-06-13/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-12-05" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/1134">1134/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2009-01-01">1.1.2009</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. uusi 2 a, 2 b, 2 c §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/1417">1417/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 b ja 2 c §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/461">461/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2018-07-01">1.7.2018</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/731">731/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1137/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus Kansaneläkelaitoksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään Kansaneläkelaitoksesta 17 päivänä elokuuta 2001 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2001/731#sec_9">(731/2001) 9 §:n</ref>
+                     2 momentin ja 25 §:n nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Pääjohtajan ja johtajien kelpoisuusvaatimukset</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Kansaneläkelaitoksen pääjohtajan ja johtajan kelpoisuusvaatimuksena on ylempi korkeakoulututkinto, sosiaaliturvan tuntemus sekä käytännössä osoitettu johtamistaito ja johtamiskokemus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20180461" finlex:originalVersion="@20180461" finlex:originalVersionLabel="13.6.2018/461">
+                        <content>
+                            <p>
+                                Pääjohtajan ja muiden johtajien kielitaitovaatimuksista on voimassa, mitä julkisyhteisöjen henkilöstöltä vaadittavasta kielitaidosta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/424">(424/2003)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Asiakirjojen allekirjoittaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kansaneläkelaitoksen päätös on allekirjoitettava. Päätökseen, joka annetaan automaattisessa tietojenkäsittelyssä aikaansaatuna asiakirjana, allekirjoitus voidaan merkitä koneellisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Kansaneläkelaitoksen puolesta annettavat valtakirjat, sitoumukset ja muut niihin verrattavat asiakirjat allekirjoittavat pääjohtaja ja johtaja yhdessä, pääjohtaja tai johtaja hallituksen valtuuttaman toimihenkilön kanssa taikka kaksi hallituksen valtuuttamaa toimihenkilöä yhdessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2av20081134" finlex:originalVersion="@20081134" finlex:originalVersionLabel="30.12.2008/1134">
+                    <num>2 a §</num>
+                    <heading eId="sec_2av20081134__headingv20081134">Arvio seuraavan vuoden toimintakuluista</heading>
+                    <subsection eId="sec_2av20081134__subsec_1v20081134">
+                        <content>
+                            <p>Kansaneläkelaitoksen on vuosittain viimeistään 15 päivänä toukokuuta toimitettava sosiaali- ja terveysministeriölle arvio sosiaaliturvan yleisrahaston toimintakulujen määrästä seuraavana vuonna. Arviota tulee tarkistaa, jos sen perusteet muuttuvat olennaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2bv20151417" finlex:originalVersion="@20151417" finlex:originalVersionLabel="3.12.2015/1417">
+                    <num>2 b §</num>
+                    <heading eId="sec_2bv20151417__headingv20151417">Valtion osuuden ennakon maksaminen</heading>
+                    <subsection eId="sec_2bv20151417__subsec_1v20151417">
+                        <content>
+                            <p>
+                                Sosiaali- ja terveysministeriön on maksettava Kansaneläkelaitoksesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/731#sec_12d">(731/2001) 12 d §:ssä</ref>
+                                 tarkoitettu valtion osuuden ennakko Kansaneläkelaitoksen sosiaaliturvan yleisrahastoon kunkin kuukauden ensimmäisenä arkipäivänä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2cv20151417" finlex:originalVersion="@20151417" finlex:originalVersionLabel="3.12.2015/1417">
+                    <num>2 c §</num>
+                    <heading eId="sec_2cv20151417__headingv20151417">Valtion osuuden ennakon tarkistaminen</heading>
+                    <subsection eId="sec_2cv20151417__subsec_1v20151417">
+                        <content>
+                            <p>Kansaneläkelaitoksen on vuosittain tilinpäätöksen yhteydessä vahvistettava sosiaaliturvan yleisrahaston toimintakulujen valtion osuuden määrä. Vahvistetun valtion osuuden ja valtion maksamien ennakoiden erotus otetaan huomioon tilinpäätöksen vahvistamista seuraavan vuoden toimintakulujen ennakoissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1137/2001">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20081134" name="entryIntoForce">
+                    <heading>30.12.2008/1134:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2009.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20151417" name="entryIntoForce">
+                    <heading>3.12.2015/1417:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>Tätä asetusta sovelletaan ensimmäisen kerran vuoden 2015 toimintakulujen ennakoiden tarkistamisessa.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20180461" name="entryIntoForce">
+                    <heading>13.6.2018/461:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2018.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

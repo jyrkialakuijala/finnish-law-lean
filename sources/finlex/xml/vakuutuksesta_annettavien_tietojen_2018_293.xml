@@ -1,0 +1,216 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/293/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/293"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/293/ajantasa"/>
+                    <FRBRdate date="2018-05-03" name="dateIssued"/>
+                    <FRBRdate date="2018-05-08" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="293"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/293/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/293/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/293/ajantasa/2018-05-03/fin"/>
+                    <FRBRdate date="2018-05-03" name="dateIssued"/>
+                    <FRBRdate date="2018-05-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20180293"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/293/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/293/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/293/ajantasa/2018-05-03/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2018-05-08" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2018</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2018-10-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/543">543/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2018/234">234/2018</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>293/2018</docNumber>
+                <docTitle>Valtioneuvoston asetus vakuutuksesta annettavien tietojen toimittamistavasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään vakuutusten tarjoamisesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2018/234#sec_39">(234/2018) 39 §:n</ref>
+                     1 momentin sekä vakuutussopimuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/543#sec_5a">(543/1994) 5 a §:n</ref>
+                     1 momentin nojalla, sellaisena kuin niistä on vakuutussopimuslain 5 a §:n 1 momentti laissa 238/2018:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tietojen toimittamisen yleiset edellytykset</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Sen lisäksi, mitä tietojen toimittamisesta säädetään vakuutussopimuslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/543">(543/1994)</ref>
+                                 ja vakuutusten tarjoamisesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2018/234">(234/2018)</ref>, on vakuutussopimuslain 5, 5 a ja 5 c §:ssä ja vakuutusten tarjoamisesta annetun lain 32, 33, 35–38, 50 ja 57 §:ssä tarkoitetut tiedot toimitettava:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selkeästi ja täsmällisesti vakuutuksenottajan tai asiakkaan ymmärrettävissä olevassa muodossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jollakin virallisella kielellä sitoumusjäsenvaltiossa tai siinä Euroopan talousalueeseen kuuluvassa valtiossa, jossa vakuutettava riski sijaitsee, taikka osapuolten sopimalla muulla kielellä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>veloituksetta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tietojen toimittaminen muulla pysyvällä tavalla kuin paperilla</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tiedot saadaan toimittaa muulla pysyvällä tavalla kuin paperilla, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutuksenottajalle tai asiakkaalle on annettu mahdollisuus valita tietojen toimittaminen paperilla tai muulla pysyvällä tavalla kuin paperilla ja tämä on valinnut muun pysyvän tavan kuin paperin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>muun pysyvän tavan kuin paperin käyttäminen on 4 §:n mukaisesti tarkoituksenmukaista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Vaikka tiedot toimitetaan vakuutuksenottajalle tai asiakkaalle muulla pysyvällä tavalla kuin paperilla, tälle on pyynnöstä toimitettava veloituksetta paperiversio.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tietojen toimittaminen verkkosivuston välityksellä</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Tiedot saadaan toimittaa verkkosivuston välityksellä, jos ne on osoitettu henkilökohtaisesti vakuutuksenottajalle tai asiakkaalle. Lisäksi tiedot saadaan toimittaa verkkosivuston välityksellä, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutuksenottaja tai asiakas on suostunut siihen, että tiedot annetaan verkkosivuston välityksellä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vakuutuksenottajalle tai asiakkaalle on ilmoitettu sähköisesti verkkosivuston osoite ja paikka, jossa tiedot ovat saatavilla verkkosivustolla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tiedot ovat saatavilla kyseisellä verkkosivustolla niin pitkään kuin vakuutuksenottajan tai asiakkaan voidaan kohtuudella odottaa tarvitsevan niitä; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>verkkosivuston käyttäminen on 4 §:n mukaisesti tarkoituksenmukaista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Vaikka tiedot toimitetaan vakuutuksenottajalle tai asiakkaalle verkkosivuston välityksellä, tälle on pyynnöstä toimitettava veloituksetta paperiversio.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tietojen antamisen tarkoituksenmukaisuus muulla pysyvällä tavalla kuin paperilla tai verkkosivuston välityksellä</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tiedon antaminen muulla pysyvällä tavalla kuin paperilla taikka verkkosivuston välityksellä on katsottava tarkoituksenmukaiseksi, kun voidaan osoittaa, että vakuutuksenottajalla tai asiakkaalla on säännöllinen pääsy internetiin. Osoituksena säännöllisestä pääsystä internetiin pidetään sitä, että vakuutuksenottaja tai asiakas antaa vakuutuksentarjoajalle sähköpostiosoitteensa liiketoimen toteuttamista varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tietojen toimittaminen paperilla</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tiedot on toimitettava paperilla, jollei 2–4 §:stä muuta johdu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="293/2018">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2018.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2016/97 (32016L0097), EUVL N:o L 26, 2.2.2016, s. 19</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2018/411 (32018L0411), EUVL N:o L 76, 19.3.2018, s. 28</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

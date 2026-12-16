@@ -1,0 +1,850 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1112/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1112"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1112/ajantasa"/>
+                    <FRBRdate date="2020-12-22" name="dateIssued"/>
+                    <FRBRdate date="2020-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1112"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1112/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1112/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1112/ajantasa/2020-12-22/fin"/>
+                    <FRBRdate date="2020-12-22" name="dateIssued"/>
+                    <FRBRdate date="2020-12-22" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201112"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1112/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1112/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1112/ajantasa/2020-12-22/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-03-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1112/2020</docNumber>
+                <docTitle>Ympäristöministeriön asetus rakennusten vesi- ja viemärilaitteistoihin tarkoitettujen PE-putkien liittimien olennaisista teknisistä vaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117c">(132/1999) 117 c §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2012/958">(958/2012)</ref>
+                    :
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tämä asetus koskee rakennuksen ja kiinteistöllä sijaitsevien talousveden ja viemäriveden paineelliseen johtamiseen tarkoitettujen vesi- ja viemärilaitteistojen polyeteeniputkien (jäljempänä 
+                                <i>PE-putkien</i>) liittimien olennaisia teknisiä vaatimuksia.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tämä asetus kattaa mekaaniset ja hitsattavat liittimet nimelliskooltaan DN/OD 16–DN/OD 225 oleville PE-putkille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken liittimen nimellishalkaisijalla</i>
+                                     halkaisijaa, joka vastaa liitettävän PE-putken nimellistä ulkohalkaisijaa,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken putkijärjestelmällä</i>
+                                     järjestelmää, joka koostuu PE-putkista ja niiden liittämiseen tarkoitetuista liittimistä,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken liittimellä</i>
+                                     mekaanisesti tai sähköisesti hitsaamalla tai sähköllä lämmittämällä PE-putkeen kiinnitettävää liitintä, joka on muovia tai korroosionkestävää metallia,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken mekaanisella puristusliittimellä</i>
+                                     liitintä, joka kiinnittyy putkeen liittimen puristusosilla. Liitin tiivistyy putkeen puristusrenkaalla, O-renkaalla tai muulla vastaavalla tiivisteellä,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken mekaanisella pistoliittimellä</i>
+                                     liitintä, jossa putki kiinnitetään liittimeen työntämällä,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken sähköhitsausmuhvilla</i>
+                                     liitintä, jossa sähköllä lämmittämällä sulatetaan putki ja liitin yhteen,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putken sähköhitsattavalla satulaliittimellä</i>
+                                     liitintä, jossa liitin kiristetään PE-putken ympärillä ja hitsataan sähköisesti kiinni PE-putkeen.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kelpoisuus talousveden johtamiseen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>PE-putken liittimistä ei saa siirtyä veteen terveydelle haitallisia aineita eivätkä ne saa aiheuttaa veteen vierasta hajua, makua, ulkonäön muutosta tai terveydelle haitallisten mikrobien kasvua. Veden kanssa kosketuksiin joutuvien materiaalien on sovelluttava talousveden johtamiseen. Muovisten liittimien kelpoisuuden arviointi perustuu koostumustietojen tarkastukseen. Jos metalliset liittimet ovat kupariseosta, jonka lyijypitoisuus on enintään 0,2 prosenttia, ei lyijypitoisuuden testausta edellytetä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>PE-putkien metallisen liittimen valmistusmateriaalista testiveteen liuenneen lyijyn pitoisuus voi olla enintään 5 mikrogrammaa litrassa, kun materiaali on testattu todellisia käyttöolosuhteita vastaavalla 26 viikon liukenemiskokeella. Testiveden happamuuden (pH-arvo) arvon on oltava välillä 6,7–8,4, alkaliteetin arvon välillä 0,5–1,3 millimoolia litrassa ja happisaturaation arvon yli 70 prosenttia. Testiveden on seisottava neljä tuntia ennen vesinäytteen ottoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Vaihtoehtoisena tuotetta koskevana vaatimuksena PE-putkien liittimestä veteen liuenneen lyijyn sallittu enimmäismäärä voi olla liitinkoosta riippuen taulukon yksi mukainen, kun liukeneminen on testattu kymmenen vuorokauden kokeella. Kokeessa voi liueta kadmiumia enintään 2 mikrogrammaa. Testiliuoksena on oltava vaihdettava synteettinen talousvesi, jonka happamuuden arvon (pH-arvo) on oltava 7,0±0,1.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Taulukko 1. Liuenneen lyijyn sallittu enimmäismäärä 10 vuorokauden kokeessa.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-27">
+                                        <p>Nimellishalkaisija D, mm </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>≤ 25</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>32</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>40</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>50</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>63</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>75</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-9">
+                                        <p>90</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-9">
+                                        <p>110</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-27">
+                                        <p>Lyijymäärä, µg</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>20</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>25</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>40</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>60</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-9">
+                                        <p>70</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-9">
+                                        <p>90</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Materiaali ja korroosionkestävyys</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Liitimien, jotka on valmistettu PE-materiaalista, on oltava PE-putkien olennaisista teknisistä vaatimuksista annetun ympäristöministeriön asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/2020/1044#sec_3">(1044/2020) 3 §:n</ref>
+                                 mukaisia.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>PE-putken liittimien rungon ja metallisen puristuspannan on oltava korroosionkestävää materiaalia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Talousveden kanssa kosketuksissa olevan PE-putken liittimen materiaalin sinkinkadon syvyyden maksimiarvo voi olla enintään 200 mikrometriä. Sinkinkadon osoittamista ei edellytetä, kun liittimen koostumuksen sinkkipitoisuus on enintään 15 prosenttia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Liittimien messinkisissä liitinosissa ei saa esiintyä jännityskorroosiota.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Pintojen ominaisuudet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>PE-putken liittimen pintojen on oltava sileitä ja puhtaita eikä niissä saa olla naarmuja eikä pintavikoja. Liittimessä ei saa olla teräviä reunoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Materiaalissa ei saa olla näkyviä epäpuhtauksia. Pienet värin vaihtelut ovat sallittuja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Jos muovinen PE-putken liitin läpäisee valoa, voi valonläpäisevyys olla tällöin enintään 0,2 prosenttia näkyvästä valosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Rakenne ja mitat</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                PE-putken mekaanisen liittimen on sovelluttava kiinnitettäväksi liittimen kokoa vastaavaan PE-putkeen rakennusten vesi- ja viemärilaitteistoihin tarkoitettujen PE-putkien olennaisista teknisistä vaatimuksista annetun ympäristöministeriön asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/2020/1044#sec_6">(1044/2020) 6 §:ssä</ref>
+                                 säädettyjen vaatimusten mukaisesti ja niiden nimellispaineiden on vastattava kyseisen PE-putken nimellispainetta. PE-putken liittimen on oltava asennettavissa ulkohalkaisijaltaan PE-putken liittimen nimellishalkaisijaa vastaavaan PE-putkeen. Valmistajan on ilmoitettava liittimen painehäviölukema.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos PE-putken liittimessä on kierreliitospää, on kierteiden oltava tuumakokoisia putkikierteitä. PE-putken liittimen nimellishalkaisijan ja sitä vastaavan PE-putken nimellisulkohalkaisijan on vastattava toisiaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Kun putki ja liitin ovat valmistettu PE-materiaalista ja materiaalien pienin vaadittu lujuus on sama, on liittimen seinämäpaksuuden oltava vähintään sama kuin vastaavan PE-putken. Jos putken ja liittimen PE-materiaalin pienin vaadittu lujuus eriävät, on liittimen seinämänpaksuus suhteessa putken seinämäpaksuuteen oltava taulukon kaksi mukainen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Taulukko 2. Liittimen ja putken seinämäpaksuuden suhde, kun putken ja liittimen PE-materiaalin pienin vaadittu lujuus eriävät.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-21">
+                                        <p>Putki</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-21">
+                                        <p>Liitin</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-58">
+                                        <p>
+                                            Liittimen seinämäpaksuus (E) putken seinämäpaksuuden (e
+                                            <sub>min</sub>) perusteella
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-21">
+                                        <p>PE 80</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-21">
+                                        <p>PE 100</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-58">
+                                        <p>
+                                            E ≥ 0,8 e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-21">
+                                        <p>PE 100</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-21">
+                                        <p>PE 80</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-58">
+                                        <p>
+                                            E ≥ 1,25 e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Sähköhitsattava liitin</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>
+                                PE-putken sähköhitsattavan liittimen muhvin sisähalkaisijan (D
+                                <sub>1</sub>) on oltava sama tai suurempi kuin putken nimellishalkaisija (d
+                                <sub>n</sub>). Pituusmittojen on oltava taulukon kolme mukaiset. Valmistajan on ilmoitettava putken liitospäästä mekaanisesti viistetyn reunan pienin sallittu ulkohalkaisija.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Jännitteeltään yli 25 voltin sähköhitsattavan liittimen on oltava suojattu asentajaan kohdistuvilta sähköiskuilta. Sähköhitsattavissa satulaliittimissä valmistajan on määritettävä satulaliittimen enimmäiskorkeus sekä satulahaaran keskikohdan korkeus putken yläpinnasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <intro eId="sec_7__subsec_3__intro">
+                            <p>Taulukko 3. Sähköhitsausmuhvien mittavaatimukset, mitat millimetreinä.</p>
+                        </intro>
+                        <paragraph>
+                            <content>
+                                <table>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>
+                                                d
+                                                <sub>n</sub>
+                                            </p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                            <p>
+                                                L
+                                                <sub>1,min</sub>
+                                            </p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>
+                                                L
+                                                <sub>1,max</sub>
+                                            </p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                            <p>
+                                                L
+                                                <sub>2,min</sub>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p/>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>Virtaohjausampeeria</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>Jänniteohjausvolttia</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p/>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>41</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>10</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>41</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>10</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>32</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>44</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>10</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>40</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>49</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>10</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>50</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>28</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>55</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>10</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>63</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>23</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>31</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>63</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>11</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>75</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>25</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>35</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>70</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>12</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>90</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>28</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>40</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>79</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>13</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>110</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>32</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>53</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>82</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>15</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>125</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>35</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>58</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>87</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>16</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>140</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>38</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>62</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>92</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>18</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>160</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>42</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>68</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>98</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>20</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>180</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>46</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>74</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>105</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>21</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>200</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>50</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>80</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                            <p>112</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                            <p>23</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                            <p>225</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                            <p>55</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                            <p>88</p>
+                                        </td>
+                                        <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                            <p>120</p>
+                                        </td>
+                                        <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                            <p>26</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <p>
+                                    d
+                                    <sub>n</sub>
+                                     putken nimellishalkaisija
+                                </p>
+                                <p>
+                                    L
+                                    <sub>1</sub>
+                                     mitoitustunkeumasyvyys (kokonaissyvyys, jonka putki työntyy liittimen sisälle) eli pituus liittimen pohjasta liittimen suuaukolle
+                                </p>
+                                <p>
+                                    L
+                                    <sub>2</sub>
+                                     lämmitettävän osan pituus (pituus, joka lämmitystyökalun tulee saavuttaa ja jonka valmistaja määrittää asennusta varten)
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Putkijärjestelmä</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>PE-putken liittimistä ja PE-putkista koostuvan putkiston käyttöiän on oltava vähintään 50 vuotta käyttöolosuhteissa, joissa veden lämpötila on enintään 20 celsiusastetta ja paine enintään yksi megapascal. PE-putkijärjestelmän on kestettävä asennuksen ja käytön aiheuttamat rasitukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>PE-putkijärjestelmän on pysyttävä tiiviinä lämpötilan ja paineen vaihteluissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tiivisteet</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>PE-putkien mekaanisten liittimen tiivisteiden kestävyyden on täytettävä taulukon neljä mukaiset vaatimukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Taulukko 4. Elastomeerisen tiivisteen kestävyysvaatimukset.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="2">
+                                        <p>
+                                            <b>Puristuspainuma</b>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-80">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>Vaatimus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-80">
+                                        <p>Puristuspainuma 72 tunnin jälkeen, koelämpötila 23°C</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>≤ 15 %</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-80">
+                                        <p>Puristuspainuma 24 tunnin jälkeen, koelämpötila 70°C</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>≤ 20 %</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="2">
+                                        <p>
+                                            <b>Tilavuuden muutos / paisuminen</b>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-80">
+                                        <p>Koeaika: 7 vrk, koelämpötila: 70 °C: väliaine: tislattu vesi</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-20">
+                                        <p>Vaatimus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-80">
+                                        <p>Tilavuuden muutos</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                        <p>≤ 15 %</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Merkintä</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Valmistajan on merkittävä PE-putken liittimet pysyvästi siten, että ne ovat yksilöitävissä ja jäljitettävissä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Valmistajan on merkittävä PE-putken liittimet pysyvästi siten, että merkinnöistä on luettavissa vähintään valmistajan nimi tai tuotemerkki, PE-putken liittimen koko ja messinkisissä PE-putken liittimissä sinkinkadonkestävyyden tunnus ”CR” tai ”DZR”.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Teknisten ominaisuuksien kokeellinen määrittäminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Valmistajan on määritettävä tekniset ominaisuudet kokeellisesti. Kokeellinen määrittäminen on tehtävä Euroopan talousalueen jäsenmaassa tai Turkissa yleisesti hyväksyttyä menetelmää käyttäen. Selvitys teknisten ominaisuuksien määrittämisessä käytetyistä menetelmistä ja koetuloksista on toimitettava pyydettäessä rakennushankkeeseen ryhtyvälle sekä rakennus- ja markkinavalvontaviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="1112/2020">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

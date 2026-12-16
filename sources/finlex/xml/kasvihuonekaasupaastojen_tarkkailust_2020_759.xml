@@ -1,0 +1,223 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/759/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/759"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/759/ajantasa"/>
+                    <FRBRdate date="2020-11-10" name="dateIssued"/>
+                    <FRBRdate date="2020-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="759"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/759/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/759/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/759/ajantasa/2020-11-10/fin"/>
+                    <FRBRdate date="2020-11-10" name="dateIssued"/>
+                    <FRBRdate date="2020-11-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200759"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/759/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/759/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/759/ajantasa/2020-11-10/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-11-23"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 1270/2023 107 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/311">311/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/28">28/2013</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>759/2020</docNumber>
+                <docTitle>Työ- ja elinkeinoministeriön asetus kasvihuonekaasupäästöjen tarkkailusta ja raportoinnista laitoksessa</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2023/1270#sec_107">1270/2023 107 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Työ- ja elinkeinoministeriön päätöksen mukaisesti säädetään päästökauppalain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/311#sec_65">(311/2011) 65 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tätä asetusta ja komission päästöjen tarkkailuasetusta sovelletaan kasvihuonekaasupäästöjen ja komission päästöjen tarkkailuasetuksen 3 artiklan 1 alakohdassa tarkoitettujen toimintotietojen tarkkailuun ja raportointiin laitoksissa, jotka kuuluvat päästökauppalain 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/311">(311/2011)</ref>
+                                 soveltamisalaan.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Laitosten luokittelu</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Laitosten luokittelusta päästöjen tarkkailemiseksi ja komission päästöjen tarkkailuasetuksen 3 artiklan 8 alakohdassa tarkoitettujen määrittämistasojen vähimmäisvaatimusten määrittämiseksi säädetään komission päästöjen tarkkailuasetuksen 19 artiklassa. Jos laitos kuuluu komission päästöjen tarkkailuasetuksen 19 artiklan 2 kohdan mukaan A-luokkaan, laitos on luokiteltava myös seuraavanlaisesti:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>A1-luokan laitos, jos laitos on komission päästöjen tarkkailuasetuksen 47 artiklan 2 kohdassa tarkoitettu vähän päästöjä aiheuttava laitos;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>A2-luokan laitos, jos laitos on muu kuin 1 kohdan mukainen A-luokan laitos.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kevennetyt tarkkailumenetelmät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Toiminnanharjoittaja voi ehdottaa päästökauppaviranomaisen hyväksyttäväksi komission päästöjen tarkkailuasetuksen mukaisten kevennettyjen tarkkailumenetelmien soveltamista, jos tietyn tarkkailumenetelmän soveltaminen ei ole teknisesti mahdollista tai sen soveltamisesta aiheutuu kohtuuttomia kustannuksia siten kuin komission päästöjen tarkkailuasetuksen 17 ja 18 artiklassa säädetään teknisestä mahdottomuudesta ja kohtuuttomista kustannuksista. Päästökauppaviranomainen joko hyväksyy tai hylkää kevennettyjen tarkkailumenetelmien soveltamisen päästökauppaviranomaisen tekemän arvion perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Päästökauppaviranomainen voi hyväksyessään kevennetyt tarkkailumenetelmät asettaa lisäehtoja niiden soveltamiselle ja seurannalle. Päästökauppaviranomainen voi kohtuuttomia kustannuksia määritettäessä tarvittaessa määrittää kohtuuttomien kustannuksien laskentaan sovellettavan korkokannan ja poistoajan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Laskentakertoimien oletusarvot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Komission päästöjen tarkkailuasetuksen 3 artiklan 4 alakohdassa tarkoitetulle lähdevirralle, jolle toiminnanharjoittaja voi komission päästöjen tarkkailuasetuksen mukaan käyttää laskentakertoimien oletusarvoja, käytetään ensisijaisesti komission päästöjen tarkkailuasetuksen 31 artiklan 1 kohdan b alakohdan nojalla Tilastokeskuksen julkaisemia oletusarvoja määritettäessä laskentakertoimien oletusarvoja. Toissijaisesti toiminnanharjoittaja voi käyttää päästökauppaviranomaisen hyväksymiä komission päästöjen tarkkailuasetuksen 31 artiklan 1 kohdan a ja c–e alakohdan nojalla määritettyjä arvoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Toiminnanharjoittajan on varmistettava, että päästöjen laskennassa käytettävät päästökertoimet vastaavat kyseisen lähdevirran päästöjen tarkkailussa käytettäviä tehollisia lämpöarvoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Akkreditoimattomien laboratorioiden käyttö</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Jos toiminnanharjoittaja haluaa käyttää laskentakertoimien määrittämiseen komission päästöjen tarkkailuasetuksen 34 artiklan 2 kohdassa tarkoitettuja akkreditoimattomia laboratoriota, toiminnanharjoittajan tulee osoittaa päästökauppaviranomaiselle komission päästöjen tarkkailuasetuksen 34 artiklan 2 kohdassa säädetyn lisäksi tämän asetuksen 3 §:n mukaisesti, että komission päästöjen tarkkailuasetuksen 34 artiklan 1 kohdassa tarkoitettujen standardin EN ISO/IEC 17025 mukaisesti akkreditoitujen laboratorioiden käyttö on teknisesti mahdotonta tai johtaisi kohtuuttomiin kustannuksiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa säädettyä menettelyä sovelletaan myös, jos toiminannanharjoittaja haluaa käyttää komission päästöjen tarkkailuasetuksen 42 artiklan 2 kohdassa tarkoitettuja akkreditoimattomia laboratorioita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Käytettävän akkreditoimattoman laboratorion on täytettävä komission päästöjen tarkkailuasetuksen 34 artiklan 3 kohdan mukaiset vaatimukset, mikä on osoitettava kansallisen akkreditointielimen suorittamalla arvioinnilla ja siitä antamalla lausunnolla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Edellä 3 momentissa tarkoitettu arviointi on voimassa kahden vuoden ajan lausunnon antamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Biomassan käsittely</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Seospolttoaineiden tai materiaaliseosten turve- ja ksyliittiosuuksia tai fossiilisia osuuksia ei katsota biomassaksi siten kuin komission päästöjen tarkkailuasetuksen 38 artiklan 3 alakohdassa säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Raportointi</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Toiminnanharjoittajan on toimitettava päästökauppaviranomaiselle päästökauppalain 7 §:n 2 kohdassa säädetty päästöistä laadittava selvitys sekä komission päästöjen tarkkailuasetuksen 69 artiklassa säädetty tarkkailun parannusraportti päästökauppaviranomaisen vahvistamalla lomakkeella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="759/2020">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 23 päivänä marraskuuta 2020.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan kasvihuonekaasupäästöjen tarkkailusta ja raportoinnista päästökauppakaudella 2013–2020 annettu työ- ja elinkeinoministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2013/28">(28/2013)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Tätä asetusta sovelletaan 1 §:ssä tarkoitettujen laitosten vuonna 2021 tai sen jälkeen aiheutuneiden kasvihuonekaasupäästöjen ja toimintotietojen tarkkailuun ja raportointiin sekä näiden tietojen todentamiseen. Niihin kasvihuonekaasupäästöihin ja toimintotietoihin, jotka ovat aiheutuneet ennen vuotta 2021, sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Komission täytäntöönpanoasetus (EU) 2018/2066 (32018R2066); EUVL L 334, 31.12.2018, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

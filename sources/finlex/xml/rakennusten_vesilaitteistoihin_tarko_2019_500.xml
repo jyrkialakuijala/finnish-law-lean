@@ -1,0 +1,610 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/500/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/500"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/500/ajantasa"/>
+                    <FRBRdate date="2019-04-11" name="dateIssued"/>
+                    <FRBRdate date="2019-04-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="500"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/500/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/500/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/500/ajantasa/2019-04-11/fin"/>
+                    <FRBRdate date="2019-04-11" name="dateIssued"/>
+                    <FRBRdate date="2019-04-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20190500"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/500/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/500/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/500/ajantasa/2019-04-11/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-04-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>500/2019</docNumber>
+                <docTitle>Ympäristöministeriön asetus rakennusten vesilaitteistoihin tarkoitettujen monikerrosputkien ja niiden liittimien olennaisista teknisistä vaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117c">(132/1999) 117 c §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2012/958">(958/2012)</ref>
+                    :
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämä asetus koskee rakennuksen ja kiinteistöllä sijaitsevien talousveden ja lämpimän käyttöveden johtamiseen tarkoitettujen vesilaitteistojen monikerrosputkien ja niiden liittimien olennaisia teknisiä vaatimuksia. Tämä asetus kattaa nimelliskooltaan DN 16–DN 110 monikerrosputket ja niiden liittimet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>Monikerrosputkella</i>
+                                     putkea, jonka seinämä koostuu vähintään kahdesta painetta kestävästä kerroksesta, jotka ovat muovia tai muovin ja metallin yhdistelmiä,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>Monikerrosputken liittimellä</i>
+                                     mekaanisesti putkeen kiinnitettävää liitintä, joka on muovia tai korroosion kestävää metallia,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>Putkijärjestelmällä</i>
+                                     järjestelmää, joka koostuu monikerrosputkista ja niiden liittämiseen tarkoitetuista liittimistä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kelpoisuus talousveden johtamiseen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Monikerrosputkista ja niiden liittimistä ei saa siirtyä veteen terveydelle haitallisia aineita eivätkä ne saa aiheuttaa veteen vierasta hajua, makua, ulkonäön muutosta tai terveydelle haitallisten mikrobien kasvua. Veden kanssa kosketuksiin joutuvien materiaalien on sovelluttava talousveden johtamiseen. Monikerrosputken kelpoisuuden arviointi perustuu putken raaka-aineen koostumustietoihin sekä kemiallisiin ja aistinvaraisiin tutkimuksiin. Muovisten liittimien kelpoisuuden arviointi perustuu koostumustietojen tarkastukseen. Jos metalliset liittimet ovat kupariseosta, jonka lyijypitoisuus on enintään 0,2 prosenttia, ei lyijypitoisuuden testausta edellytetä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Monikerrosputkesta veteen liuenneiden orgaanisten yhdisteiden kokonaispitoisuus (TOC, Total organic carbon) ei saa ylittää migraatioarvoa kaksi ja puoli milligrammaa neliömetrille vuorokaudessa (2,5 mg/m
+                                <sup>2</sup>
+                                /d) kolmannen seisotuskokeen kylmässä, ionivaihdetussa testivedessä. Riippumattoman testipaneelin on arvioitava monikerrosputkesta veteen mahdollisesti siirtyneiden aineiden aiheuttama virhehaju ja -maku kylmästä testivedestä aistinvaraisella tutkimuksella. Testissä poikkeavan näytteen virhehajun ja -maun voimakkuutta on arvioitava pisteasteikolla nollasta kolmeen, joka esitetään taulukossa yksi. Putkista veteen siirtyneen hajun ja maun on alitettava arvo 1,5.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Metallisen monikerrosputken liittimen valmistusmateriaalista testiveteen liuenneen lyijyn pitoisuus voi olla enintään viisi mikrogrammaa litrassa, kun materiaali on testattu todellisia käyttöolosuhteita vastaavalla 26 viikon liotuskokeella. Testiveden happamuuden (pH-arvo) arvon on oltava välillä 6,7–8,4, alkaliteetin arvon välillä 0,5–1,3 millimoolia litrassa ja happisaturaation arvon yli 70 prosenttia. Testiveden on seisottava neljä tuntia ennen vesinäytteen ottoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Vaihtoehtoisena tuotetta koskevana vaatimuksena monikerrosputken liittimestä veteen liuenneen lyijyn sallittu enimmäismäärä voi olla liitinkoosta riippuen taulukon kaksi mukainen, kun liukeneminen on testattu kymmenen vuorokauden kokeella. Kokeessa voi liueta kadmiumia enintään kaksi mikrogrammaa. Testiliuoksena on oltava vaihdettava synteettinen talousvesi, jonka happamuuden (pH-arvo) arvon on oltava 7,0±0,1.</p>
+                            <table>
+                                <caption>Taulukko 1. Testiveden virhehajun/-maun pisteasteikko.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-23">
+                                        <p>Pistearvo</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-77">
+                                        <p>Sanallinen voimakkuuden kuvaus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-23">
+                                        <p>0</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-77">
+                                        <p>Ei virhehajua/-makua, samanlainen kuin vertailu</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-23">
+                                        <p>1</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-77">
+                                        <p>Heikko virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-23">
+                                        <p>2</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-77">
+                                        <p>Selvä virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-23">
+                                        <p>3</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-77">
+                                        <p>Voimakas virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                            </table>
+                            <table>
+                                <caption>Taulukko 2. Liuenneen lyijyn sallittu enimmäismäärä 10 vuorokauden kokeessa.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-37">
+                                        <p>Monikerrosputken liittimen nimellishalkaisija, D, mm</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>≤ 25</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>32</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>40</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>50</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>63</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>75</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-8">
+                                        <p>90</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-8">
+                                        <p>110</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-37">
+                                        <p>Lyijymäärä, µg</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>20</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>25</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>40</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>60</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-8">
+                                        <p>70</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-8">
+                                        <p>90</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Pitkäaikaiskestävyys</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Monikerrosputkijärjestelmän pitkäaikaislujuus on mitoitettava veden jatkuvalle lämpötilalle 70 celsiusastetta ja lyhytaikaisesti lämpötilalle 95 celsiusastetta, vesipaineen ollessa yksi megapascal.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Putkijärjestelmän käyttöikä on oltava vähintään 50 vuotta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Pintojen ominaisuudet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Monikerrosputkien ja niiden liittimien sisä- ja ulkopintojen on oltava sileitä ja puhtaita eikä niissä saa olla naarmuja eikä pintavikoja. Liitimessä ei saa olla teräviä reunoja. Materiaalissa ei saa olla näkyviä epäpuhtauksia. Putkien päiden on oltava katkaistu siististi ja kohtisuorasti pituusakseliin nähden.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Jos muovinen monikerrosputki tai muovinen liitin läpäisee valoa, saa valonläpäisevyys olla tällöin enintään 0,2 prosenttia näkyvästä valosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Monikerrosputken liittimen korroosionkestävyys</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Monikerrosputkien liittimien rungon ja metallisen puristuspannan on oltava korroosionkestävää materiaalia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Monikerrosputken liittimen sinkinkadon syvyyden maksimiarvo voi olla enintään 200 mikrometriä. Sinkinkadon osoittamista ei edellytetä, kun liittimen koostumuksen sinkkipitoisuus on enintään 15 prosenttia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Liittimien messinkisissä liitinosissa ei saa esiintyä jännityskorroosiota.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Monikerrosputken rakenne ja mitat</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Valmistajan on ilmoitettava monikerrosputken ulkohalkaisijat ja seinämänpaksuudet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Monikerrosputken liittimen rakenne ja mitat</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Monikerrosputken liittimen on oltava kiinnitettävissä liitinkokoa vastaavaan monikerrosputkeen. Jos monikerrosputken liittimessä on myös kierreliitospää, siinä on oltava tuumakokoinen putkikierre.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Monikerrosputken liittimen rakenteen on oltava sellainen, että mahdollista korroosiota aiheuttava monikerrosputken liittimen ja monikerrosputken metallien kosketus toisiinsa on estetty. Monikerrosputken liittimen virtausaukon on täytettävä taulukossa kolme esitetty vaatimus. Asennetusta puristusliittimestä on oltava havaittavissa, että putki on työnnetty monikerrosputken liittimen pohjaan saakka. Pistoliittimen liitoksen on oltava irrotettavissa vain työkaluin.</p>
+                            <table>
+                                <caption>Taulukko 3. Monikerrosputken liittimen virtausaukon poikkileikkauksen vähimmäisala.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-40">
+                                        <p>Liittimen nimelliskoko</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-15">
+                                        <p>
+                                            d
+                                            <sub>n</sub>
+                                             ≤ 20
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-15">
+                                        <p>
+                                            20 &lt; d
+                                            <sub>n</sub>
+                                             ≤ 32
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-15">
+                                        <p>
+                                            32 &lt; d
+                                            <sub>n</sub>
+                                             &lt; 50
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-15">
+                                        <p>
+                                            d
+                                            <sub>n</sub>
+                                             ≥ 50
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-40">
+                                        <p>Monikerrosputken liittimen ja putken virtausaukkojen poikkileikkausalojen vähimmäissuhdeluku, %</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-15">
+                                        <p>30</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-15">
+                                        <p>35</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-15">
+                                        <p>55</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-15">
+                                        <p>60</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Delaminoituminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>M-putken metallikalvon ja sisäkerroksen välisen tartuntalujuuden vetokokeen tuloksen on oltava vähintään 15 newtonia senttimetrillä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tiivisteet</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Monikerrosputken liittimen tiivisteiden kestävyyden on täytettävä taulukon kolme mukaiset vaatimukset.</p>
+                            <table>
+                                <caption>Taulukko 3. Elastomeerisen tiivisteen kestävyysvaatimukset.</caption>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="2">
+                                        <p>
+                                            <b>Puristuspainuma vedessä</b>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-82">
+                                        <p>Koeaika: 3 000 h, koelämpötila: 110 °C: väliaine: tislattu vesi</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-18">
+                                        <p>Vaatimus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-82">
+                                        <p>Puristuspainuma 3 000 tunnin jälkeen</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-18">
+                                        <p>≤ 30 %</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-82">
+                                        <p>Puristuspainuman lisäys välillä 1 000–3 000 tuntia</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-18">
+                                        <p>≤ 5 % / 1 000 h</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="2">
+                                        <p>
+                                            <b>Tilavuuden muutos / paisuminen</b>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-82">
+                                        <p>Koeaika: 7 vrk, koelämpötila: 95 °C: väliaine: tislattu vesi</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-18">
+                                        <p>Vaatimus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-82">
+                                        <p>Tilavuuden muutos</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-18">
+                                        <p>≤ 15 %</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Putkijärjestelmä</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Putkijärjestelmän on kestettävä asennuksen ja käytön aiheuttamat rasitukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Putkijärjestelmän on pysyttävä tiiviinä lämpötilan ja paineen vaihteluissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Merkintä</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Valmistajan on merkittävä monikerrosputket ja niiden liittimet pysyvästi niin, että ne ovat yksilöitävissä ja jäljitettävissä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Valmistajan on merkittävä monikerrosputket niin, että merkintöjen väli on enintään metri. Valmistajan on varmistettava, että merkinnän yksityiskohtien luettavuus säilyy varastoinnin, käsittelyn ja asennuksen jälkeen. Merkintä ei saa aiheuttaa säröjä tai putken toimintaa haittaavia vaurioita. Merkinnöistä on oltava luettavissa vähintään taulukossa neljä esitetyt tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>
+                                Valmistajan on merkittävä monikerrosputkien liittimet niin, että merkinnöistä on luettavissa vähintään valmistajan nimi tai tuotemerkki, monikerrosputken liittimen koko ja messinkisissä monikerrosputken liittimissä sinkinkadonkestävyyden tunnus ”
+                                <i>CR</i>
+                                ” tai ”
+                                <i>DZR</i>
+                                ”.
+                            </p>
+                            <table>
+                                <caption>Taulukko 4. Merkinnän vähimmäisvaatimukset.</caption>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Merkintätieto</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>Merkintä tai tunnus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Valmistajan nimi tai tuotemerkki</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>Nimi tai tunnus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Nimellisulkohalkaisija ja seinämän nimellispaksuus</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>esim. 16 x 2 mm</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Putken koostumus</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>esim. PE-Xb/Al/PE-Xb</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Enimmäiskäyttölämpötila ja lämpötilankestävyys (käyttöluokka 2)</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>70 °C / 95 °C</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Enimmäiskäyttöpaine</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>1 MPa (10 bar)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Käyttöluokka ja mitoituspaine</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>Luokka 2/10 bar</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-70">
+                                        <p>Valmistajan tietoja</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-30">
+                                        <p>b)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top" colspan="2">
+                                        <p>
+                                            <sup>a)</sup>
+                                              PEX-muovi ristisilloitustavan mukaan: peroksid; PE-Xa, silaani; PE-Xb, elektronisuihku; PE-Xc, atso; PE-Xd
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>
+                                            <sup>b)</sup>
+                                             Jäljitettävyyden todentamista varten tuotantoajan kohta, vuosi ja kuukausi numeroina tai koodina tuotantopaikan nimi tai koodi, jos tuotantoa eri paikoissa
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Teknisten ominaisuuksien kokeellinen määrittäminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Valmistajan on määritettävä tekniset ominaisuudet kokeellisesti. Kokeellinen määrittäminen on tehtävä Euroopan talousalueen jäsenmaassa tai Turkissa yleisesti hyväksyttyä menetelmää käyttäen. Selvitys teknisten ominaisuuksien määrittämisessä käytetyistä menetelmistä ja koetuloksista on toimitettava pyydettäessä rakennushankkeeseen ryhtyvälle sekä rakennus- ja markkinavalvontaviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="500/2019">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Voimaantulo</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2020.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

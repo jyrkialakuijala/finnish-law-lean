@@ -1,0 +1,194 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/834/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/834"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/834/ajantasa"/>
+                    <FRBRdate date="2020-11-26" name="dateIssued"/>
+                    <FRBRdate date="2020-11-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="834"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/834/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/834/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/834/ajantasa/2020-11-26/fin"/>
+                    <FRBRdate date="2020-11-26" name="dateIssued"/>
+                    <FRBRdate date="2020-11-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200834"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/834/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/834/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/834/ajantasa/2020-11-26/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-11-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-12-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/794">794/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2020/834/swe@">
+                        <finlex:datePublished date="2020-12-09">9.12.2020</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20200834_1.pdf">834/2020</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>834/2020</docNumber>
+                <docTitle>Valtioneuvoston asetus aerosolien vaatimustenmukaisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään aerosolien vaatimustenmukaisuudesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2020/794#sec_5">(794/2020) 5, 6 ja 7 §:n</ref>
+                     nojalla
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tätä asetusta sovelletaan aerosolien vaatimustenmukaisuuden arviointimenettelyihin, tuote- ja rakennevaatimuksiin, analyyseihin, testaamiseen, lopputarkastusmenetelmiin sekä aerosolien merkintöihin, joista säädetään Euroopan yhteisöjen neuvoston direktiivissä 75/324/ETY ja sen aerosolien merkintöjä, sisällön määrää, testausta ja teknisiä vaatimuksia koskevissa muutoksissa 94/1/EY, 2008/47/EY, 2013/10/EU ja (EU)2016/2037, jäljempänä 
+                                <i>aerosolidirektiivi</i>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kokorajoitukset ja turvallisuusvaatimukset</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Ilman tyhjennyslaitetta olevan aerosolipäällyksen tilavuus päällyksen pohjasta yläreunaan mitattuna saa olla enintään:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>1 000 ml, kun aerosolin päällys on valmistettu metallista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>220 ml, kun aerosolin päällys on valmistettu lasista, joka on suojattu muovipinnoituksella tai muulla tavalla, tai muovista, josta ei rikkoutuessa muodostu sirpaleita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>150 ml, kun aerosolin päällys on valmistettu suojaamattomasta lasista tai muovista, josta voi rikkoutuessa muodostua sirpaleita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Aerosolin rakenteen on lisäksi täytettävä aerosolidirektiivin liitteessä säädetyt vaatimukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Analyysit ja testausmenetelmät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Aerosoli on analysoitava ja sen vaatimustenmukaisuus testattava ja osoitettava aerosolidirektiivin liitteessä säädetyillä menetelmillä ja kokeilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Aerosolin lopputarkastuksessa voidaan käyttää muuta testausmenetelmää, kuin vesihaudemenetelmää, jos se täyttää aerosolidirektiivin liitteessä säädetyt vaatimukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Merkinnät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Aerosolien vaatimustenmukaisuudesta annetun lain 7 §:n 2 momentissa tarkoitettujen merkintöjen on lisäksi täytettävä aerosolidirektiivin liitteessä säädetyt vaatimukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Jos aerosoli sisältää aerosolidirektiivin liitteen kohdassa 1.8 tarkoitettuja syttyviä aineosia, mutta aerosolin sisältöä ei pidetä liitteen kohdan 1.9 mukaisesti syttyvänä tai erittäin helposti syttyvänä, aerosolin sisältämän syttyvän aineen määrä on ilmoitettava merkinnöissä seuraavassa muodossa:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <content>
+                                <p>
+                                    <i>"Sisällöstä X p-% on palavaa ainetta."</i>
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <content>
+                                <p>
+                                    <i>"X vikt-% av innehållet består av brännbara ämnen."</i>
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="834/2020">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä joulukuuta 2020.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Neuvoston direktiivi 1975/324/ETY (31975L0324); EYVL L 147, 9.6.1975, s. 40 sellaisena, kuin se on muutettuna seuraavilla:</p>
+                        <p>komission direktiivi 1994/1/EY (31194L0001); EYVL L 23, 28.1.1994, s. 28;</p>
+                        <p>neuvoston asetus (EY) N:o 807/2003 (32003R0807); EYVL L 122, 16.5.2003, s.36;</p>
+                        <p>komission direktiivi 2008/47/EY (32008L0047); EUVL L 96, 9.4.2008, s. 15;</p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EU) N:o 219/2009 (32009R0219); EUVL L 87, 31.3.2009, s. 109;</p>
+                        <p>komission direktiivi 2013/10/EU (32013L0010); EUVL L 77, 20.3.2013, s. 20;</p>
+                        <p>komission direktiivi (EU) 2016/2037 (32016L2037); EUVL L 314, 22.11.2016, s. 11</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

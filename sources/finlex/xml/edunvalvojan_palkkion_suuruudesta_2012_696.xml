@@ -1,0 +1,234 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/696/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/696"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/696/ajantasa"/>
+                    <FRBRdate date="2012-11-29" name="dateIssued"/>
+                    <FRBRdate date="2012-12-05" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="696"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/696/fin@20231037/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/696/fin@20231037"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/696/ajantasa/2023-11-23/fin"/>
+                    <FRBRdate date="2012-11-29" name="dateIssued"/>
+                    <FRBRdate date="2023-11-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20231037"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/696/fin@20231037/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/696/fin@20231037.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/696/ajantasa/2023-11-23/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2012-12-05" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2012</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/1037">1037/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-01-01">1.1.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 § sekä 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/442">442/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>696/2012</docNumber>
+                <docTitle>Valtioneuvoston asetus edunvalvojan palkkion suuruudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään holhoustoimesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/442#sec_44">(442/1999) 44 §:n</ref>
+                     5 momentin nojalla, sellaisena kuin se on laissa 122/2011:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Palkkio edunvalvojan tehtävästä</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Edunvalvojan holhoustoimesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/442#sec_44">(442/1999) 44 §:n</ref>
+                                 2 momentin mukainen palkkio muodostuu vuotuisesta perusmaksusta ja lisämaksuista.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Jos edunvalvoja on määrätty kertaluonteiseen tai muuten rajattuun tehtävään, johon ei liity yleisesti päämiehen taloudellisten asioiden ja omaisuuden hoitamista, hän on oikeutettu saamaan tehtävästään palkkion esittämänsä kohtuullisen laskun mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kulukorvaus, erityiskorvaus ja velvollisuus jättää palkkio perimättä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Edunvalvojan oikeudesta saada palkkion lisäksi kulukorvausta ja erityiskorvausta, säädetään holhoustoimesta annetun lain 44 §:n 2 momentissa. Tilanteista, joissa palkkiota ei saa periä, säädetään mainitun pykälän 3 ja 4 momentissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20231037" finlex:originalVersion="@20231037" finlex:originalVersionLabel="23.11.2023/1037">
+                    <num>3 § </num>
+                    <heading eId="sec_3v20231037__headingv20231037">Perusmaksu</heading>
+                    <subsection eId="sec_3v20231037__subsec_1v20231037">
+                        <content>
+                            <p>Perusmaksu on 520 euroa vuodessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20231037__subsec_2v20231037">
+                        <content>
+                            <p>Perusmaksu on kuitenkin 330 euroa, jos päämiehen holhoustoimesta annetun lain 44 §:n 3 momentissa tarkoitettu vuositulo on 15 000 euroa tai sitä pienempi ja hänen varallisuutensa arvo on pienempi kuin mainitun pykälän 4 momentissa tarkoitettu varallisuusraja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Lisämaksut</heading>
+                    <subsection eId="sec_4__subsec_1v20231037" finlex:originalVersion="@20231037" finlex:originalVersionLabel="23.11.2023/1037">
+                        <content>
+                            <p>
+                                Edunvalvonnan aloittamisesta aiheutuvista toimenpiteistä perittävä lisämaksu on 240 euroa. Valtion oikeusapu- ja edunvalvontapiireistä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/477">(477/2016)</ref>
+                                 tarkoitetulla palveluntuottajalla ei kuitenkaan ole oikeutta edunvalvonnan aloittamisesta perittävään lisämaksuun, jos edunvalvojan tehtävä on siirtynyt sille palveluntuottajan vaihtumisen vuoksi. 
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2v20231037" finlex:originalVersion="@20231037" finlex:originalVersionLabel="23.11.2023/1037">
+                        <content>
+                            <p>Toimenpiteestä, joka edellyttää holhousviranomaisen lupaa tai joka on vaativuudeltaan sellaista vastaava, perittävä lisämaksu on 240 euroa. Jos toimenpide koskee omaisuuden ositusta, erottelua tai perinnönjakoa, lisämaksuna saadaan kuitenkin periä 400 euroa, kun päämiehelle tulevan varallisuuden määrä on yli 20 000 euroa ja 750 euroa, kun päämiehelle tulevan varallisuuden määrä on yli 100 000 euroa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Omaisuuden hoitamisesta perittävä lisämaksu on kaksi prosenttia hoidettavana olevan varallisuuden arvosta. Varallisuuden arvoksi katsotaan tällöin holhoustoimesta annetun lain 44 §:n 4 momentissa tarkoitettu varallisuus vähennettynä mainitussa momentissa tarkoitetun varallisuusrajan suuruisella euromäärällä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L valtion oikeusapu- ja edunvalvontapiireistä 
+                            <ref href="/akn/fi/act/statute-consolidated/2016/477">477/2016</ref>
+                             on kumottu L:lla Oikeuspalveluvirastosta 
+                            <ref href="/akn/fi/act/statute-consolidated/2023/1133">1133/2023</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Palkkion enimmäismäärä</heading>
+                    <subsection eId="sec_5__subsec_1v20231037" finlex:originalVersion="@20231037" finlex:originalVersionLabel="23.11.2023/1037">
+                        <content>
+                            <p>Perusmaksun ja lisämaksun yhteenlaskettu määrä saa kuitenkin olla korkeintaan 19 prosenttia päämiehen laskennallisesta vuositulosta. Laskennallinen vuositulo on 2 momentissa tarkoitetun vuositulon ja 3 momentissa tarkoitetun varallisuuteen perustuvan tulon yhteenlaskettu määrä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Vuositulo on holhoustoimesta annetun lain 44 §:n 3 momentissa tarkoitettu tulo vähennettynä mainitussa momentissa tarkoitetun tulorajan suuruisella euromäärällä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Varallisuuteen perustuva tulo on kaksi prosenttia edunvalvojan hoidettavana olevan päämiehen varallisuuden arvosta. Varallisuuden arvo on holhoustoimesta annetun lain 44 §:n 4 momentissa tarkoitettu varallisuus vähennettynä mainitussa momentissa tarkoitetun varallisuusrajan suuruisella euromäärällä</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Palkkio vuotta lyhyemmältä ajalta</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Jos edunvalvojan tehtävä on kestänyt vuotta lyhemmän ajan, peruspalkkion ja omaisuuden hoitamisesta perittävän lisämaksun yhteismäärä jaetaan kahdellatoista ja kerrotaan tehtävän hoitamista vastaavien kuukausien määrällä. Vajaa kuukausi katsotaan täydeksi kuukaudeksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Edellä asetuksen 3 §:n 2 momentissa ja 5 §:n 2 momentissa tarkoitettu vuositulo lasketaan jakamalla tehtävän hoitamisen aikana saatu tulo vastaavien kuukausien määrällä ja kertomalla kahdellatoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Arvonlisävero</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa säädetty edunvalvojan palkkio ei sisällä arvonlisäveroa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="696/2012">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2013.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa tehtyihin edunvalvojan toimiin sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20231037" name="entryIntoForce">
+                    <heading>23.11.2023/1037:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa tehtyihin edunvalvojan toimiin sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

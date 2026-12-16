@@ -1,0 +1,309 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/357/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/357"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/357/ajantasa"/>
+                    <FRBRdate date="2015-03-20" name="dateIssued"/>
+                    <FRBRdate date="2015-04-10" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="357"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/357/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/357/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/357/ajantasa/2015-03-20/fin"/>
+                    <FRBRdate date="2015-03-20" name="dateIssued"/>
+                    <FRBRdate date="2015-03-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150357"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/357/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/357/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/357/ajantasa/2015-03-20/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2015-04-10" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2015</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/521">521/2008</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>357/2015</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus vahinkovakuutusyhtiön tasoitusmäärän laskemisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään vakuutusyhtiölain 
+                    <ref href="/akn/fi/act/statute-consolidated/2008/521#chp_9__sec_12">(521/2008) 9 luvun 12 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 303/2015:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tasoitusmäärän siirtokaava</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Tasoitusmäärä vuoden t tilinpäätöksessä U(t) lasketaan siirtokaavoilla:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <content>
+                                <p>
+                                    U(t) = (1+i)·U(t–1) + (f
+                                    <sub>k</sub>
+                                    –f(t))·B(t), kun f(t) &lt; f
+                                    <sub>k</sub>,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <content>
+                                <p>
+                                    U(t) = (1+i)·U(t–1), kun f
+                                    <sub>k</sub>
+                                     ≤  f(t) ≤  f
+                                    <sub>p</sub>,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <content>
+                                <p>
+                                    U(t) = (1+i)·U(t–1) – (f(t) – f
+                                    <sub>p</sub>)·B(t), kun f
+                                    <sub>p</sub>
+                                    &lt; f(t).
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Edellä 1 momentissa U(t–1) on tasoitusmäärä vuoden t–1 tilinpäätöksessä, i käytettävä korko, f(t) tilivuoden omalla vastuulla oleva oikaistu vahinkosuhde, f
+                                <sub>p</sub>
+                                 purkuvahinkosuhde, f
+                                <sub>k</sub>
+                                 kartutusvahinkosuhde ja B(t) tilivuoden omalla vastuulla olevat oikaistut vakuutusmaksutuotot.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Jos 1 momentin mukaisen laskennan tuloksena saatu U(t) alittaa tasoitusmäärän vähimmäismäärän, tasoitusmäärä asetetaan vähimmäismäärän suuruiseksi. Jos laskennan tuloksena saatu U(t) ylittää tasoitusmäärän enimmäismäärän, tasoitusmäärä asetetaan enimmäismäärän suuruiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tasoitusmäärän siirtokaavan suureissa tarvittavat laskentamallit</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Vakuutusyhtiön omalla vastuulla olevat oikaistut vakuutusmaksutuotot B(t) lasketaan kaavalla:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <content>
+                                <p>B(t) = B’(t) + V(t–1) – V(t),</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <content>
+                                <p>
+                                    missä B’(t) tarkoittaa yhtiön omalla vastuulla olevaa vuoden t vakuutusmaksutuloa, johon on lisätty yhtiön voitonjakoon maksunpalautuksina käytetty osa ja jälleenvakuuttajien maksamat vakuutusmaksuihin sisältyvät palkkiot ja voitto-osuudet ja josta on vähennetty luottotappiot sekä vastaanotetun jälleenvakuutuksen maksuihin sisältyvät palkkiot ja voitto-osuudet, sekä V(t) tarkoittaa vakuutusyhtiölain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2008/521#chp_9">(521/2008) 9 luvun</ref>
+                                     mukaista vakuutusmaksuvastuuta vuoden t tilinpäätöksessä jälleenvakuuttajien osuudella vähennettynä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Vakuutusyhtiön omalla vastuulla oleva oikaistu vahinkosuhde f(t) lasketaan kaavalla:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <content>
+                                <p>f(t) = X(t)/B(t),</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <content>
+                                <p>missä X(t) = X’(t) + K(t) – K(t–1). Tässä X’(t) tarkoittaa vuonna t maksetuiksi kirjattuja korvauksia, mukaan lukien vahingonselvittelykulut, vähennettynä jälleenvakuuttajien osuudella, ja K(t) tarkoittaa muuta vakuutusyhtiölain 9 luvun mukaista korvausvastuuta kuin tasoitusmäärää vuoden t tilinpäätöksessä jälleenvakuuttajien osuudella vähennettynä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tasoitusmäärän siirtokaavan parametrit</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>
+                                Vakuutusyhtiön tasoitusmäärän laskuperusteissa määritetään purku- ja kartutusvahinkosuhteiden f
+                                <sub>p</sub>
+                                 ja f
+                                <sub>k</sub>
+                                 arvot erikseen seuraavaa kahta tapausta varten:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kun edellisen vuoden lopun tasoitusmäärä on enintään tavoitemäärän suuruinen; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kun edellisen vuoden lopun tasoitusmäärä on tavoitemäärän ja enimmäismäärän välissä tai on enimmäismäärän suuruinen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 1 kohdassa tarkoitetussa tapauksessa, purku- ja kartutusvahinkosuhteet f
+                                <sub>p</sub>
+                                 ja f
+                                <sub>k</sub>
+                                 on valittava niin, että ne toteuttavat vakuutusyhtiölain 9 luvun 5 b §:n 3 momentissa määritetyn ehdon.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 2 kohdassa tarkoitetussa tapauksessa purku- ja kartutusvahinkosuhteet f
+                                <sub>p</sub>
+                                 ja f
+                                <sub>k</sub>
+                                 on valittava niin, että ne ovat korkeintaan kohdan 1 mukaisten parametrien suuruiset.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Pienen vakuutusyhtiön siirtokaavan parametrit</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Jos pienen vakuutusyhtiön purku- ja kartutusvahinkosuhteet sidotaan keskimääräiseen oikaistuun vahinkosuhteeseen vakuutusyhtiölain 9 luvun 5 b §:n 4 momentin mukaisesti, ovat purku- ja kartutusvahinkosuhteet seuraavat:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <content>
+                                <p>
+                                    f
+                                    <sub>p</sub>
+                                     = f
+                                    <sub>k</sub>
+                                     = –f
+                                    <sup>–</sup>
+                                    + a,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <content>
+                                <p>
+                                    missä f
+                                    <sup>–</sup>
+                                     on edeltävien vuosien keskimääräinen oikaistu vahinkosuhde ja a on kartutusparametri.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Pienen vakuutusyhtiön edeltävien vuosien keskimääräinen oikaistu vahinkosuhde lasketaan oikaistujen vahinkosuhteiden keskiarvona vähintään viiden vuoden tilastoaineiston perusteella. Jos yhtiöllä tilastoaineistoa lyhyemmältä kuin viiden vuoden ajalta tai jos yhtiön toiminta on oleellisesti muuttunut tänä aikana, yhtiön tasoitusmäärän laskuperusteissa on esitettävä menettely keskimääräisen oikaistun vahinkosuhteen laskemiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentin 1 kohdassa tarkoitetussa tapauksessa pienen vakuutusyhtiön kartutusparametrin a arvon on oltava vähintään 2,5 prosenttia ja korkeintaan 6 prosenttia. Edellä 1 momentin 2 kohdassa tarkoitetussa tapauksessa kartutusparametrin a arvon on oltava vähintään nolla ja korkeintaan 1 momentin 1 kohdan mukaisen parametrin suuruinen. Kartutusparametrin a arvo on esitettävä yhtiön tasoitusmäärän laskuperusteissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tasoitusmäärälle hyvitettävä korko</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärälle hyvitettävän koron suuruus on 1,5 prosenttia tai sitä alempi vakuutusyhtiölain 10 luvun 7 §:ssä tarkoitettu vakavaraisuuslaskennassa vastuuvelan diskonttauksessa käytettävä euron viiden vuoden riskitön korko, missä ei ole otettu huomioon mainitun luvun 8 §:ssä tarkoitettua vastaavuuskorjausta eikä volatiliteettikorjausta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Laskuperusteiden muuttaminen</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Vakuutusyhtiö voi hakea Finanssivalvonnalta uusien laskuperusteiden vahvistamista aikaisintaan, kun aiemmin vahvistettuja perusteita on käytetty vähintään viitenä tilikautena. Jos vakuutusyhtiön riskit ovat olennaisesti muuttuneet laskuperusteiden vahvistamisen jälkeen, yhtiön on kuitenkin haettava Finanssivalvonnalta vahvistus uusille laskuperusteille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos Finanssivalvonta katsoo yhtiön riskien olennaisesti muuttuneen laskuperusteiden vahvistamisen jälkeen tai jos yhtiön laskuperusteet eivät toteuta vakuutusyhtiölain 9 luvun 5 b §:n 3 momentissa ja edellä 3 §:ssä asetettuja ehtoja, se voi määrätä yhtiön hakemaan uusien laskuperusteiden vahvistamista. Tällöin ei noudateta 1 momentissa tarkoitettua määräaikaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tasoitusmäärän laskeminen keskellä vuotta</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Laskettaessa tasoitusmäärä keskellä vuotta, suuretta B(t) laskettaessa käytetään suureen V(t) asemasta laskenta-ajankohdan vakuutusmaksuvastuuta jälleenvakuuttajien osuudella vähennettynä ja suuretta X(t) laskettaessa käytetään suureen K(t) asemasta laskenta-ajankohdan korvausvastuuta ilman tasoitusmäärää jälleenvakuuttajien osuudella vähennettynä. Korkona käytetään laskenta-ajankohdan mukaista suhteellista osuutta vuosikorosta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Tavoitemäärän ja enimmäismäärän laskenta perustuu vakuutusyhtiölain 9 luvun 5 §:n 1 momentin tilanteessa perusvakavaraisuuspääomavaatimuksen mukaiseen viimeksi laskettuun pääomavaatimukseen ja vakuutusyhtiölain 9 luvun 5 §:n 2 momentin tilanteessa yhtiön käyttämän mallin mukaiseen viimeksi laskettuun pääomavaatimukseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="357/2015">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

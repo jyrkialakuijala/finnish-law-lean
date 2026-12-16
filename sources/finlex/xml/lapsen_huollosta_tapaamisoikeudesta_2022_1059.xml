@@ -1,0 +1,346 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1059/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1059"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1059/ajantasa"/>
+                    <FRBRdate date="2022-12-15" name="dateIssued"/>
+                    <FRBRdate date="2022-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1059"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1059/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1059/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1059/ajantasa/2022-12-15/fin"/>
+                    <FRBRdate date="2022-12-15" name="dateIssued"/>
+                    <FRBRdate date="2022-12-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20221059"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1059/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1059/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1059/ajantasa/2022-12-15/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Lapsen huolto ja tapaamisoikeus" value="/akn/ontology/concept/statute-keyword.2330"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-01-01"/>
+                </finlex:inForce>
+                <finlex:commonName>Lastenhuoltoasetus</finlex:commonName>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1983/361">361/1983</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/556">556/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1059/2022</docNumber>
+                <docTitle>Valtioneuvoston asetus lapsen huollosta ja tapaamisoikeudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään lapsen huollosta ja tapaamisoikeudesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1983/361#sec_49">(361/1983) 49 §:n</ref>
+                     nojalla, sellaisena kuin se on osaksi laeissa 190/2019 ja 626/2022:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Hyvinvointialueen tehtäviä koskevat säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 § </num>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Jos tuomioistuin on lapsen huoltoa tai tapaamisoikeutta koskevassa asiassa pyytänyt selvityksen hyvinvointialueelta, tämän on tehtävä selvitys yhteistyössä sen hyvinvointialueen kanssa, jonka alueella lapsella, lapsen vanhemmalla, huoltajalla ja muulla asiaan osallisella on asuinpaikka, sekä tarvittaessa myös sen hyvinvointialueen kanssa, jonka alueella edellä mainittu henkilö oleskelee.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>Hyvinvointialue saa tehdä selvityksen ainoastaan tuomioistuimen pyynnöstä. Selvityspyynnön vastaanottaneen hyvinvointialueen on lähetettävä selvitys suoraan sitä pyytäneelle tuomioistuimelle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 § </num>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>
+                                    Jos tuomioistuin on lapsen huollosta ja tapaamisoikeudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1983/361#sec_39">(361/1983) 39 §:n</ref>
+                                     nojalla pyytänyt hyvinvointialuetta selvittämään lapsen mielipiteen, se on tehtävä kiireellisesti. Selvitykseen sovelletaan 1 §:n 2 momentissa säädettyä. 
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 § </num>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Kun hyvinvointialue tuomioistuimen pyynnöstä tekee selvityksen tai käyttää puhevaltaa lapsen huoltoa taikka edunvalvojan määräämistä tai vapauttamista koskevassa asiassa, hyvinvointialueen on tarvittaessa pyydettävä holhousviranomaisen lausunto edunvalvonnan järjestämisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 § </num>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Kun hyvinvointialue on vahvistanut lapsen huoltoa tai tapaamisoikeutta koskevan sopimuksen ja hyvinvointialueen tiedossa on, että asia on vireillä tuomioistuimessa, sen on lähetettävä sopimuksen jäljennös tuomioistuimelle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Kansainvälisen yksityisoikeuden alaan kuuluvat säännökset ja lapsen palauttaminen</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 § </num>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>
+                                    Oikeusministeriön tulee kansainvälisestä lapsikaappauksesta tehdyssä yksityisoikeuden alaa koskevassa yleissopimuksessa (SopS 57/1994), jäljempänä 
+                                    <i>Haagin sopimus</i>, ja lasten huoltoa koskevien päätösten tunnustamisesta ja täytäntöönpanosta ja lasten palauttamisesta tehdyssä yleissopimuksessa (SopS 56/1994), jäljempänä 
+                                    <i>Euroopan neuvoston sopimus</i>, tarkoitettuna keskusviranomaisena:
+                                </p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>toimia vastaanottavana ja lähettävänä keskusviranomaisena;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>olla yhteistyössä muiden Euroopan neuvoston sopimuksen ja Haagin sopimuksen osapuolina olevien valtioiden keskusviranomaisten kanssa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>edistää Suomen toimivaltaisten viranomaisten keskinäistä yhteistyötä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>avustaa tapaamisoikeuden järjestämisessä ja suojaamisessa Euroopan neuvoston sopimuksen 11 artiklan ja Haagin sopimuksen 21 artiklan mukaisesti; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>huolehtia muista Euroopan neuvoston sopimuksessa sekä Haagin sopimuksessa keskusviranomaiselle määrätyistä velvoitteista.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 § </num>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <intro eId="chp_2__sec_6__subsec_1__intro">
+                                <p>Oikeusministeriölle osoitettuun hakemukseen, joka koskee lapsen huollosta tai tapaamisoikeudesta annetun päätöksen tunnustamista tai täytäntöönpanoa Euroopan neuvoston sopimuksen nojalla, on liitettävä:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>päätös alkuperäisenä tai oikeaksi todistettuna jäljennöksenä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>jos päätös on annettu poisjäänyttä asiaan osallista vastaan, alkuperäisenä tai oikeaksi todistettuna jäljennöksenä asiakirja, josta ilmenee haasteen tai kutsun tiedoksiantotapa, -paikka ja -päivä ja sen henkilön nimi, jolle asiakirja on toimitettu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>valtakirja, joka oikeuttaa keskusviranomaisen tai sen asettaman edustajan toimimaan hakijan puolesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>jos se on tarpeellista, asiakirja, joka osoittaa, että päätös voidaan panna täytäntöön siinä valtiossa, jossa se on annettu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>ilmoitus lapsen olinpaikasta, jos se on mahdollista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>muulla kielellä kuin suomeksi, ruotsiksi tai englanniksi laaditun asiakirjan oikeaksi todistettu käännös jollekin edellä mainitulle kielelle, jollei oikeusministeriö myönnä tästä poikkeusta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 § </num>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <intro eId="chp_2__sec_7__subsec_1__intro">
+                                <p>Oikeusministeriölle osoitetun, lapsen palauttamista koskevan hakemuksen tulee sisältää:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>henkilötiedot ja muut tunnistamista varten tarvittavat tiedot hakemuksen tekijästä ja lapsesta sekä henkilöstä, jonka väitetään vieneen lapsen pois tai jättäneen hänet palauttamatta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>perusteet, joihin hakijan vaatimus lapsen palauttamisesta nojautuu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>lapsen syntymäaikaa koskevat tiedot, jos ne ovat hankittavissa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kaikki saatavissa olevat tiedot lapsen olinpaikasta ja siitä henkilöstä, jonka luona lapsen oletetaan olevan.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <intro eId="chp_2__sec_7__subsec_2__intro">
+                                <p>Lapsen palauttamista koskevaan hakemukseen on tarvittaessa liitettävä:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>asiaa koskeva päätös tai sopimus alkuperäisenä tai oikeaksi todistettuna jäljennöksenä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>lapsen asuinpaikkavaltion keskusviranomaisen tai muun toimivaltaisen viranomaisen taikka asiantuntijan antama todistus tai selvitys sanotun valtion oikeuden sisällöstä asiaa koskevilta osilta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>muut asiaan liittyvät asiakirjat ja selvitykset.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Jos hakemus tai sen liitteenä oleva asiakirja on laadittu muulla kuin suomen tai ruotsin kielellä, hakemukseen on liitettävä oikeaksi todistettu käännös edellä mainitulle kielelle, tai jos sen toimittaminen aiheuttaisi vaikeuksia, englannin kielelle, jollei oikeusministeriö myönnä tästä poikkeusta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 § </num>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Helsingin käräjäoikeudelle tehtävään hakemukseen vieraassa valtiossa annetun päätöksen vahvistamisesta on liitettävä ne asiakirjat, joita tarkoitetaan 6 §:n 1 ja 2 kohdassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Hakemukseen, jossa pyydetään vahvistettavaksi, että vieraassa valtiossa annettu päätös on pantavissa täytäntöön Suomessa, on lisäksi liitettävä selvitys siitä, että päätös voidaan panna täytäntöön siinä valtiossa, jossa päätös on annettu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_3">
+                            <content>
+                                <p>Jos hakemus koskee ilman viranomaisen myötävaikutusta tehdyn sopimuksen tai annetun määräyksen tunnustamista, hakemukseen on liitettävä selvitys siitä, että sanottu toimenpide on oikeudellisesti pätevä siinä valtiossa, jossa lapsella oli sopimuksen tekemisen tai määräyksen antamisen aikana asuinpaikka. Jos hakemus koskee täytäntöönpanoa, hakemukseen on lisäksi liitettävä selvitys siitä, että sopimus tai määräys on pantavissa täytäntöön edellä tarkoitetussa valtiossa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 § </num>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Helsingin hovioikeudelle tehtävään lapsen palauttamista koskevaan hakemukseen on tarvittaessa liitettävä 7 §:n 2 momentissa tarkoitetut asiakirjat.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 § </num>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Kun lapsen huoltoa koskevat tiedot ilmoitetaan merkittäväksi väestötietojärjestelmään sellaisen vieraassa valtiossa annetun lapsen huoltoa koskevan päätöksen perusteella, jolle ei ole haettu Helsingin käräjäoikeuden vahvistusta, ilmoitukseen on liitettävä 6 §:n 1 ja 2 kohdassa tarkoitettu selvitys sekä muu rekisterinpitäjän edellyttämä tarpeellinen selvitys. Jos ilmoitus perustuu lapsen huollosta ja tapaamisoikeudesta annetun lain 23 §:n 3 momentissa tarkoitettuun sopimukseen tai määräykseen, ilmoitukseen on liitettävä selvitys siitä, että sopimus tai määräys on oikeudellisesti pätevä siinä valtiossa, jossa lapsella oli sopimuksen tekemisen tai määräyksen antamisen aikana asuinpaikka.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Mitä 8 ja 10 §:ssä säädetään, sovelletaan ainoastaan, jollei tuomioistuimen toimivallasta sekä tuomioiden tunnustamisesta ja täytäntöönpanosta avioliittoa ja vanhempainvastuuta koskevissa asioissa ja asetuksen (EY) N:o 1347/2000 kumoamisesta annetusta neuvoston asetuksesta (EY) N:o 2201/2003 tai tuomioistuimen toimivallasta, päätösten tunnustamisesta ja täytäntöönpanosta avioliittoa ja vanhempainvastuuta koskevissa asioissa ja kansainvälisestä lapsikaappauksesta annetusta neuvoston asetuksesta (EU) 2019/1111 muuta johdu.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3" finlex:entryIntoForce="true" finlex:vsId="1059/2022">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Voimaantulo</heading>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan lapsen huollosta ja tapaamisoikeudesta annettu asetus 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/556">(556/1994)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

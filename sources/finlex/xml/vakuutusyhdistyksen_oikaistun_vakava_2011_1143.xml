@@ -1,0 +1,270 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1143/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1143"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1143/ajantasa"/>
+                    <FRBRdate date="2011-11-08" name="dateIssued"/>
+                    <FRBRdate date="2011-11-21" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1143"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1143/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1143/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1143/ajantasa/2011-11-08/fin"/>
+                    <FRBRdate date="2011-11-08" name="dateIssued"/>
+                    <FRBRdate date="2011-11-08" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20111143"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1143/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1143/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1143/ajantasa/2011-11-08/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2011-11-21" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2011</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-11-21"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/1250">1250/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/1849">1849/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1143/2011</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus vakuutusyhdistyksen oikaistun vakavaraisuuspääoman rajojen, tasoitusmäärän ja sen rajojen laskennasta sekä laskennan laskuperusteista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään vakuutusyhdistyslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1987/1250#chp_10__sec_3">(1250/1987) 10 luvun 3 §:n</ref>
+                     5 momentin ja 10 a luvun 12 §:n nojalla, sellaisina kuin ne ovat laissa 1231/2009:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Yksittäisestä vahinkotapahtumasta johtuvan pääomavaatimuksen laskeminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Sen vakuutusliikkeen osalta, jota yhdistys ei ole turvannut kokonaisylivahinkojälleenvakuutuksella, yhdistyksen on laskettava yksittäisestä vahinkotapahtumasta johtuva pääomavaatimus. Tämän vaatimuksen laskemista varten yhdistyksen on määriteltävä suurin yksittäinen yhdistyksen vastuulle jäävä korvausmäärä ottaen huomioon suurimmat realistisesti ajateltavissa olevat vahingot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Kun lasketaan yksittäisestä vahinkotapahtumasta johtuvaa pääomavaatimusta, otetaan huomioon vakuutuslajien välinen riippuvuus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Oikaistun vakavaraisuuspääoman vähimmäismäärän laskeminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Oikaistun vakavaraisuuspääoman vähimmäismäärä lasketaan liitteen 1 kaavalla (1), (2) tai (3) yhdistyksen jälleenvakuutustavasta riippuen. Vakuutustekniset riskit otetaan huomioon kaavoissa esitetyllä tavalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tasoitusmäärän yläraja</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärän yläraja lasketaan liitteen 1 kaavalla (4).</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tasoitusmäärän tavoiterajan laskenta</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärän tavoiteraja lasketaan liitteen 1 kaavalla (5).</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tasoitusmäärän normaalimäärän laskenta</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärä normaalimäärä lasketaan liitteen 1 kaavalla (6).</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tasoitusmäärästä tulokseen purettavan määrän laskenta</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärästä tulokseen purettava määrä lasketaan liitteen 1 kaavalla (7).</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tasoitusmäärän laskenta</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tasoitusmäärä saadaan 5 §:n mukaisen tasoitusmäärän normaalimäärän ja 6 §:n mukaisen tasoitusmäärästä tulokseen purettavan määrän erotuksena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Laskelmien tekeminen keskellä vuotta</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Vakuutusteknisistä riskeistä johtuvana pääomavaatimuksena ja yksittäisestä vahinkotapahtumasta johtuvana pääomavaatimuksena voidaan käyttää edellisen vuoden lopun mukaisia arvoja silloin, kun uusi laskelma johtaisi todennäköisesti samaa suuruusluokkaa olevaan lopputulokseen. Jos vakuutusliikkeessä on kuitenkin tapahtunut edellisen vuoden lopun jälkeen muutoksia, jotka oleellisesti vaikuttavat pääomavaatimusten suuruuteen, nämä tulee arvioida uudelleen. Samoin on meneteltävä, jos on perusteltua syytä olettaa, että oikaistu vakavaraisuuspääoma on vähimmäismäärän alapuolella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tasoitusvastuun yläraja tulee arvioida uudelleen siinä tapauksessa, että se todennäköisesti poikkeaa oleellisesti edellisen tilinpäätöksen mukaisesta arvosta ja että sillä on vaikutusta tasoitusmäärän suuruuteen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Tehtäessä laskelmia 1 ja 2 momentissa tarkoitetuissa tapauksissa käytetään laskelmissa maksutuottona ja liikekuluina arvioita koko vuoden maksutuotoista ja liikekuluista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Laskuperusteet</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Yhdistyksen oikaistun vakavaraisuuspääoman rajojen, tasoitusmäärän ja sen rajojen laskennan laskuperusteissa on esitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakion a arvo, jos se poikkeaa liitteessä 1 vakiolle a oletuksena annetusta arvosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    parametrin γ
+                                    <sub>1</sub>
+                                     arvo, jos se poikkeaa liitteessä 1 parametrille γ
+                                    <sub>1</sub>
+                                     oletuksena annetusta arvosta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    vakuutusyhdistyslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1987/1250#chp_10a__sec_13">(1250/1987) 10 a luvun 13 §:ssä</ref>
+                                     tarkoitetut menettelyt, jos ne poikkeavat tässä asetuksessa säädetyistä menettelyistä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>liitteessä 1 esitetyistä menettelyistä poikkeavat menettelyt.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Muissa kuin 1 momentissa tarkoitetuissa tilanteissa laskuperustetta ei tarvita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>
+                                Edellä 1 momentin 2 kohdassa tarkoitetun parametrin γ
+                                <sub>1</sub>
+                                 arvo voi poiketa  liitteessä 1 esitetystä oletusarvosta vain, jos vakuutusyhdistys on tehnyt asiasta perustellun hakemuksen Finanssivalvonnalle ja Finanssivalvonta on hakemuksen hyväksynyt. Hakemuksen perusteluissa on esitettävä arvio yhdistyksen vakavaraisuusaseman ja vakuutusliikkeen ennakoidusta kehityksestä tulevina vuosina sekä selvitys tasoitusmäärän muutoksen vaikutuksesta vakuutusmaksuihin.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tilinpäätösasiakirjat</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Yhdistyksen tulee liittää tilinpäätösasiakirjoihin selvitys tasoitusmäärän ja oikaistun vakavaraisuuspääoman sekä niiden rajojen laskennasta. Selvityksestä on käytävä yksityiskohtaisesti ilmi, että oikaistu vakavaraisuuspääoma täyttää sille asetetut vaatimukset ja että tasoitusmäärä on sille vakuutusyhdistyslain 10 luvun 3 §:n 3 momentin mukaisesti lasketun alarajan ja tämän asetuksen 3 §:n mukaisesti lasketun ylärajan välissä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetussa selvityksessä on esitettävä riittävän selkeästi ja riittävällä tarkkuudella tämän asetuksen mukaisten yhdistyskohtaisten tekijöiden ja muuttujien laskenta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11" finlex:entryIntoForce="true" finlex:vsId="1143/2011">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Voimaantulo</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 21 päivänä    marraskuuta 2011.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan vakuutusyhdistyksen oikaistun vakavaraisuuspääoman rajojen, tasoitusmäärän ja sen rajojen laskennasta sekä laskennan laskuperusteista annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2009/1849">(1849/2009)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/6030.pdf">Liite 1</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

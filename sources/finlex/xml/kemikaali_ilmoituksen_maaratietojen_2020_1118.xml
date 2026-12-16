@@ -1,0 +1,349 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1118/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1118"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1118/ajantasa"/>
+                    <FRBRdate date="2020-12-11" name="dateIssued"/>
+                    <FRBRdate date="2020-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1118"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1118/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1118/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1118/ajantasa/2020-12-11/fin"/>
+                    <FRBRdate date="2020-12-11" name="dateIssued"/>
+                    <FRBRdate date="2020-12-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201118"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1118/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1118/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1118/ajantasa/2020-12-11/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/599">599/2013</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/1155">1155/2011</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/553">553/2008</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1118/2020</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus kemikaali-ilmoituksen ja määrätietojen toimittamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään kemikaalilain 
+                    <ref href="/akn/fi/act/statute-consolidated/2013/599#sec_22">(599/2013) 22 §:n</ref>
+                     6 momentin nojalla, sellaisena kuin se on laissa 711/2020:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Kemikaali-ilmoituksen toimittaminen ja annettavat tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Kemikaalilain 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/599#sec_22">(599/2013) 22 §:n</ref>
+                                 1 momentissa tarkoitettuna toiminnanharjoittajana, jonka on toimitettava tiedot kemikaalista Turvallisuus- ja kemikaalivirastolle, pidetään toimitusketjun ensimmäistä Suomessa toimivaa toiminnanharjoittajaa, jolla on suomalainen Y-tunnus.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Kemikaali-ilmoituksen on sisällettävä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    kemikaalien rekisteröinnistä, arvioinnista, lupamenettelyistä ja rajoituksista (REACH) Euroopan kemikaaliviraston perustamisesta, direktiivin 1999/45/EY muuttamisesta sekä neuvoston asetuksen (ETY) N:o 793/93, komission asetuksen (EY) N:o 1488/94, neuvoston direktiivin 76/769/ETY ja komission direktiivien 91/155/ETY, 93/67/ETY, 93/105/EY ja 2000/21/EY kumoamisesta annettu Euroopan parlamentin ja neuvoston asetus (EY) n:o 1907/2006, jäljempänä 
+                                    <i>REACH-asetus</i>, liitteen II mukaisen käyttöturvallisuustiedotteen 1.1,1.2 sekä 2 ja 3 kohdassa tarkoitetut tiedot, 9.1 kohdasta tiedot olomuodosta ja pH:sta sekä 14.1 kohdasta YK-numero;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnanharjoittajan yhteys- ja tunnistetiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>käyttötarkoituskoodi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>onko kemikaali tarkoitettu kuluttaja-, ammatti- vai teollisuuskäyttöön;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    onko kemikaali tarkoitettu käytettäväksi kasvinsuojeluaineista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/1563">(1563/2011)</ref>
+                                     tarkoitettuna kasvinsuojeluaineena, biosidivalmisteena taikka orgaanisten liuottimien käytöstä eräissä maaleissa ja lakoissa sekä ajoneuvojen korjausmaalaustuotteissa aiheutuvien haihtuvien orgaanisten yhdisteiden päästöjen rajoittamisesta 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/837">(837/2005)</ref>
+                                     annetussa asetuksessa tarkoitettuna tuotteena;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tietojen julkaisemisen laajuus yleisölle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>ilmoitusperuste: pakollinen vai vapaaehtoinen ilmoitus.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Kemikaali-ilmoituksen liitteenä tulee olla REACH-asetuksen 31 artiklassa tarkoitettu käyttöturvallisuustiedote. Käyttöturvallisuustiedotteeseen ei edellytetä liitettäväksi altistumisskenaarioita. Tarvittaessa ne on kuitenkin toimitettava Turvallisuus- ja kemikaalivirastolle erillisestä pyynnöstä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Kemikaali-ilmoitus toimitetaan Turvallisuus- ja kemikaalivirastolle siihen tarkoitetun sähköisen asiointipalvelun kautta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määrätietojen ilmoittaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Toiminnanharjoittajan, jonka tulee toimittaa määrätiedot kemikaalilain 22 §:n 2 momentin nojalla, on toimitettava Turvallisuus- ja kemikaalivirastolle seuraavat tiedot siihen tarkoitetun sähköisen asiointipalvelun kautta:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>yhteyshenkilön nimi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <intro eId="sec_2__subsec_1__para_2__intro">
+                                <p>Kemikaali-ilmoitukseen liittyvien määrätietojen osalta ilmoitetaan:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>Suomeen tuotavasta kemikaalista, tuodaanko kemikaali Euroopan talousalueelta vai sen ulkopuolelta;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>kemikaalin vuotuinen valmistusmäärä Suomessa siltä osin kuin kemikaali saatetaan markkinoille tai asetetaan saataville markkinoilla Suomessa;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_2__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>kemikaalin vuotuinen maahantuontimäärä Suomeen.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <intro eId="sec_2__subsec_1__para_3__intro">
+                                <p>Kemikaali-ilmoitukseen liittyvät määrät ilmoitetaan tonneina seuraavasti:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>0-0,1 tonnin välillä sekä biosidivalmisteista ja kasvinsuojeluaineista määrä ilmoitetaan 0,001 tonnin tarkkuudella</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>0,1–1 tonnin välillä määrä ilmoitetaan 0,1 tonnin tarkkuudella;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>1–100 tonnin välillä määrä ilmoitetaan 1 tonnin tarkkuudella;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>100–1 000 tonnin välillä määrä ilmoitetaan 10 tonnin tarkkuudella; ja</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_3__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>&gt; 1 000 tonnin määrä ilmoitetaan ± 10 %:n tarkkuudella.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Lisäksi kemikaalilain 22 §:n 2 momentin tarkoittamista kansallisesti hyväksytyistä biosidi-valmisteista luvanhaltijan tulee ilmoittaa:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>yhteyshenkilön nimi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>biosidivalmisteen nimi ja lupanumero; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Suomessa markkinoille saatettu kokonaismäärä kilogrammoina yhden kilogramman tarkkuudella.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Poikkeukset ilmoitusvelvollisuudesta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Kemikaalilain 22 §:n mukaista kemikaali-ilmoitusta tai kemikaalilain 22 §:n 2 momentin mukaista ilmoitusta määrätiedoista ei tarvitse tehdä, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kemikaalia käytetään tuote- ja prosessisuuntautuneessa tutkimuksessa ja kehittämisessä siten kuin se määritellään REACH-asetuksen 3 artiklan 22 kohdassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kemikaalia käytetään tieteellisessä tutkimuksessa ja kehittämisessä siten kuin se määritellään REACH-asetuksen 3 artiklan 23 kohdassa; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kemikaalia toimitetaan vain ammatti- tai teollisuuskäyttöön alle 100 kg vuodessa/toiminnanharjoittaja.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Mitä 1 momentin 3 kohdassa säädetään, ei sovelleta biosidivalmisteisiin eikä kasvinsuojeluaineisiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Tavanomaisessa laboratoriotoiminnassa käytettävistä kemikaaleista saadaan kemikaali-ilmoitus jättää tekemättä vain 1 momentin 3 kohdassa tarkoitetussa tilanteessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Ilmoitusvelvollisuutta koskevaa poikkeusta ei sovelleta kuluttajakäyttöön tarkoitettuihin kemikaaleihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Ilmoittaminen muuttuneista tiedoista</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Jos kemikaali-ilmoituksessa annetut tiedot olennaisesti muuttuvat, toiminnanharjoittajan on saatettava ajan tasalle kemikaali-ilmoitus Turvallisuus- ja kemikaalivirastolle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Tiedon katsotaan muuttuneen olennaisesti, kun toiminnanharjoittajan on REACH-asetuksen 31 artiklan mukaisesti saatettava käyttöturvallisuustiedote ajan tasalle. Tiedon katsotaan myös muuttuneen olennaisesti, jos kysymyksessä on muu seikka, joka vaikuttaa olennaisesti tietosisältöön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Määrätietojen ilmoittamisen ajankohta</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Edellä 2 §:ssä tarkoitetut määrätiedot on toimitettava kultakin vuodelta seuraavan vuoden maaliskuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="1118/2020">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan kemikaaleja koskevien tietojen toimittamisesta annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/553">(553/2008)</ref>
+                                 sekä kemikaalien määrätietojen toimittamisesta annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/1155">(1155/2011)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

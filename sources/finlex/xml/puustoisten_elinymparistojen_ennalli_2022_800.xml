@@ -1,0 +1,288 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/800/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/800"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/800/ajantasa"/>
+                    <FRBRdate date="2022-08-25" name="dateIssued"/>
+                    <FRBRdate date="2022-09-05" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="800"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/800/fin@20251321/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/800/fin@20251321"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/800/ajantasa/2025-12-18/fin"/>
+                    <FRBRdate date="2022-08-25" name="dateIssued"/>
+                    <FRBRdate date="2025-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251321"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/800/fin@20251321/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/800/fin@20251321.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/800/ajantasa/2025-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-09-05" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2022-09-08"/>
+                    <finlex:dateInForceEnd date="2027-12-31"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 9/2023 145 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/1096">1096/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/372">372/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-07-01">1.7.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 2 § sekä 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1321">1321/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 ja 5 §:ää sekä 6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>800/2022</docNumber>
+                <docTitle>Valtioneuvoston asetus puustoisten elinympäristöjen ennallistamiseen, kunnostukseen ja hoitoon vuosina 2022–2027 myönnettävästä tuesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2023/9#sec_145">9/2023 145 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään luonnonsuojelulain 
+                    <ref href="/akn/fi/act/statute-consolidated/1996/1096">(1096/1996)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20240372__headingv20240372">Soveltamisala</heading>
+                    <subsection eId="sec_1v20240372__subsec_1v20240372">
+                        <content>
+                            <p>
+                                Tätä asetusta sovelletaan luonnonsuojelulaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/9">(9/2023)</ref>
+                                 tarkoitettujen lajien elinympäristöjen sekä luontotyyppien ennallistamiseen, kunnostukseen ja hoitoon myönnettävään tukeen puustoisissa elinympäristöissä. Asetusta ei kuitenkaan sovelleta perinnebiotooppien kunnostukseen ja hoitoon.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20240372__headingv20240372">Euroopan unionin lainsäädännön soveltaminen</heading>
+                    <subsection eId="sec_2v20240372__subsec_1v20240372">
+                        <content>
+                            <p>Siltä osin kuin tuki kohdistuu yrityksen tai muun yhteisön taloudelliseen toimintaan, tuesta säädetään lisäksi Euroopan unionin toiminnasta tehdyn sopimuksen 107 ja 108 artiklan soveltamisesta vähämerkityksiseen tukeen annetussa komission asetuksessa (EU) 2023/2831.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tuen muoto</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tuki koostuu lajien elinympäristöjen ja luontotyyppien ekologista tilaa parantavista ennallistamis-, kunnostus ja hoitotoimenpiteistä sekä metsätalousalueilla niiden suunnittelusta. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tukihakemuksen sisältö</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__introv20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                            <p>Tukihakemuksen on sen lisäksi, mitä luonnonsuojelulain 25 §:ssä säädetään, sisällettävä seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hakijan nimi ja yrityksen koko;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>hankkeen tai toiminnan toteutuspaikka ja alueen pinta-ala sekä aluetta koskeva kartta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kuvaus alueen luontoarvoista ja tuen kohteena olevasta lajin elinympäristöstä tai luontotyypistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>suunnitelma, jossa kuvataan yksilöidyt toimenpiteet, niillä tavoiteltavat monimuotoisuushyödyt ja toimenpiteiden toteutusaikataulu tai suunnitelman puuttuessa esitys sellaisen laatimisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>arvio mahdollisen puuston poiston tuottamista tuloista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toimenpiteiden toteuttamiseen mahdollisesti osallistuvat muut tahot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>mahdolliset tukihakemuksen kohteena olevan alueen hoitoon ja käyttöön liittyvät sopimukset ja velvoitteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_8v20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                            <num>8)</num>
+                            <content>
+                                <p>hankkeeseen tai toimenpiteeseen saadun muun julkisen rahoituksen muoto ja määrä sekä selvitys hakijan hakemuksen jättämispäivää edeltäneen kolmen vuoden aikana mahdollisesti saamista de minimis -tuista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2v20251321" finlex:originalVersion="@20251321" finlex:originalVersionLabel="18.12.2025/1321">
+                        <content>
+                            <p>Jos tukea on tarkoitus myöntää maanomistajan suostumuksen nojalla, elinvoimakeskuksen on varmistettava, että sillä on tässä pykälässä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tuen myöntämisen edellytykset ja rajoitukset</heading>
+                    <subsection eId="sec_5__subsec_1v20251321" finlex:originalVersion="@20251321" finlex:originalVersionLabel="18.12.2025/1321">
+                        <content>
+                            <p>Tuen myöntäminen perustuu elinvoimakeskuksen kokonaisharkintaan, jossa huomioidaan kohteen luontoarvot, toimenpiteillä saavutettavat hyödyt kohteen ekologiselle tilalle sekä arvio toimenpiteiden kustannuksista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Tukea ei voida myöntää toimenpiteille, joista maanomistaja saa muuta kuin kotitarvehakkuuseen rinnastuvaa tuloa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3v20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                        <content>
+                            <p>Tuen myöntämisen edellytyksenä on lisäksi, että maanomistaja sitoutuu kohteen säilyttämiseen kymmeneksi vuodeksi luonnonsuojelulain 28 §:ssä tarkoitetulla sopimuksella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4v20240372" finlex:originalVersion="@20240372" finlex:originalVersionLabel="13.6.2024/372">
+                        <intro eId="sec_5__subsec_4v20240372__introv20240372">
+                            <p>Edellä 3 momentissa tarkoitettua sitoutumista ei kuitenkaan edellytetä, jos kohdetta suojaa luonnonsuojelulain:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_1v20240372">
+                            <num>1)</num>
+                            <content>
+                                <p>47 §:ssä tarkoitettu yksityisen luonnonsuojelualueen perustamispäätös;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_2v20240372">
+                            <num>2)</num>
+                            <content>
+                                <p>48 §:ssä tarkoitettu sopimus, joka on voimassa vähintään kymmenen vuotta toimen toteuttamisen ja tuen luovuttamisen jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_3v20240372">
+                            <num>3)</num>
+                            <content>
+                                <p>64 §:n 2 momentissa tarkoitettu päätös suojellun luontotyypin esiintymän rajoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_4v20240372">
+                            <num>4)</num>
+                            <content>
+                                <p>65 §:ssä tarkoitettu tiukasti suojellun luontotyypin heikentämiskielto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_5v20240372">
+                            <num>5)</num>
+                            <content>
+                                <p>77 §:n 2 momentissa tarkoitettu päätös erityisesti suojeltavan lajin säilymiselle tärkeän esiintymispaikan rajoista; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4v20240372__para_6v20240372">
+                            <num>6)</num>
+                            <content>
+                                <p>79 §:ssä tarkoitettu päätös Euroopan unionin tärkeänä pitämän eliölajin suotuisan suojelutason saavuttamisen tai säilyttämisen kannalta merkittävän esiintymispaikan rajoista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20251321" finlex:originalVersion="@20251321" finlex:originalVersionLabel="18.12.2025/1321">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20251321__headingv20251321">Tukipäätös</heading>
+                    <subsection eId="sec_6v20251321__subsec_1v20251321">
+                        <content>
+                            <p>Myönteisessä tukipäätöksessä on annettava tuen rahallisesta arvosta arvio. Elinvoimakeskuksen on ilmoitettava tuen saajalle tuen toteutunut rahallinen arvo toimenpiteiden valmistuttua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="800/2022">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 8 päivänä syyskuuta 2022 ja on voimassa 31 päivään joulukuuta 2027.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240372" name="entryIntoForce">
+                    <heading>13.6.2024/372:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2024.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20251321" name="entryIntoForce">
+                    <heading>18.12.2025/1321:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

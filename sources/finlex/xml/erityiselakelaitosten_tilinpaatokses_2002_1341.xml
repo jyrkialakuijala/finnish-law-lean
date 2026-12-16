@@ -1,0 +1,314 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1341/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1341"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1341/ajantasa"/>
+                    <FRBRdate date="2002-12-30" name="dateIssued"/>
+                    <FRBRdate date="2002-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1341"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1341/fin@20051189/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1341/fin@20051189"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1341/ajantasa/2005-12-21/fin"/>
+                    <FRBRdate date="2002-12-30" name="dateIssued"/>
+                    <FRBRdate date="2005-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20051189"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1341/fin@20051189/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1341/fin@20051189.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1341/ajantasa/2005-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-12-31"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/1241">1241/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1956/72">72/1956</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1985/662">662/1985</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1969/467">467/1969</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1962/134">134/1962</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2005/1189">1189/2005</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2005-12-31">31.12.2005</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1341/2002</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus eräiden erityiseläkelaitosten tilinpäätöksestä ja konsernitilinpäätöksestä</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Asetus on kumoutunut 1.1.2007 alkaen. Ks. tarkemmin 
+                <ref href="/akn/fi/act/statute-consolidated/2006/396">396/2006</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 9 päivänä helmikuuta 1962 annetun lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1962/134#sec_11j">(134/1962) 11 j §:n</ref>, 26 päivänä heinäkuuta 1969 annetun taiteilijoiden ja eräiden erityisryhmiin kuuluvien työntekijäin eläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1985/662#sec_9j">(662/1985) 9 j §:n</ref>, 14 päivänä heinäkuuta annetun maatalousyrittäjien eläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1969/467#sec_17g">(467/1969) 17 g §:n</ref>
+                     ja 26 päivänä tammikuuta 1956 annetun merimieseläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1956/72#sec_54a">(72/1956) 54 a §:n</ref>
+                     nojalla,
+                </p>
+                <p>
+                    sellaisina kuin ne ovat, lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain 11 j § laissa 
+                    <ref href="/akn/fi/act/statute/2002/482">(482/2002)</ref>, taiteilijoiden ja eräiden erityisryhmiin kuuluvien työntekijäin eläkelain 9 j § laissa 
+                    <ref href="/akn/fi/act/statute/2002/483">(483/2002)</ref>, maatalousyrittäjien eläkelain 17 g § laissa 
+                    <ref href="/akn/fi/act/statute/2002/484">(484/2002)</ref>
+                     ja merimieseläkelain 54 a § laissa 485/2002:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                        <content>
+                            <p>
+                                Tässä asetuksessa annetaan maatalousyrittäjien eläkelaitoksen ja Merimieseläkekassan 
+                                <i>(erityiseläkelaitos)</i>
+                                 harjoittaman vakuutustoiminnan erityisluonteesta johtuvat säännökset mainittujen eläkelaitosten ja niiden konsernien tuloslaskelman ja taseen kaavasta sekä tuloslaskelman ja taseen liitetiedoista, tase-erittelyistä sekä toimintakertomuksessa ilmoitettavista tiedoista.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Jollei tässä asetuksessa toisin säädetä, erityiseläkelaitoksen tilinpäätöksen ja konsernitilinpäätöksen laatimisessa sovelletaan vakuutusyrityksen tilinpäätöksestä ja konsernitilinpäätöksestä annettavaa sosiaali- ja terveysministeriön asetusta 
+                                <ref href="/akn/fi/act/statute/2002/1340">(1340/2002)</ref>
+                                 (<i>ministeriön asetus</i>).
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20051189__headingv20051189">Tuloslaskelmaa koskevat poikkeukset</heading>
+                    <subsection eId="sec_2v20051189__subsec_1v20051189">
+                        <intro eId="sec_2v20051189__subsec_1v20051189__introv20051189">
+                            <p>Erityiseläkelaitoksen tuloslaskelmassa noudatetaan sen lakisääteisen eläketurvan toimeenpanoa koskevan toiminnan osalta lakisääteistä eläkevakuutusta koskevaa vakuutusteknistä laskelmaa ja muuta kuin vakuutusteknistä laskelmaa seuraavin poikkeuksin:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20051189__subsec_1v20051189__para_1v20051189">
+                            <num>1)</num>
+                            <content>
+                                <p>Merimieseläkekassa esittää erikseen valtion osuuden maksetuista korvauksista tuloslaskelmassa pääryhmässä "Korvauskulut";</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20051189__subsec_1v20051189__para_2v20051189">
+                            <num>2)</num>
+                            <content>
+                                <p>maatalousyrittäjien eläkelaitos esittää vakuutusmaksutulon ja lakisääteiset rahoitusosuudet eriteltynä vakuutusmaksutuloon sekä valtion ja kansaneläkelaitoksen osuuteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20051189__subsec_1v20051189__para_3v20051189">
+                            <num>3)</num>
+                            <content>
+                                <p>Merimieseläkekassan vastuuvelan muutosta ei eritellä vakuutusmaksuvastuun ja korvausvastuun muutokseen, ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20051189__subsec_1v20051189__para_4v20051189">
+                            <num>4)</num>
+                            <content>
+                                <p>eläkelaitoksen vastuuvelan muutos esitetään korvauskulujen jälkeen erillisenä eränä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20051189__headingv20051189">Taseen vastattavaa koskevat poikkeukset</heading>
+                    <subsection eId="sec_3v20051189__subsec_1v20051189">
+                        <content>
+                            <p>
+                                Maatalousyrittäjien eläkelaitoksen vastuuvelkana esitetään maatalousyrittäjien eläkelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1969/467#sec_10">(467/1969) 10 §:n</ref>
+                                 4 momentissa tarkoitettu vastuuvelka ja Merimieseläkekassan vastuuvelkana merimieseläkelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1956/72#sec_3">(72/1956) 3 §:n</ref>
+                                 3 momentissa tarkoitettu vastuuvelka.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20051189__subsec_2v20051189">
+                        <content>
+                            <p>Merimieseläkekassa ei erittele vastuuvelkaa vakuutusmaksuvastuuseen ja korvausvastuuseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tilinpäätöksen laatimista koskevat liitetiedot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Erityiseläkelaitos saa jättää esittämättä ministeriön asetuksen 7 §:n 3–12 kohdan mukaiset liitetiedot. Maatalousyrittäjien eläkelaitos saa lisäksi jättää esittämättä ministeriön asetuksen 7 §:n 13 kohdan mukaiset liitetiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                        <intro eId="sec_4__subsec_2v20051189__introv20051189">
+                            <p>Liitetietoina tulee esittää:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2v20051189__para_1v20051189">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys vastuuvelan laskentaperiaatteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2v20051189__para_2v20051189">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys maatalousyrittäjien eläkelain 17 g §:n 6 momentissa tai merimieseläkelain 54 a §:n 6 momentissa tarkoitetuista määräaikaisista poikkeusluvista, niiden vaikutuksista toiminnan tulokseen ja taloudelliseen asemaan sekä tieto, että poikkeus perustuu Vakuutusvalvontaviraston antamaan lupaan.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tuloslaskelmaa koskevat liitetiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Erityiseläkelaitos saa jättää ilmoittamatta tuloslaskelman liitetietoina ministeriön asetuksen 8 §:n 1 momentin 1, 3–6 ja 10 kohdan mukaiset tiedot. Maatalousyrittäjien eläkelaitos antaa kuitenkin harjoittamansa vahinkovakuutuksen osalta soveltuvin osin ministeriön asetuksen 8 §:n 1 momentin 3 kohdan mukaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                        <intro eId="sec_5__subsec_2v20051189__introv20051189">
+                            <p>Lisäksi Merimieseläkekassan tulee esittää liitetietona:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2v20051189__para_1v20051189">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutusmaksutulo eriteltynä työnantajan ja työntekijän osuuteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2v20051189__para_2v20051189">
+                            <num>2)</num>
+                            <content>
+                                <p>vakuutusmaksutulo ja maksetut korvaukset eriteltynä vakuutuslajeittain;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2v20051189__para_3v20051189">
+                            <num>3)</num>
+                            <content>
+                                <p>liikekulut eriteltyinä vakuutusten hankintamenoihin, vakuutusten hoitokuluihin ja hallintokuluihin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos esittää 2 momentin 2 ja 3 kohdassa mainitut liitetiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20051189__headingv20051189">Taseen vastaavia koskevat liitetiedot</heading>
+                    <subsection eId="sec_6v20051189__subsec_1v20051189">
+                        <content>
+                            <p>Erityiseläkelaitos saa jättää ilmoittamatta taseen vastaavia koskevina liitetietoina ministeriön asetuksen 9 §:n 1 momentin 13 kohdan mukaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Taseen vastattavia koskevat liitetiedot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Erityiseläkelaitos saa jättää ilmoittamatta taseen vastattavia koskevina liitetietoina ministeriön asetuksen 10 § 1 momentin 1 ja 3 kohdan mukaiset tiedot sekä 3 ja 4 momentissa tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20051189" finlex:originalVersion="@20051189" finlex:originalVersionLabel="21.12.2005/1189">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20051189__headingv20051189">Taloudellista kehitystä kuvaavat tunnusluvut ja vakavaraisuutta kuvaavat liitetiedot</heading>
+                    <subsection eId="sec_8v20051189__subsec_1v20051189">
+                        <content>
+                            <p>Maatalousyrittäjien eläkelaitos saa jättää ilmoittamatta tilinpäätöksen liitetietoina ministeriön asetuksen 11 §:n 3–6 momentissa ja 14 §:ssä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="1341/2002">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 31 päivänä joulukuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Tätä asetusta sovelletaan ensimmäisen kerran erityiseläkelaitoksen kirjanpitoon siltä tilikaudelta, joka alkaa 1 päivänä tammikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan Merimieseläkekassan tilinpäätöksestä 21 päivänä joulukuuta 2000 annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/1241">(1241/2000)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20051189" name="entryIntoForce">
+                    <heading>21.12.2005/1189:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 31 päivänä joulukuuta 2005.</p>
+                        <p>Maatalousyrittäjien eläkelaitos ja Merimieseläkekassa saa soveltaa tätä asetusta sinä tilikautena, joka on kulumassa asetuksen tullessa voimaan.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

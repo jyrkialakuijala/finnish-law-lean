@@ -1,0 +1,240 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1202/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1202"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1202/ajantasa"/>
+                    <FRBRdate date="2001-12-07" name="dateIssued"/>
+                    <FRBRdate date="2001-12-14" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1202"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1202/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1202/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1202/ajantasa/2001-12-07/fin"/>
+                    <FRBRdate date="2001-12-07" name="dateIssued"/>
+                    <FRBRdate date="2001-12-07" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20011202"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1202/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1202/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1202/ajantasa/2001-12-07/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-12-14" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-08-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite; kumoutunut, ks. L 628/2007</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/779">779/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1989/744">744/1989</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2001/1202/fin@">
+                        <finlex:ref href="corrigenda/sk20011202_1.pdf">1202/2001</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2001/1202/swe@">
+                        <finlex:ref href="corrigenda/fs20011202_1.pdf">1202/2001</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2001/1202/fin@">
+                        <finlex:ref href="corrigenda/sk20011202_1.pdf">1202/2001</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1202/2001</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus käyttöturvallisuustiedotteesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut. Ks. L kemikaalilain muuttamisesta 
+                <ref href="/akn/fi/act/statute/2007/628">1.6.2007/628</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 14 päivänä elokuuta 1989 annetun kemikaalilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1989/744#sec_19">(744/1989) 19 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 12/1997:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Velvollisuus käyttöturvallisuustiedotteen toimittamiseen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Kemikaalin valmistajan, maahantuojan, jakelijan tai muun toiminnanharjoittajan, joka vastaa kemikaalin luovuttamisesta markkinoille tai käyttöön, on toimitettava kemikaaliasetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/1993/675#sec_18">(675/1993) 18 §:n</ref>
+                                 ja tämän asetuksen liitteen mukainen käyttöturvallisuustiedote:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    kemikaalilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1989/744#sec_10">(744/1989) 10 §:ssä</ref>
+                                     tarkoitetusta kemikaalista (aineesta ja valmisteesta), joka luokitellaan vaaralliseksi kemikaalin luokitusperusteista ja merkintöjen tekemisestä annetun sosiaali- ja terveysministeriön asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/807">(807/2001)</ref>, jäljempänä 
+                                    <i>luokitusperusteasetus,</i>
+                                     mukaisesti taikka
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valmisteesta, jota ei luokitella vaaralliseksi luokitusperusteasetuksen mukaisesti, mutta joka sisältää vähintään yhtä kemikaaliasetuksen 3 §:n mukaan terveydelle tai ympäristölle vaarallista ainetta taikka ainetta, jolle on määrätty työperäisen altistuksen raja-arvo. Tällaisen kiinteän tai nestemäisen aineen pitoisuuden valmisteessa tulee olla vähintään 1 painoprosentti ja kaasumaisen aineen pitoisuuden tulee olla vähintään 0,2 tilavuusprosenttia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentin 2 kohdassa tarkoitetun valmisteen käyttöturvallisuustiedotteen tietojen tulee olla suhteessa valmisteen vaaraan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Poikkeukset velvollisuudesta käyttöturvallisuustiedotteen toimittamiseen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Edellä 1 §:n 1 momentin 1 tai 2 kohdassa tarkoitetusta kemikaalista ei tarvitse toimittaa käyttöturvallisuustiedotetta, jos kemikaalia myydään yleiseen kulutukseen ja kemikaalin päällyksessä on asianmukaiset varoitusmerkinnät sekä muut terveyden ja turvallisuuden kannalta tarpeelliset tiedot. Kemikaalista on kuitenkin vastaanottajan pyynnöstä toimitettava käyttöturvallisuustiedote, jos kemikaalia käytetään teollisessa toiminnassa tai muutoin ammatissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Käyttöturvallisuustiedotteen toimittaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Käyttöturvallisuustiedote toimitetaan kemikaalin vastaanottajalle joko suomen- tai ruotsinkielisenä hänen toivomuksensa mukaisesti. Käyttöturvallisuustiedote voidaan toimittaa paperilla taikka sähköisessä muodossa, jos vastaanottajalla on välineet sähköisen käyttöturvallisuustiedotteen vastaanottamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Käyttöturvallisuustiedote toimitetaan kemikaalin vastaanottajalle ilman erillistä maksua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Käyttöturvallisuustiedotteen muuttaminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Käyttöturvallisuustiedotetta on muutettava, kun kemikaalin vaarallisuudesta terveydelle, turvallisuudelle tai ympäristölle saadaan uutta, merkittävää tietoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Muutettuun käyttöturvallisuustiedotteeseen merkitään muutosta osoittava päiväys seuraavasti: "muutettu:....(päiväys)".</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Kun kemikaalin käyttöturvallisuustiedotetta on muutettu, muutettu käyttöturvallisuustiedote tulee toimittaa maksutta kaikille niille kemikaalia aikaisemmille vastaanottaneille, jotka ovat vastaanottaneet kemikaalia edellisten 12 kuukauden aikana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Käyttöturvallisuustiedotteen tiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Kemikaaliasetuksen 18 §:n 3 momentissa tarkoitettujen, liitteessä kuvattujen otsikoiden mukaisten tietojen lisäksi käyttöturvallisuustiedotteeseen tulee merkitä tiedotteen laatimispäivä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="1202/2001">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Tämän asetuksen asemesta 3 momentissa mainittua työministeriön päätöstä sovelletaan torjunta-ainelaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1969/327">(327/1969)</ref>
+                                 tarkoitettuihin kasvinsuojeluaineisiin ja kemikaalilaissa tarkoitettuihin biosidivalmisteisiin 31 päivään heinäkuuta 2004.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan käyttöturvallisuustiedotteesta 20 päivänä elokuuta 1993 annettu työministeriön päätös 
+                                <ref href="/akn/fi/act/statute/1993/779">(779/1993)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Tätä asetusta voidaan 2 momentissa säädetyin poikkeuksin soveltaa 3 momentissa mainitun työministeriön päätöksen asemesta ennen asetuksen voimaantuloa toimitettaviin käyttöturvallisuustiedotteisiin 31 päivästä joulukuuta 2001.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Komission direktiivi 1991/155/ETY, EYVL N:o L 76, 22.3.1991, komission direktiivi 1993/112/ETY, EYVL N:o L 314, 16.12.1993, komission direktiivi 2001/58/EY, EYVL N:o L 212, 7.8.2001</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            <a href="media/4246.pdf">Liite PDF-tiedostona</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="note_3" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>Liitettä on oikaistu.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

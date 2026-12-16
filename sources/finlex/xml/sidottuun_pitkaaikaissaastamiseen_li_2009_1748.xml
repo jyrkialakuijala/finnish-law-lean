@@ -1,0 +1,301 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1748/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1748"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1748/ajantasa"/>
+                    <FRBRdate date="2009-12-29" name="dateIssued"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1748"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1748/fin@20120511/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1748/fin@20120511"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1748/ajantasa/2012-09-13/fin"/>
+                    <FRBRdate date="2009-12-29" name="dateIssued"/>
+                    <FRBRdate date="2012-09-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20120511"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1748/fin@20120511/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1748/fin@20120511.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1748/ajantasa/2012-09-13/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2010-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2012/511">511/2012</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2012-10-01">1.10.2012</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/1183">1183/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1748/2009</docNumber>
+                <docTitle>Valtioneuvoston asetus sidottuun pitkäaikaissäästämiseen liittyvästä palveluntarjoajan tietojenantovelvollisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty valtiovarainministeriön esittelystä, säädetään sidotusta pitkäaikaissäästämisestä 22 päivänä joulukuuta 2009 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2009/1183#sec_7">(1183/2009) 7 §:n</ref>
+                     3 momentin ja 8 §:n 2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ennakkotiedot palveluntarjoajasta</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Säästäjälle on annettava palveluntarjoajasta ainakin seuraavat tiedot ennen sopimuksen tekemistä:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>nimi, yhteystiedot sekä yhteydenpidossa käytettävät tavat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kaupparekisteri tai muu vastaava julkinen rekisteri, johon palveluntarjoaja on merkitty sekä palveluntarjoajan yritys- ja yhteisötunnus tai muu vastaava tunniste kyseisessä rekisterissä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>palveluntarjoajan tarjoamat sijoituspalvelut ja sijoituskohteet sekä palveluntarjoajan yhteistyökumppanit, joiden palvelut ovat säästäjän käytettävissä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valvontaviranomaisen nimi ja yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Ennakkotiedot säästämissopimuksesta</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Säästämissopimuksesta on annettava tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>siitä, että säästövarat voidaan nostaa vain säästämissopimuksessa mainitun erityisen nostoperusteen täytyttyä, sekä selvitys sovellettavista nostoperusteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>peruuttamisoikeudesta, peruuttamisajasta sekä peruuttamisoikeuden käyttämistä koskevista ehdoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>oikeudesta siirtää säästövarat toiseen säästämissopimukseen tai eläkevakuutukseen sekä siirtoa koskevista ehdoista ja menettelytavoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>miten säästämissopimusta koskevia sijoituskohteita hallinnoidaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sijoituskohteiden ostoihin ja myynteihin liittyvät menettelytavat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kuinka usein säästäjälle toimitetaan 5 §:n mukainen selvitys ja miten mahdollisista säästämissopimusta tai sijoituksia koskevista muutoksista sovitaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>pitkäaikaissäästämisen verotusta koskevat keskeiset tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>säästäjän käytettävissä olevat tuomioistuimen ulkopuoliset oikeussuojamenettelyt ja miten niitä voi käyttää.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Ennakkotiedot sijoituskohteista, kuluista, tuotoista ja riskeistä</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Ennen sopimuksen tekemistä säästäjälle on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kaikki maksut, korvaukset, palkkiot ja muut kulut, joita säästäjältä voidaan periä säästämissopimuksen tai säästövarojen sijoittamisen, säästämissopimuksen irtisanomisen tai säästövarojen siirtämisen perusteella, sekä näiden kulujen määräytymisperusteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>olennaiset tiedot säästämistilistä ja sille maksettavasta korosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>säästämissopimukseen liitettävistä sijoituskohteista, niiden säästäjältä ja palveluntarjoajalta vaatimista hoitotoimenpiteistä, sekä riskeistä ja epävarmuustekijöistä, jotka liittyvät säästämissopimuksessa tarkoitettuihin sijoituskohteisiin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jos sijoituskohteisiin liittyy takuita tuotosta tai pääoman pysyvyydestä, näiden vaikutus sijoitukseen on selostettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20120511" finlex:originalVersion="@20120511" finlex:originalVersionLabel="13.9.2012/511">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20120511__headingv20120511">Laskelma säästövarojen sijoittamisesta</heading>
+                    <subsection eId="sec_4v20120511__subsec_1v20120511">
+                        <content>
+                            <p>Ennen sopimuksen tekemistä säästäjälle on annettava arvio sijoitussuunnitelman noudattamisesta kertyvästä säästöpääomasta, säästösuorituksille kertyvistä tuotoista ja sijoitussuunnitelman noudattamisesta aiheutuvista kuluista koko säästöajalta kohdennettuna eri vuosille. Säästäjälle on esitettävä säästövarojen kehittymisestä ja sopimuksen mukaan veloitettavista kuluista koko säästöajalle vähintään kaksi laskelmaa. Toinen laskelma on perustettava olettamalle, että säästövarojen tuotto on nolla. Toisessa laskelmassa on esitettävä perusteltu realistinen arvio valitulle sijoitukselle odotettavissa olevasta tuotosta. Laskelmissa säästösuorituksiin liittyvät kulut ja säästövaroihin liittyvät kulut tulee ilmoittaa vuotuisena keskimääräisenä prosentuaalisena tuoton vähennyksenä. Lisäksi tulee ilmoittaa kaikkien säästöaikana perittävien säästösuorituksiin ja säästövaroihin liittyvien kulujen prosenttiosuus säästöajan lopun bruttosäästövaroista. Bruttosäästövaroilla tarkoitetaan säästövaroja, joihin on lisätty perityt kulut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tiedonantovelvollisuus sopimussuhteen aikana</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Palveluntarjoajan on annettava vähintään kerran vuodessa säästäjälle selvitys, jossa on ainakin seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>säästämistilille tehtyjen säästösuoritusten kokonaismäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>säästämistililtä tehdyt maksusuoritukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>säästämistilille sijoitusten realisoimisesta, koroista, osingoista ja muista voitonjakoeristä kertyneet suoritukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>säästövarojen markkina-arvo raportointikauden alussa ja sen lopussa sekä markkina-arvon määräytymisperusteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>säästövarojen euromääräinen tuotto edellisen selvityksen jälkeen ja kumulatiivisesti säästöaikana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6v20120511" finlex:originalVersion="@20120511" finlex:originalVersionLabel="13.9.2012/511">
+                            <num>6)</num>
+                            <content>
+                                <p>säästövaroille kertynyt tuotto vuosituotoksi muunnettuna kuluneen jakson aikana ja koko säästöaikana kaikki kulut huomioiden;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>kaikki sopimukseen liittyneet kulut euromääräisinä sekä kuluneen jakson aikana että koko säästöaikana sekä selvitys kuluneen jakson aikana perittyjen kulujen perusteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8v20120511" finlex:originalVersion="@20120511" finlex:originalVersionLabel="13.9.2012/511">
+                            <num>8)</num>
+                            <content>
+                                <p>kuluneen jakson aikana perityt kulut prosentteina bruttosäästövaroista sekä säästöaikana perittyjen kulujen suhde bruttosäästövaroihin; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>tuottojen ja kulujen määräytymistä koskevat mahdolliset muutokset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="1748/2009">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20120511" name="entryIntoForce">
+                    <heading>13.9.2012/511:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2012.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

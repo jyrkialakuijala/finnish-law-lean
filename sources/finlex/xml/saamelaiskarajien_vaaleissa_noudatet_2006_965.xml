@@ -1,0 +1,294 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/965/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/965"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/965/ajantasa"/>
+                    <FRBRdate date="2006-11-03" name="dateIssued"/>
+                    <FRBRdate date="2006-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="965"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/965/fin@20260700/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/965/fin@20260700"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/965/ajantasa/2026-07-09/fin"/>
+                    <FRBRdate date="2006-11-03" name="dateIssued"/>
+                    <FRBRdate date="2026-07-09" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260700"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/965/fin@20260700/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/965/fin@20260700.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/965/ajantasa/2026-07-09/fin/xml"/>
+                    <FRBRdate date="2026-11-10" name="dateProduced"/>
+                    <FRBRdate date="2006-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2006</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2006-11-14"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>liitteenä saamenkielinen käännös</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/160">160/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/974">974/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/21">21/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-21">21.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 7 a §, liitteenä saamenkielinen käännös</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/700">700/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-07-15">15.7.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 5 ja 6 § sekä 2 ja 4 §:ää; lis. 5 a ja 5 b §, liitteenä saamenkielinen käännös</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2026/700/fin@">
+                        <finlex:datePublished date="2026-07-20">20.7.2026</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20260700_1.pdf">700/2026</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2026/700/swe@">
+                        <finlex:datePublished date="2026-07-20">20.7.2026</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20260700_1.pdf">700/2026</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>965/2006</docNumber>
+                <docTitle>Oikeusministeriön asetus saamelaiskäräjien vaaleissa noudatettavasta menettelystä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministeriön päätöksen mukaisesti säädetään saamelaiskäräjistä 17 päivänä heinäkuuta 1995 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/974#sec_40c">(974/1995) 40 c §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 1279/2002:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                    <num>1 §</num>
+                    <subsection eId="sec_1v20260700__subsec_1v20260700">
+                        <content>
+                            <p>Saamelaiskäräjien vaalien aloittamisesta, vaaliluetteloon hakeutumisesta ja vaaliluettelosta poistamisesta sekä vaalilautakunnan osoitteesta on julkisesti kuulutettava viimeistään vaalivuotta edeltävän elokuun 15 päivänä julkaistavalla ilmoituksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1v20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                        <intro eId="sec_2__subsec_1v20260700__introv20260700">
+                            <p>Vaaliluetteloon hakeutuvan henkilön on liitettävä hakemukseen:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1v20260700__para_1v20260700">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    luotettava selvitys saamelaiskäräjistä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/974#sec_3">(974/1995) 3 §:n</ref>
+                                     1 kohdassa tarkoitetusta saamen kielen oppimisesta ensimmäisenä kielenä; tai
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1v20260700__para_2v20260700">
+                            <num>2)</num>
+                            <content>
+                                <p>yksilöity tieto, jonka perusteella vaalilautakunta voi todeta, että ainakin yksi hänen vanhemmistaan on merkitty tai on ollut merkittynä äänioikeutetuksi 1 päivänä tammikuuta 2027 tai sen jälkeen järjestetyissä saamelaiskäräjien vaaleissa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Ulkomaan kansalaisena vaaliluetteloon hakeutuvan henkilön on selvitettävä hakemuksessa myös, että hänellä on saamelaiskäräjistä annetun lain 21 §:ssä tarkoitettu kotikunta Suomessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Vaalilautakunta vahvistaa vaaliluetteloon hakeutumista varten hakemuslomakkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Saamelaiskäräjien vaalien vaaliluettelo pidetään nähtävänä jokaisessa saamelaisten kotiseutualueen kunnassa. Saamelaiskäräjien vaalilautakunta päättää nähtävänä pitämisen tarkemmasta ajankohdasta ja niistä paikoista, joihin vaaliluettelo asetetaan nähtäville.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2v20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                        <content>
+                            <p>
+                                <i>
+                                    2 momentti on kumottu A:lla 
+                                    <ref href="#entryIntoForce_20260700">9.7.2026/700</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                    <num>5 §</num>
+                    <subsection eId="sec_5v20260700__subsec_1v20260700">
+                        <content>
+                            <p>Saamelaiskäräjien vaalien ehdokasluettelo on annettava tiedoksi viipymättä sen valmistumisen jälkeen julkisella kuulutuksella. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5v20260700__subsec_2v20260700">
+                        <content>
+                            <p>Ehdokasluettelo pidetään vaalien ajan nähtävänä jokaisessa saamelaisten kotiseutualueen kunnassa vaalilautakunnan päättämissä paikoissa ja lisäksi kussakin äänestyspaikassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5av20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                    <num>5 a §</num>
+                    <subsection eId="sec_5av20260700__subsec_1v20260700">
+                        <content>
+                            <p>Ehdokasluettelossa on yhteinen otsikko, joka yksilöi vaalin, sekä luettelo ehdokkaista numerojärjestyksessä alkaen ehdokasnumerosta 2. Ehdokkaiden järjestys luettelossa määräytyy vaalilautakunnan suorittaman arvonnan perusteella. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5av20260700__subsec_2v20260700">
+                        <content>
+                            <p>Jokaisesta ehdokkaasta merkitään ehdokasluetteloon numero, nimi ja arvo, ammatti tai toimi enintään kahta ilmaisua käyttäen, sekä kotikunta. Ehdokkaan etunimen rinnalla tai sen sijasta voidaan käyttää ehdokkaan yleisesti tunnettua puhuttelunimeä tai etunimeä lyhennettynä. Ehdokkaan väestötietojärjestelmään merkityn nimen rinnalla voidaan käyttää myös ehdokkaan saamelaista nimeä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5bv20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                    <num>5 b §</num>
+                    <subsection eId="sec_5bv20260700__subsec_1v20260700">
+                        <intro eId="sec_5bv20260700__subsec_1v20260700__introv20260700">
+                            <p>Valitsijayhdistyksen ehdokashakemuksessa on oltava:</p>
+                        </intro>
+                        <paragraph eId="sec_5bv20260700__subsec_1v20260700__para_1v20260700">
+                            <num>1)</num>
+                            <content>
+                                <p>ehdokkaan täydellinen nimi ja tarvittaessa ehdokkaan saamelainen nimi, yleisesti tunnettu puhuttelunimi tai etunimi lyhennettynä, henkilötunnus, arvo, ammatti tai toimi enintään kahdella ilmaisulla sekä kotikunta ja osoite; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5bv20260700__subsec_1v20260700__para_2v20260700">
+                            <num>2)</num>
+                            <content>
+                                <p>ehdokkaan kirjallinen suostumus asettua saamelaiskäräjien asianomaisissa vaaleissa ehdokkaaksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5bv20260700__subsec_2v20260700">
+                        <content>
+                            <p>Valitsijayhdistyksen jäsenten on päivättävä ja allekirjoitettava ehdokashakemus ja merkittävä siihen henkilötunnuksensa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20260700" finlex:originalVersion="@20260700" finlex:originalVersionLabel="9.7.2026/700">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v20260700__subsec_1v20260700">
+                        <content>
+                            <p>Vaalien toimittamisesta ja vaalipäivän äänestyksestä on kuulutettava viimeistään kaksi viikkoa ennen vaalitoimituksen aloittamista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Vaaleissa käytettävä äänestyslippu on painettava valkealle paperille. Paperin on oltava laadultaan sellaista, että se turvaa vaalisalaisuuden säilymisen. Äänestyslipusta on käytävä selvästi ilmi, miten se on taitettava kokoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Äänestyslipun on oltava kooltaan 148 x 210 mm. Sen sisäpuolelle painettavassa otsikossa yksilöidään vaalit, joissa lippua käytetään. Sisäpuolelle on lisäksi painettava ympyrä, joka on halkaisijaltaan 90 mm ja joka lippua kokoon taitettaessa jää taittamattomaksi. Keskellä ympyrää tulee olla selvästi havaittava merkintä N:o sen ehdokkaan numeron merkitsemistä varten, jonka hyväksi äänestäjä tahtoo antaa äänensä. Mitään muita merkintöjä äänestyslipussa ei saa olla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7av20080021" finlex:originalVersion="@20080021" finlex:originalVersionLabel="10.1.2008/21">
+                    <num>7 a §</num>
+                    <subsection eId="sec_7av20080021__subsec_1v20080021">
+                        <content>
+                            <p>
+                                Saamelaiskäräjien vaalien vaaliasiakirjat ja muu vaaleissa käytetty aineisto tulee säilyttää siten, että tietosuoja on varmistettu. Asiakirjojen säilyttämisestä pysyvästi säädetään arkistolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/831#sec_8">(831/1994) 8 §:ssä</ref>. Muut asiakirjat säilytetään, kunnes seuraavat vaalit on toimitettu, lupahakemukset ja niihin saadut vastaukset sekä määräyskirjat kuitenkin vaalilautakunnan päättämän määräajan. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="965/2006">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 14 päivänä marraskuuta 2006.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan saamelaiskäräjien vaaleissa noudatettavasta menettelystä 21 päivänä helmikuuta 2003 annettu oikeusministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2003/160">(160/2003)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20080021" name="entryIntoForce">
+                    <heading>10.1.2008/21:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 21 päivänä tammikuuta 2008.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260700" name="entryIntoForce">
+                    <heading>9.7.2026/700:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä heinäkuuta 2026.</p>
+                        <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            Voimaantulosäännöksen 
+                            <ref href="/akn/fi/act/statute/2026/700">(700/2026)</ref>
+                             sanamuotoa on oikaistu.
+                        </block>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

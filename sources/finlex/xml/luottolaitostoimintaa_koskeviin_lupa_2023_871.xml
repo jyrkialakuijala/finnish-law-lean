@@ -1,0 +1,668 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/871/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/871"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/871/ajantasa"/>
+                    <FRBRdate date="2023-06-15" name="dateIssued"/>
+                    <FRBRdate date="2023-06-19" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="871"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/871/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/871/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/871/ajantasa/2023-06-15/fin"/>
+                    <FRBRdate date="2023-06-15" name="dateIssued"/>
+                    <FRBRdate date="2023-06-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230871"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/871/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/871/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/871/ajantasa/2023-06-15/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-06-19" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-07-18"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/599">599/2010</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/151">151/2022</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/610">610/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2021/264">264/2021</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>871/2023</docNumber>
+                <docTitle>Valtiovarainministeriön asetus eräisiin luottolaitostoimintaa koskeviin lupahakemuksiin liitettävistä selvityksistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään luottolaitostoiminnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2014/610">(610/2014)</ref>, talletuspankkien yhteenliittymästä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2010/599#sec_11">(599/2010) 11 §:n</ref>
+                     1 momentin sekä kiinnitysluottopankeista ja katetuista joukkolainoista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2022/151#sec_8">(151/2022) 8 §:n</ref>
+                     3 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Tässä asetuksessa säädetään hakemukseen liitettävistä selvityksistä haettaessa:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    luottolaitostoiminnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_4__sec_1">(610/2014) 4 luvun 1 §:n</ref>
+                                     1 momentissa tarkoitettua luottolaitoksen toimilupaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>luottolaitostoiminnasta annetun lain 2 a luvun 1 §:n 1 momentissa tarkoitettua omistusyhteisöä koskevaa lupaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>luottolaitostoiminnasta annetun lain 2 a luvun 1 §:n 2 momentissa tarkoitettua vahvistusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>luottolaitostoiminnasta annetun lain 6 luvun 2 §:n 1 momentissa tarkoitettua lupaa perustaa sivuliike valtioon, joka ei kuulu Euroopan talousalueeseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>luottolaitostoiminnasta annetun lain 17 luvun 2 §:n 1 momentissa tarkoitettua kolmannen maan luottolaitoksen sivuliikkeen toimilupaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    talletuspankkien yhteenliittymästä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/599#sec_11">(599/2010) 11 §:n</ref>
+                                     1 momentissa tarkoitettua talletuspankkien yhteenliittymän keskusyhteisön toimilupaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    kiinnitysluottopankeista ja katetuista joukkolainoista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2022/151">(151/2022)</ref>, jäljempänä 
+                                    <i>kiinnitysluottopankkilaki</i>, 8 §:n 1 momentissa tarkoitettua kiinnitysluottopankkitoimintaan oikeuttavaa lupaa.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Luottolaitosten toimilupahakemusissa toimitettavista tiedoista ja seikoista säädetään Euroopan parlamentin ja neuvoston direktiivin 2013/36/EU täydentämisestä teknisillä sääntelystandardeilla, joissa määritetään luottolaitosten toimilupahakemuksissa toimitettavat tiedot ja seikat, jotka voivat estää toimivaltaisten viranomaisten valvontatehtävien tehokkaan hoitamisen, annetussa komission delegoidussa asetuksessa (EU) 2022/2580, jäljempänä 
+                                <i>komission luottolaitostoimilupa-asetus</i>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Sopivuus- ja luotettavuusselvitys</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Luottolaitostoiminnasta annetun lain 1 luvun 20 §:ssä tarkoitettuun toimivaan johtoon sovelletaan, mitä komission luottolaitostoimilupa-asetuksen 7 artiklassa säädetään toimilupaa hakevan luottolaitoksen ylimpään hallintoelimeen ehdotetuista tai nimitetyistä jäsenistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Talletussuoja- ja huoltovarmuustilijärjestelmään liittyvät vaatimukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Talletuspankin toimilupahakemukseen on liitettävä kuvaus järjestelmästä, jolla selvitetään rahoitusvakausviranomaisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/1195#chp_5__sec_2">(1195/2014) 5 luvun 2 §:n</ref>
+                                 1 momentissa tarkoitetut tiedot talletuksista.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Maksupalveluja tarjoavan luottolaitoksen toimilupahakemukseen on liitettävä kuvaus järjestelmästä, jolla tuotetaan eräistä huoltovarmuuden turvaamisen järjestelyistä rahoitusalalla annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/666#sec_4">(666/2022) 4 §:n</ref>
+                                 3 momentissa tarkoitetut huoltovarmuustilijärjestelmän käyttöönottoon ja toimintaan liittyvät tiedot. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Sijoituspalvelujen tarjoamista koskevan toiminnan ja sijoitustoiminnan harjoittamisen järjestämiseen ja menettelytapoihin liittyvät vaatimukset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Toimilupaa hakevan luottolaitoksen toimintaohjelmaan sisällytettävien sijoituspalveluiden tarjoamista koskevien tietojen osalta sovelletaan komission luottolaitostoimilupa-asetuksen 3 artiklaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Hakemukseen on lisäksi liitettävä tarjottavien sijoitus- ja oheispalvelujen sekä sijoitustoiminnan harjoittamisen osalta selvitys siitä, miten luottolaitoksessa huolehditaan näihin liittyvien toiminnan järjestämistä ja asiakassuhteissa noudatettavia menettelytapoja koskevien säännösten sekä markkinoiden väärinkäytön estämistä koskevien säännösten noudattamisesta. Hakijan on liitettävä jäljennös hakemuksesta, jolla on haettu sijoittajien korvausrahaston jäsenyyttä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Jos toimiluvan hakija aikoo järjestää monenkeskistä kaupankäyntiä, hakemukseen tulee liittää luonnos tällaisen kaupankäynnin säännöiksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Talletuspankkien yhteenliittymän keskusyhteisön toimilupahakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Talletuspankkien yhteenliittymän keskusyhteisön toimilupahakemukseen sovelletaan komission luottolaitostoimilupa-asetuksen 1 ja 7–9 artiklaa, 4 artiklan a–e alakohtaa sekä 5 artiklan 1 kohdan a alakohtaa, b alakohtaa, c alakohdan i ja ii alakohtaa, d alakohtaa, e alakohtaa sekä f alakohtaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Mitä 2 §:ssä säädetään sopivuus- ja luotettavuusselvityksestä, sovelletaan myös talletuspankkien yhteenliittymän keskusyhteisöön. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Omistusyhteisön lupahakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Omistusyhteisöä koskevaan lupahakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>omistusyhteisön kaupparekisteriote ja yhtiöjärjestys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys ryhmän organisaatiorakenteesta, johon omistusyhteisö kuuluu mukaan lukien selvitys kaikkien ryhmään kuuluvien yhteisöjen kotipaikasta ja toiminnan luonteesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys konsolidointiryhmän organisaatiosta ja tehtävien sekä vastuiden jaosta ottaen huomioon erityisesti sisäisen valvonnan ja riskienhallinnan järjestelyt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>komission luottolaitostoimilupa-asetuksen 7 artiklassa tarkoitetut tiedot liiketoiminnan tosiasiallisesta hoitamisesta sekä selvitys toimivasta johdosta tämän asetuksen 2 §:n mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    selvitys omistusyhteisön omistajista käsittäen luottolaitostoiminnasta annetun lain 3 luvun 1 §:ssä tarkoitetun ilmoituksen ja ilmoituksen liitteet; ilmoituksesta ja sen liitteistä säädetään lisäksi omistusosuuden hankkimista ja luovuttamista luottolaitoksessa, rahastoyhtiössä, säilytysyhteisössä, erityisessä säilytysyhteisössä, vakuutusyhtiössä, rahoitus- ja vakuutusryhmittymän omistusyhteisössä ja vaihtoehtorahastojen hoitajassa koskevasta ilmoituksesta annetussa valtioneuvoston asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/208">(208/2014)</ref>.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Omistusyhteisöä koskevaan vahvistushakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Omistusyhteisöä koskevaan luottolaitostoiminnasta annetun lain 2 a luvun 1 §:n 2 momentissa tarkoitettuun vahvistushakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>omistusyhteisön kaupparekisteriote ja yhtiöjärjestys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys omistusyhteisön harjoittamasta liiketoiminnasta ja toiminnan luonteesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys omistusyhteisön ja ryhmän organisaatio- ja omistusrakenteesta sekä kaikkien ryhmään kuuluvien yhteisöjen kotipaikasta ja toiminnan luonteesta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys siitä, ettei omistusyhteisö osallistu tytärluottolaitosten hallinnollisten, operatiivisten ja taloudellisten päätösten tekemiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys siitä, ettei omistusyhteisöä ole määritelty kriisinratkaisun kohteeksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvitys siitä, mikä omistusyhteisön tytäryhteisönä toimiva luottolaitos on nimetty vastaamaan konsolidoitujen vaatimusten täyttämisestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Euroopan talousalueen ulkopuoliseen valtioon perustettavan sivuliikkeen lupahakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Suomessa toimiluvan saaneen luottolaitoksen on liitettävä sivuliikkeen perustamista Euroopan talousalueen ulkopuoliseen valtioon koskevaan lupahakemukseen:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>jäljennös luottolaitoksen toimivaltaisen elimen päätöksestä perustaa sivuliike toiseen valtioon;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sijaintivaltion asianomaisen viranomaisen lupa sivuliikkeen perustamiseen, jos tällainen lupa vaaditaan kyseisessä valtiossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys kyseessä olevan valtion luottolaitoksen toimintaa ja valvontaa koskevasta lainsäädännöstä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys Finanssivalvonnan valvonta- ja tietojensaantioikeuksista sivuliikkeessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys sijaintivaltion valvontaviranomaisen valvontaoikeuksista sivuliikkeessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>sivuliikkeen liiketoimintasuunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>selvitys sivuliikkeen organisaatiorakenteesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>2 §:ssä tarkoitettu sopivuus- ja luotettavuusselvitys sivuliikkeen johdosta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>selvitys siitä, miten luottolaitoksen sisäinen valvonta ja riskienhallinta järjestetään sivuliikkeessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>selvitys raportoinnista sivuliikkeestä pääkonttoriin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Finanssivalvonta voi hyväksyä 1 momentin 2 kohdassa tarkoitetun sijaintivaltion viranomaisen luvan toimittamisen vasta Finanssivalvonnan antaman päätöksen jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kolmannen maan luottolaitoksen Suomeen perustettavan sivuliikkeen toimilupahakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Luottolaitostoiminnasta annetun lain 1 luvun 7 §:n 4 momentissa tarkoitetun kolmannen maan luottolaitoksen on liitettävä Suomeen perustettavan sivuliikkeen toimilupahakemukseen luottolaitoksen osalta:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys, josta ilmenee luottolaitoksen täydellinen toiminimi, käytettävät aputoiminimet, kotivaltio, kotipaikka ja pääkonttorin sijaintipaikka sekä yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>virallisesti oikeaksi todistettu jäljennös luottolaitoksen yhtiöjärjestyksestä tai säännöistä sekä toimiluvasta sen kotivaltiossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ote kaupparekisteristä tai vastaavasta rekisteristä, josta ilmenevät kaikki luottolaitoksen hallintoneuvoston ja hallituksen tai niitä vastaavien toimielinten jäsenet ja varajäsenet sekä toimitusjohtaja ja hänen sijaisensa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>kotivaltion asianomaisen viranomaisen lupa sivuliikkeen perustamiseen Suomeen, jos tällainen lupa on luottolaitoksen kotivaltion lainsäädännön mukaan sivuliikkeen perustamisen edellytys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>ote tai jäljennös luottolaitoksen päättävien elinten kokouksen päätöksestä, jolla on päätetty perustaa Suomeen sivuliike, ja selvitys perustamisessa noudatettavasta menettelystä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvitys luottolaitoksen osakepääomasta tai muusta peruspääomasta, suurista asiakasriskeistä sekä vakavaraisuudesta ja maksuvalmiudesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>selvitys sitä, että luottolaitos täyttää kotimaansa lainsäädännön mukaiset vakavaraisuus- ja maksuvalmiusvaatimukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>komission luottolaitostoimilupa-asetuksen 8 ja 9 artiklassa tarkoitetut tiedot sisältävä selvitys luottolaitoksen merkittävistä omistajista sekä 5 ja 7 artiklassa tarkoitetut tiedot luottolaitoksesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <intro eId="sec_9__subsec_2__intro">
+                            <p>Sivuliikkeen osalta toimilupahakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys, josta ilmenee sivuliikkeen posti- ja käyntiosoite;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sivuliikkeen liiketoimintasuunnitelma, jonka tulee sisältää komission luottolaitostoimilupa-asetuksen 4, 5 ja 7 artiklassa ja tämän asetuksen 3 §:ssä tarkoitetut tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys sivuliikkeen hallinnosta sekä 2 §:ssä tarkoitettu sopivuus- ja luotettavuusselvitys sivuliikkeen johtajasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys sivuliikkeen Suomessa käytettävissä olevista vähintään viiden miljoonan euron määräisistä varoista ja niiden sijoittamisesta Suomessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys raportointijärjestelmästä sivuliikkeestä pääkonttoriin sekä valvoville viranomaisille.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <intro eId="sec_9__subsec_3__intro">
+                            <p>Luottolaitoksen kotivaltion lainsäädännöstä hakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys Finanssivalvonnan tietojensaantioikeudesta luottolaitoksen kotivaltion valvontaviranomaisilta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys luottolaitoksen toimintaa ja valvontaa koskevasta luottolaitoksen kotivaltion lainsäädännöstä sekä selvitys rahoitusjärjestelmän rikollisen hyväksikäytön estämistä koskevasta lainsäädännöstä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Hakemukseen on lisäksi liitettävä selvitys luottolaitoksen kotivaltion talletussuojajärjestelmästä ja sijoittajien korvausrahastoa vastaavasta järjestelmästä sekä siitä, kuuluuko luottolaitos ja sen ulkomailla sijaitseva sivuliike näiden järjestelmien piiriin. Selvityksestä on ilmettävä kotivaltion suojan taso.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_5">
+                        <content>
+                            <p>Jos vieraan valtion lainsäädännöstä tai muusta painavasta syystä johtuu, ettei 1 tai 2 momentissa tarkoitettua selvitystä tai tietoa voida esittää, Finanssivalvonta voi hyväksyä muun siihen verrattavan selvityksen tai tiedon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Kiinnitysluottopankkilaissa tarkoitettuun lupahakemukseen liitettävät tiedot</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Kiinnitysluottopankkilaissa tarkoitettuun lupahakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>liiketoimintasuunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys siitä, että hakijan kiinnitysluottopankkitoimintaa johtavat ja toimintaan liittyvissä tehtävissä toimiva henkilöstö täyttävät mainitun lain 6 §:ssä säädetyt ammattitaitovaatimukset; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että katepoolin arvoon sisällytetyt täytevakuudet aina täyttävät mainitun lain 18 §:n 1 momentin mukaiset edellytykset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että katepoolin vakuusarvostus muiden kuin asunto- ja liikekiinteistöluottojen osalta perustuu saatavan pääomaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että mainitun lain 23 §:n 2 momentissa asetettu rajoitus vakuusarvolle tulee jatkuvasti noudatetuksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_6">
+                            <num>6)</num>
+                            <intro eId="sec_10__subsec_1__para_6__intro">
+                                <p>selvitys siitä, miten hakija on varmistanut, että katepoolin ylivakuusvaatimus jatkuvasti täyttyy niin, että seurannassa huomioidaan mainitun lain 22 ja 24 §:ssä säädetyt vaatimukset: </p>
+                            </intro>
+                            <subparagraph eId="sec_10__subsec_1__para_6__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>ylivakuuden vähimmäismäärästä; </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_10__subsec_1__para_6__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>alasajokustannusten määrän huomioimisesta; </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_10__subsec_1__para_6__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>katepoolin koostumukseen liittyvistä rajoitteista; sekä </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_10__subsec_1__para_6__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>nykyarvon ja nimellisarvon laskennasta ja vertailusta;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>jos katepoolin ylivakuuden vähimmäismäärän seuranta perustuu alle viiden prosentin ylivakuusvaatimukseen, perustelut sille, että mainitun lain 24 §:n 1 momentin mukaiset edellytykset täyttyvät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että katepooliin sisällytettyjen johdannaissopimusten vakuudet jatkuvasti ovat yksilöitävissä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että johdannaissuojauksen tasoa tarkistetaan mainitun lain 26 §:ssä edellytetyllä tavalla ja että johdannaisesta luovutaan sillä suojattavan riskin lakattua olemasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija säilyttää kiinnitysluottopankkitoiminnassa tehdyt johdannaissopimuksensa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että johdannaissopimukset ja niihin liittyvä vastapuoliriski jatkuvasti täyttävät luottolaitosten vakavaraisuusvaatimuksista ja asetuksen (EU) N:o 648/2012 muuttamisesta annetussa Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 575/2013 129 artiklassa säädetyt edellytykset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että mainitun lain 29 §:ssä edellytetyt tiedot vakuutuskorvaussaatavasta tulevat merkityiksi joukkolainarekisteriin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija on varmistanut, että katepoolissa on jatkuvasti mainitun lain 18 §:n 1 ja 2 momentissa säädetyt edellytykset täyttäviä varoja määrä, joka kattaa katettuihin joukkolainoihin liittyvän enimmäisnettoulosvirtauksen tulevalla 180 päivän aikajaksolla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>jos hakija aikoo käyttää väliluottoja, selvitys siitä, miten mainitun lain 34 §:ssä tarkoitetut menettelytavat aiotaan muotoilla väliluoton sopimusehdoissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>selvitys siitä, miten hakija ja mahdollinen väliluoton velallisena oleva luottolaitos ovat ottaneet huomioon luottolaitostoiminnasta annetun lain 9 luvun 17 §:n 5 momentissa säädetyt tarkemmat edellytykset asettaessaan määrällistä tavoitetta kiinnitysluottopankkitoiminnalle. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Selvitysten toimittaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Finanssivalvonta voi myöntää luvan jättää 3–10 §:ssä tarkoitetun selvityksen toimittamatta, jos selvitystä olisi pidettävä ilmeisen tarpeettomana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Finanssivalvonta voi pyytää myös muun kuin 3–10 §:ssä tarkoitetun selvityksen toimittamista, jos selvitystä on pidettävä ilmeisen tarpeellisena asian ratkaisemiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Hakija saa Finanssivalvonnan niin päättäessä toimittaa luottolaitostoiminnasta annetussa laissa säädetyt selvitykset suoraan viranomaiselta saatavien asiakirjojen sijasta muusta luotettavasta tietokannasta saatavin selvityksin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="871/2023">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 18 päivänä heinäkuuta 2023.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan eräisiin luottolaitostoimintaa koskeviin lupahakemuksiin liitettävistä selvityksistä annettu valtiovarainministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2021/264">(264/2021)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

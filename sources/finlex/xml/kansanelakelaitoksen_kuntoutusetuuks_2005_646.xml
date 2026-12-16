@@ -1,0 +1,242 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/646/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/646"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/646/ajantasa"/>
+                    <FRBRdate date="2005-08-25" name="dateIssued"/>
+                    <FRBRdate date="2005-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="646"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/646/fin@20221388/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/646/fin@20221388"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/646/ajantasa/2022-12-29/fin"/>
+                    <FRBRdate date="2005-08-25" name="dateIssued"/>
+                    <FRBRdate date="2022-12-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20221388"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/646/fin@20221388/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/646/fin@20221388.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/646/ajantasa/2022-12-29/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-10-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/566">566/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/217">217/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-04-20">20.4.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 § ja 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2006/487">487/2006</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-07-01">1.7.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/1388">1388/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-01-01">1.1.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 § sekä 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>646/2005</docNumber>
+                <docTitle>Valtioneuvoston asetus Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista 15 päivänä heinäkuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/566">(566/2005)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20170217" finlex:originalVersion="@20170217" finlex:originalVersionLabel="6.4.2017/217">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20170217__headingv20170217">Harkinnanvaraisen kuntoutuksen varojen käyttöä koskeva suunnitelma</heading>
+                    <subsection eId="sec_1v20170217__subsec_1v20170217">
+                        <content>
+                            <p>
+                                Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/566#sec_12">(566/2005) 12 §:ssä</ref>
+                                 tarkoitettu neljää seuraavaa kalenterivuotta koskeva suunnitelma varojen käytöstä on toimitettava sosiaali- ja terveysministeriölle joka toinen vuosi maaliskuun 15. päivään mennessä. Suunnitelman perusteella sosiaali- ja terveysministeriö tekee valtiovarainministeriölle esityksen valtion talousarvioon esitettävästä kokonaisrahamäärästä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20170217__subsec_2v20170217">
+                        <content>
+                            <p>Suunnitelmasta on käytävä ilmi, mitä muuta kuin järjestämisvelvollisuuteensa kuuluvaa ammatillista ja lääkinnällistä kuntoutusta Kansaneläkelaitos korvaa ja järjestää sekä miten rahamäärää käytetään sairauksien ehkäisemiseen ja kuntoutusta, sairauksien ehkäisyä ja sairausvakuutusta koskevaan tutkimus- ja kehittämistoimintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20221388" finlex:originalVersion="@20221388" finlex:originalVersionLabel="29.12.2022/1388">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20221388__headingv20221388">Kuntoutuslaitoksen hyväksymisedellytykset</heading>
+                    <subsection eId="sec_2v20221388__subsec_1v20221388">
+                        <content>
+                            <p>
+                                Sosiaalihuoltolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/1301">(1301/2014)</ref>
+                                 perusteella päihde- ja riippuvuustyönä tai terveydenhuoltolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2010/1326">(1326/2010)</ref>
+                                 perusteella päihde- ja riippuvuushoitona taikka, kun kuntoutuksen antajana on Ahvenanmaan maakunta tai Ahvenanmaan maakunnan kunta, päihdehuoltolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1986/41">(41/1986)</ref>
+                                 perusteella annettavan laitosmuotoisen kuntoutuksen kuntoutuspalvelun antajiksi voidaan hyväksyä kuntoutuslaitokset, jotka antavat laitosmuotoista päihde- ja riippuvuustyönä tai päihde- ja riippuvuushoitona annettavaa kuntoutusta ja joilla on edellytykset antaa sellaista päihde- ja riippuvuustyönä tai päihde- ja riippuvuushoitona annettavaa kuntoutusta, jonka tarkoituksena on kuntoutujan työelämään tulo, työelämässä pysyminen tai työelämään palaaminen. Päihde- ja riippuvuustyönä tai päihde- ja riippuvuushoitona annettavan laitosmuotoisen kuntoutuksen tulee olla hyvän kuntoutuskäytännön mukaista ja perustua erityisasiantuntemukseen ja erityisosaamiseen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Henkilökohtainen opiskelu- ja kuntoutumissuunnitelma</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista annetun lain 20 §:n perusteella maksettavaa nuoren kuntoutusrahaa haettaessa Kansaneläkelaitokselle on toimitettava henkilökohtainen opiskelu- ja kuntoutumissuunnitelma.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Suunnitelma on laadittava lain 20 §:ssä tarkoitetulle 16–19 -vuotiaalle nuorelle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3v20221388" finlex:originalVersion="@20221388" finlex:originalVersionLabel="29.12.2022/1388">
+                        <content>
+                            <p>
+                                Suunnitelman laatii Kansaneläkelaitoksen kuntoutusetuuksista ja kuntoutusrahaetuuksista annetun lain 20 §:n 3 momentissa säädetyllä tavalla se hyvinvointialue, jonka jäsen nuori hyvinvointialueesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2021/611#sec_3">(611/2021) 3 §:n</ref>
+                                 nojalla on. Suunnitelmaa tulee tarkistaa, jos nuoren kuntoutus ei toteudu sen mukaisesti tai jos kuntoutus ei muutoin edisty tarkoituksenmukaisella tavalla.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Henkilökohtaisen opiskelu- ja kuntoutumissuunnitelman sisältö</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Henkilökohtainen opiskelu- ja kuntoutumissuunnitelma tulee laatia lääketieteellisen arvion pohjalta siten, että siitä käyvät ilmi nuoren mahdollisuudet ammatilliseen kuntoutumiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Suunnitelmaan tulee sisältyä</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>arvio, jossa perustellaan sairauden, vian tai vamman vaikutus nuoren ammatillisen kuntoutumisen mahdollisuuksiin,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>arvio ammatillisen kuntoutumisen tavoitteista ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>suunnitelma nuoren opiskelun järjestämisestä ja toteuttamisesta sekä tarvittavista tukitoimista ammatillisen kuntoutumisen edistämiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Etuuden hakemisen yhteydessä esitettävä selvitys</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Hakiessaan kuntoutusrahaa odotusajalta tai kuntoutusjaksojen väliseltä ajalta kuntoutujan on vaadittaessa esitettävä selvitys siitä, ettei hänelle ole osoitettavissa toimeentulon turvaavaa työtä, tai ettei hänen työllistymisensä muutoin ole odotus- tai väliaikana mahdollista tai tarkoituksenmukaista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Hakiessaan harkinnanvaraista kuntoutusavustusta kuntoutujan on vaadittaessa esitettävä selvitys siitä, ettei hänellä ole oikeutta samalta ajalta työttömyysturvalain mukaiseen työttömyysetuuteen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="646/2005">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2005.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20060487" name="entryIntoForce">
+                    <heading>15.6.2006/487:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2006.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20170217" name="entryIntoForce">
+                    <heading>6.4.2017/217:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 20 päivänä huhtikuuta 2017.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20221388" name="entryIntoForce">
+                    <heading>29.12.2022/1388:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

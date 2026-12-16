@@ -1,0 +1,272 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1168/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1168"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1168/ajantasa"/>
+                    <FRBRdate date="2016-12-15" name="dateIssued"/>
+                    <FRBRdate date="2016-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1168"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1168/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1168/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1168/ajantasa/2016-12-15/fin"/>
+                    <FRBRdate date="2016-12-15" name="dateIssued"/>
+                    <FRBRdate date="2016-12-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20161168"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1168/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1168/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1168/ajantasa/2016-12-15/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2017-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2015/532">532/2015</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2006/671">671/2006</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/663">663/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1168/2016</docNumber>
+                <docTitle>Sisäministeriön asetus passiin ja henkilökorttiin liitettävästä valokuvasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäministeriön päätöksen mukaisesti säädetään passilain 
+                    <ref href="/akn/fi/act/statute-consolidated/2006/671#sec_6">(671/2006) 6 §:n</ref>
+                     5 momentin nojalla, sellaisena kuin se on laissa 966/2014 ja henkilökorttilain 
+                    <ref href="/akn/fi/act/statute-consolidated/2016/663#sec_12">(663/2016) 12 §:n</ref>
+                     5 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Passin ja henkilökorttiin liitettävä valokuva</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Passihakemukseen ja henkilökorttihakemukseen tulee liittää yksi enintään kuusi kuukautta vanha mustavalkoinen tai värillinen valokuva hakijan kasvoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kuvan koko sekä kasvojen mittasuhteet ja asemointi</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kuvan korkeuden tulee olla 47 millimetriä ja leveyden 36 millimetriä. Pään tulee olla sivusuunnassa keskellä kuvaa siten, että kasvojen keskilinja poikkeaa kuvan keskilinjasta enintään 1,5 millimetriä. Päälaen ja leuankärjen välin tulee olla vähintään 32 ja enintään 36 millimetriä. Päälaen tulee olla vähintään 4 ja enintään 6 millimetriä kuvan yläreunasta. Leuankärjen tulee olla vähintään 7 ja enintään 9 millimetriä kuvan alareunasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Jos kuva toimitetaan sähköisesti poliisin lupahallinnon valokuvapalvelimen kautta, kuvan leveyden tulee olla 500 pikseliä ja korkeuden 653 pikseliä. Kasvojen keskilinja saa poiketa kuvan keskilinjasta enintään 21 pikseliä. Päälaen ja leuankärjen välin tulee olla vähintään 445 ja enintään 500 pikseliä. Päälaen tulee olla vähintään 56 ja enintään 84 pikseliä kuvan yläreunasta. Leuankärjen tulee olla vähintään 96 ja enintään 124 pikseliä kuvan alareunasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Hiuksia ja partaa ei oteta huomioon 1 ja 2 momentissa tarkoitettuja mittasuhteita laskettaessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Asento</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Pään tulee olla suorassa. Kasvojen ja katseen tulee kohdistua suoraan kameraan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kuva on otettava suoraan edestä siten, että hartiat ovat samassa linjassa kasvojen kanssa kohtisuorassa kameraan nähden.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Ilmeet</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Ilmeen tulee olla neutraali.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Silmien tulee olla auki eikä niitä saa siristää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Suun tulee olla kiinni. Pienen lapsen suu voi tarvittaessa olla vähän auki.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Hiukset ja asusteet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Hiukset eivät saa peittää kasvoja. Silmien tulee erottua selvästi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Silmälasikehykset eivät saa mennä kuvassa miltään osin silmien päälle eivätkä ne saa olla niin paksut, että ne haittaavat kasvonpiirteiden erottumista. Kehykset eivät saa aiheuttaa varjoja kasvojen alueelle. Linsseissä ja kehyksissä ei saa näkyä heijastumia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Huivia tai muuta päähinettä saa käyttää ainoastaan, jos uskonnolliset syyt tai vakiintunut kansantapa sitä edellyttää. Päähine ei kuitenkaan saa peittää kasvoja liikaa eikä siitä saa aiheutua varjoja kasvojen alueelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tausta</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Taustan tulee olla yksivärinen ja tasainen sekä väriltään neutraali ja vaalea.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Kasvojen, hiuksien, vaatteiden ja asusteiden tulee erottua selkeästi taustasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Kuvassa ei saa näkyä muita ihmisiä tai tavaroita. Pientä lasta voi tukea, mutta mikään osa tukijasta ei saa näkyä kuvassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Valaistus</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Valaistuksen tulee olla tasainen ja väriltään luonnollinen. Kasvojen alueella tai taustassa ei saa näkyä varjoja eikä kirkaspisteitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Valaistus ei saa aiheuttaa punasilmäisyysilmiötä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Kuva ei saa olla yli- eikä alivalottunut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Kuvan tekniset ominaisuudet</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Kuvan tulee olla terävä ja tarkka koko kasvojen alueelta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Kuvaa ei saa muokata niin, että kuvattavan ulkonäön vähäisetkään yksityiskohdat muuttuvat, eikä niin, että kuvan aitouteen voisi muokkauksen vuoksi kohdistua asiakirjan käyttöä vaikeuttava epäily.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Kuvassa ei saa olla kasvojen todellisten mittasuhteiden optisia tai muita vääristymiä, jotka vaikeuttavat kuvassa olevan silmämääräistä tai koneellista tunnistamista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Kuvassa ei saa olla värivirheitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kuvan toimittamista koskevat vaatimukset</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Kuva tulee tulostaa korkealaatuiselle valokuvapaperille ja sen tulee olla puhdas. Kuvassa ei saa olla naarmuja, tahroja eikä ryppyjä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Jos kuva toimitetaan sähköisesti poliisin lupahallinnon valokuvapalvelimen kautta, kuvassa ei saa näkyä pakkaamisesta aiheutuvia häiriöitä. Kuva on toimitettava JPEG-muodossa. Suurin sallittu tallennuskoko on 250 kilotavua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Poikkeukset kuvalle säädetyistä vaatimuksista</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Kuvalle 3–5 §:ssä säädetyistä vaatimuksista voidaan poiketa, jos se on tarpeen kuvattavaan liittyvistä terveydellisistä tai lääketieteellisistä syistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11" finlex:entryIntoForce="true" finlex:vsId="1168/2016">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Voimaantulo</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan passivalokuvasta annettu sisäministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/532">(532/2015)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

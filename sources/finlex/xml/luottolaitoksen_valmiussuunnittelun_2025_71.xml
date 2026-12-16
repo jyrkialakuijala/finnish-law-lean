@@ -1,0 +1,424 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/71/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/71"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/71/ajantasa"/>
+                    <FRBRdate date="2025-03-06" name="dateIssued"/>
+                    <FRBRdate date="2025-03-10" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="71"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/71/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/71/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/71/ajantasa/2025-03-06/fin"/>
+                    <FRBRdate date="2025-03-06" name="dateIssued"/>
+                    <FRBRdate date="2025-03-06" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250071"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/71/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/71/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/71/ajantasa/2025-03-06/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-03-10" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-03-17"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/610">610/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>71/2025</docNumber>
+                <docTitle>Valtiovarainministeriön asetus luottolaitoksen valmiussuunnittelun perusteista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään luottolaitostoiminnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_5__sec_16">(610/2014) 5 luvun 16 §:n</ref>
+                     3 momentin nojalla, sellaisena kun se on laissa 667/2022:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Valmiussuunnittelun rakenne </heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Luottolaitoksen tulee laatia valmiussuunnitelma, joka kattaa ainakin seuraavat osa-alueet:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>riskiarvio;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>riskiarvioon perustuva suunnittelu ja etukäteisvalmistelu; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toiminta vakavissa häiriötilanteissa ja poikkeusoloissa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Jos luottolaitoksen valmiussuunnitelma ei ole itsenäinen asiakirja, sen sisällön tulee olla vaivatta selvitettävissä muista asiakirjoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Jos luottolaitos kuuluu konsolidointiryhmään, valmiussuunnitelma voidaan laatia konsolidoidulla tasolla. Siltä osin kuin valmiussuunnitelma laaditaan konsolidoidulla tasolla, valmiussuunnitelman laatimista koskevia tämän asetuksen säännöksiä sovelletaan ainoastaan konsolidointiryhmän emoyhteisönä toimivaan luottolaitokseen tai konsolidointiryhmän emoyhteisönä toimivaan luottolaitostoiminnasta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_2a__sec_1">(610/2014) 2 a luvun 1 §:ssä</ref>
+                                 tarkoitettuun luvanvaraiseen omistusyhteisöön taikka mainitun pykälän 2 momentin 3 kohdassa tarkoitettuun luottolaitokseen, joka on nimetty vastaamaan konsolidoitujen vaatimusten täyttämisestä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>
+                                Jos luottolaitos on talletuspankkien yhteenliittymästä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2010/599">(599/2010)</ref>
+                                 tarkoitettu yhteenliittymän jäsenluottolaitos, valmiussuunnitelma voidaan laatia yhteenliittymän tasolla. Siltä osin kuin valmiussuunnitelma laaditaan yhteenliittymän tasolla, valmiussuunnitelman laatimista koskevia tämän asetuksen säännöksiä sovelletaan ainoastaan talletuspankkien yhteenliittymän keskusyhteisöön. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Riskiarvio </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Luottolaitoksen valmiussuunnittelun tulee perustua riskiarvioon. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Riskiarvio on laadittava vähintään neljän vuoden välein, sekä jos luottolaitoksen omassa toiminnassa tai sen toimintaympäristössä tapahtuu merkittäviä muutoksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Riskiarviointia laadittaessa on otettava huomioon luottolaitoksen riskiarvioinnin kannalta merkittävät tietolähteet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <intro eId="sec_2__subsec_4__intro">
+                            <p>Riskiarvioinnissa on otettava huomioon luottolaitokselle merkitykselliset luonnon ja ihmisen aiheuttamat riskit, jotka voivat johtaa poikkeamaan. Tällöin otetaan huomioon toimialojen ja valtioiden rajat ylittävät riskit, onnettomuudet, luonnonkatastrofit, kansanterveydelliset hätätilanteet, hybridiuhat ja muut uhat sekä erityisesti seuraavat unionin pelastuspalvelumekanismista annetun Euroopan parlamentin ja neuvoston päätöksen N:o 1313/2013/EU 6 artiklan mukaisen sisäministeriön yleisen riskiarvioinnin mukaiset uhkamallit ja häiriötilanteet:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>poliittinen, taloudellinen ja sotilaallinen painostus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sotilaallisen voiman käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>yhteiskunnan rakenteisiin tai laajoihin ihmisjoukkoihin tehty terroristinen tai muu väkivaltainen isku;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sähkön saannin suurhäiriö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tieto- ja viestintäverkkojen sekä tieto- ja viestintäpalveluiden häiriöt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>vesihuollon häiriöt.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_5">
+                        <content>
+                            <p>Valmiussuunnittelussa tulee ottaa huomioon luottolaitoksen tuottamien palvelujen merkitys yhteiskunnan elintärkeiden toimintojen turvaamiselle. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 § </num>
+                    <heading eId="sec_3__heading">Valmiussuunnittelu ja etukäteisvalmistelu </heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Luottolaitoksen valmiussuunnitelmassa tulee kuvata, miten luottolaitos etukäteisesti valmistautuu riskiarvion mukaisiin riskeihin. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Valmiussuunnitelman tulee sisältää selvitys ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valmiussuunnittelun johtovastuista, organisaatiosta ja käytössä olevista resursseista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tieto- ja viestintätekniikan ja tiedonhallinnan suojaamisesta vakavilta häiriötilanteilta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>viranomaisyhteistyöstä valmiussuunnittelussa:</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>osallistumisesta rahoitusmarkkinoiden valmiussuunnitteluun; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>henkilöstön kouluttamisesta normaaliolojen vakavia häiriötilanteita ja poikkeusoloja varten; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>valmiussuunnitelman ylläpitämisestä ja päivittämisestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Toiminta vakavissa häiriötilanteissa ja poikkeusoloissa </heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Luottolaitoksen valmiussuunnitelman tulee sisältää selvitys siitä, miten luottolaitos on suunnitellut Suomessa sijaitsevan toimintansa ja sitä tukevan toiminnan vakavissa häiriötilanteissa ja poikkeusoloissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Valmiussuunnitelmassa tulee olla selvitys ainakin seuraavista järjestelyistä vakavissa häiriötilanteissa ja poikkeusoloissa:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valmiuden säätelyä koskevat toimintamallit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tehtävien priorisointi ja toiminnan varmistaminen vaiheittain;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vakavan häiriötilanteen ja poikkeusolojen johtaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tilannekuvatoiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>henkilöstön, toimitilojen ja alihankkijoiden käytön järjestelyt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>varmistettavien palvelujen tuottamisen kannalta välttämättömän tieto- ja viestintätekniikan varmistaminen; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>varmistettavien palvelujen tuottamisen kannalta välttämättömien tietojen käytön varmistaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>viranomaisyhteistyön järjestäminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>tietoliikenneyhteyksien turvaaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>sähkönsaannin turvaaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>viestinnän järjestelyt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>
+                                    valmiuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/1552#chp_4">(1552/2011) 4 luvussa</ref>
+                                     säädettyjen poikkeusoloissa toteuttavien toimien täytäntöönpano;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>muut kuin 1–12 kohdassa tarkoitetut luottolaitoksen toimintakykyyn ja sen palauttamiseen vaikuttavat toimenpiteet; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>vakavien häiriötilanteiden ja poikkeusolojen jälkeiset toimet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Varmistettavat palvelut </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Luottolaitoksen valmiussuunnitelman tulee sisältää selvitys siitä, miten se on riskiarvion mukaisissa tilanteissa valmistautunut turvaamaan seuraavat normaalioloissa Suomessa ylläpitämänsä kyvyt ja tarjoamansa palvelut:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>asiakkuus- ja tilitietojen saatavuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tilisiirrot ja toistuvaissuoritukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>korttimaksamisen palvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käteisrahapalvelut; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>pankkien välinen maksaminen; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>antolainauspalvelut; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>rahoitusvälineiden kaupankäynti-, selvitys-, toimitus- ja säilytyspalvelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>valtion sekä yhteiskunnan elintärkeiden toimintojen turvaamiselle merkittävien yritysten ja yhteisöjen varainhankinta ja arvopaperiomistusten käyttö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>asiakkaiden vahva sähköinen tunnistautuminen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="71/2025">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo </heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 17 päivänä maaliskuuta 2025. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen 2 §:n mukainen valmiussuunnitelma tulee laatia viimeistään 31 päivänä joulukuuta 2025.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

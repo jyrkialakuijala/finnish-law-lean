@@ -1,0 +1,267 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1828/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1828"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1828/ajantasa"/>
+                    <FRBRdate date="2009-12-29" name="dateIssued"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1828"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1828/fin@20150846/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1828/fin@20150846"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1828/ajantasa/2015-07-01/fin"/>
+                    <FRBRdate date="2009-12-29" name="dateIssued"/>
+                    <FRBRdate date="2015-07-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150846"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1828/fin@20150846/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1828/fin@20150846.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1828/ajantasa/2015-07-01/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2010-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/786">786/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-07-11">11.7.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/846">846/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2015-08-01">1.8.2015</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/1069">1069/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1828/2009</docNumber>
+                <docTitle>Valtioneuvoston asetus Suomen ympäristökeskuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty ympäristöministeriön esittelystä säädetään Suomen ympäristökeskuksesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2009/1069">(1069/2009)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Toimintayksiköt</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suomen ympäristökeskuksen organisaatio muodostuu toimintayksiköistä, joiden järjestämisestä ja tehtävistä määrätään tarkemmin työjärjestyksessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Neuvottelukunta</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Suomen ympäristökeskuksen neuvottelukunnan tehtävänä on ympäristöalan tutkimus- ja kehittämistoiminnan yleinen arviointi, strategisen suunnittelun tukeminen sekä Suomen ympäristökeskuksen ja sen sidosryhmien välisen yhteistyön edistäminen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Neuvottelukuntaan kuuluu Suomen ympäristökeskuksen pääjohtaja sekä enintään kaksitoista muuta jäsentä, joista yksi on Suomen ympäristökeskuksen henkilöstön keskuudestaan nimeämä henkilö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Ympäristöministeriö asettaa neuvottelukunnan Suomen ympäristökeskuksen esityksestä enintään neljäksi vuodeksi kerrallaan ja vahvistaa jäsenten palkkiot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Johto ja henkilöstö</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Pääjohtajan lisäksi Suomen ympäristökeskuksessa on tutkimusjohtajia sekä muuta virkasuhteessa ja työsopimussuhteessa olevaa henkilöstöä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Pääjohtajalla, jos hän on suorittanut tohtorin tutkinnon, sekä tutkimusjohtajalla on professorin arvonimi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Välittömästi pääjohtajan alaisen toimintayksikön päällikkönä toimii pääjohtajan tehtävään määräämä virkamies.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Pääjohtajan tehtävät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Pääjohtaja johtaa ja kehittää Suomen ympäristökeskuksen toimintaa sekä vastaa toiminnan tuloksellisuudesta ja tavoitteiden saavuttamisesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Pääjohtaja ratkaisee asiat, jotka koskevat:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Suomen ympäristökeskuksen toimintalinjoja ja niihin rinnastettavia muita merkittäviä asioita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminta- ja taloussuunnitelmaa ja talousarvioehdotusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tulostavoitteita ja Suomen ympäristökeskuksen tulosjohtamista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tilinpäätöksen hyväksymistä ja allekirjoittamista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>sisäistä valvontaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>muita Suomen ympäristökeskuksen kannalta laajakantoisia ja merkittäviä asioita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20150846" finlex:originalVersion="@20150846" finlex:originalVersionLabel="1.7.2015/846">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20150846__headingv20150846">Virkojen kelpoisuusvaatimukset</heading>
+                    <subsection eId="sec_5v20150846__subsec_1v20150846">
+                        <intro eId="sec_5v20150846__subsec_1v20150846__introv20150846">
+                            <p>Kelpoisuusvaatimuksena on:</p>
+                        </intro>
+                        <paragraph eId="sec_5v20150846__subsec_1v20150846__para_1v20150846">
+                            <num>1)</num>
+                            <content>
+                                <p>tutkimusjohtajalla tohtorin tutkinto, tieteellinen perehtyneisyys viran tehtäväalaan ja käytännössä osoitettu johtamistaito;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20150846__subsec_1v20150846__para_2v20150846">
+                            <num>2)</num>
+                            <content>
+                                <p>välittömästi pääjohtajan alaisena toimivan toimintayksikön päälliköllä ylempi korkeakoulututkinto, perehtyneisyys yksikön tehtäväalaan ja käytännössä osoitettu johtamistaito.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Virkojen täyttäminen ja muun henkilöstön ottaminen</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Pääjohtajan nimittää valtioneuvosto. Ennen esittelyä asiasta on pyydettävä maa- ja metsätalousministeriön lausunto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Muun henkilöstön nimittää tai ottaa pääjohtaja, jollei työjärjestyksessä toisin määrätä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Valtion edustaminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Suomen ympäristökeskus kantaa ja vastaa valtion puolesta sekä valvoo tuomioistuimissa ja muissa viranomaisissa valtion etua ja oikeutta sille kuuluvissa asioissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="1828/2009">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20110786" name="entryIntoForce">
+                    <heading>30.6.2011/786:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 11 päivänä heinäkuuta 2011.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150846" name="entryIntoForce">
+                    <heading>1.7.2015/846:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2015.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,471 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/710/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/710"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/710/ajantasa"/>
+                    <FRBRdate date="2002-08-21" name="dateIssued"/>
+                    <FRBRdate date="2002-08-23" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="710"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/710/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/710/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/710/ajantasa/2002-08-21/fin"/>
+                    <FRBRdate date="2002-08-21" name="dateIssued"/>
+                    <FRBRdate date="2002-08-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20020710"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/710/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/710/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/710/ajantasa/2002-08-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-08-23" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-09-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 726/2014 63 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/177">177/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>710/2002</docNumber>
+                <docTitle>Sisäasiainministeriön asetus turvallisuusselvitysten hakemismenettelystä</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2015 alkaen. Ks. TurvallisuusselvitysL 
+                <ref href="/akn/fi/act/statute-consolidated/2014/726#sec_63">726/2014 63 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään turvallisuusselvityksistä 8 päivänä maaliskuuta 2002 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2002/177#sec_29">(177/2002) 29 §:n</ref>
+                     1 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Perusmuotoisen turvallisuusselvityksen hakeminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Perusmuotoista turvallisuusselvitystä haetaan kirjallisesti. Hakemukseen on sisällytettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    hakijan nimi, yritys- ja yhteisötietolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/244">(244/2001)</ref>
+                                     mukainen 
+                                    <i>yritys- ja yhteisötunnus</i>
+                                     ja yhteystiedot;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön nimi, henkilötunnus tai syntymäaika, syntymäkotikunta, kotikunta, yhteystiedot, kansalaisuus ja ammatti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys tehtävästä, jossa selvityksen kohteena oleva henkilö työskentelee tai jossa hän tulisi työskentelemään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys salassa pidettävistä tiedoista, joita selvityksen kohteena oleva henkilö käsittelee, tai joita hän tulisi käsittelemään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tarvittaessa selvitys tiloista, joihin selvityksen kohteena olevalla henkilöllä on pääsy, tai joihin hänellä tulisi olemaan pääsy; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön allekirjoittama suostumus selvityksen tekemiseen ja vakuutus siitä, että hän on saanut tiedon turvallisuusselvityksen tarkoituksesta ja sen käyttämisestä sekä oikeudestaan saada tieto selvityksen sisällöstä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Hakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>turvallisuusselvityksen kohteena olevan henkilön ansioluettelo sekä jäljennös kyseisen henkilön passin tietosivusta, jos turvallisuusselvityksen kohteena oleva henkilö ei ole Suomen kansalainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kuvaus koulutusohjelman sisällöstä jos selvitystä pyydetään koulutukseen hakeutuvasta henkilöstä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tarvittaessa selvitys siitä, mihin Suomea sitovaan valtiosopimukseen tai muuhun kansainväliseen velvoitteeseen selvityksen hakeminen perustuu; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>ensimmäistä kertaa perusmuotoista turvallisuusselvitystä haettaessa sekä tarvittaessa sen jälkeen kirjallinen selvitys siitä, miten turvallisuusselvityksen hakija on toteuttanut turvallisuuden ylläpitämiseen liittyvät muut ennalta estävät toimenpiteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Turvallisuusselvityksen laatija voi vaatia hakijaa esittämään muitakin turvallisuusselvityksen laatimiseen liittyviä selvityksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Laajan turvallisuusselvityksen hakeminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Laajaa turvallisuusselvitystä haetaan kirjallisesti. Hakemukseen on sisällytettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hakijan nimi, yritys- ja yhteisötunnus ja yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön nimi, henkilötunnus tai syntymäaika, syntymäkotikunta, kotikunta, yhteystiedot, kansalaisuus ja ammatti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tarvittaessa selvityksen kohteena olevan henkilön vanhemman, lapsen ja avio- tai avopuolison nimi, henkilötunnus tai syntymäaika sekä kyseisen henkilön allekirjoittama suostumus selvityksen tekemiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys tehtävästä, jossa selvityksen kohteena oleva henkilö työskentelee tai jossa hän tulisi työskentelemään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvitys salassa pidettävistä tiedoista, joita selvityksen kohteena oleva henkilö käsittelee, tai joita hän tulisi käsittelemään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tarvittaessa selvitys tiloista, joihin selvityksen kohteena olevalla henkilöllä on pääsy, tai joihin hänellä tulisi olemaan pääsy; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön allekirjoittama suostumus selvityksen tekemiseen ja vakuutus siitä, että hän on saanut tiedon turvallisuusselvityksen tarkoituksesta ja sen käyttämisestä sekä oikeudestaan saada tieto selvityksen sisällöstä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Hakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön ansioluettelo sekä jäljennös kyseisen henkilön passin tietosivusta, jos turvallisuusselvityksen kohteena oleva henkilö ei ole Suomen kansalainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön täyttämä turvallisuusselvityksistä annetun lain 15 §:n 3 momentissa tarkoitettu henkilötietoilmoitus, jonka tulee sisältää myös tiedot taloudellisista sidonnaisuuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tarvittaessa selvitys siitä, mihin Suomea sitovaan valtiosopimukseen tai muuhun kansainväliseen velvoitteeseen selvityksen hakeminen perustuu; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>ensimmäistä kertaa laajaa turvallisuusselvitystä haettaessa sekä tarvittaessa sen jälkeen kirjallinen selvitys siitä, miten turvallisuusselvityksen hakija on toteuttanut turvallisuuden ylläpitämiseen liittyvät muut ennalta estävät toimenpiteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Turvallisuusselvityksen laatija voi vaatia hakijaa esittämään muitakin turvallisuusselvityksen tekemiseen liittyviä selvityksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Suppean turvallisuusselvityksen hakeminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Suppeaa turvallisuusselvitystä haetaan kirjallisesti. Hakemukseen on sisällytettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hakijan nimi, yritys- ja yhteisötunnus ja yhteystiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön nimi, henkilötunnus tai syntymäaika, syntymäkotikunta, kotikunta, yhteystiedot, kansalaisuus ja ammatti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön tehtävänimike ja selvitys tehtävästä, jossa hän työskentelee tai jossa hän tulisi työskentelemään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys tiloista, joihin selvityksen kohteena olevalla henkilöllä on tai olisi pääsy sekä selvitys työtehtävistä, joita kyseinen henkilö siellä hoitaa tai hoitaisi; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>selvityksen kohteena olevan henkilön allekirjoittama suostumus selvityksen tekemiseen ja vakuutus siitä, että hän on saanut tiedon turvallisuusselvityksen tarkoituksesta ja sen käyttämisestä sekä oikeudestaan saada tieto selvityksen sisällöstä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Hakemukseen on liitettävä:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>turvallisuusselvityksen kohteena olevan henkilön ansioluettelo sekä jäljennös kyseisen henkilön passin tietosivusta, jos turvallisuusselvityksen kohteena oleva henkilö ei ole Suomen kansalainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ensimmäistä kertaa suppeaa turvallisuusselvitystä haettaessa sekä tarvittaessa sen jälkeen kirjallinen selvitys siitä, miten turvallisuusselvityksen hakija on toteuttanut turvallisuuden ylläpitämiseen liittyvät muut ennalta estävät toimenpiteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Turvallisuusselvityksen laatija voi vaatia hakijaa esittämään muitakin turvallisuusselvityksen tekemiseen liittyviä tietoja ja selvityksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Muiden ennalta estävien turvallisuustoimenpiteiden toteuttamiseen liittyvä selvitys</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Edellä 1 §:n 2 momentin 4 kohdassa sekä 2 §:n 2 momentin 4 kohdassa tarkoitetussa selvityksessä on mainittava selvityksen hakijan:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimiala ja toimialan tai sen osan merkitys valtion turvallisuudelle sekä kansantaloudelle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>salassa pidettävien tietojen merkitys hakijan toiminnalle ja näiden tietojen tosiasialliset suojaustoimenpiteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>noudattaman tietoturvapolitiikan keskeinen sisältö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>palveluksessa olevan henkilöstön työtehtävät, joihin turvallisuusselvitysmenettely esitetään ulotettavan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>toimenpiteet turvallisuusselvitysten luotettavan säilyttämisen ja käsittelemisen varmistamiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>arvio vuosittain pyydettävien turvallisuusselvitysten lukumäärästä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>turvallisuusselvityksiä koskeviin asioihin liittyvä yhteyshenkilö ja tämän yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Edellä 3 §:n 2 momentin 2 kohdassa tarkoitetussa selvityksessä mainittava selvityksen hakijan:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kohteen tai sen osan merkitys yleiselle turvallisuudelle, terveydelle, valtion turvallisuudelle tai julkiselle taloudelle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kohteen suojauspolitiikan keskeinen sisältö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toimenpiteet turvallisuusselvitysten luotettavan säilyttämisen ja käsittelemisen varmistamiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>arvio vuosittain pyydettävien turvallisuusselvitysten lukumäärästä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>turvallisuusselvityksiä koskeviin asioihin liittyvä yhteyshenkilö ja tämän yhteystiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <intro eId="sec_4__subsec_3__intro">
+                            <p>Turvallisuusselvityksistä annetun lain 4 §:n 1 momentin 5 kohdassa tarkoitetun yhteisön tai säätiön on lisäksi liitettävä edellä 1 ja 2 momentissa tarkoitettuun selvitykseen:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys hakijan toiminnasta, kotipaikasta, keskushallinnon tai päätoimipaikan sijainnista sekä sivuliikkeen rekisteröinnistä Suomessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>hakijan vuosikertomus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>hakijan viimeksi vahvistettu tuloslaskelma ja tase tai muu luotettava selvitys hakijan liikevaihdosta tai suojattavan edun suuruudesta; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>hakijan noudattama tietoturvapolitiikka.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Turvallisuusselvityksen antaja voi vaatia hakijaa sisällyttämään selvitykseen muitakin turvallisuusselvityksen tekemiseen liittyviä tietoja ja selvityksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Turvallisuusselvityksen tekemiseen liitettävät ehdot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Turvallisuusselvityksistä annetun lain 4 §:n 1 momentin 5 kohdassa tarkoitetun yhteisön tai säätiön on turvallisuusselvityksen hakemisen yhteydessä hyväksyttävä seuraavat ehdot:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hakija sitoutuu antamaan selvityksen kohteena olevalle henkilölle ilmoituksen selvityksen sisällöstä, jos hakijalle on annettu tieto selvityksen sisällöstä suullisesti; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>hakija sitoutuu antamaan vuosittain turvallisuusselvityksen laatijalle selvityksen turvallisuusselvitysten käsittelystä, käytöstä, säilytyksestä ja hävittämisestä sekä arvion seuraavana vuonna pyydettävien selvitysten määrästä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="710/2002">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,750 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/758/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/758"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/758/ajantasa"/>
+                    <FRBRdate date="2005-09-22" name="dateIssued"/>
+                    <FRBRdate date="2005-09-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="758"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/758/fin@20060224/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/758/fin@20060224"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/758/ajantasa/2006-03-30/fin"/>
+                    <FRBRdate date="2005-09-22" name="dateIssued"/>
+                    <FRBRdate date="2006-03-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20060224"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/758/fin@20060224/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/758/fin@20060224.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/758/ajantasa/2006-03-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-09-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-09-28"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 192/2013 56 § ja L 193/2013 27 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/557">557/2005</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/1336">1336/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2006/224">224/2006</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-04-05">5.4.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2005/758/fin@">
+                        <finlex:ref href="corrigenda/sk20050758_1.pdf">758/2005</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2005/758/swe@">
+                        <finlex:ref href="corrigenda/fs20050758_1.pdf">758/2005</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2005/758/swe@">
+                        <finlex:ref href="corrigenda/fs20050758_1.pdf">758/2005</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>758/2005</docNumber>
+                <docTitle>Valtioneuvoston asetus tilatukijärjestelmän täytäntöönpanosta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty edelleen voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2013/192#sec_56">192/2013 56 §</ref>
+                 ja L 
+                <ref href="/akn/fi/act/statute-consolidated/2013/193#sec_27">193/2013 27 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministeriön esittelystä, säädetään tilatukijärjestelmän täytäntöönpanosta 15 päivänä heinäkuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/557">(557/2005)</ref>
+                     sekä maaseutuelinkeinojen tukitehtäviä hoidettaessa noudatettavasta menettelystä 18 päivänä joulukuuta 1992 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/1336#sec_13">(1336/1992) 13 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>
+                                    Tilatukijärjestelmän täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/557">(557/2005)</ref>, jäljempänä 
+                                    <i>tilatukilaki</i>, sekä tilatukijärjestelmän tukialueista, tuotantoon sidotuista tuista ja kesannoinnista annetun valtioneuvoston asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/604">(604/2005)</ref>, jäljempänä 
+                                    <i>tilatukiasetus I, </i>
+                                    säädetyn lisäksi Euroopan yhteisön yhteisen maatalouspolitiikan uudistusta täytäntöön pantaessa Suomessa noudatetaan, mitä tässä asetuksessa säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Määritelmät</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Tässä asetuksessa tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>tilatukijärjestelmällä</i>
+                                         yhteisen maatalouspolitiikan suoria tukijärjestelmiä koskevista yhteisistä säännöistä ja tietyistä viljelijöiden tukijärjestelmistä sekä asetusten (ETY) N:o 2019/93, (EY) N:o 1452/2001, (EY) N:o 1453/2001, (EY) N:o 1454/2001, (EY) N:o 1868/94, (EY) N:o 1251/1999, (EY) N:o 1254/1999, (EY) N:o 1673/2000, (ETY) N:o 2358/71 ja (EY) N:o 2529/2001 muuttamisesta annetun neuvoston asetuksen (EY) N:o 1782/2003, jäljempänä 
+                                        <i>neuvoston tilatukiasetus</i>, III osastossa tarkoitettua tukijärjestelmää;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>komission asetuksella I </i>
+                                        yhteisen maatalouspolitiikan suoria tukijärjestelmiä koskevista yhteisistä säännöistä ja tietyistä viljelijöiden tukijärjestelmistä annetussa neuvoston asetuksessa (EY) N:o 1782/2003 säädettyjen täydentävien ehtojen, tuen mukauttamisen ja yhdennetyn hallinto- ja valvontajärjestelmän soveltamista koskevista yksityiskohtaisista säännöistä annettua komission asetusta (EY) N:o 796/2004;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        <i>komission asetuksella II</i>
+                                         yhteisen maatalouspolitiikan suoria tukijärjestelmiä koskevista yhteisistä säännöistä ja tietyistä viljelijöiden tukijärjestelmistä annetussa neuvoston asetuksessa (EY) N:o 1782/2003 säädetyn tilatukijärjestelmän täytäntöönpanoa koskevista yksityiskohtaisista säännöistä annettua komission asetusta (EY) N:o 795/2004;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        <i>komission asetuksella III</i>
+                                         neuvoston asetuksen (EY) N:o 1782/2003 soveltamista koskevista yksityiskohtaisista säännöistä, jotka koskevat mainitun asetuksen IV ja IV a osastossa säädettyjä tukijärjestelmiä sekä kesannoidun maan käyttöä raaka-aineiden tuottamiseen annettua komission asetusta (EY) N:o 1973/2004;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>
+                                        <i>yhdistelmämallilla</i>
+                                         maatalousuudistuksen tukimallia, jossa tilatuki maksetaan tasatuen ja tilakohtaisen tuen yhdistelmänä;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>
+                                        <i>tukioikeudella</i>
+                                         yhdistelmämallin mukaisesti tilatukijärjestelmän perusteella viljelijälle vahvistettavaa tilatukijärjestelmän mukaista hehtaarikohtaista viitemäärää;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>
+                                        <i>kesannointioikeudella</i>
+                                         tilatukiasetuksen 53 artiklan ja 63 artiklan 2 kohdan mukaista viljelijälle myönnettävää hehtaarikohtaista tukioikeutta;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>
+                                        <i>erityistukioikeudella</i>
+                                         tilatukiasetuksen 47 ja 48 artiklan mukaista oikeutta;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>
+                                        <i>tilatukioikeudella</i>
+                                         6–8 luetelmakohdassa tarkoitettua hehtaarikohtaista tai muuta tukioikeuden viitemäärää;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>
+                                        <i>kansallisella varannolla </i>
+                                        neuvoston tilatukiasetuksen 42 artiklan mukaista varantoa;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>
+                                        <i>maitopalkkiolla</i>
+                                         tilatukiasetuksen 95 artiklan mukaista lypsylehmäpalkkiota;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_12">
+                                <num>12)</num>
+                                <content>
+                                    <p>
+                                        <i>tärkkelysperunan tuella</i>
+                                         neuvoston tilatukiasetuksen 93 artiklan mukaista tukea tärkkelysperunan tuottajille;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_13">
+                                <num>13)</num>
+                                <content>
+                                    <p>
+                                        <i>sonni- ja härkäpalkkiolla</i>
+                                         tilatukiasetuksen 123 artiklan mukaista erityispalkkiota;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_14">
+                                <num>14)</num>
+                                <content>
+                                    <p>
+                                        <i>pysyvällä laitumella </i>
+                                        tilatukiasetuksen 5 artiklan 2 kohdassa tarkoitettua maa-alaa;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_15">
+                                <num>15)</num>
+                                <content>
+                                    <p>
+                                        <i>viitejaksolla </i>
+                                        tilatukiasetuksen 38 artiklassa tarkoitettua kautta;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_16">
+                                <num>16)</num>
+                                <content>
+                                    <p>
+                                        <i>tukivuodella </i>
+                                        sitä vuotta, jolloin tilatukijärjestelmän mukaista tukea haetaan;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_17">
+                                <num>17)</num>
+                                <content>
+                                    <p>
+                                        <i>tukialueella </i>
+                                         tilatukiasetuksen I3 §:ssä tarkoitettua aluetta;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_18">
+                                <num>18)</num>
+                                <content>
+                                    <p>
+                                        <i>eläinpaikalla </i>
+                                         sellaista rakennuksen teknisen toteutuksen sallimaa eläimen pitopaikkaa, jossa voidaan eläinsuojelulain 
+                                        <ref href="/akn/fi/act/statute-consolidated/1996/247#sec_4">(247/1996) 4 §:ssä</ref>
+                                         säädetyt vaatimukset huomioiden pitää enintään yhtä täysikasvuista eläintä kerrallaan;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_19">
+                                <num>19)</num>
+                                <content>
+                                    <p>
+                                        <i>tilatukioikeushakemuksella </i>
+                                        komission asetuksen II 12 artiklassa tarkoitettua hakemusta tukioikeuksien vahvistamiseksi;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_20">
+                                <num>20)</num>
+                                <content>
+                                    <p>
+                                        <i>lisäosalla </i>
+                                        tilatukilain 3 §:n 2 ja 3 momentissa tarkoitettua tilakohtaista lisäosaa.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Tilatukioikeudet</heading>
+                    <section eId="chp_2__sec_3v20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3v20060224__headingv20060224">Tilatukioikeuksien myöntäminen ja vahvistaminen</heading>
+                        <subsection eId="chp_2__sec_3v20060224__subsec_1v20060224">
+                            <content>
+                                <p>Tilatukioikeuksia hakevan tulee osoittaa olevansa 28 päivänä huhtikuuta 2006 viljelijä, jotta hänelle voidaan myöntää tilatukioikeuksia. Todisteena maataloustuotannon harjoittamisesta pidetään tilatukioikeushakemuksen jättämistä siten, että sillä ilmoitetaan tukikelpoista maa-alaa vähintään 0,3 hehtaaria.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20060224__subsec_2v20060224">
+                            <content>
+                                <p>Neuvoston tilatukiasetuksessa tarkoitettujen viljelijöiden, joilla ei ole peltoa tai pysyvää laidunta, tulee harjoittaa maataloutta kotieläintalouden tai muun vastaavan maataloustoiminnan muodossa 28 päivänä huhtikuuta 2006. Todisteena kotieläintalouden tai muun vastaavan maataloustoiminnan harjoittamisesta pidetään viljelijän esittämää toimivaltaisen viranomaisen hyväksymää kotieläintuotantoa koskevaa ympäristölupaa tai muuta luotettavaa kirjallista selvitystä harjoittamansa toiminnan luonteesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20060224__subsec_3v20060224">
+                            <content>
+                                <p>Ensimmäisestä momentista poiketen komission asetuksen I 15 artiklan mukaisesti tukihakemukselle tukioikeuksiin oikeuttavia viljelylohkoja lisänneellä viljelijällä on ensisijainen oikeus tukioikeuksiin, jos tukioikeuksiin oikeuttavat viljelylohkot ovat hänen hallussaan 15 päivänä kesäkuuta 2006.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20060224__subsec_4v20060224">
+                            <content>
+                                <p>
+                                    Tukioikeuden tai kesannointioikeuden myöntämisperusteeksi hyväksyttävän maa-alan hallinnalla tarkoitetaan tässä asetuksessa omistajanhallintaa, maanvuokralain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1966/258">(258/1966)</ref>
+                                     mukaiseen sopimukseen perustuvaa vuokramiehen hallintaa, hallintaoikeustestamenttiin tai muuhun saantokirjaan perustuvaa hallintaa. Jos enintään kahden vuoden pituinen maanvuokrasopimus on tehty suullisena, tällaisen suullisen vuokrasopimuksen olemassaolosta ja sisällöstä on esitettävä luotettava kirjallinen selvitys.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_3av20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>3 a §</num>
+                        <heading eId="chp_2__sec_3av20060224__headingv20060224">Myyntisopimuksia koskeva lauseke</heading>
+                        <subsection eId="chp_2__sec_3av20060224__subsec_1v20060224">
+                            <content>
+                                <p>Komission asetuksen II 17 artiklan mukaisella myyntisopimuslausekkeella tilakohtaista viitemäärää siirtävän viljelijän on liitettävä viitemäärän siirtolomakkeeseen riittävät kirjalliset todisteet siitä, että hän täyttää 3 §:n 1 tai 2 momentin mukaisen viljelijän määritelmän.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3av20060224__subsec_2v20060224">
+                            <content>
+                                <p>Komission asetuksen II 17 artiklan mukaisesti tilakohtaista viitemäärää voidaan siirtää myyntisopimuslausekkeella, silloin kun tila tai sen osa on myyty ja samassa myyntisopimuksessa on sovittu tilakohtaisten viitemäärien myynnistä. Myyntisopimus on tullut tehdä tai siihen on tullut lisätä lisäosien myyntiä koskeva lauseke viimeistään 28 päivänä huhtikuuta 2006. Tilan tai sen osan myynnillä tarkoitetaan tukioikeuksiin oikeuttavan maatalousmaan myyntiä. Maitopalkkion perusteella muodostuvan lisäosan viitemäärän siirron edellytyksenä on lisäksi, että kaupalla on siirtynyt myös maidon viitemäärää. Sonni- ja härkäpalkkion perusteella muodostuvan lisäosan viitemäärän siirron edellytyksenä on lisäksi, että kaupalla on siirtynyt myös urospuolisia nautaeläimiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3av20060224__subsec_3v20060224">
+                            <content>
+                                <p>Komission asetuksen II 17 artiklan mukaisen kaupan yhteydessä voidaan siirtää viitemääriä samassa suhteessa kuin myyntisopimuksen nojalla on siirretty tuotantoyksiköitä. Jos tila on myyty useammalle ostajalle, viitemääriä voidaan siirtää siirtyneiden tuotantoyksiköiden suhteessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Neuvoston tilatukiasetuksen 60 artiklan mukaiset oikeudet</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Tukioikeuteen sisältyvä neuvoston tilatukiasetuksen 60 artiklan mukainen oikeus voidaan myöntää seuraavien enimmäismäärien mukaisesti alueittain:</p>
+                                <table>
+                                    <tr>
+                                        <td class="align-left valign-top width-60">
+                                            <p>
+                                                <b>Alue</b>
+                                            </p>
+                                        </td>
+                                        <td class="align-left valign-top width-40">
+                                            <p>
+                                                <b>enimmäismäärä</b>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-60">
+                                            <p>A </p>
+                                        </td>
+                                        <td class="align-left valign-top width-40">
+                                            <p>3 425</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-60">
+                                            <p>B–C1 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-40">
+                                            <p>23 152</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-60">
+                                            <p>C2–C4 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-40">
+                                            <p>11 429</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Neuvoston tilatukiasetuksen 60 artiklan mukainen oikeus vahvistetaan ensisijaisesti kyseisen artiklan 3 kohdan mukaisesti kyseisen artiklan 1 kohdassa määriteltyjen kasvien vuoden 2003 viljelyalan perusteella ottaen huomioon ylivoimaiset esteet ja poikkeukselliset olosuhteet sekä tämän asetuksen 12 §:ssä määritellyt investoinnit.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_3">
+                            <content>
+                                <p>Jos viitevuotta halutaan vaihtaa ylivoimaisen esteen tai poikkeuksellisten olosuhteiden takia, viitevuotena voidaan käyttää vuoden 2003 sijasta vuotta 2004 tai 2005. Jos ylivoimainen este tai poikkeuksellinen olosuhde on jatkunut vuodesta 2003 vuoteen 2005 asti, viitevuotena voidaan käyttää vuotta 2002 tai 2001.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_4">
+                            <content>
+                                <p>Jos viitevuotta halutaan vaihtaa 12 § määritellyn investoinnin perusteella, viitevuotena voidaan käyttää vuoden 2003 sijasta vuotta 2004 tai 2005.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_5">
+                            <content>
+                                <p>Neuvoston tilatukiasetuksen 60 artiklan mukaisten oikeuksien vahvistamisen jälkeen vahvistetaan kyseisen artiklan 4 kohdassa tarkoitetuissa tapauksissa oikeudet siten, että ne jaetaan kyseisen artiklan 1 kohdassa määriteltyjen kasvien tuotantoalan viljelijöille, joiden viljelyala on lisääntynyt vuosien 2003 ja 2005 välisenä aikana ja toissijaisesti niille viljelijöille, joiden viljelyala on lisääntynyt vuosien 2005 ja 2006 välillä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_6">
+                            <content>
+                                <p>Jos jonkin alueen neuvoston tilatukiasetuksen 60 artiklan 3 kohdan mukaisten oikeuksien kokonaismäärä ylittää alueen aluekiintiön, alennetaan kaikkien kyseisen alueen tilojen neuvoston tilatukiasetuksen 60 artiklan mukaisten oikeuksien määrää prosentuaalisesti yhtä paljon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Investoinnit</heading>
+                    <section eId="chp_3__sec_5v20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>5 §</num>
+                        <heading eId="chp_3__sec_5v20060224__headingv20060224">Naudanlihan tuotantoinvestoinnit</heading>
+                        <subsection eId="chp_3__sec_5v20060224__subsec_1v20060224">
+                            <intro eId="chp_3__sec_5v20060224__subsec_1v20060224__introv20060224">
+                                <p>Kansallista varantoa voidaan käyttää tilatukilain 8 §:n 4 momentissa tarkoitettujen komission asetuksen II 21 artiklassa säädettyjen investointien perusteella myönnettävien tilatukioikeuksien korotuksiin, edellyttäen että naudanlihan tuotantoon tehty kertainvestointi:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_5v20060224__subsec_1v20060224__para_1v20060224">
+                                <num>1)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euroa ilman arvonlisäveroa ja se on tehty tuotantorakennukseen, jota käytetään vähintään 9 kuukauden ikäisiksi kyseisellä tilalla kasvatettavien urospuolisten nautaeläinten kasvatukseen ja jonka uusista eläinpaikoista toteutuneen laajennuksen jälkeen on vähintään 40 prosenttia eläinten kappalelukumääristä laskettuna käytössä viimeistään 31 päivänä joulukuuta 2005; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_5v20060224__subsec_1v20060224__para_2v20060224">
+                                <num>2)</num>
+                                <content>
+                                    <p>on vähintään kuusivuotisen vuokrasopimuksen tapauksessa tehty tuotantorakennukseen, jota käytetään vähintään 9 kuukauden ikäisiksi kyseisellä tilalla kasvatettavien urospuolisten nautaeläinten kasvatukseen ja jonka vuokrasopimus on alkanut viimeistään 15 päivänä toukokuuta 2004 ja vähintään 40 prosenttia eläinpaikoista on eläinten kappalelukumääristä laskettuna käytössä viimeistään 31 päivänä joulukuuta 2005; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_5v20060224__subsec_1v20060224__para_3v20060224">
+                                <num>3)</num>
+                                <content>
+                                    <p>on kasvattanut vähintään 25 prosentilla ja kuudella eläinyksiköllä vähintään kuuden kuukauden ikäisten urospuolisten nautaeläinten keskiarvoa 16 päivän toukokuuta 2003 ja 15 päivän toukokuuta 2004 välisellä ajanjaksolla, mainitut päivät mukaan lukien, tilakohtaisen viitejakson eläinyksikkömäärän keskiarvoon verrattuna.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_5v20060224__subsec_2v20060224">
+                            <content>
+                                <p>Edellä 1 momentin 3 kohdassa säädettyä 16 päivän toukokuuta 2003 ja 15 päivän toukokuuta 2004 välisen ajanjakson, mainitut päivät mukaan lukien, nautayksikkömäärää laskettaessa käytetään perusteena nautarekisteristä laskettavaa tilan vähintään kuuden kuukauden ikäisten urospuolisten nautaeläinten määrää kerrottuna neuvoston tilatukiasetuksen 131 artiklan 2 kohdan a alakohdan mukaisen muuntotaulukon kertoimella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_3__sec_6__heading">Naudanlihan tuotantoinvestointien aloittaminen</heading>
+                        <subsection eId="chp_3__sec_6__subsec_1">
+                            <intro eId="chp_3__sec_6__subsec_1__intro">
+                                <p>Edellä 5:n § 1 momentin 1 kohdassa tarkoitetun investoinnin aloittamiseksi katsotaan se, että:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_6__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>hyväksytty investointitukihakemus 5 §:n 1 momentin 1 kohdassa tarkoitetusta investoinnista on jätetty tilakohtaisella viitekaudella tai viimeistään 31 päivänä joulukuuta 2003; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_6__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>viljelijä pystyy osoittamaan, että rakennuslupahakemus, toimenpidelupahakemus tai ympäristölupahakemus on 5 §:n 1 momentin 1 kohdassa tarkoitetuista investoinneista ollut vireillä tilakohtaisella viitekaudella tai viimeistään 15 päivänä toukokuuta 2004.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_7v20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>7 §</num>
+                        <heading eId="chp_3__sec_7v20060224__headingv20060224">Naudanlihan tuotantoinvestointien aiheuttama tilatukioikeuksien korotusten määrä</heading>
+                        <subsection eId="chp_3__sec_7v20060224__subsec_1v20060224">
+                            <content>
+                                <p>Edellä 5 §:n 1 momentin 1 ja 2 kohdassa tarkoitetuissa tapauksissa yksi vähintään yhdeksän kuukauden ikäisiksi kyseisellä tilalla kasvatettavien urospuolisten nautaeläinten kasvatukseen käytettävä eläinpaikka oikeuttaa 80 prosenttiin tilatukilain 3 §:n 3 momentissa säädetyn mukaisesta osuudesta naudanliha-alan yhteisestä markkinajärjestelystä annetun neuvoston asetuksen (EY) N:o 1254/1999 4 artiklan 7 kohdassa määritellystä kalenterivuoden 2002 eläinkohtaisesta määrästä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_7v20060224__subsec_2v20060224">
+                            <content>
+                                <p>Edellä 5 §:n 1 momentin 3 kohdassa tarkoitetussa tapauksessa vähintään kuuden kuukauden ikäisten urospuolisten nautaeläinten eläinyksikkömäärän perusteella myönnettävä viitemäärä lasketaan kertomalla tilatukilain 3 §:n 3 momentissa säädetty osuus tilakohtaisen viitejakson perusteella määräytyvästä neuvoston asetuksen (EY) N:o 1254/1999 4 artiklassa säädettyjen erityispalkkioiden mukaisesta neuvoston tilatukiasetuksen liitteessä VII säädetystä tilakohtaisesta viitemäärästä kertoimella, joka saadaan, kun urospuolisten nautojen eläinyksikkömäärä 16 päivän toukokuuta 2003 ja 15 päivän toukokuuta 2004 välisellä ajalla, mainitut päivät mukaan lukien, jaetaan tilakohtaisen viitejakson urospuolisten nautojen eläinyksikkömäärällä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_7v20060224__subsec_3v20060224">
+                            <content>
+                                <p>Viitemäärää voidaan myöntää enintään 1,8 eläinyksikköä hehtaaria kohti laskettavasta määrästä 1 ja 2 momentissa säädetyllä tavalla. Pinta-alana käytetään vuoden 2005 tukihakemuksella ilmoitettua ja mahdollisessa tukivalvonnassa hyväksyttyä pellon ja pysyvän laitumen tukikelpoista pinta-alaa. Eläinyksikköjen määrä lasketaan 1 päivän huhtikuuta 2005 maidon viitemäärän, vuoden 2005 emolehmäpalkkioiden ja uuhipalkkioiden sekä tilakohtaisen viitejakson perusteella tilalle muodostuvien vähintään kuuden kuukauden ikäisten urospuolisten nautaeläinten perusteella myönnettyjen palkkioiden perusteella, siten kuin komission tilatukiasetuksen III 117 artiklassa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_3__sec_8__heading">Tärkkelysperunatuotannon investoinnit</heading>
+                        <subsection eId="chp_3__sec_8__subsec_1">
+                            <intro eId="chp_3__sec_8__subsec_1__intro">
+                                <p>Kansallista varantoa voidaan käyttää tilatukilain 8 §:n 4 momentissa tarkoitettujen komission asetuksen II 21 artiklassa säädettyjen investointien perusteella myönnettävien tilatukioikeuksien korotuksiin, edellyttäen että tärkkelysperunan tuotantoon tehty kertainvestointi:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_8__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euroa ilman arvonlisäveroa ja se on tehty tärkkelysperunan viljelyssä käytettäviin koneisiin tai laitteisiin; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_8__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euron tilakohtainen osuus yhteiskäyttöön hankitusta tai yhteisömuotoisen yrityksen omistamasta 1 kohdassa tarkoitetun investoinnin arvonlisäverottomasta hankintahinnasta; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_8__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euroa ilman arvonlisäveroa ja se on tehty tärkkelysperunan välivarastona käytettäviin rakennuksiin tai rakenteisiin; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_8__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        on vähintään kuusivuotinen vuokrasopimus tilatukioikeuksiin oikeuttavasta pinta-alasta tai maakaaren 
+                                        <ref href="/akn/fi/act/statute-consolidated/1995/540#chp_2__sec_1">(540/1995) 2 luvun 1 §:n</ref>
+                                         muotovaatimuksen täyttävä sopimus kiinteistön kaupasta, jonka seurauksena tärkkelysperunan ilmoitettu sopimusviljelyala on lisääntynyt viimeistään 31 päivänä joulukuuta 2005.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_2">
+                            <content>
+                                <p>
+                                    Edellä 1 momentin 2 kohdassa tarkoitetun yhteisömuotoisen yrityksen muodossa omistetun investoinnin tapauksessa tilakohtainen omistusosuus saadaan jakamalla investoinnin arvonlisäverotonta hankintahintaa vastaava osuus tilaa hallitsevien maatalousyrittäjien eläkelain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1969/467#sec_1">(467/1969) 1 §:ssä</ref>
+                                     tarkoitettujen perheyritysten jäsenten hallinnassa olevien yhteisömuotoisen yrityksen osuuksien tai osakkeiden lukumäärien mukaisessa suhteessa yhteisömuotoisen yrityksen koko osuuksien tai osakkeiden lukumäärästä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_3">
+                            <content>
+                                <p>Tilatukioikeuksien korotus voidaan myöntää, jos tehdyn investoinnin jälkeen tärkkelystonneina ilmaistu vuoden 2005 sopimustuotannon määrä on lisääntynyt vähintään 10 tärkkelystonnia verrattuna lisäosien määrittelyssä käytettyyn tilakohtaisen viitejakson viitemäärän perusteena olevaan perunatärkkelyksen tuotantomäärään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_4">
+                            <content>
+                                <p>Tärkkelysperunan viitemäärän korotus määräytyy vuoden 2005 sopimustuotannon perusteella laskettavasta perunatärkkelyksen tuotantomäärästä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Tärkkelysperunan tuotantoinvestointien aloittaminen</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <intro eId="chp_3__sec_9__subsec_1__intro">
+                                <p>Edellä 8 §:ssä tarkoitetun investoinnin aloittamiseksi katsotaan se, että:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tärkkelysperunan viljelyssä tarvittaviin koneisiin tai laitteisiin liittyvä investointi on tehty tai molempia osapuolia sitova sopimus koneiden tai laitteiden hankinnasta on koneiden tai laitteiden myyjän kanssa tehty tilakohtaisella viitejaksolla tai viimeistään 15 päivänä toukokuuta 2004 siten, että kauppa on toteutunut viimeistään 31 päivänä joulukuuta 2004; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>hyväksytty investointitukihakemus tärkkelysperunan välivarastona käytettävästä rakennuksesta tai rakenteista on jätetty tilakohtaisella viitejaksolla tai viimeistään 31 päivänä joulukuuta 2003; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>viljelijä pystyy osoittamaan, että rakennuslupahakemus, toimenpidelupahakemus tai ympäristölupahakemus on 2 kohdassa tarkoitettujen rakennusten tai rakennelmien osalta ollut vireillä tilakohtaisella viitejaksolla tai viimeistään 15 päivänä toukokuuta 2004; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>8 §:n 1 momentin 4 kohdassa tarkoitettu sopimus on tehty tilakohtaisella viitejaksolla tai viimeistään 15 päivänä toukokuuta 2004.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Kansallisen varannon käyttö tuotantosuunnan muuttamiseen</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <intro eId="chp_3__sec_10__subsec_1__intro">
+                                <p>Kansallista varantoa voidaan käyttää tilatukilain 8 §:n 4 momentissa tarkoitettujen komission asetuksen II 23 artiklassa säädettyjen tuotantosuunnan muuttamisen perusteella myönnettävien tilatukioikeuksien korotuksiin, edellyttäen, että</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>viljelijä osoittaa hänellä olleen urospuolisia vähintään kuuden kuukauden ikäisiä nautaeläimiä viimeistään 15 päivänä toukokuuta 2004; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>viljelijä osoittaa harjoittaneensa tärkkelysperunan sopimustuotantoa viimeistään 15 päivänä toukokuuta 2004.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>Tuotannon laajuus määräytyy ja viitemäärä myönnetään 1 momentin 1 kohdan osalta vuonna 2004 haettujen naudanliha-alan yhteisestä markkinajärjestelystä annetun neuvoston asetuksen (EY) N:o 1254/1999 4 artiklassa säädettyjen erityispalkkioiden perusteella ja 1 momentin 2 kohdan osalta vuoden 2005 sopimustuotannon määrän perusteella laskettavaan perunatärkkelyksen tuotantomäärään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_3">
+                            <content>
+                                <p>Jos viljelijällä on hallinnassaan maidon viitemäärä 31 päivänä maaliskuuta 2006, hänelle ei myönnetä tukioikeuksien korotuksia kansallisesta varannosta tämän pykälän perusteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11v20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11v20060224__headingv20060224">Neuvoston tilatukiasetuksen 60 artiklan mukaisten lupien myöntäminen investoineelle tilalle</heading>
+                        <subsection eId="chp_3__sec_11v20060224__subsec_1v20060224">
+                            <content>
+                                <p>Jos viljelijä on aloittanut tukioikeuteen sisältyvän neuvoston tilatukiasetuksen 60 artiklan mukaisen oikeuden myöntämisen perusteena olevaan tuotantoon kohdistuvan investoinnin tuotantokapasiteettia lisääviin koneisiin ja laitteisiin tai rakennuksiin tai rakennelmiin 1 päivän tammikuuta 2003 ja 15 päivän toukokuuta 2004 välisenä aikana, mainitut päivät mukaan lukien, ja kasvattanut tämän investoinnin avulla tuotantopinta-alaansa, voi hän 4 §:stä poiketen pyytää käytettäväksi oikeuden myöntämisperusteena vuotta 2004 tai 2005.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11v20060224__subsec_2v20060224">
+                            <intro eId="chp_3__sec_11v20060224__subsec_2v20060224__introv20060224">
+                                <p>Investoinnin perusteella voidaan neuvoston tilatukiasetuksen 60 artiklan mukaisten lupien myöntämisperustevuotta muuttaa sillä edellytyksellä, että 1 momentissa tarkoitettuun tuotantoon tehty kertainvestointi:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_11v20060224__subsec_2v20060224__para_1v20060224">
+                                <num>1)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euroa ilman arvonlisäveroa ja se on tehty 1 momentissa tarkoitettuihin koneisiin ja laitteisiin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11v20060224__subsec_2v20060224__para_2v20060224">
+                                <num>2)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euron tilakohtainen osuus yhteiskäyttöön hankitusta tai yhteisömuotoisen yrityksen omistamasta 1 kohdassa tarkoitetun investoinnin arvonlisäverottomasta hankintahinnasta; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11v20060224__subsec_2v20060224__para_3v20060224">
+                                <num>3)</num>
+                                <content>
+                                    <p>on määrältään vähintään 5 000 euroa ilman arvonlisäveroa ja se on tehty 1 momentissa tarkoitetussa tuotannossa käytettäviin rakennuksiin tai rakennelmiin; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11v20060224__subsec_2v20060224__para_4v20060224">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        on vähintään kuusivuotinen vuokrasopimus neuvoston tilatukiasetuksen 60 artiklan mukaisiin lupiin oikeuttavaan tuotantoon käytettävästä tuotantorakennuksesta, pellonvuokrauksesta tai tilatukioikeuksiin oikeuttavasta maa-alasta tehty maakaaren 
+                                        <ref href="/akn/fi/act/statute-consolidated/1995/540#chp_2__sec_1">(540/1995) 2 luvun 1 §:n</ref>
+                                         muotovaatimuksen täyttävä sopimus kiinteistön kaupasta, jonka seurauksena tilatukiasetuksen 60 artiklan mukaisiin lupiin oikeuttava viljelyala on lisääntynyt viimeistään 31 päivänä joulukuuta 2005.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11v20060224__subsec_3v20060224">
+                            <content>
+                                <p>Neuvoston tilatukiasetuksen 60 artiklan mukaisia lupia voidaan myöntää investoineille tiloille, jos tehdyn investoinnin jälkeen 60 artiklan mukaisiin lupiin oikeuttava viljelyala on lisääntynyt viimeistään 31 päivänä joulukuuta 2005 vähintään 0,5 hehtaaria ja 10 prosenttia vuoteen 2003 verrattuna.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12v20060224" finlex:originalVersion="@20060224" finlex:originalVersionLabel="30.3.2006/224">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12v20060224__headingv20060224">Investointien aloittamisajankohta 60 artiklan mukaisissa luvissa</heading>
+                        <subsection eId="chp_3__sec_12v20060224__subsec_1v20060224">
+                            <intro eId="chp_3__sec_12v20060224__subsec_1v20060224__introv20060224">
+                                <p>Edellä 11 §:ssä tarkoitetun investoinnin aloittamiseksi katsotaan se, että:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_12v20060224__subsec_1v20060224__para_1v20060224">
+                                <num>1)</num>
+                                <content>
+                                    <p>neuvoston tilatukiasetuksen 60 artiklan mukaisiin lupiin oikeuttavassa viljelyssä tarvittaviin koneisiin ja laitteisiin liittyvä investointi on tehty tai molempia osapuolia sitova sopimus laitteiden hankinnasta on koneiden tai laitteiden toimittajan kanssa tehty 1 päivän tammikuuta 2003 ja 15 päivän toukokuuta 2004 välisenä ajanjaksona, mainitut päivät mukaan lukien;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12v20060224__subsec_1v20060224__para_2v20060224">
+                                <num>2)</num>
+                                <content>
+                                    <p>hyväksytty investointitukihakemus 11 §:ssä tarkoitetuista investoinneista on jätetty 1 päivän tammikuuta 2003 ja 31 päivän joulukuuta 2003 välisenä ajanjaksona, mainitut päivät mukaan lukien;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12v20060224__subsec_1v20060224__para_3v20060224">
+                                <num>3)</num>
+                                <content>
+                                    <p>viljelijä pystyy osoittamaan, että 2 kohdassa tarkoitettuun investointiin tarvittava rakennuslupahakemus, toimenpidelupahakemus tai ympäristölupahakemus on saatettu vireille 1 päivän tammikuuta 2003 ja 15 päivän toukokuuta 2004 välisenä ajanjaksona, mainitut päivät mukaan lukien; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12v20060224__subsec_1v20060224__para_4v20060224">
+                                <num>4)</num>
+                                <content>
+                                    <p>11 §:n 2 momentin 4 kohdassa tarkoitettu sopimus on tehty 1 päivän tammikuuta 2003 ja 15 päivän toukokuuta 2004 välisenä ajanjaksona, mainitut päivät mukaan lukien.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4" finlex:entryIntoForce="true" finlex:vsId="758/2005">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Voimaantulo</heading>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_4__sec_13__heading">Voimaantulo</heading>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 28 päivänä syyskuuta 2005.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_13__subsec_2">
+                            <content>
+                                <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20060224" name="entryIntoForce">
+                    <heading>30.3.2006/224:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 5 päivänä huhtikuuta 2006.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,460 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/198/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/198"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/198/ajantasa"/>
+                    <FRBRdate date="2007-02-16" name="dateIssued"/>
+                    <FRBRdate date="2007-02-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="198"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/198/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/198/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/198/ajantasa/2007-02-16/fin"/>
+                    <FRBRdate date="2007-02-16" name="dateIssued"/>
+                    <FRBRdate date="2007-02-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20070198"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2007/198/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2007/198/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2007/198/ajantasa/2007-02-16/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2007-02-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2007</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2007-02-27"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/377">377/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/184">184/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>198/2007</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus geenitekniikkalain mukaisesta tarkastusmenettelystä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 24 päivänä toukokuuta 1995 annetun geenitekniikkalain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/377#sec_5g">(377/1995) 5 g §:n</ref>
+                     5 momentin nojalla, sellaisena kuin se on laissa 847/2004:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä asetuksessa säädetään niistä tarkastusmenettelyistä, jotka koskevat muuntogeenisten organismien käyttöä suljetussa tilassa ja niiden tarkoituksellista levittämistä ympäristöön sekä näiden perusteella laadittavasta tarkastuspöytäkirjasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tarkastuksen rajaaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tarkastuksen laajuus ja yksityiskohtaisuus voivat vaihdella tapauskohtaisesti kulloinkin tarkastuksen kohteena olevan muuntogeenisten organismien suljetun käytön tai muuntogeenisten organismien tarkoituksellisen levittämisen luonteen mukaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Tarkastus voi perustua joko tarkastuskäyntiin tai kirjalliseen tarkastusmenettelyyn. Kirjallista menettelyä voidaan käyttää, jos valvontaviranomainen katsoo sen valvonnan kannalta riittäväksi, kun otetaan huomioon kohteeseen aiemmin tehdyn tarkastuskäyntiin perustuvan tarkastuksen havainnot ja johtopäätökset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tarkastuskäyntiin perustuva tarkastus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tarkastus katsotaan alkaneeksi sinä päivänä, jolloin tarkastaja tekee tarkastuskäynnin tarkastuskohteeseen. Tarkastaja voi saman tarkastuksen aikana tehdä myös useamman kuin yhden tarkastuskäynnin, jos tarkastuksen loppuunsaattaminen tätä edellyttää. Tarkastajan on huolehdittava siitä, että tarkastuksen alkamisesta tehdään viipymättä diaarimerkintä geenitekniikan rekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Tarkastajan on laadittava tarkastuksesta tarkastuspöytäkirja viipymättä ja viimeistään 30 päivän kuluessa viimeisestä tarkastukseen sisältyvästä tarkastuskäynnistä. Määräaikaa laskettaessa ei oteta huomioon:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>aikaa, jona tarkastaja odottaa geenitekniikkalain 5 h §:n 3 momentin 2 kohdassa tarkoitettuja lisäselvityksiä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>aikaa, jona tarkastaja odottaa tarkastuksen yhteydessä otettujen geenitekniikkalain 28 §:ssä tarkoitettujen mittausten, tutkimusten tai näytteiden analysoinnin tuloksia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Tarkastus katsotaan päättyneeksi, kun tarkastaja on allekirjoittanut tarkastuspöytäkirjan. Jos tarkastuksen suorittamiseen on osallistunut useita tarkastajia, tulee heidän kaikkien allekirjoittaa tarkastuspöytäkirja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Tarkastajan on huolehdittava siitä, että tarkastuspöytäkirja tallennetaan viipymättä tarkastuksen päättymisen jälkeen geenitekniikan rekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>
+                                Tarkastuspöytäkirjan tiedoksiannosta säädetään hallintolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:ssä</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Kirjalliseen menettelyyn perustuva tarkastus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Kirjalliseen menettelyyn perustuva tarkastus katsotaan alkaneeksi sinä päivänä, kun tarkastaja ilmoittaa toiminnanharjoittajalle tarkastuksesta ja pyytää tätä toimittamaan tarkastuksen kannalta tarpeelliset tiedot. Tarkastajan on huolehdittava siitä, että tarkastuksen alkamisesta tehdään viipymättä diaarimerkintä geenitekniikan rekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Tarkastuksesta on laadittava pöytäkirja siten kuin hallintolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:n</ref>
+                                 2 momentissa säädetään. Pöytäkirjasta tulee käydä ilmi toiminnanharjoittajan toimittamien asiakirjojen pohjalta tehdyt keskeiset havainnot. Tarkastajan on huolehdittava siitä, että tarkastuspöytäkirja tallennetaan viipymättä tarkastuksen päättymisen jälkeen geenitekniikan rekisteriin.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Jos kirjallista menettelyä aloitettaessa tai sen kuluessa tulee esiin seikkoja, joiden perusteella tarkastaja katsoo tarkastuskäynnin aiheelliseksi, on tarkastus suoritettava niin kuin siitä 3 §:ssä säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Käyttöä suljetussa tilassa koskevan tarkastuksen sisältö</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Tehdessään tarkastusta, jonka kohteena on muuntogeenisten organismien käyttö suljetussa tilassa tarkastajien on kiinnitettävä erityistä huomiota siihen, että:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toiminnanharjoittajan kyseistä käyttöä suljetussa tilassa koskevassa ilmoituksessa tai hakemuksessa antamat tiedot käytöstä, tiloista, eristämistoimista ja jätehuollosta pitävät paikkansa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>käytettävät muuntogeeniset organismit ovat ilmoituksessa tai hakemuksessa esitetyn kuvauksen mukaisia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toiminnanharjoittaja noudattaa geenitekniikan lautakunnan myöntämän kirjallisen luvan mahdollisia lupaehtoja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on tehnyt geenitekniikkalain 8 §:ssä tarkoitetun riskinarvioinnin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on geenitekniikkalain 9 §:ssä säädetyllä tavalla selvillä käyttämiensä muuntogeenisten organismien ominaisuuksista sekä niiden mahdollisista terveys- ja ympäristövaikutuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on toimittanut geenitekniikan lautakunnalle geenitekniikkalain 9 a §:ssä tarkoitetut tiedot sekä muut tarpeelliset tiedot muuntogeenisten organismien käytössä mahdollisesti tapahtuneista muutoksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on noudattanut geenitekniikkalain 10 §:n mukaista kirjaamisvelvollisuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>toiminnanharjoittajan geenitekniikkalain 16 §:n 1 momentin nojalla kirjaamalla käyttöönottamien muuntogeenisten organismien käytön luokitus on oikea;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on ilmoittanut mahdollisista onnettomuuksista ja vaaratilanteista geenitekniikan lautakunnalle geenitekniikkalain 16 c §:n mukaisesti; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>suljetun käytön tilassa toimivalle henkilöstölle on annettu riittävä opastus käytön turvallisuuden varmistamiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Kirjallisessa tarkastusmenettelyssä on noudatettava soveltuvin osin 1 momentin säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Muussa kuin markkinoillesaattamistarkoituksessa tapahtuvaa tarkoituksellista levittämistä koskeva tarkastus</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Tehdessään tarkastusta, jonka kohteena on muuntogeenisten organismien tarkoituksellinen levittäminen muussa kuin markkinoillesaattamistarkoituksessa, tarkastajien on kiinnitettävä erityistä huomiota siihen, että:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toiminnanharjoittajan kyseistä tarkoituksellista levittämistä koskevassa hakemuksessa antamat tiedot muuntogeenisten organismien ominaisuuksista sekä levittämisolosuhteista ja vastaanottavasta ympäristöstä pitävät paikkansa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnanharjoittaja noudattaa geenitekniikan lautakunnan myöntämän luvan mahdollisia lupaehtoja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on geenitekniikkalain 9 §:ssä säädetyllä tavalla selvillä käyttämiensä muuntogeenisten organismien ominaisuuksista sekä niiden mahdollisista terveys- ja ympäristövaikutuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on toimittanut geenitekniikan lautakunnalle geenitekniikkalain 9 a §:ssä tarkoitetut tiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>toiminnanharjoittaja noudattaa geenitekniikkalain 11 §:n mukaista seurantavelvollisuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toiminnanharjoittaja on ilmoittanut mahdollisista tarkoituksellisen levittämisen aikana saaduista uusista tiedoista geenitekniikan lautakunnalle geenitekniikkalain 19 a §:n mukaisesti; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tarkoitukselliseen levittämiseen osallistuvalle henkilöstölle on annettu riittävä opastus levittämisen turvallisuuden varmistamiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Kirjallisessa tarkastusmenettelyssä on noudatettava soveltuvin osin 1 momentin säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tuotteiden markkinoille saattamista koskeva tarkastus</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Tehdessään tarkastusta, jonka kohteena on tuotteiden markkinoille saattaminen tarkastajien on kiinnitettävä erityistä huomiota siihen, että:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>markkinoille saatetun tuotteen merkinnät ovat geenitekniikkalain 21 c §:n mukaisia; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnanharjoittaja noudattaa geenitekniikkalain 11 §:n mukaista seurantavelvollisuutta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Tarkastajien yhteistyö</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Jos useat valvontaviranomaiset valvovat samaa muuntogeenisten organismien tarkoituksellista levittämistä ympäristöön, tulee valvontaviranomaisten tarkastajien tehdä yhteistyötä niin, että tarkastus suoritetaan tarkoituksenmukaisella tavalla ja ottaen huomioon toiminnanharjoittajan etu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Rekisteritietojen tarkistaminen ja päivittäminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Edellä 5–6 §:ssä tarkoitettujen tarkastusten yhteydessä tarkastajan on huolehdittava siitä, että toiminnanharjoittajalta saadaan kaikki tarvittavat tiedot geenitekniikan rekisterissä olevien tarkastuksen kohdetta ja toiminnanharjoittajaa koskevien tietojen päivittämiseksi sekä mahdollisten geenitekniikkalain 26 a §:ssä tarkoitettujen virheiden oikaisemiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tarkastuksessa tehdyistä havainnoista ilmoittaminen</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tarkastajan tulee saattaa geenitekniikan lautakunnan ja asianomaisten valvontaviranomaisten tietoon ne tarkastuksessa tehdyt havainnot, jotka ovat geenitekniikkalain 22 §:ssä tarkoitettujen määräysten taikka rajoitusten ja kieltojen edellytyksenä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Tarkastajan tulee toimittaa geenitekniikan lautakunnan sihteeristölle viivytyksettä tiedot tarkastuksessa tehdyistä havainnoista niiltä osin, kuin ne koskevat toiminnanharjoittajan velvollisuutta tehdä uusi ilmoitus tai hakemus tai toiminnanharjoittajan velvollisuutta toimittaa geenitekniikan lautakunnalle aiemmin jätettyjä asiakirjoja täydentäviä tietoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Tarkastuspöytäkirjan sisältö</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <intro eId="sec_11__subsec_1__intro">
+                            <p>Tarkastuskäynnin perusteella laadittavan tarkastuspöytäkirjan tulee sisältää ainakin seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_11__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tarkastuksen diaarinumero geenitekniikan rekisterissä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tarkastuksen alkamispäivämäärä ja mahdollisten muiden samaan tarkastukseen sisältyvien tarkastuskäyntien päivämäärät sekä kunkin tarkastuskäynnin kesto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>sen toiminnanharjoittajan nimi ja postiosoite, joka vastaa tarkastuksen kohteena olevasta muuntogeenisten organismien käytöstä suljetussa tilassa tai niiden tarkoituksellisesta levittämisestä ympäristöön;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tarkastuksen kohteena olevaa muuntogeenisten organismien suljettua käyttöä tai niiden tarkoituksellista levittämistä koskevien ilmoitusten tai hakemusten diaarinumerot tai muu tarkastuskohteen yksilöinti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tarkastuksen mahdollinen rajaus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tarkastettujen suljetun käytön tilojen käyntiosoite tai tarkoituksellisen levittämisen tarkastettu kohde,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tarkastuksen yhteydessä mahdollisesti otetut geenitekniikkalain 28 §:ssä tarkoitetut mittaukset, tutkimukset ja näytteet sekä niiden analysointitulokset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>tarkastuksen suorittaneen tarkastajan tai tarkastajien sekä muiden tarkastuksessa läsnä olleiden henkilöiden nimet,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>tarkastuksen aikana tehdyt havainnot 5–7 §:ssä tarkoitetuista seikoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>tarkastajan tekemät johtopäätökset tarkastuksen aikana havaituista seikoista sekä niiden perusteella tehtävät mahdolliset jatkotoimenpiteet, sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>tarkastuksen suorittaneen tarkastajan tai tarkastajien allekirjoitus ja allekirjoittamispäivämäärä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Tarkastajan on huolehdittava siitä, että tarkastuspöytäkirjasta selkeästi ilmenee, mitkä siihen sisältyvistä tiedoista ja millä perusteilla ovat toiminnanharjoittajan näkemyksen tai tarkastajan saamien tietojen perusteella salassa pidettäviä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Mitä edellä 1 ja 2 momenteissa säädetään tarkastuspöytäkirjasta, koskee soveltuvin osin myös kirjallisen tarkastusmenettelyn perusteella laadittavaa tarkastuspöytäkirjaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="198/2007">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 27 päivänä helmikuuta 2007.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan geenitekniikkalain mukaisesta tarkastusmenettelystä 18 päivänä maaliskuuta 2005 annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2005/184">(184/2005)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
