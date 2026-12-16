@@ -6,10 +6,12 @@ import FinnishLaw.Procedural.Maaraaikalaki
 import FinnishLaw.Procedural.Valimiesmenettelylaki
 import FinnishLaw.Procedural.UlosottoJaJulkisuus
 import FinnishLaw.Procedural.Oikeudenkaynti
+import FinnishLaw.Procedural.TuomioistuinLaitosJaAsianajo
 import FinnishLaw.Constitutional.Perustuslaki
 import FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
 import FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
 import FinnishLaw.Administrative.Hallintolaki
+import FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 import FinnishLaw.Public.HankintaJaKilpailu
 import FinnishLaw.Public.KansalaisuusJaTieliikenne
 import FinnishLaw.Public.KuntaTasaArvoPakkokeino
@@ -24,6 +26,9 @@ import FinnishLaw.Public.LiikenneVeneilyJaPosti
 import FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
 import FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
 import FinnishLaw.Public.SiviilipalvelusLippuJaVaestotieto
+import FinnishLaw.Public.YlioppilastutkintoKulttuuriJaTiede
+import FinnishLaw.Public.AjoneuvoPysakointiAvaruusJaAluevalvonta
+import FinnishLaw.Public.KotoutuminenSaamePuolustusJaRahoitus
 import FinnishLaw.Civil.Oikeustoimilaki
 import FinnishLaw.Civil.Kauppalaki
 import FinnishLaw.Civil.Kuluttajansuojalaki
@@ -42,6 +47,7 @@ import FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 import FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
 import FinnishLaw.Civil.MatkaValitysJaMajoitus
 import FinnishLaw.Civil.PotilasYmparistoYdinJaLoyto
+import FinnishLaw.Civil.KuluttajaturvaMediaVekseliJaVAK
 import FinnishLaw.Family.Avioliittolaki
 import FinnishLaw.Family.PerheLapsiJaValtuutus
 import FinnishLaw.Corporate.Osakeyhtiolaki
@@ -53,6 +59,7 @@ import FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 import FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
 import FinnishLaw.Corporate.RahastoKryptoJaVakuus
 import FinnishLaw.Corporate.SuomenPankkiLuottoJaErityishankinta
+import FinnishLaw.Corporate.RahoitusElakeTilaajavastuuJaSE
 import FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 import FinnishLaw.Insolvency.SaneerausJaHolhous
 import FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
@@ -63,6 +70,8 @@ import FinnishLaw.Property.MetsaJaLuonnonsuojelu
 import FinnishLaw.Property.MaankayttoVesilakiJaKaivos
 import FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
 import FinnishLaw.Property.MaanvuokraMuinaismuistoEnergiaJaHuoneisto
+import FinnishLaw.Property.IlmastoEnergiaJaVesihuolto
+import FinnishLaw.Property.ElainKasviMeriJaPoronhoito
 import FinnishLaw.Social.HyvinvointiJaViestinta
 import FinnishLaw.Social.TyottomyysJaElake
 import FinnishLaw.Social.LastensuojeluJaSosiaaliturva
@@ -70,6 +79,7 @@ import FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 import FinnishLaw.Social.TakuuelakeLapsilisaJaSote
 import FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 import FinnishLaw.Social.AMKAmmatillinenNuorisoJaLiikunta
+import FinnishLaw.Social.LaaketiedeKudosTerveysJaTuet
 import FinnishLaw.IP.TekijanoikeusJaTietosuoja
 import FinnishLaw.IP.PatenttiJaLiikesalaisuus
 import FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
@@ -78,15 +88,18 @@ import FinnishLaw.Labor.TyoaikaJaVuosiloma
 import FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
 import FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
 import FinnishLaw.Labor.PalkkaturvaOpintovapaaJaTyosuojelu
+import FinnishLaw.Labor.ErityiselakkeetMeriJaSovittelu
 import FinnishLaw.Criminal.Rikoslaki
 import FinnishLaw.Criminal.RikosprosessiJaPoliisi
 import FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
 import FinnishLaw.Criminal.RikosrekisteriYhdyskuntaJaLuovuttaminen
+import FinnishLaw.Criminal.TutkintaLuovutusJarjestysJaTiedustelu
 import FinnishLaw.Tax.Tuloverolaki
 import FinnishLaw.Tax.Arvonlisaverolaki
 import FinnishLaw.Tax.PerintoJaVarainsiirtovero
 import FinnishLaw.Tax.KiinteistoAutoJaValmistevero
 import FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
+import FinnishLaw.Tax.OmaAloitteisetValmisteverotJaPerinta
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -103,10 +116,12 @@ open FinnishLaw.Procedural.Maaraaikalaki
 open FinnishLaw.Procedural.Valimiesmenettelylaki
 open FinnishLaw.Procedural.UlosottoJaJulkisuus
 open FinnishLaw.Procedural.Oikeudenkaynti
+open FinnishLaw.Procedural.TuomioistuinLaitosJaAsianajo
 open FinnishLaw.Constitutional.Perustuslaki
 open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
 open FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
 open FinnishLaw.Administrative.Hallintolaki
+open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
 open FinnishLaw.Public.KansalaisuusJaTieliikenne
 open FinnishLaw.Public.KuntaTasaArvoPakkokeino
@@ -121,6 +136,9 @@ open FinnishLaw.Public.LiikenneVeneilyJaPosti
 open FinnishLaw.Public.ValmiusTurvallisuusJaKirkko
 open FinnishLaw.Public.BiopankkiSateilyKemikaaliJaAsiakastieto
 open FinnishLaw.Public.SiviilipalvelusLippuJaVaestotieto
+open FinnishLaw.Public.YlioppilastutkintoKulttuuriJaTiede
+open FinnishLaw.Public.AjoneuvoPysakointiAvaruusJaAluevalvonta
+open FinnishLaw.Public.KotoutuminenSaamePuolustusJaRahoitus
 open FinnishLaw.Civil.Oikeustoimilaki
 open FinnishLaw.Civil.Kauppalaki
 open FinnishLaw.Civil.Kuluttajansuojalaki
@@ -139,6 +157,7 @@ open FinnishLaw.Civil.MerioikeusKuljetusJaTavarankuljetus
 open FinnishLaw.Civil.KauppaedustusYhtioJaVakuus
 open FinnishLaw.Civil.MatkaValitysJaMajoitus
 open FinnishLaw.Civil.PotilasYmparistoYdinJaLoyto
+open FinnishLaw.Civil.KuluttajaturvaMediaVekseliJaVAK
 open FinnishLaw.Family.Avioliittolaki
 open FinnishLaw.Family.PerheLapsiJaValtuutus
 open FinnishLaw.Corporate.Osakeyhtiolaki
@@ -150,6 +169,7 @@ open FinnishLaw.Corporate.RekisteriFivaElintarvikeJaAsiakasmaksu
 open FinnishLaw.Corporate.RahoitusSijoitusJaVakuutus
 open FinnishLaw.Corporate.RahastoKryptoJaVakuus
 open FinnishLaw.Corporate.SuomenPankkiLuottoJaErityishankinta
+open FinnishLaw.Corporate.RahoitusElakeTilaajavastuuJaSE
 open FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti
 open FinnishLaw.Insolvency.SaneerausJaHolhous
 open FinnishLaw.Insolvency.MaksunsaantiOikeusapuJaSovittelu
@@ -160,6 +180,8 @@ open FinnishLaw.Property.MetsaJaLuonnonsuojelu
 open FinnishLaw.Property.MaankayttoVesilakiJaKaivos
 open FinnishLaw.Property.AsumisoikeusLunastusJaNaapuruus
 open FinnishLaw.Property.MaanvuokraMuinaismuistoEnergiaJaHuoneisto
+open FinnishLaw.Property.IlmastoEnergiaJaVesihuolto
+open FinnishLaw.Property.ElainKasviMeriJaPoronhoito
 open FinnishLaw.Social.HyvinvointiJaViestinta
 open FinnishLaw.Social.TyottomyysJaElake
 open FinnishLaw.Social.LastensuojeluJaSosiaaliturva
@@ -167,6 +189,7 @@ open FinnishLaw.Social.OpintoKoulutusJaVarhaiskasvatus
 open FinnishLaw.Social.TakuuelakeLapsilisaJaSote
 open FinnishLaw.Social.YrittajaTerveysMielenterveysJaHoito
 open FinnishLaw.Social.AMKAmmatillinenNuorisoJaLiikunta
+open FinnishLaw.Social.LaaketiedeKudosTerveysJaTuet
 open FinnishLaw.IP.TekijanoikeusJaTietosuoja
 open FinnishLaw.IP.PatenttiJaLiikesalaisuus
 open FinnishLaw.IP.MalliHyodyllisyysKasviAloiteJaSakko
@@ -175,15 +198,18 @@ open FinnishLaw.Labor.TyoaikaJaVuosiloma
 open FinnishLaw.Labor.YhteistoimintaJaTurvallisuus
 open FinnishLaw.Labor.TyoehtoVirkamiesJaTapaturma
 open FinnishLaw.Labor.PalkkaturvaOpintovapaaJaTyosuojelu
+open FinnishLaw.Labor.ErityiselakkeetMeriJaSovittelu
 open FinnishLaw.Criminal.Rikoslaki
 open FinnishLaw.Criminal.RikosprosessiJaPoliisi
 open FinnishLaw.Criminal.VankeusLahestymiskieltoJaVahinko
 open FinnishLaw.Criminal.RikosrekisteriYhdyskuntaJaLuovuttaminen
+open FinnishLaw.Criminal.TutkintaLuovutusJarjestysJaTiedustelu
 open FinnishLaw.Tax.Tuloverolaki
 open FinnishLaw.Tax.Arvonlisaverolaki
 open FinnishLaw.Tax.PerintoJaVarainsiirtovero
 open FinnishLaw.Tax.KiinteistoAutoJaValmistevero
 open FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
+open FinnishLaw.Tax.OmaAloitteisetValmisteverotJaPerinta
 
 /-! ## Case 1: Urgent Constitutional Amendment (PL 73 §) & Constitutional Primacy (PL 106 §) -/
 
@@ -1220,6 +1246,100 @@ theorem case71_land_lease_antiquities_energy_and_apartments :
     mustPubliclyDisplayEnergyCertificate true 251 = true ∧
     mayParcelIntoIndependentProperty true = true ∧
     effectiveApartmentRegistrationDay 10 25 true = some 10 := by
+  decide
+
+/-! ## Cases 72–84: 130-Statute Mega-Expansion Across All 13 Pillars (390 Finlex Statutes Total!) -/
+
+theorem case72_judiciary_advocates_and_kko :
+    courtBranchOf .labourCourt = .specialCourt ∧
+    meetsAdvocateAdmissionCore 26 true true = true ∧
+    kkoRequiredJustices true = 11 ∧
+    isCourtHearingPublic false = true := by
+  decide
+
+theorem case73_state_admin_id_and_conditional_fines :
+    compliesWithCostPricePrinciple (euros 50) (euros 50) false = true ∧
+    runningConditionalFineCents (euros 5000) (euros 1000) 3 = euros 8000 ∧
+    mayRefuseTravelIDCard true 12 = true ∧
+    acquiresMunicipalityOfResidence 12 true = true := by
+  decide
+
+theorem case74_fundraising_public_order_eaw_and_signals_intel :
+    isSmallScaleFundraisingLawful 5 (euros 10000) 3 = true ∧
+    compliesWithPublicOrderDogRule true true false = true ∧
+    isEAWProsecutionThresholdMet 12 = true ∧
+    isCivilianSignalsIntelLawful true = true := by
+  decide
+
+theorem case75_climate_ets_nuclear_and_energy_audit :
+    meetsCarbonNeutralityTarget 20000 22000 = true ∧
+    compliesWithETSSurrender 500 500 = true ∧
+    hasValidNuclearDecisionInPrinciple true true = true ∧
+    compliesWithLargeEnterpriseEnergyAudit true 4 = true := by
+  decide
+
+theorem case76_ovml_lottery_tax_2027_and_electricity_excise :
+    lotteryTaxRatePct true = 22 ∧
+    lotteryTaxCents (euros 100000) true = euros 22000 ∧
+    ovmlDailyLateFilingFeeEuros 60 = 135 ∧
+    electricityTaxClassFor true = .classIIIndustrial := by
+  decide
+
+theorem case77_tilaajavastuu_se_capital_and_ncwo :
+    triggersContractorLiabilityCheck false 0 9000 = true ∧
+    triggersContractorLiabilityCheck true 11 0 = true ∧
+    meetsSEMinimumCapital (euros 120000) = true ∧
+    satisfiesNCWOSafeguard (euros 100000) (euros 90000) = true := by
+  decide
+
+theorem case78_strikes_seafarer_rest_and_posted_workers :
+    isStrikeNoticeTimely 14 = true ∧
+    isStrikeNoticeTimely 13 = false ∧
+    compliesWithSeafarerDailyRest 10 = true ∧
+    effectivePostedWorkerHourlyCents (euros 10) (euros 16) = euros 16 ∧
+    meetsPersonnelFundMinEmployees 5 = true := by
+  decide
+
+theorem case79_biomedicine_organs_and_termination_2025 :
+    isPregnancyTerminationPermitted 10 true false false = true ∧
+    mayRemoveDeceasedOrgans false = true ∧
+    mayObtainGameteDonorIdentity 18 = true ∧
+    isMedicalResearchLawful true true = true := by
+  decide
+
+theorem case80_audiovisual_ratings_bills_and_cheques :
+    mayViewAudiovisualProgramme .age18 17 true = false ∧
+    mayViewAudiovisualProgramme .age12 9 true = true ∧
+    billOfExchangeLimitationYears true = 3 ∧
+    chequePresentationDays false = 20 := by
+  decide
+
+theorem case81_reindeer_game_damage_and_sea_protection :
+    compliesWithReindeerQuota 4000 5000 250 300 = true ∧
+    qualifiesForGameDamageCompensation (euros 171) = true ∧
+    isSeaDisposalLawful false = false ∧
+    requiresImmediateAnimalDiseaseReport true = true := by
+  decide
+
+theorem case82_matriculation_heritage_and_cultural_export :
+    passesMatriculationStructure 5 true true 3 = true ∧
+    mayExportProtectedCulturalObject false = false ∧
+    isBuiltHeritageAlterationLawful true false = true := by
+  decide
+
+theorem case83_parking_rail_space_and_territorial_surveillance :
+    isLawfulParkingFineEuros 60 = true ∧
+    isWithinStandardRailwayProtectionZone 25 = true ∧
+    isSpaceActivityAuthorized true = true ∧
+    isForeignStateVesselEntryLawful false true = true := by
+  decide
+
+theorem case84_sami_language_and_crisis_management_cap :
+    hasSamiLanguageServiceRight .inariSami true = true ∧
+    hasSamiLanguageServiceRight .skoltSami true = true ∧
+    samiParliamentMemberCount = 21 ∧
+    isWithinCrisisManagementTroopCap 2000 = true ∧
+    isWithinCrisisManagementTroopCap 2001 = false := by
   decide
 
 end FinnishLaw.Examples.CaseStudies
