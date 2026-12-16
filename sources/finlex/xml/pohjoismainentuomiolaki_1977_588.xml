@@ -1,0 +1,602 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1977/588/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1977/588"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1977/588/ajantasa"/>
+                    <FRBRdate date="1977-07-21" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="588"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1977/588/fin@20220458/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1977/588/fin@20220458"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1977/588/ajantasa/2022-06-10/fin"/>
+                    <FRBRdate date="1977-07-21" name="dateIssued"/>
+                    <FRBRdate date="2022-06-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20220458"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1977/588/fin@20220458/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1977/588/fin@20220458.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1977/588/ajantasa/2022-06-10/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Islanti" value="/akn/ontology/concept/statute-keyword.1684"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kansainvälinen sopimus" value="/akn/ontology/concept/statute-keyword.1848"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Norja" value="/akn/ontology/concept/statute-keyword.2836"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Pohjoismaat" value="/akn/ontology/concept/statute-keyword.3122"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ruotsi" value="/akn/ontology/concept/statute-keyword.3411"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tanska" value="/akn/ontology/concept/statute-keyword.3752"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tuomioiden tunnustaminen ja täytäntöönpano" value="/akn/ontology/concept/statute-keyword.3943"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Yksityisoikeudellinen vaatimus" value="/akn/ontology/concept/statute-keyword.4589"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1977</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1983/349">349/1983</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1997-01-01">1.1.1997</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1980/353">353/1980</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/458">458/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-08-01">1.8.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 8 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/180">180/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-04-01">1.4.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 10 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2004/1157">1157/2004</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2005-03-01">1.3.2005</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 8 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1996/801">801/1996</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1996-12-01">1.12.1996</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>siirtymäsäännökset L:ssa 818/1996</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1977/937">937/1977</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1977/938">938/1977</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>588/1977</docNumber>
+                <docTitle>Laki yksityisoikeudellista vaatimusta koskevien pohjoismaisten tuomioiden tunnustamisesta ja täytäntöönpanosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Lain soveltamisala</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämä laki koskee Islannin, Norjan, Ruotsin tai Tanskan tuomioistuimen riita- tai rikosasiassa antaman yksityisoikeudellista vaatimusta koskevan tuomion tunnustamista ja täytäntöönpanoa sekä 7 §:n 2 ja 3 momentissa ja 8 §:ssä tarkoitetun tuomion, päätöksen, sovinnon, velkakirjan, vekselin ja shekin täytäntöönpanoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Jollei 7 §:n 3 momentista tai 8 §:stä muuta johdu, tätä lakia ei sovelleta:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon asiassa, joka koskee pesäeroa, asumuseroa, avioeroa, avioliiton peruutumista, lapseksiottamista tai ottolapsisuhteen purkamista tahi holhouksenalaiseksi asettamista tai sellaisen määräyksen kumoamista, eikä asumuseron, avioeron tai avioliiton peruutumisen yhteydessä annettuun, puolisoiden pesän jakamista tai vahingonkorvausta koskevaan tuomioon;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon, joka koskee lapsen huoltoa tai tapaamisoikeutta taikka lapsen luovuttamista muussa tapauksessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>perheoikeudellista elatusvelvollisuutta koskevaan tuomioon tai sovintoon;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon, joka koskee vanhempien ja lapsen välistä sukulaisuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon, joka koskee perintöön tai testamenttiin perustuvaa oikeutta, eloonjääneen puolison oikeutta, pesänselvitystä tai kuoleman johdosta toimitettua jakoa tahi vastuuta vainajan velasta, ellei vainaja ollut Islannin, Norjan, Ruotsin, Suomen tai Tanskan kansalainen ja hänellä oli kotipaikka jossakin näistä valtioista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon, joka koskee</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_a">
+                            <num>a)</num>
+                            <content>
+                                <p>velallisen asettamista konkurssiin,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_b">
+                            <num>b)</num>
+                            <content>
+                                <p>julkisen akordikäsittelyn aloittamista ilman konkurssia,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_c">
+                            <num>c)</num>
+                            <content>
+                                <p>muita konkurssituomarin tai - tuomioistuimen harkinnasta riippuvia kysymyksiä, tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_dv19830349" finlex:originalVersion="@19830349" finlex:originalVersionLabel="21.1.1983/349">
+                            <num>d)</num>
+                            <content>
+                                <p>konkurssista tai julkisesta akordikäsittelystä ilman konkurssia aiheutuvaa oikeustoimen tai muun toimenpiteen pätemättömyyttä tai peruutumista, ellei tuomio tai sovinto koske Islannissa, Norjassa, Ruotsissa, Suomessa tai Tanskassa alkaneesta konkurssista tai julkisesta akordikäsittelystä aiheutuvaa oikeustoimen pätemättömyyttä tai peruutumista ilman että konkurssia tai julkista akordia koskevassa päätöksessä on mainittu, että velallinen ei asu tai kuollessaan ei asunut siinä valtiossa, jossa päätös on annettu tai oikeushenkilön osalta, että sillä ei ole kotipaikkaa siellä; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tuomioon tai sovintoon asiassa, jonka työehtosopimuksia käsittelevän erikoistuomioistuimen on välittömästi otettava tutkittavaksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tuomiolla tarkoitetaan tässä laissa tuomioistuimen päätöstä, jolla pääasia on lopullisesti ratkaistu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Tuomion veroiseksi katsotaan tässä laissa:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Ruotsin tuomioistuimen antama päätös, jolla joku on lainhakuasiassa määrätty maksuvelvolliseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Ruotsin tuomioistuimen maksamismääräysasiassa antama todistus siitä, että ulosmittaus saadaan toimittaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Norjan syyttäjäviranomaisen antama korvausvelvollisuutta koskeva määräys, jonka määräyksessä tarkoitettu henkilö on hyväksynyt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_4v19800353" finlex:originalVersion="@19800353" finlex:originalVersionLabel="16.5.1980/353">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    oikeudenkäyntikulujen korvaamista koskeva päätös riita- asiassa, jos tuomio asiassa on sellainen kuin tässä laissa tai pohjoismaisten isyysratkaisujen tunnustamisesta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1980/352">(352/80)</ref>
+                                     tarkoitetaan, ja rikosasiassa, jos korvaus on suoritettava yksityiselle asianosaiselle;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>päätös, jolla joku riita-asiassa on velvoitettu suorittamaan korvausta maksuttomasta oikeudenkäynnistä tai muusta oikeusavusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>todistajalle tai asiantuntijalle suoritettavaa korvausta koskeva päätös riita- tai rikosasiassa; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>todistajalle, asianomistajalle tai asianosaiselle suoritetun ennakon takaisinmaksua valtiolle koskeva päätös.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Tunnustaminen</crossHeading>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tässä laissa tarkoitettu lainvoimainen tuomio on voimassa myös Suomessa, jollei 6 §:stä muuta johdu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Tässä laissa tarkoitettu tuomio ei ole voimassa Suomessa:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>jos tuomioistuimen toimivalta maksuvelvollisuutta koskevassa asiassa on perustunut yksinomaan siihen, että vastaajalla oli omaisuutta siinä valtiossa, missä tuomio on annettu, jollei asiassa ole ollut kysymys saatavasta, joka koskee tuota omaisuutta tai jonka maksamisen vakuudeksi se on asetettu, tahi vastaaja väitettä esittämättä ole ryhtynyt vastaamaan pääasiaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>jos tuomioistuimen toimivalta on perustunut yksinomaan siihen, että vastaaja haastetta tiedoksi annettaessa tilapäisesti oleskeli siinä valtiossa, missä tuomio on annettu, ellei vastaaja väitettä esittämättä ole ryhtynyt vastaamaan pääasiaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jos tuomio on annettu vastaajaa vastaan, joka ei ole vastannut kanteeseen ensimmäisessä oikeusasteessa eikä ylemmässäkään tuomioistuimessa, eikä kehotusta vastaamaan kanteeseen ole annettu hänelle tiedoksi muulla tavoin kuin kuulutuksella, ellei se koske perintöön tai testamenttiin perustuvaa oikeutta, eloonjääneen puolison oikeutta, pesänselvitystä tai kuoleman johdosta toimitettua jakoa ja vainaja oli Islannin, Norjan, Suomen, Ruotsin tai Tanskan kansalainen ja hänellä oli kotipaikka jossakin näistä valtioista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>jos samaa asiaa koskeva kanne on aikaisemmin pantu samojen asianosaisten välillä vireille Suomessa tai muussa pohjoismaassa, kuin siinä, missä tuomio on annettu, ja aikaisemmin vireille pantu kanne voi johtaa tuomioon, joka tämän lain mukaan on voimassa Suomessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>jos viranomainen, jolta pyydetään tuomion tunnustamista tai täytäntöönpanoa, asian laatuun nähden katsoo yksinomaisen toimivallan asian tutkimiseen kuuluvan muun kuin sen valtion tuomioistuimelle, missä tuomio on annettu; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>jos tuomion tunnustaminen tai täytäntöönpano ilmeisesti on vastoin Suomen oikeusjärjestyksen perusteita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Täytäntöönpano</crossHeading>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tuomio, joka tämän lain mukaan on voimassa Suomessa ja joka on täytäntöönpanokelpoinen siinä valtiossa, missä se on annettu, on pyynnöstä pantava täytäntöön Suomessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <intro eId="sec_7__subsec_2__intro">
+                            <p>Mitä tässä laissa on säädetty täytäntöönpanosta, koskee soveltuvin osin myös:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuomioistuimen tai muun viranomaisen edessä tehtyä yksityisoikeudellista vaatimusta koskevaa sovintoa, joka on täytäntöönpanokelpoinen siinä valtiossa, missä se on tehty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    Tanskan oikeudenkäyntilain 478 §:n 1 kappaleen 4 kohdan mukaisesti tehtyä, yksityisoikeudellista vaatimusta koskevaa sovintoa 
+                                    <i>(udenretlig forlig),</i>
+                                     jos se on tehty Tanskassa ja velallisella tuolloin oli kotipaikka sanotussa valtiossa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Norjan lain mukaan ilman oikeudenkäyntiä täytäntöönpanon perusteeksi kelpaavaa velkakirjaa, jos velallinen on allekirjoittanut velkakirjan Norjassa ja hänellä tuolloin oli kotipaikka sanotussa valtiossa, sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Tanskan lain mukaan ilman oikeudenkäyntiä täytäntöönpanon perusteeksi kelpaavaa velkakirjaa, vekseliä ja shekkiä, jos velallinen on allekirjoittanut asiakirjan Tanskassa ja hänellä tuolloin oli kotipaikka sanotussa valtiossa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Täytäntöönpanon osalta tätä lakia on myös sovellettava 2 §:n 1 kohdassa tarkoitettuun tuomioon, jos tuomio sen mukaan kuin Suomen, Islannin, Norjan, Ruotsin ja Tanskan kesken 6 päivänä helmikuuta 1931 tehdyssä avioliittoa, lapseksiottamista ja holhousta koskevia kansainvälis-yksityisoikeudellisia määräyksiä sisältävässä sopimuksessa (SopS 20/31) on määrätty on voimassa Suomessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Islannin, Norjan, Ruotsin tai Tanskan tuomioistuimen tai hallintoviranomaisen antama väliaikainen tai lopullinen lapsen huoltoa tai tapaamisoikeutta taikka lapsen luovuttamista muussa tapauksessa koskeva päätös on, riippumatta siitä, onko se lainvoimainen vai ei, pyydettäessä pantava täytäntöön Suomessa, jos se voi olla täytäntöönpanon perusteena siinä valtiossa, missä päätös on annettu. Tuomioistuimen tai hallintoviranomaisen päätöksen veroiseksi katsotaan tuomioistuimen edessä tehty sovinto tai toimivaltaisen hallintoviranomaisen hyväksymä sopimus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Jos 1 momentissa tarkoitettu päätös on ristiriidassa Suomessa annetun päätöksen kanssa, täytäntöönpanoon ei kuitenkaan saa ryhtyä, ellei ensin mainittua päätöstä ole noudatettava sen mukaan kuin siitä erikseen on voimassa. Täytäntöönpanoon ei myöskään saa ryhtyä sellaisen seikan vallitessa, joka 6 §:n mukaan aiheuttaa, ettei tuomio ole voimassa Suomessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Mitä 1 momentissa on säädetty, ei koske täytäntöönpanoviranomaisen antamaa päätöstä eikä sosiaalilautakunnan tai muun viranomaisen asianomaisen valtion julkista lasten ja nuorisonsuojelua tai siihen rinnastettavaa muuta huoltoa tai hoitoa koskevan lainsäädännön nojalla antamaa päätöstä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4v20220458" finlex:originalVersion="@20220458" finlex:originalVersionLabel="10.6.2022/458">
+                        <content>
+                            <p>Mitä 1 momentissa säädetään, ei sovelleta, jos päätöksen täytäntöönpanoa koskevaan asiaan sovelletaan tuomioistuimen toimivallasta sekä tuomioiden tunnustamisesta ja täytäntöönpanosta avioliittoa ja vanhempainvastuuta koskevissa asioissa ja asetuksen (EY) N:o 1347/2000 kumoamisesta annettua neuvoston asetusta (EY) N:o 2201/2003 tai tuomioistuimen toimivallasta, päätösten tunnustamisesta ja täytäntöönpanosta avioliittoa ja vanhempainvastuuta koskevissa asioissa ja kansainvälisestä lapsikaappauksesta annettua neuvoston asetusta (EU) 2019/1111. Siitä kumpaa asetusta sovelletaan, säädetään viimeksi mainitun asetuksen 100 artiklassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Islannin, Norjan, Ruotsin tai Tanskan tuomioistuimen antama lainvoimaa vailla oleva tuomio, jolla joku on velvoitettu toiselle jotakin maksamaan ja joka tämän lain mukaan voi tulla voimaan Suomessa, on, milloin se on täytäntöönpanokelpoinen siinä valtiossa, missä se on annettu, pyynnöstä pantava täytäntöön noudattaen soveltuvin osin mitä 
+                                <ref href="/akn/fi/act/statute-consolidated/1895/37-001#chp_3__sec_7">ulosottolain 3 luvun 7 §:n</ref>
+                                 1 momentissa on säädetty.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            UlosottoL 
+                            <ref href="/akn/fi/act/statute-consolidated/1895/37-001">37/1895</ref>
+                             on kumottu L:lla 
+                            <ref href="/akn/fi/act/statute-consolidated/2007/705">705/2007</ref>, ks. Ulosottokaari 
+                            <ref href="/akn/fi/act/statute-consolidated/2007/705#chp_3__sec_7">705/2007 3 luku 7 §</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <crossHeading eId="crossHeading_4">Menettely</crossHeading>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                        <content>
+                            <p>Täytäntöönpanoa koskeva hakemus osoitetaan käräjäoikeudelle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Tuomiota koskevaan hakemukseen on liitettävä asianomaisen viranomaisen oikeaksi todistama jäljennös tuomiosta sekä selvitys siitä, onko tuomio lainvoimainen. Milloin tuomio ei ole lainvoimainen, hakemukseen on liitettävä myös selvitys siitä, että tuomio on täytäntöönpanokelpoinen siinä valtiossa, missä se on annettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Sovinnon täytäntöönpanoa koskevaan hakemukseen on liitettävä oikeaksi todistettu jäljennös sovinnosta sekä todistus siitä, että sovinto on täytäntöönpanokelpoinen siinä valtiossa, missä se on tehty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Edellä 8 §:n 1 momentissa tarkoitetun päätöksen, sovinnon tai sopimuksen täytäntöönpanoa koskevaan hakemukseen on liitettävä oikeaksi todistettu jäljennös kysymyksessä olevasta asiakirjasta sekä selvitys siitä, että se voi olla täytäntöönpanon perusteena siinä valtiossa, missä päätös on annettu, sovinto on tehty tai sopimus on hyväksytty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_5v20160180" finlex:originalVersion="@20160180" finlex:originalVersionLabel="18.3.2016/180">
+                        <content>
+                            <p>Edellä 7 §:n 2 momentin 3 tai 4 kohdassa tarkoitetun velkakirjan, vekselin tai shekin täytäntöönpanoa koskevaan hakemukseen on liitettävä alkuperäinen velkakirja, vekseli tai shekki sekä sen valtion, jossa asiakirja on allekirjoitettu, oikeusministeriön, tuomioistuimen tai muun toimivaltaisen hallintoviranomaisen antama todistus siitä, että asiakirja voi kyseisessä valtiossa olla täytäntöönpanon perusteena. Todistuksessa on lisäksi mainittava ne erityiset täytäntöönpanon edellytykset, jotka kyseisen valtion lainsäädännön mukaan ovat voimassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_6v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                        <content>
+                            <p>Asiakirjaan, joka on laadittu muulla kuin suomen, norjan, ruotsin tai tanskan kielellä, on liitettävä oikeaksi todistettu käännös jollekin näistä kielistä, jollei käräjäoikeus myönnä tästä poikkeusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                        <content>
+                            <p>Päätös täytäntöönpanoa koskevaan hakemukseen annetaan vastapuolta kuulematta, jollei käräjäoikeus toisin määrää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Hakemukseen, joka koskee 7 §:n 2 momentin 2 kohdassa tarkoitetun sovinnon tahi sanotun momentin 3 tai 4 kohdassa tarkoitetun velkakirjan, vekselin tai shekin täytäntöönpanoa, ei saa kuitenkaan suostua, ellei vastapuolelle ole varattu tilaisuutta antaa lausuntoaan hakemuksen johdosta. Jos hän kiistää hakemuksen, eikä kiistäminen ole ilmeisesti perusteeton, hakemus on hylättävä. Jos edellä tarkoitettu sovinto sisältää määräyksen kustannusten korvaamisesta, korvauksen määrää voidaan alentaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                        <content>
+                            <p>
+                                Jollei tämän lain mukaista täytäntöönpanoa koskevaan hakemukseen voida heti suostua, käräjäoikeus voi hakijan vaatimuksesta välittömästi määrätä ryhdyttäväksi sellaiseen 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_7">oikeudenkäymiskaaren 7 luvussa</ref>
+                                 tarkoitettuun toimenpiteeseen, joka on tarpeen hakijan oikeuden turvaamiseksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_4v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                        <content>
+                            <p>
+                                Jollei tässä laissa toisin säädetä, noudatetaan hakemuksen käsittelyssä käräjäoikeudessa soveltuvin osin hakemusasioiden käsittelystä yleisessä alioikeudessa annettua lakia 
+                                <ref href="/akn/fi/act/statute-consolidated/1986/307">(307/86)</ref>. Täytäntöönpanoa koskeva hakemus käsitellään käräjäoikeuden kansliassa, jollei asiassa kuulla todistajaa tai muuta henkilöä henkilökohtaisesti. Jos käräjäoikeuden päätöksen antamisesta ei ole ilmoitettu hakijan vastapuolelle mainitun lain 16 §:n mukaisesti, hänellä on oikeus hakea päätökseen muutosta tyytymättömyyttä ilmoittamatta 30 päivän kuluessa siitä lukien, kun hän on 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_12__sec_15">oikeudenkäymiskaaren 12 luvun 15 §:n</ref>
+                                 1 momentin mukaisesti saanut tiedon päätöksestä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L hakemusasioiden käsittelystä yleisessä alioikeudessa 
+                            <ref href="/akn/fi/act/statute-consolidated/1986/307">307/1986</ref>
+                             on kumottu L:lla oikeudenkäymiskaaren muuttamisesta 
+                            <ref href="/akn/fi/act/statute/2002/768">768/2002</ref>. Ks. turvaamistoimista ja hakemusasioiden käsittelystä Oikeudenkäymiskaari 
+                            <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_7">4/1734 7 ja 8 luku</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tässä laissa tarkoitettu täytäntöönpano tapahtuu, jollei tästä laista muuta johdu, niin kuin Suomen tuomioistuimen antaman lainvoimaisen tuomion täytäntöönpanosta on säädetty. Jos täytäntöönpanoasiakirja sisältää määräyksen pakkokeinojen käyttämisestä, määräystä ei kuitenkaan ole noudatettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Erinäiset säännökset</crossHeading>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Jos Suomen tuomioistuimessa nostetaan kanne asiasta, josta oikeudenkäynti jo on vireillä Islannin, Norjan, Ruotsin tai Tanskan tuomioistuimessa, ja aikaisemmin vireille pantu oikeudenkäynti voi johtaa sellaisen tuomion antamiseen, joka tämän lain mukaan on voimassa Suomessa, myöhemmin vireillepantu kanne on jätettävä tutkittavaksi ottamatta tai odottamaan aikaisemmin vireille pannussa oikeudenkäynnissä annetun tuomion lainvoimaiseksi tuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14v19960801" finlex:originalVersion="@19960801" finlex:originalVersionLabel="1.11.1996/801">
+                    <num>14 §</num>
+                    <subsection eId="sec_14v19960801__subsec_1v19960801">
+                        <content>
+                            <p>
+                                Käräjäoikeuden myönnettyä 
+                                <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_7">oikeudenkäymiskaaren 7 luvussa</ref>
+                                 tarkoitetun turvaamistoimenpiteen kanteen nostaminen Islannin, Norjan, Ruotsin tai Tanskan tuomioistuimessa on tuon toimenpiteen pysyvyyttä mainitun luvun 6 §:n nojalla harkittaessa katsottava Suomen tuomioistuimessa tapahtuneen kanteen nostamisen veroiseksi, jos ulkomailla vireille pannussa oikeudenkäynnissä annettava tuomio tämän lain mukaan voi tulla voimaan Suomessa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Tarkempia säännöksiä tämän lain soveltamisesta annetaan tarvittaessa asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16" finlex:entryIntoForce="true" finlex:vsId="588/1977">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan kunkin 1 §:ssa mainitun valtion osalta asetuksella erikseen säädettävänä ajankohtana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Lakia ei sovelleta tuomioon, joka on annettu, eikä sovintoon, joka on tehty, eikä myöskään 7 §:n 2 momentin 3 tai 4 kohdassa tarkoitettuun velkakirjaan, vekseliin tai shekkiin, joka on asetettu ennen lain voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19800353" name="entryIntoForce">
+                    <heading>16.5.1980/353:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 1980.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19830349" name="entryIntoForce">
+                    <heading>21.1.1983/349:</heading>
+                    <content>
+                        <p>Tämä laki tulee kunkin muutettavan lain 1 §:ssä mainitun valtion osalta voimaan asetuksella säädettävänä ajankohtana.</p>
+                        <p>Ennen lain voimaantuloa alkaneesta konkurssista tai julkisesta akordikäsittelystä ilman konkurssia aiheutuvaa oikeustoimen tai muun toimenpiteen pätemättömyyttä tai peruutumista koskevaan päätökseen sovelletaan uuden lain voimaantultuakin aikaisemman lain säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1982/211">HE 211/82</ref>, ulkvk.miet. 24/82, svk.miet. 220/82
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19960801" name="entryIntoForce">
+                    <heading>1.11.1996/801:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 1996. Siirtymäsäännökset annetaan erikseen lailla.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1996/92">HE 92/1996</ref>, LaVM 10/1996, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+123/1996">EV 123/1996</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20041157" name="entryIntoForce">
+                    <heading>21.12.2004/1157:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 2005.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2004/186">HE 186/2004</ref>, LaVM 10/2004, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+187/2004">EV 187/2004</a>, Neuvoston asetus (EY)  N:o 2201/2003 (32003R2201); EYVL N:o L 338, 23.12.2003, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20160180" name="entryIntoForce">
+                    <heading>18.3.2016/180:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2016.</p>
+                        <p>Tämän lain voimaan tullessa vireillä oleviin täytäntöönpanoa koskeviin hakemuksiin sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2015/136">HE 136/2015</ref>, LaVM 1/2016, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+3/2016">EV 3/2016</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20220458" name="entryIntoForce">
+                    <heading>10.6.2022/458:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä elokuuta 2022.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/21">HE 21/2022</ref>, LaVM 5/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+47/2022">EV 47/2022</a>, Neuvoston asetus (EU) 2019/1111  (32019R1111); EUVL L 178, 2.7.2019, s.1
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

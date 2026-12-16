@@ -1,0 +1,370 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1198/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1198"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1198/ajantasa"/>
+                    <FRBRdate date="2020-12-30" name="dateIssued"/>
+                    <FRBRdate date="2020-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1198"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1198/fin@20211145/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1198/fin@20211145"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1198/ajantasa/2021-12-16/fin"/>
+                    <FRBRdate date="2020-12-30" name="dateIssued"/>
+                    <FRBRdate date="2021-12-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20211145"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1198/fin@20211145/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1198/fin@20211145.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1198/ajantasa/2021-12-16/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Euroopan talousalue" value="/akn/ontology/concept/statute-keyword.1436"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konserniavustus" value="/akn/ontology/concept/statute-keyword.2083"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konsernitilinpäätös" value="/akn/ontology/concept/statute-keyword.2084"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Verotus" value="/akn/ontology/concept/statute-keyword.4391"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/1145">1145/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-01-01">1.1.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 10 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1198/2020</docNumber>
+                <docTitle>Laki Euroopan talousalueella sijaitsevan tytäryhtiön lopullisen tappion konsernivähennyksestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä laissa säädetään edellytyksistä, joiden täyttyessä Suomessa yleisesti verovelvollinen osakeyhtiö tai osuuskunta voi vähentää verotettavasta tulostaan Euroopan talousalueella sijaitsevan tytäryhtiön tässä laissa tarkoitettuja lopullisia tappioita vastaavan määrän konsernivähennyksenä
+                                <i>.</i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Lakia sovelletaan niihin osakeyhtiöihin ja osuuskuntiin, jotka voivat olla konserniavustuksesta verotuksessa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1986/825">(825/1986)</ref>
+                                 tarkoitetun konserniavustuksen antajana tai saajana.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>emoyhtiöllä</i>
+                                     kotimaista osakeyhtiötä ja osuuskuntaa, joka omistaa välittömästi vähintään yhdeksän kymmenesosaa tytäryhtiön osakepääomasta tai osuuksista ja jonka verotuksellisen kotipaikan ei katsota kaksinkertaisen verotuksen välttämistä koskevan sopimuksen mukaan olevan toisessa valtiossa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>tytäryhtiöllä</i>
+                                      kotimaista osakeyhtiötä tai osuuskuntaa vastaavaa Euroopan talousalueella asuvaa yhteisöä, jonka kotipaikka on kyseessä olevan valtion verolainsäädännön mukaan tässä valtiossa ja jonka kotipaikka kaksinkertaisen verotuksen välttämistä koskevan sopimuksen mukaan ei ole Euroopan talousalueen ulkopuolisessa valtiossa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>konsernivähennyksellä</i>
+                                      sitä määrää, joka voidaan vähentää emoyhtiön veronalaisesta elinkeinotoiminnan tuloksesta lopullisten tappioiden määrän perusteella.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Mitä 1 momentin 1 kohdassa säädetään emoyhtiöstä, sovelletaan myös Euroopan talousalueeseen kuuluvan valtion lainsäädännön mukaan perustettuun kotimaiseen osakeyhtiöön tai osuuskuntaan rinnastuvaan yhtiöön, jonka sääntömääräinen kotipaikka, keskushallinto tai päätoimipaikka on Euroopan talousalueella ja jota pidetään Suomessa yleisesti verovelvollisena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Välillinen omistus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Edellä 2 §:n 1 momentin 1 kohdasta poiketen omistusosuutta laskettaessa otetaan huomioon myös välillinen omistus, jos omistusketjussa emoyhtiön ja tytäryhtiön välissä olevan yhtiön tai yhtiöiden verotuksellinen kotipaikka on tytäryhtiön kanssa samassa Euroopan talousalueeseen kuuluvassa valtiossa ja yhtiön tai yhtiöiden kotipaikan ei kaksinkertaisen verotuksen välttämistä koskevan sopimuksen mukaan katsota olevan toisessa valtiossa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tappioiden lopullisuus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Lopullisina tappioina pidetään sellaisia tytäryhtiön tappioita, joita tytäryhtiö tai mikään muu taho ei ole voinut eikä voi käyttää tytäryhtiön verotuksellisessa kotipaikassa tai muualla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tappioiden lopullisuuden arviointi</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Edellytyksenä sille, että tappioita voidaan pitää lopullisina 4 §:ssä tarkoitetulla tavalla, on lisäksi, että:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tytäryhtiön toiminta on lopetettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tytäryhtiö on asetettu selvitystilaan tai sitä vastaavaan menettelyyn kotivaltiossaan ja selvitystila tai sitä vastaava menettely on saatettu loppuun viimeistään toiminnan lopettamisvuotta seuraavan verovuoden aikana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tappiot ovat olemassa tytäryhtiön kotivaltion verolainsäädännön mukaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tappioiden käyttämättä jääminen tytäryhtiössä ei johdu siitä, että se ei ole ollut oikeudellisesti mahdollista tai että tappioiden käyttö on ollut ajallisesti rajoitettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>emoyhtiö on omistanut tytäryhtiön osakkeet tai osuudet 2 §:n 1 momentin 1 kohdassa tai 3 §:ssä tarkoitetulla tavalla tappiovuoden alusta lukien; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>emoyhtiö osoittaa, että tytäryhtiö tai mikään muu taho ei ole voinut eikä voi käyttää tappioita tytäryhtiön verotuksellisessa kotipaikassa tai muualla.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Poiketen siitä, mitä 1 momentin 2 kohdassa säädetään selvitystilan tai sitä vastaavan menettelyn loppuunsaattamisen ajankohdasta, emoyhtiö voi antaa selvityksen tytäryhtiön kotivaltion lainsäädännön mukaisesta pidemmästä selvitysmenettelyyn tai sitä vastaavaan menettelyyn tarvittavasta ajasta, jota sovelletaan mainitussa kohdassa säädetyn ajankohdan sijaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Muut konsernivähennyksen edellytykset</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Edellytyksenä konsernivähennyksen tekemiselle on lisäksi, ettei emoyhtiö eikä tytäryhtiö ole elinkeinotulon verottamisesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1968/360">(360/1968)</ref>
+                                 tarkoitettu talletuspankki taikka luotto-, vakuutus- tai eläkelaitos.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Vastaavuus kotimaiseen tappioon nähden</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>
+                                Jotta tappiota voidaan pitää lopullisena tässä laissa tarkoitetulla tavalla, tappion tulee olla sellainen, että se olisi vähennettävissä myös vastaavassa kotimaisessa tilanteessa tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535#sec_117">(1535/1992) 117, 119, 120, 122, 123, 123 a ja 123 b §:n</ref>
+                                 mukaisesti.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Konsernivähennyksen määrän laskeminen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Konsernivähennyksen määrän laskemiseksi lasketaan lopullisten tappioiden määrä sekä tytäryhtiön viimeisen kokonaisen verovuoden päättyessä että selvitysmenettelyn tai sitä vastaavan menettelyn päättyessä. Molemmille ajankohdille lopullisten tappioiden määrä lasketaan tytäryhtiön kotivaltion verolainsäädännön ja elinkeinotulon verottamisesta annetun lain mukaisesti. Konsernivähennyksen määrä on alin näin lasketuista määristä. Laskelmaa tehtäessä kyseisenä ajankohtana tytäryhtiöllä olevat varat arvostetaan todennäköiseen luovutushintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tytäryhtiön osakkeiden tai osuuksien hankintamenosta emoyhtiön verotuksessa tehdyt vähennykset pienentävät konsernivähennyksen määrää vastaavasti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Konsernivähennyksen vähentäminen ja vähennyksen enimmäismäärä</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Konsernivähennys vähennetään emoyhtiön veronalaisesta elinkeinotulosta sinä verovuonna, jona tytäryhtiön selvitystila tai muu vastaava menettely on saatettu loppuun.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Konsernivähennystä voi vähentää enintään määrän, joka vastaa emoyhtiön verovuoden veronalaista elinkeinotoiminnan tulosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Konsernivähennystä pienentävät määrät</heading>
+                    <subsection eId="sec_10__subsec_1v20211145" finlex:originalVersion="@20211145" finlex:originalVersionLabel="16.12.2021/1145">
+                        <content>
+                            <p>
+                                Jos tytäryhtiön ja siihen verotusmenettelystä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/1558#sec_31">(1558/1995) 31 §:n</ref>
+                                 4 momentissa tarkoitetulla tavalla etuyhteydessä olevan osapuolen välillä on sovittu toimista, joiden johdosta tytäryhtiön varoja on siirtynyt vastikkeetta tai alihintaan siihen etuyhteydessä olevalle osapuolelle ja tytäryhtiön tappio on tämän johdosta muodostunut suuremmaksi kuin se muutoin olisi ollut, konsernivähennystä pienennetään määrällä, joka vastaa vastikkeettomasta tai alihintaisesta varojen siirrosta johtunutta tappioiden määrän lisäystä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitettuina toimina otetaan huomioon toimet, jotka on tehty konsernivähennyksen tekemistä edeltävinä viitenä vuotena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Tappioiden myöhemmin ilmennyt käyttömahdollisuus</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Jos myöhemmin, mutta kuitenkin ennen kuin viisi vuotta on kulunut sen verovuoden päättymisestä, jona konsernivähennys tehtiin, ilmenee, että tämän lain nojalla lopullisiksi katsotut tappiot voidaan käyttää tytäryhtiön verotuksellisessa kotipaikassa tai muualla, konsernivähennyksenä vähennetty määrä palautetaan emoyhtiön verotettavaan tuloon. Lisäys tehdään sen verovuoden tuloon, jona tappioiden käyttömahdollisuus ilmeni.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Jälkikäteiset muutokset tytäryhtiön verotuksessa</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Jos tytäryhtiön verotusta jälkikäteen muutetaan lainvoimaisella päätöksellä tytäryhtiön kotivaltiossa siten, että lopullisten tappioiden määrä pienenee, emoyhtiön verotettavan tulon määrään lisätään lopullisten tappioiden määrän muuttumista vastaava määrä konsernivähennyksen muutoksena sinä verovuonna, jona muutos tytäryhtiön kotivaltiossa todettiin lainvoimaisella päätöksellä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Jos tytäryhtiön verotusta jälkikäteen muutetaan lainvoimaisella päätöksellä tytäryhtiön kotivaltiossa siten, että lopullisen tappion määrä suurenee, emoyhtiön vaatimuksesta sen verotettavasta tulosta vähennetään lopullisen tappion määrän muuttumista vastaava määrä konsernivähennyksen muutoksena sinä verovuonna, jona muutos tytäryhtiön kotivaltiossa todettiin lainvoimaisella päätöksellä. Edellä 9 §:n mukaisesti vähennetyn konsernivähennyksen ja konsernivähennyksen muutoksen yhteismäärä ei saa ylittää emoyhtiön veronalaisen elinkeinotoiminnan tuloksen määrää mainitussa pykälässä tarkoitettuna verovuotena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Menettely</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Emoyhtiön on vaadittava konsernivähennystä ennen verovuoden verotuksen päättymistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Emoyhtiön on ilmoitettava 11 §:n mukaisesta tappioiden myöhemmin ilmenneestä käyttömahdollisuudesta ja 12 §:n 1 momentin mukaisesta jälkikäteisestä muutoksesta tytäryhtiön verotuksessa siltä verovuodelta antamassaan veroilmoituksessa, jona tappioiden käyttömahdollisuus ilmeni tai muutos tytäryhtiön kotivaltiossa todettiin lainvoimaisella päätöksellä. Edellä 12 §:n 2 momentissa tarkoitettua konsernivähennyksen muutosta on vaadittava ennen sen verovuoden verotuksen päättymistä, jona muutos tytäryhtiön kotivaltiossa todettiin lainvoimaisella päätöksellä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Muilta osin konsernivähennykseen sovelletaan verotusmenettelystä annettua lakia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="1198/2020">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Voimaantulo</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Tätä lakia sovelletaan ensimmäisen kerran vuodelta 2021 toimitettavassa verotuksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/185">HE 185/2020</ref>
+                        </p>
+                        <p>VaVM 34/2020</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+207/2020">EV 207/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20211145" name="entryIntoForce">
+                    <heading>16.12.2021/1145:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2022.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2021/188">HE 188/2021</ref>, VaVM 28/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+197/2021">EV 197/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

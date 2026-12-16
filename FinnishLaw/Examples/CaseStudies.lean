@@ -113,6 +113,19 @@ import FinnishLaw.Property.MaastoliikenneMetsatuhoTulvaJaVieraslajit
 import FinnishLaw.Public.AlusrekisteriPNRJaTarkastusmaksu
 import FinnishLaw.Public.KyberturvallisuusSuomiFiJaTilasto
 import FinnishLaw.Public.KaksikayttoHuoltovarmuusJaTurvallisuusselvitys
+import FinnishLaw.Constitutional.IlmoittajansuojaAvoimuusJaValtionOmistus
+import FinnishLaw.Tax.AvainhenkiloVahimmaisveroJaOsakesaastotili
+import FinnishLaw.Corporate.YritysostotKiinteistorahastoJaFinnvera
+import FinnishLaw.Civil.TodistajansuojaEdustajakanneJaNotaari
+import FinnishLaw.Criminal.SotilaskurinpitoRahanpesuFIUJaKuolemansyy
+import FinnishLaw.Labor.VirkaehtoElakekassaKausityoJaKotitalous
+import FinnishLaw.Social.TranslakiToisiolakiKelaJaTHL
+import FinnishLaw.Public.ViittomakieliKansallisarkistoJaTutkimuslaitokset
+import FinnishLaw.Property.ASPValtiontakausKorjausavustusJaKiinnitys
+import FinnishLaw.Property.EramaaKoskiensuojeluMetkaJaLomitus
+import FinnishLaw.Public.VaylamaksutRaideliikennevastuuJaOTKES
+import FinnishLaw.Public.VerkkolaskuDSAKielitaitoJaValtuutetut
+import FinnishLaw.Public.NaistenAsepalvelusSotilasavustusJaLeluturva
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -146,6 +159,19 @@ open FinnishLaw.Property.MaastoliikenneMetsatuhoTulvaJaVieraslajit
 open FinnishLaw.Public.AlusrekisteriPNRJaTarkastusmaksu
 open FinnishLaw.Public.KyberturvallisuusSuomiFiJaTilasto
 open FinnishLaw.Public.KaksikayttoHuoltovarmuusJaTurvallisuusselvitys
+open FinnishLaw.Constitutional.IlmoittajansuojaAvoimuusJaValtionOmistus
+open FinnishLaw.Tax.AvainhenkiloVahimmaisveroJaOsakesaastotili
+open FinnishLaw.Corporate.YritysostotKiinteistorahastoJaFinnvera
+open FinnishLaw.Civil.TodistajansuojaEdustajakanneJaNotaari
+open FinnishLaw.Criminal.SotilaskurinpitoRahanpesuFIUJaKuolemansyy
+open FinnishLaw.Labor.VirkaehtoElakekassaKausityoJaKotitalous
+open FinnishLaw.Social.TranslakiToisiolakiKelaJaTHL
+open FinnishLaw.Public.ViittomakieliKansallisarkistoJaTutkimuslaitokset
+open FinnishLaw.Property.ASPValtiontakausKorjausavustusJaKiinnitys
+open FinnishLaw.Property.EramaaKoskiensuojeluMetkaJaLomitus
+open FinnishLaw.Public.VaylamaksutRaideliikennevastuuJaOTKES
+open FinnishLaw.Public.VerkkolaskuDSAKielitaitoJaValtuutetut
+open FinnishLaw.Public.NaistenAsepalvelusSotilasavustusJaLeluturva
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -1473,6 +1499,104 @@ theorem case97_medicine_reserves_precious_metals_and_security_clearance :
     preciousMetalArticleCompliant .silver 800 true true = true ∧
     requiredClearanceForClassificationLevel 2 = .comprehensive ∧
     requiredClearanceForClassificationLevel 3 = .standard := by
+  decide
+
+/-! ## Cases 98–110: Third 130-Statute Mega-Expansion Across All 13 Pillars (650 Finlex Statutes Total!) -/
+
+theorem case98_whistleblower_state_ownership_and_real_estate :
+    requiresInternalWhistleblowerChannel 50 = true ∧
+    whistleblowerFeedbackTimely 3 = true ∧
+    requiresParliamentConsentForStateOwnershipChange 5_500 4_900 = true ∧
+    governmentMayAssignStateRealEstate (euros 30000000) false = true ∧
+    governmentMayAssignStateRealEstate (euros 31000000) false = false := by
+  decide
+
+theorem case99_key_employee_2026_pillar_two_and_equity_savings :
+    foreignKeyEmployeeEligible (euros 5800) false = true ∧
+    keyEmployeeSourceTaxCents (euros 6000) true = euros 1500 ∧
+    beverageContainerTaxCents 10 false = 510 ∧
+    beverageContainerTaxCents 10 true = 0 ∧
+    pillarTwoMinimumTaxApplies 2 = true ∧
+    equitySavingsDepositPermitted (euros 80000) (euros 20000) = true ∧
+    incomesRegisterReportTimely 5 = true := by
+  decide
+
+theorem case100_foreign_acquisitions_and_mutual_insurance_assoc :
+    mandatoryPriorForeignAcquisitionApproval true true = true ∧
+    withinInsuranceAssociationThresholds 5000000 25000000 1000 = true ∧
+    withinInsuranceAssociationThresholds 6000000 25000000 1000 = false := by
+  decide
+
+theorem case101_eu_small_claims_representative_actions_and_travel_security :
+    euSmallClaimsEligible true (euros 5000) = true ∧
+    euSmallClaimsEligible true (euros 5001) = false ∧
+    travelOrganiserLawfullyOperating true true = true ∧
+    representativeInjunctionActionAdmissible true true = true := by
+  decide
+
+theorem case102_fiu_freeze_military_discipline_and_death_inquest :
+    fiuTransactionFreezeLawful 10 true = true ∧
+    fiuTransactionFreezeLawful 11 true = false ∧
+    companyCommanderConfinementWithinPower 10 = true ∧
+    mandatoryPoliceDeathInvestigation true true = true := by
+  decide
+
+theorem case103_seasonal_workers_and_household_worker_hours :
+    shortTermSeasonalWorkPermitEligible 90 true = true ∧
+    shortTermSeasonalWorkPermitEligible 91 true = false ∧
+    householdWorkerWeeklyHoursLawful 45 = true ∧
+    minCreditedStandbyHours 8 = 4 := by
+  decide
+
+theorem case104_translaki_2023_and_sterilisation_act :
+    legalGenderConfirmationEligible 18 true 30 true = true ∧
+    legalGenderConfirmationEligible 18 true 29 true = false ∧
+    voluntarySterilisationEligible 30 0 false = true ∧
+    voluntarySterilisationEligible 25 3 false = true := by
+  decide
+
+theorem case105_sign_language_act_and_national_institutes :
+    signLanguagePromotionDutyApplies true = true ∧
+    statutoryInstituteFor .naturalResources = Statutes.lukelaki ∧
+    statutoryInstituteFor .meteorology = Statutes.ilmatieteenlaitoslaki ∧
+    statutoryInstituteFor .technicalResearch = Statutes.vttlaki := by
+  decide
+
+theorem case106_asp_home_savings_and_state_mortgage_guarantee :
+    aspSaverAgeEligible 25 false = true ∧
+    aspSaverAgeEligible 45 false = false ∧
+    aspOwnSavingsRequirementMet 8 (euros 30000) (euros 300000) = true ∧
+    maxStateMortgageGuaranteeCents (euros 200000) true = euros 50000 ∧
+    maxStateMortgageGuaranteeCents (euros 400000) true = euros 60000 := by
+  decide
+
+theorem case107_rapids_protection_metka_and_farm_relief :
+    newHydropowerPermitPermitted true = false ∧
+    metkaForestryGrantEligible true false false = true ∧
+    farmAnnualLeaveReliefDays = 26 ∧
+    sicknessReliefRequiresMedicalCertificate 8 = true := by
+  decide
+
+theorem case108_fairway_dues_rail_strict_liability_and_otkes :
+    fairwayDuePerCallCapEuros .cargo = 94408 ∧
+    fairwayDueExemptForRestOfYear .cargo 10 = true ∧
+    railOperatorStrictlyLiable true false = true ∧
+    safetyInvestigationAllocatesLiability = false := by
+  decide
+
+theorem case109_einvoicing_dsa_and_civil_servant_languages :
+    hasStatutoryRightToEInvoice true false = true ∧
+    meetsStateDegreePostLanguageRequirement true .excellent .satisfactoryOralWritten = true ∧
+    meetsStateDegreePostLanguageRequirement true .excellent .satisfactoryComprehension = false ∧
+    dsaCompetentAuthority true = .consumerOmbudsman := by
+  decide
+
+theorem case110_womens_voluntary_service_and_toy_safety :
+    womensVoluntaryMilitaryServiceEligible true true 22 = true ∧
+    womensVoluntaryMilitaryServiceEligible true true 30 = false ∧
+    isRegulatedToyByAge 13 = true ∧
+    bicycleExcludedFromToyAct 436 = true ∧
+    eligibleForMilitaryAssistance .womensVoluntaryService = true := by
   decide
 
 end FinnishLaw.Examples.CaseStudies
