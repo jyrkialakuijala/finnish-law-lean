@@ -1,0 +1,854 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/266/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/266"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/266/ajantasa"/>
+                    <FRBRdate date="2023-03-02" name="dateIssued"/>
+                    <FRBRdate date="2023-03-06" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="266"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/266/fin@20261160/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/266/fin@20261160"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/266/ajantasa/2026-01-15/fin"/>
+                    <FRBRdate date="2023-03-02" name="dateIssued"/>
+                    <FRBRdate date="2026-12-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260003"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/266/fin@20261160/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/266/fin@20261160.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/266/ajantasa/2026-01-15/fin/xml"/>
+                    <FRBRdate date="2026-12-15" name="dateProduced"/>
+                    <FRBRdate date="2023-03-06" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-03-06"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2015/241">241/2015</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2007/1476">1476/2007</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/98">98/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-03-16">16.3.2024</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää väliaikaisesti sekä 4 § ja liite</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/1160">1160/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2027-01-16">16.1.2027</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/3">3/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-16">16.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 16 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/98/swe@">
+                        <finlex:datePublished date="2025-11-12">12.11.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20240098_1.pdf">98/2024</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/98/swe@">
+                        <finlex:datePublished date="2025-11-12">12.11.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20240098_1.pdf">98/2024</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/98/fin@">
+                        <finlex:datePublished date="2025-11-12">12.11.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20240098_1.pdf">98/2024</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>266/2023</docNumber>
+                <docTitle>Valtioneuvoston asetus maatilan investointituen kohdentamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään maatalouden rakennetuista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2007/1476#sec_7">(1476/2007) 7 §:n</ref>
+                     4 momentin nojalla, sellaisena kuin se on laissa 1328/2022:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään maatalouden rakennetuista annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/1476">(1476/2007)</ref>
+                                 tarkoitetulla maatilan investointituella tuettavasta toiminnasta sekä investointituen enimmäismäärästä ja tuen muodosta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Rakentamisinvestointi</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Rakentamisinvestoinnilla tarkoitetaan tässä asetuksessa maatalouden tuotantotoimintaan käytettävän rakennuksen, rakennelman tai rakenteen uudisrakentamista, laajentamista ja peruskorjausta sekä rakennettavan kohteen käyttötarkoitukseen ja toimivuuteen liittyvien välttämättömien koneiden ja laitteiden hankintaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Jos hakijalle myönnetään tukea 4–8, 10 tai 11 §:ssä tarkoitettuun investointiin, hänelle voidaan myöntää tuotantorakennukselle myönnettävän tuen tasoista tukea myös jaloittelutarhan, lantalan ja maataloustuotannossa välttämättömän tuotantovaraston rakentamisinvestointiin, jos tukea haetaan samaan aikaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Tukea voidaan myöntää eläintiloja sisältävän rakennuksen uudisrakentamiseen tai laajentamiseen vain, jos investoinnin toteuduttua rakennuksessa on sen laajuuteen ja siinä harjoitettuun tuotantoon nähden asianmukainen varavoimajärjestelmä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Maatilan investointituella tuettavat toimenpiteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Maatilan investointituella voidaan tukea seuraavia maatalouden harjoittamiseen liittyviä investointeja:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>maatilojen kilpailukyvyn kehittämisen ja tilojen nykyaikaistamisen investoinnit 4–10 §:ssä tarkoitetuissa tuotantosuunnissa sekä kyseiset investoinnit ja hankinnat 11–14 §:n mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ympäristön tilaa ja kestävää tuotantotapaa edistävät investoinnit maatiloilla 15 §:n mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>maatilojen energiainvestoinnit 16 §:n mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>eläinten hyvinvointia ja bioturvallisuutta edistävät investoinnit 17 §:n mukaisesti.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Investointitukea ei myönnetä turkistuotantoon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20240098" finlex:originalVersion="@20240098" finlex:originalVersionLabel="29.2.2024/98">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20240098__headingv20240098">Lypsy- ja nautakarjatalous</heading>
+                    <subsection eId="sec_4v20240098__subsec_1v20240098">
+                        <content>
+                            <p>Tukea voidaan myöntää lypsy- ja nautakarjataloudessa tarvittavaan rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20240098__subsec_2v20240098">
+                        <content>
+                            <p>Uuden lypsykarjapihaton rakentamisinvestointiin voidaan tukea myöntää, jos pihaton yhteydessä on käytettävissä jaloittelutarha tai laidun. Parsinavettaan kohdistuvassa rakentamisinvestoinnissa tukea voidaan myöntää vain peruskorjaukseen. Tukea peruskorjaukseen ei kuitenkaan myönnetä kustannuksiin, jotka lisäävät parsipaikkojen lukumäärää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Sikatalous</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää sikataloudessa tarvittavaan rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Emakkosikalan uudisrakennukseen tai laajennukseen tukea voidaan myöntää, jos investoinnin kohteena olevassa sikalassa tai sen laajennusosassa on käytössä vapaaporsitus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Emakkosikalan peruskorjaukseen voidaan myöntää tukea, jos porsitushäkkien lukumäärää ei lisätä. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Lihasiipikarjatalous</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää siipikarjanlihan tuotannossa tarvittavaan rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Lammas- ja vuohitalous</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää lammas- ja vuohitaloudessa tarvittavaan rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Hevostalous</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää hevosten kasvattamisessa tarvittavaan rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tukea ei myönnetä investointiin, joka liittyy hevostalouden palvelutoimintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Mehiläistalous</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää mehiläistaloudessa tarvittavaan rakentamisinvestointiin ja koneen tai laitteen hankintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Kasvihuonetuotanto</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää kasvihuonetuotannossa tarvittavaan rakentamisinvestointiin ja elintarvikekäyttöön viljeltävän puutarhakasvin tuotannossa tarvittavan kasvutunnelin hankintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Kuivaamo</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää viljan tai heinän kuivaamiseen tarkoitetun kuivaamon rakentamisinvestointiin sekä viljan vaunukuivurin ja kuivaavan siilon hankintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Tuki kuivaamisessa tarvittavaan lämmöntuotanto- tai puhallinjärjestelmään myönnetään 16 §:n mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Varasto</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää maataloustuotannossa välttämättömään tuote-, tuotantopanos- tai tarvikevaraston rakentamisinvestointiin taikka maatalouskoneiden säilytykseen käytettävän varaston rakentamisinvestointiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Myyntikunnostus</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää maataloustuotteiden myyntikunnostamisessa tarvittavaan rakentamisinvestointiin ja koneen tai laitteen hankintaan. Tukea ei kuitenkaan myönnetä poronlihan myyntikunnostukseen liittyviin eikä kananmunanpakkaamojen investointeihin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <intro eId="sec_13__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetun tuen myöntämisen edellytyksenä on, että:</p>
+                        </intro>
+                        <paragraph eId="sec_13__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>myyntikunnostamisessa hyödynnetään pääosin tuen kohteena olevan maatilan raaka-aineita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_13__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tuotteet valmistetaan myytäviksi jälleenmyyjille tai jatkojalostajille; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_13__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tuote on myyntikunnostuksen jälkeen edelleen Euroopan unionin toiminnasta tehdyn sopimuksen liitteessä I tarkoitettu maataloustuote.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Työympäristöä ja tuotantohygieniaa edistävät investoinnit</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää rakentamisinvestointiin tai koneen tai laitteen hankintaan, jonka tarkoituksena on parantaa maatalouden tuotantorakennuksessa työskentelevän henkilön työoloja tai maatilan tuotantohygieniaa. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Ympäristön tilaa ja kestävää tuotantotapaa edistävät investoinnit</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <intro eId="sec_15__subsec_1__intro">
+                            <p>Maatilan investointitukea voidaan myöntää ympäristön tilaa ja kestävää tuotantotapaa edistä-vään investointiin edellyttäen, että investointi edistää ympäristöystävällisemmän tuotantotavan ja teknologian käyttöön ottoa. Investoinnilla on lisäksi oltava myönteinen vaikutus:</p>
+                        </intro>
+                        <paragraph eId="sec_15__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>maan kasvukuntoon;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vesitalouteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kasvinsuojeluaineiden käytön turvallisuuteen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>ravinteiden hyötykäyttöön ja kierrätykseen; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>lannan tehokkaaseen käsittelyyn; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kasvihuonekaasupäästöjen vähenemiseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <intro eId="sec_15__subsec_2__intro">
+                            <p>Jos kyseessä on vesitalousinvestointi, siihen liittyvään suunnitelmaan sisältyvä maatalousmaa on investointituessa tukikelpoinen edellyttäen, että maatalousmaa:</p>
+                        </intro>
+                        <paragraph eId="sec_15__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>on viimeistään 31 päivänä joulukuuta 2022 viljelykelpoista siten, että sen peruskunnostustoimenpiteet on tehty ja alaa voidaan viljellä tavanomaisen sadon tuottamiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>on muodostunut peruslohkon muotoa parantavasta muutoksesta ja joka todetaan hyväksyttäväksi peltolohkorekisterin päivityksen yhteydessä; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    on uutena maatalousmaana tullut tilusjärjestelyn perusteella tuensaajan hallintaan; tilusjärjestelyllä tarkoitetaan eräiden maatalouden pinta-alaperusteisten tukien myöntämisen yleisistä edellytyksistä annetun valtioneuvoston asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2023/77#sec_15">(77/2023) 15 §:n</ref>
+                                     2 momentissa tarkoitettua tilusjärjestelyä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Maatilojen energiainvestoinnit</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää energiantuotantoon, energian säästöön tai energiatehokkuuden parantamiseen liittyviin investointeihin. Energian tuotantoon liittyviin investointeihin tukea voidaan myöntää, jos energialaitoksessa hyödynnetään uusiutuvaa energialähdettä, energia käytetään maatalouden tuotantotoiminnassa ja suunniteltu hanke täyttää EU:n uusiutuvan energian kestävyyskriteerien vaatimukset. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2v20260003" finlex:originalVersion="@20260003" finlex:originalVersionLabel="15.1.2026/3">
+                        <content>
+                            <p>Tukea voidaan myöntää lisäksi sellaisiin biokaasuntuotantoon liittyviin investointeihin, joista tuotetusta energiasta enintään puolet myydään markkinoille. Suunnitellun hankkeen on täytettävä EU:n uusiutuvan energian kestävyyskriteerien vaatimukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Eläinten hyvinvointia ja bioturvallisuutta edistävät investoinnit</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Maatilan investointitukea voidaan myöntää eläinten hyvinvointia edistävään rakentamisinvestointiin ja koneen ja laitteen hankintaan edellyttäen, että investointi parantaa jo olemassa olevaa tuotantorakennusta eikä lisää olemassa olevaa tuotantokapasiteettia. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2">
+                        <content>
+                            <p>Bioturvallisuutta edistävät investoinnit voivat kohdistua olemassa olevan tuotantorakennuksen bioturvallisuuden parantamiseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Maatilan investointituen enimmäismäärä ja tuen muoto</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Avustuksen ja korkotuen enimmäismäärät ovat liitteessä. Hakemuksen vireille tullessa enintään 40-vuotiaan viljelijän ollessa hakijana myönnettävän avustuksen enimmäismäärää voidaan korottaa 10 prosenttiyksikköä edellyttäen, että viljelijän tilanpidon aloittamisesta hakemuksen vireille tullessa on enintään seitsemän vuotta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2v20261160" finlex:originalVersion="@20261160" finlex:originalVersionLabel="10.12.2026/1160">
+                        <content>
+                            <p>Suunnitelmaan sisältyvän investointituen enimmäismäärä maatilaa kohden on 1 500 000 euroa kolmen
+verovuoden aikana, josta enintään 1 400 000 euroa voi kohdistua 3 §:n 1 kohdassa tarkoitettuihin
+investointeihin.</p>
+                        </content>
+                    </subsection>
+                    <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                A:lla 
+                                <ref href="/akn/fi/act/statute/2026/1160">1160/2026</ref>
+                                 muutettu 2 momentti tulee voimaan
+16.1.2027. Aiempi sanamuoto kuuluu:
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <subsection eId="sec_18__subsec_2">
+                        <content>
+                            <p>Suunnitelmaan sisältyvän investointituen enimmäismäärä maatilaa kohden on 1 500 000 euroa kolmen verovuoden aikana, josta enintään 1 200 000 euroa voi kohdistua 3 §:n 1 kohdassa tarkoitettuihin investointeihin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_3">
+                        <content>
+                            <p>Investointituen avustus myönnetään Euroopan unionin osaksi rahoittamana suunnitelman varoista yhdessä vastaavien kansallisten varojen kanssa tai kokonaan kansallisista varoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Valtiontakaukseen sisältyvän tuen enimmäismäärä</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Edellä 4–8, 10 ja 16 §:ssä tarkoitettua investointia varten otetulle lainalle voidaan myöntää valtiontakaus. Valtiontakauksen enimmäismäärä investointia kohden on 800 000 euroa. Valtiontakaus voi koskea enintään 80 prosenttia takauksen kohteena olevan lainan määrästä koko laina-aikana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20" finlex:entryIntoForce="true" finlex:vsId="266/2023">
+                    <num>20 §</num>
+                    <heading eId="sec_20__heading">Voimaantulo</heading>
+                    <subsection eId="sec_20__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 6 päivänä maaliskuuta 2023.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan maatilan investointituen kohdentamisesta annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/241">(241/2015)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_3">
+                        <content>
+                            <p>Tätä asetusta sovelletaan investointituen myöntämistä koskevaan hakemukseen, joka on tullut vireille 6 päivänä maaliskuuta 2023 tai sen jälkeen. Tämän asetuksen voimaan tullessa voimassa olleita säännöksiä sovelletaan tukiin, jotka on myönnetty ennen tämän asetuksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading finlex:originalVersion="@20240098" finlex:originalVersionLabel="29.2.2024/98">
+                        Liite 
+                        <ref href="#entryIntoForce_20240098">(29.2.2024/98)</ref>
+                    </heading>
+                    <content>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>
+                                        <i>Tukikohde</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>
+                                        <i>Korkotukilainan määrä hyväksyttävistä kustannuksista, prosenttia</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>
+                                        <i>Korkotuen määrä hyväksyttävistä kustannuksista, prosenttia</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>
+                                        <i>Avustuksen määrä hyväksyttävistä kustannuksista, prosenttia</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>
+                                        <i>Korotus</i>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Lypsy- ja nautakarjatalous (4 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>35</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Sikatalous (5 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>35</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Lihasiipikarjatalous (6 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>35</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Lammas- ja vuohitalous (7 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>35</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Hevostalous (8 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>35</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Mehiläistalous (9 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Kasvihuonetuotanto (10 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Kuivaamo (11 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Varasto (12 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Myyntikunnostus (13 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>5</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p>*)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Työympäristöä ja tuotantohygieniaa edistävät investoinnit (14 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>25 </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Ympäristön tilaa ja kestävää tuotantotapaa edistävät investoinnit (15 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>40</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>Maatilojen energiainvestoinnit (16 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>- biokaasuntuotantoon liittyvät investoinnit</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>50</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-36">
+                                    <p>- muut maatilojen energiainvestoinnit</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-16">
+                                    <p>40</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-36">
+                                    <p>Eläinten hyvinvointia ja bioturvallisuutta edistävät investoinnit (17 §)</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-16">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-16">
+                                    <p>40</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-16">
+                                    <p/>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>* Asetuksen 18 §:n 1 momentissa tarkoitettu viljelijä. </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Liitteen 
+                            <ref href="/akn/fi/act/statute/2024/98">(98/2024)</ref>
+                             sanamuotoa on oikaistu.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240098" name="entryIntoForce">
+                    <heading>29.2.2024/98:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä maaliskuuta 2024.</p>
+                        <p>Asetuksen 3 §:n 2 momentti on voimassa 15 päivään huhtikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260003" name="entryIntoForce">
+                    <heading>15.1.2026/3:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20261160" name="entryIntoForce">
+                    <heading>10.12.2026/1160:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä tammikuuta 2027. Tämän asetuksen voimaan tullessa vireillä
+olleisiin hakemuksiin ja ennen tämän asetuksen voimaantuloa myönnettyyn tukeen sovelletaan tämän
+asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,511 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/812/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/812"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/812/ajantasa"/>
+                    <FRBRdate date="2026-09-04" name="dateIssued"/>
+                    <FRBRdate date="2026-09-10" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="812"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/812/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/812/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/812/ajantasa/2026-09-04/fin"/>
+                    <FRBRdate date="2026-09-04" name="dateIssued"/>
+                    <FRBRdate date="2026-09-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260812"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/812/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/812/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/812/ajantasa/2026-09-04/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2026-09-10" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2026</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-10-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>812/2026</docNumber>
+                <docTitle>Laki digitaalisesta henkilöllisyystodistuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä laissa säädetään Suomen kansalaisen ja Suomessa oleskelevan ulkomaalaisen henkilöllisyyden tai vahvistettujen tietojen osoittamiseen käytettävästä digitaalisesta henkilöllisyystodistuksesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 § </num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan: </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>vahvistetuilla tiedoilla</i>
+                                     viranomaisen sähköisesti varmentamia passilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2006/671#sec_29">(671/2006) 29 §:ssä</ref>
+                                     tarkoitettuun passirekisteriin tai henkilökorttilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/663#sec_31">(663/2016) 31 §:ssä</ref>
+                                     tarkoitettuun henkilökorttirekisteriin sisältyviä henkilötietoja sekä tämän lain 4 §:ssä säädettyjä muita viranomaisen sähköisesti varmentamia henkilötietoja; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>eIDAS-asetuksella</i>
+                                     sähköisestä tunnistamisesta ja sähköisiin transaktioihin liittyvistä luottamuspalveluista sisämarkkinoilla ja direktiivin 1999/93/EY kumoamisesta annettua Euroopan parlamentin ja neuvoston asetusta (EU) N:o 910/2014, sellaisena kuin se on viimeksi muutettuna asetuksella (EU) 2024/1183;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>luottavalla osapuolella</i>
+                                     eIDAS-asetuksen 3 artiklan 6 alakohdassa tarkoitettua luottavaa osapuolta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>käyttäjällä</i>
+                                     luonnollista henkilöä, jolle Digi- ja väestötietovirasto on tarjonnut tässä laissa tarkoitetun hyväksytyn sähköisen attribuuttitodistuksen;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>teknisellä laitteella</i>
+                                     eurooppalaisen digitaalisen identiteetin lompakon käyttäjän mobiilipäätelaitetta tai muuta vastaavaa laitetta, jossa lompakko on otettu käyttöön; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>eurooppalaisella digitaalisen identiteetin lompakolla</i>
+                                     eIDAS-asetuksen 3 artiklan 42 alakohdassa tarkoitettua eurooppalaista digitaalisen identiteetin lompakkoa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>hyväksytyllä sähköisellä attribuuttitodistuksella</i>
+                                     eIDAS-asetuksen 3 artiklan 45 alakohdassa tarkoitettua hyväksyttyä sähköistä attribuuttitodistusta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>hyväksytyllä luottamuspalvelun tarjoajalla</i>
+                                     eIDAS-asetuksen 3 artiklan 20 alakohdassa tarkoitettua hyväksyttyä luottamuspalvelun tarjoajaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>digitaalisen henkilöllisyystodistuksen perusteena olevalla asiakirjalla</i>
+                                     passilain 3, 3 c ja 4 §:ssä tarkoitettu passia sekä henkilökorttilain 2 §:n 1 momentissa, 14 ja 15 a §:ssä sekä 17 §:n 3 momentissa tarkoitettua henkilökorttia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>ikätodisteella</i>
+                                     vahvistetuista tiedoista johdettua attribuuttitodistusta tai vastaavaa todistusta, jolla käyttäjä voi vahvistaa luottavalle osapuolelle kuulumisensa tiettyyn ikäryhmään.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 § </num>
+                    <heading eId="sec_3__heading">Digitaalinen henkilöllisyystodistus </heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Digitaalisella henkilöllisyystodistuksella käyttäjä voi osoittaa henkilöllisyytensä tai vahvistettuja tietojaan vastaavalla tavalla kuin sen perusteena olevalla passilla tai henkilökortilla. Digitaalisen henkilöllisyystodistuksen voi saada hyväksyttynä sähköisenä attribuuttitodistuksena käyttäjän eurooppalaiseen digitaalisen identiteetin lompakkoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Digitaalinen henkilöllisyystodistus ei ole matkustusasiakirja. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Digitaalisen henkilöllisyystodistuksen sisältämät tiedot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Digitaalisen henkilöllisyystodistuksen tietojen tulee vastata poliisin passirekisteriin tai henkilökorttirekisteriin talletettuja tietoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Digitaalisen henkilöllisyystodistuksen tietoja ovat seuraavat: </p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>sukunimi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>etunimet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>voimassa olevaan suomalaiseen passiin tai henkilökorttiin merkitty sukupuoli; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>syntymäaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>henkilötunnus; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tieto Suomen kansalaisuudesta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>voimassa olevan suomalaisen passin tai henkilökortin myöntänyt viranomainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>voimassa olevan suomalaisen passin tai henkilökortin myöntämispäivä, viimeinen voimassaolopäivä ja numero; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>passi- tai henkilökorttirekisteriin talletettu kasvokuva. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitettujen tietojen perusteella tarjottu hyväksytty sähköinen attribuuttitodistus voi sisältää myös ikätodisteen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Hyväksytyn sähköisen attribuuttitodistuksen muista tiedoista säädetään eIDAS-asetuksen liitteessä V.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Digitaalisen henkilöllisyystodistuksen käyttöön saamisen edellytykset </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Digitaalisen henkilöllisyystodistuksen voi saada käyttöön Suomen kansalainen sekä Suomessa oleskeleva ulkomaalainen. Henkilöllä on oltava voimassa oleva digitaalisen henkilöllisyystodistuksen perusteena oleva asiakirja sekä käyttöön otettu eurooppalainen digitaalisen identiteetin lompakko.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Digitaalisen henkilöllisyystodistuksen käyttöön saamisen edellytyksenä on, että Digi- ja väestötietovirasto on etälukenut henkilön digitaalisen henkilöllisyyden perusteena olevan asiakirjan teknisen osan tiedot ja ne vastaavat henkilön eurooppalaisessa digitaalisen identiteetin lompakossa olevia luonnollisen henkilön tunnistetietoja. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Digitaalisen henkilöllisyystodistuksen voimassaolo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Digitaalinen henkilöllisyystodistus voi olla voimassa yhtä kauan kuin digitaalisen henkilöllisyyden perusteena oleva asiakirja on voimassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos digitaalisen henkilöllisyystodistuksen perusteena oleva asiakirja peruutetaan sillä perusteella, että asiakirjan haltija on ilmoittanut sen kadonneeksi tai anastetuksi, jatkuu oikeus digitaaliseen henkilöllisyystodistukseen 30 vuorokautta sen perusteena olevan asiakirjan peruuttamisen jälkeen, jollei 12 §:stä muuta johdu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Digitaalinen henkilöllisyystodistus voi olla hyväksyttynä sähköisenä attribuuttitodistuksena käytössä samanaikaisesti kahdella erillisellä teknisellä laitteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Digitaalisen henkilöllisyystodistuksen hyväksytyn sähköisen attribuuttitodistuksen voimassaoloajasta päättää Digi- ja väestötietovirasto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 § </num>
+                    <heading eId="sec_7__heading">Toimivaltaiset viranomaiset, viranomaisen tehtävät ja tietojen käsittely </heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Myöntäessään digitaalisen henkilöllisyystodistuksen perusteena olevan asiakirjan, poliisi tai muu toimivaltainen viranomainen myöntää samalla oikeuden saada käyttöön digitaalinen henkilöllisyystodistus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Poliisi luovuttaa 4 §:n 2 momentissa tarkoitetut tiedot Digi- ja väestötietovirastolle hyväksytyn sähköisen attribuuttitodistuksen tarjoamista varten. Ennen tietojen luovuttamista poliisin tulee varmistaa tietojen oikeellisuus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Digi- ja väestötietoviraston tulee tarjota hyväksytty sähköinen attribuuttitodistus noudattaen eIDAS-asetusta. Lisäksi Digi- ja väestötietoviraston tulee tarjota hyväksytyn sähköisen attribuuttitodistuksen tietojen aitouden ja eheyden varmistamiseen tarpeelliset varmenteet ja leimata tiedot hyväksytyllä sähköisellä leimalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Digi- ja väestötietoviraston tulee käsitellä poliisin luovuttamia 4 §:n 2 momentissa tarkoitettuja tietoja Suomessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Rekisteri digitaalisista henkilöllisyystodistuksista </heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tässä laissa säädettyjen tehtävien suorittamiseksi poliisi pitää rekisteriä digitaalisista henkilöllisyystodistuksista. Rekisteri sisältää 4 §:n 2 momentissa tarkoitetut tiedot niiden henkilöiden osalta, jotka ovat ottaneet digitaalisen henkilöllisyystodistuksen käyttöönsä. Lisäksi rekisteri sisältää tiedot digitaalisista henkilöllisyystodistuksista ja niiden käsittelystä poliisissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Rekisterin tietojen käytöstä säädetään henkilötietojen käsittelystä poliisitoimessa annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/616#sec_11">(616/2019) 11–15 §:ssä</ref>. Rekisterin tietojen luovuttamisesta ja poistamisesta säädetään mainitun lain 4 luvussa ja 38 §:ssä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 § </num>
+                    <heading eId="sec_9__heading">Rekisteri hyväksytyistä sähköisistä attribuuttitodistuksista</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Digi- ja väestötietovirasto pitää tässä laissa säädettyjen tehtävien hoitamiseksi rekisteriä digitaalisen henkilöllisyystodistuksen hyväksytyistä sähköisistä attribuuttitodistuksista ja eurooppalaisista digitaalisen identiteetin lompakoista, joihin hyväksytty sähköinen attribuuttitodistus on otettu käyttöön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Poliisin toimivalta peruuttaa oikeus digitaaliseen henkilöllisyystodistukseen </heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Poliisi peruuttaa 7 §:n 1 momentissa tarkoitetun oikeuden digitaaliseen henkilöllisyystodistukseen, jos digitaalista henkilöllisyystodistusta käyttää joku muu kuin sen käyttäjä, tai sen käytön turvallisuus on muutoin vakavasti vaarantunut. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Poliisin on ilmoitettava 1 momentin nojalla tehdystä peruuttamisesta Digi- ja väestötietovirastolle viipymättä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Peruutettua oikeutta digitaaliseen henkilöllisyystodistukseen ei voi saattaa uudelleen voimaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Hyväksytyn sähköisen attribuuttitodistuksen peruuttaminen </heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Digi- ja väestötietovirasto peruuttaa hyväksytyn sähköisen attribuuttitodistuksen, jos sitä käyttää joku muu kuin sen käyttäjä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Digi- ja väestötietovirasto peruuttaa hyväksytyn sähköisen attribuuttitodistuksen, jos poliisi on peruuttanut 10 §:n 1 momentin nojalla oikeuden digitaaliseen henkilöllisyystodistukseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Digi- ja väestötietovirasto peruuttaa hyväksytyn sähköisen attribuuttitodistuksen, jos siinä on ilmeinen virheellisyys. Digi- ja väestötietoviraston tulee tarjota käyttäjälle viipymättä uusi hyväksytty sähköinen attribuuttitodistus ilmeisen virheellisyyden johdosta tehdyn peruuttamisen jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_4">
+                        <content>
+                            <p>Peruutettua hyväksyttyä sähköistä attribuuttitodistusta ei voi saattaa uudelleen voimaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Raukeaminen</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <intro eId="sec_12__subsec_1__intro">
+                            <p>Digitaalinen henkilöllisyystodistus ja siihen liittyvät hyväksytyt sähköiset attribuuttitodistukset raukeavat ilman erillistä päätöstä, kun: </p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>henkilölle luovutetaan uusi digitaalisen henkilöllisyystodistuksen perusteena oleva asiakirja, jota on käytetty 5 §:n 2 momentissa tarkoitettuun tietojen etälukemiseen; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>digitaalisen henkilöllisyystodistuksen perusteena oleva asiakirja peruutetaan muusta kuin 6 §:n 2 momentissa tarkoitetusta syystä; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>digitaalisen henkilöllisyystodistuksen ja eurooppalaiseen digitaalisen identiteetin lompakkoon myönnetyt luonnollisen henkilön tunnistetiedot eivät vastaa toisiaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käyttäjä peruuttaa eurooppalaisen digitaalisen identiteetin lompakon voimassaolon. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Digi- ja väestötietoviraston on muissa kuin 1 momentin 4 kohdassa tarkoitetuissa tilanteissa viipymättä annettava käyttäjälle tieto hyväksytyn sähköisen attribuuttitodistuksen raukeamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Hallintolain menettelysäännöksistä poikkeaminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>
+                                Poiketen siitä, mitä hallintolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>
+                                 säädetään, tämän lain 7 §:n 1 momentissa tarkoitetusta oikeuden myöntämisestä digitaaliseen henkilöllisyystodistukseen ei anneta hallintopäätöstä tai valitusosoitusta taikka ilmoitusta valituskiellosta. 
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Poiketen siitä, mitä hallintolaissa säädetään, tämän lain 11 §:n 2 momentin nojalla tehdystä hyväksytyn sähköisen attribuuttitodistuksen peruuttamisesta ei anneta hallintopäätöstä tai valitusosoitusta taikka ilmoitusta valituskiellosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 § </num>
+                    <heading eId="sec_14__heading">Valituskielto ja muutoksenhaku </heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Edellä 12 §:ssä tarkoitetuissa tilanteissa, joissa kyse on digitaalisen henkilöllisyystodistuksen ja siihen liittyvien hyväksyttyjen sähköisten attribuuttitodistusten raukeamisesta, ei saa hakea muutosta valittamalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Edellä 13 §:ssä tarkoitettuihin ratkaisuihin ei saa hakea muutosta valittamalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_3">
+                        <content>
+                            <p>
+                                Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15" finlex:entryIntoForce="true" finlex:vsId="812/2026">
+                    <num>15 § </num>
+                    <heading eId="sec_15__heading">Voimaantulo</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä lokakuuta 2026.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Viranomaisten on saatettava toimintansa tämän lain mukaiseksi viimeistään 24 päivänä joulukuuta 2026.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/17">HE 17/2026</ref>
+                        </p>
+                        <p>HaVM 15/2026</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+112/2026">EV 112/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

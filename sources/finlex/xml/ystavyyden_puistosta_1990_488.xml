@@ -1,0 +1,388 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/488/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/488"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/488/ajantasa"/>
+                    <FRBRdate date="1990-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="488"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/488/fin@20250183/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/488/fin@20250183"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/488/ajantasa/2025-04-25/fin"/>
+                    <FRBRdate date="1990-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="2025-04-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250183"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/488/fin@20250183/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/488/fin@20250183.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/488/ajantasa/2025-04-25/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1990</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1990-07-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/534">534/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-06-01">1.6.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 7–9 §, muutt. 2 ja 5 §:ää, lis. 6 a ja 6 b §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/183">183/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-06-01">1.6.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 6 §; muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1990/489">489/1990</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2023/534/fin@">
+                        <finlex:datePublished date="2023-07-07">7.7.2023</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20230534_1.pdf">534/2023</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2023/534/swe@">
+                        <finlex:datePublished date="2023-07-07">7.7.2023</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20230534_1.pdf">534/2023</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2023/534/fin@">
+                        <finlex:datePublished date="2023-07-07">7.7.2023</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20230534_1.pdf">534/2023</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>488/1990</docNumber>
+                <docTitle>Laki Ystävyyden puistosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään: </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ystävyyden puiston perustamistarkoitus </heading>
+                    <subsection eId="sec_1__subsec_1v20250183" finlex:originalVersion="@20250183" finlex:originalVersionLabel="25.4.2025/183">
+                        <content>
+                            <p>Kainuun metsä- ja suoerämaiden, järvi- ja harjuluonnon sekä metsäpeuran elinympäristön suojelemiseksi sekä ympäristöntutkimusta varten on Ystävyyden puisto valtion omistamilla alueilla Kuhmon kaupungissa ja Suomussalmen kunnassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Ystävyyden puistoon, jonka pinta-ala on noin 22 050 hehtaaria, kuuluvat 2–4 §:ssä mainitut luonnonsuojelualueet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Uusien luonnonsuojelualueiden perustaminen </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__introv20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                            <p>
+                                Ystävyyden puistoon kuuluviksi vuoden 1923 luonnonsuojelulain 
+                                <ref href="/akn/fi/act/statute/1923/71">(71/1923)</ref>
+                                 mukaisiksi suojelualueiksi muodostetaan Kuhmon kaupunkiin:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Elimyssalon luonnonsuojelualue, jonka pinta-ala on noin 7 050 ha;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Lentuan luonnonsuojelualue, jonka pinta-ala on noin 5 100 ha; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Ison-Palosen ja Maariansärkkien luonnonsuojelualue, jonka pinta-ala on noin 3 600 ha.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Luonnonsuojelualueiden liittäminen Ystävyyden puistoon </heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Ystävyyden puistoon kuuluvat 2 §:ssä tarkoitettujen luonnonsuojelualueiden lisäksi seuraavat aikaisemmin muodostetut luonnonsuojelualueet:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    eräiden uusien luonnonsuojelualueiden perustamisesta valtionmaille annetulla lailla 
+                                    <ref href="/akn/fi/act/statute/1956/634">(634/56)</ref>
+                                     Kuhmon kaupunkiin perustettu Ulvinsalon luonnonpuisto; ja
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    eräiden valtion omistamien alueiden muodostamisesta soidensuojelualueiksi annetulla lailla 
+                                    <ref href="/akn/fi/act/statute-consolidated/1988/851">(851/88)</ref>
+                                     Kuhmon kaupunkiin ja Suomussalmen kuntaan perustettu Juortanansalon-Lapinsuon soidensuojelualue.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Näiden luonnonsuojelualueiden rauhoituksesta on voimassa, mitä niistä on erikseen säädetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Ystävyyden puistoon liitettävän luonnonsuojelualueen laajentaminen </heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Eräiden valtion omistamien alueiden muodostamisesta soidensuojelualueeksi annetulla lailla muodostettuun Juortanansalon-Lapinsuon soidensuojelualueeseen liitetään valtion Kuhmon kaupungissa omistama alue, jonka pinta-ala on noin 1 100 hehtaaria.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Juortanansalon-Lapinsuon soidensuojelualueen laajennusosassa on voimassa, mitä eräiden valtion omistamien alueiden muodostamisesta soidensuojelualueiksi annetun lain 2–4 §:ssä on säädetty soidensuojelualueen rajojen merkitsemisestä, valvontaviranomaisen haltuunotto-oikeudesta ja soidensuojelualueen rajojen sisällä olevan alueen liittämisestä soidensuojelualueeseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Soidensuojelualueen laajennusalueen rauhoitussäännöksistä on voimassa, mitä Juortanansalon-Lapinsuon soidensuojelualueen rauhoituksesta on erikseen säädetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Luonnonsuojelualueen rajat </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Elimyssalon luonnonsuojelualueen, Lentuan luonnonsuojelualueen sekä Ison-Palosen ja Maariansärkkien luonnonsuojelualueen rajat on merkitty punaisella katkoviivalla tämän lain liitteinä 1, 2 ja 3 oleviin karttoihin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Juortanansalon-Lapinsuon soidensuojelualueeseen liitettävän alueen rajat on merkitty punaisella katkoviivalla tämän lain liitteenä 4 olevaan karttaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3v20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                        <content>
+                            <p>
+                                <i>
+                                    3 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20230534">23.3.2023/534</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Ystävyyden puiston luonnonsuojelualueiden rajat on lisäksi merkittävä maastoon siten kuin ympäristöministeriö määrää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20250183" finlex:originalVersion="@20250183" finlex:originalVersionLabel="25.4.2025/183">
+                    <num>6 §</num>
+                    <content>
+                        <p>
+                            6 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20250183">25.4.2025/183</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_6av20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                    <num>6 a §</num>
+                    <heading eId="sec_6av20230534__headingv20230534">Rauhoitussäännökset</heading>
+                    <subsection eId="sec_6av20230534__subsec_1v20230534">
+                        <content>
+                            <p>
+                                Mitä luonnonsuojelulain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/9#sec_49">(9/2023) 49 §:ssä</ref>
+                                 säädetään kielletyistä toiminnoista sekä 50 ja 51 §:ssä rauhoitussäännöksiä koskevista poikkeuksista, sovelletaan myös tämän lain 2 §:ssä tarkoitetuilla luonnonsuojelualueilla.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6av20230534__subsec_2v20230534">
+                        <intro eId="sec_6av20230534__subsec_2v20230534__introv20230534">
+                            <p>
+                                Sen estämättä mitä luonnonsuojelulain 49 §:n 1 momentin 5 kohdassa säädetään, niillä, joiden kotikuntaan luonnonsuojelualue sijoittuu, on oikeus kotikuntansa alueella metsästyslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1993/615">(615/1993)</ref>
+                                 mukaisesti metsästää:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_6av20230534__subsec_2v20230534__para_1v20230534">
+                            <num>1)</num>
+                            <content>
+                                <p>Palosen ja Maariansärkkien luonnonsuojelualueella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6av20230534__subsec_2v20230534__para_2v20230534">
+                            <num>2)</num>
+                            <content>
+                                <p>Lentuan luonnonsuojelualueella lukuun ottamatta alueella sijaitsevia saaria; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6av20230534__subsec_2v20230534__para_3v20230534">
+                            <num>3)</num>
+                            <content>
+                                <p>hirveä ja pienriistaa Elimyssalon luonnonsuojelualueella lukuun ottamatta Elimysjärven aluetta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6av20230534__subsec_3v20230534">
+                        <content>
+                            <p>Metsähallitus voi antaa luonnonsuojelulain 52 §:n 5 momentin mukaisesti luvan malminetsintään luonnonsuojelualueella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6bv20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                    <num>6 b §</num>
+                    <heading eId="sec_6bv20230534__headingv20230534">Viittaussäännös</heading>
+                    <subsection eId="sec_6bv20230534__subsec_1v20230534">
+                        <content>
+                            <p>Mitä luonnonsuojelulain 55 §:n 3 momentissa säädetään eräiden oikeuksien turvaamisesta, 56 §:ssä liikkumisen rajoittamisesta, 57 §:ssä luonnonsuojelualueen hoito- ja käyttösuunnitelmasta, 58 §:ssä järjestyssäännöstä valtion luonnonsuojelualueella, 59 §:ssä luonnonsuojelualueen rajojen määräämisestä ja merkitsemisestä, 60 §:ssä alueen liittämisestä valtion luonnonsuojelualueeseen sekä 133 §:ssä haltuunotto-oikeudesta, sovelletaan myös tämän lain 2 §:ssä tarkoitetuilla luonnonsuojelualueilla. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                    <num>7 §</num>
+                    <content>
+                        <p>
+                            7 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20230534">23.3.2023/534</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_8v20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                    <num>8 §</num>
+                    <content>
+                        <p>
+                            8 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20230534">23.3.2023/534</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_9v20230534" finlex:originalVersion="@20230534" finlex:originalVersionLabel="23.3.2023/534">
+                    <num>9 §</num>
+                    <content>
+                        <p>
+                            9 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20230534">23.3.2023/534</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="488/1990">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo </heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 1990.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Hallituksen esitys 204/89</p>
+                        <p>Laki- ja talousvaliok. miet. 8/90</p>
+                        <p>Suuren valiok. miet. 35/90</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>LIITE 1 ELIMYSSALON LUONNONSUOJELUALUE </p>
+                        <block name="image">
+                            <img alt="" height="838" src="media/0200.gif" width="600"/>
+                            <span class="caption">Kuhmo 4431 05, 06, 08, 09</span>
+                        </block>
+                        <p>LIITE 2 LENTUAN LUONNONSUOJELUALUE </p>
+                        <block name="image">
+                            <img alt="" height="838" src="media/0201.gif" width="600"/>
+                            <span class="caption">Kuhmo 4413 06, 09, 12, 4414 04, 07</span>
+                        </block>
+                        <p>LIITE 3 ISON-PALOSEN JA MAARIANSÄRKKIEN LUONNONSUOJELUALUE </p>
+                        <block name="image">
+                            <img alt="" height="838" src="media/0202.gif" width="600"/>
+                            <span class="caption">Kuhmo 4432 01, 04</span>
+                        </block>
+                        <p>LIITE 4 JUORTANANSALON-LAPINSUON LUONNONSUOJELUALUEESEEN LIITETTÄVÄ ALUE</p>
+                        <block name="image">
+                            <img alt="" height="838" src="media/0203.gif" width="600"/>
+                            <span class="caption">Kuhmo 4423 11, 4441 02</span>
+                        </block>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20230534" name="entryIntoForce">
+                    <heading>23.3.2023/534:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 2023.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/270">HE 270/2022</ref>, YmVM 23/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+329/2022">EV 329/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250183" name="entryIntoForce">
+                    <heading>25.4.2025/183:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 2025.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/203">HE 203/2024</ref>, YmVM 5/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+32/2025">EV 32/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

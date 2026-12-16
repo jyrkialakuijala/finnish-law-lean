@@ -1,0 +1,102 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/907/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/907"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/907/ajantasa"/>
+                    <FRBRdate date="1987-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="907"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/907/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/907/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/907/ajantasa//fin"/>
+                    <FRBRdate date="1987-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="1987-11-06" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19870907"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1987/907/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1987/907/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1987/907/ajantasa//fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1987</finlex:documentYear>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/908">908/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>907/1987</docNumber>
+                <docTitle>Laki Tanskan, Islannin, Norjan ja Ruotsin kanssa tulo- ja varallisuusveroja koskevan kaksinkertaisen verotuksen välttämiseksi tehdyn sopimuksen eräiden määräysten hyväksymisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Helsingissä 18 päivänä helmikuuta 1987 Tanskan, Suomen, Islannin, Norjan ja Ruotsin välillä tulo- ja varallisuusveroja koskevan kaksinkertaisen verotuksen välttämiseksi tehdyn sopimuksen määräykset ovat, mikäli ne kuuluvat lainsäädännön alaan, voimassa niin kuin niistä on sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tarkempia säännöksiä tämän lain täytäntöönpanosta annetaan tarvittaessa asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Hallituksen esitys 34/87</p>
+                        <p>Ulkoasiaivaliok. miet. 13/87</p>
+                        <p>Suuren valiok. miet. 28/87</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

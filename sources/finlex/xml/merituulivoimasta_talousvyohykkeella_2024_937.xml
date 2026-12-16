@@ -1,0 +1,950 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/937/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/937"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/937/ajantasa"/>
+                    <FRBRdate date="2024-12-19" name="dateIssued"/>
+                    <FRBRdate date="2024-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="937"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/937/fin@20251147/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/937/fin@20251147"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/937/ajantasa/2025-12-05/fin"/>
+                    <FRBRdate date="2024-12-19" name="dateIssued"/>
+                    <FRBRdate date="2025-12-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251147"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/937/fin@20251147/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/937/fin@20251147.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/937/ajantasa/2025-12-05/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2024-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2024</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1147">1147/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 8 §; muutt. 7 ja 11 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>937/2024</docNumber>
+                <docTitle>Laki merituulivoimasta talousvyöhykkeellä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään: </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>
+                                    Tätä lakia sovelletaan tuulienergian hyödyntämiseen ja siihen tähtäävään tutkimukseen Suomen talousvyöhykkeellä. Tuulienergian hyödyntämiseen liittyvien kaapeleiden ja putkien asentamiseen ja käyttöön ja niihin liittyvään, 2 §:ssä tarkoitetun talousvyöhykkeen merituulivoima-alueen ulkopuolella tapahtuvaan tutkimukseen sovelletaan kuitenkin Suomen talousvyöhykkeestä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/1058">(1058/2004)</ref>, jäljempänä 
+                                    <i>talousvyöhykelaki</i>, 6 §:ää.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Kilpailutus</heading>
+                    <section eId="chp_2__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_2__sec_2__heading">Talousvyöhykkeen merituulivoima-alue</heading>
+                        <subsection eId="chp_2__sec_2__subsec_1">
+                            <content>
+                                <p>
+                                    Valtioneuvosto voi tehdä päätöksen Suomen talousvyöhykkeellä sijaitsevan alueen osoittamisesta tuulienergian hyödyntämistä koskevaan käyttöön (<i>talousvyöhykkeen merituulivoima-alue</i>), sen kilpailuttamisesta ja alueen hyödyntämistä koskevista ehdoista. Talousvyöhykkeen merituulivoima-alueen valinnassa on otettava huomioon yhteiskunnan kokonaisetu.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3__heading">Tuulienergian hyödyntämisoikeus</heading>
+                        <subsection eId="chp_2__sec_3__subsec_1">
+                            <content>
+                                <p>
+                                    Oikeus hyödyntää talousvyöhykkeen tuulienergiaa ja tehdä siihen tähtäävää tutkimusta edellyttää valtioneuvoston lupaa (<i>hyödyntämislupa</i>). Oikeus hakea hyödyntämislupaa ratkaistaan kilpailutuksella.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Kilpailutuksen järjestäminen</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Talousvyöhykkeen merituulivoima-alueen kilpailutuksen järjestää Energiavirasto. Kilpailutus tulee järjestää tasapuolisella ja syrjimättömällä tavalla. Energiaviraston tulee tiedottaa määräajoista ja muista seikoista, joilla on olennaista merkitystä kilpailutuksessa ja tarjousten tekemisessä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Tarkempia säännöksiä kilpailutuksen järjestämisestä voidaan antaa valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Kilpailutusmenettely</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Kilpailutusmenettelyssä Energiavirasto määrittää kilpailutuksen voittajan ja toiseksi sijoittuvan vertaamalla tarjousten hinta-laatusuhdetta siten, että tarjoajat saavat pisteitä sekä tarjoamastaan hyödyntämismaksusta että laadullisista tekijöistä. Laadulliset tekijät voivat koskea tarjoajan taloudellista tilaa, kokemusta, osaamista ja muuta kykyä edistää hanketta, hankkeen ympäristövaikutuksia, hankkeen hyväksyttävyyden edistämistä, energiajärjestelmän joustavuuden edistämistä, turvallisuutta sekä Euroopan unionin lainsäädännössä edellytettäviä seikkoja.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <intro eId="chp_2__sec_5__subsec_2__intro">
+                                <p>Jos samanaikaisesti järjestetään yhtä useamman talousvyöhykkeen merituulivoima-alueen kilpailutus, yhteisö, yritys tai niiden ryhmittymä voi voittaa:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>vain yhden kilpailutuksen, jos yhteisöllä, yrityksellä tai sen konserniyrityksellä, tai tarjoajan ollessa ryhmittymä, sen muodostavilla yhteisöillä, yrityksillä tai niiden konserniyrityksillä, on yksin tai yhdessä kaksi hyödyntämislupaa sellaisille talousvyöhykkeen merituulivoima-alueille, joilla ei ole otettu tuulivoimapuistoa suunniteltuun käyttöönsä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>korkeintaan kaksi kilpailutusta, jos yhteisöllä, yrityksellä tai sen konserniyrityksellä, tai tarjoajan ollessa ryhmittymä, sen muodostavilla yhteisöillä, yrityksillä tai niiden konserniyrityksillä, on yksi hyödyntämislupa sellaiselle talousvyöhykkeen merituulivoima-alueelle, jolla ei ole otettu tuulivoimapuistoa suunniteltuun käyttöönsä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_3">
+                            <intro eId="chp_2__sec_5__subsec_3__intro">
+                                <p>Valtioneuvoston asetuksella voidaan:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>säätää esivalintakriteereistä, joilla pisteytettävien tarjousten määrää karsitaan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>säätää tarjottavalle hyödyntämismaksulle minimitaso, jonka alittavalla tarjouksella ei voi voittaa kilpailutusta tai sijoittua siinä toiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>antaa tarkempia säännöksiä kilpailutusmenettelystä, tarjousten arvioinnista, tarjottavasta hyödyntämismaksusta ja valintakriteereistä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>säätää voittajan ja toiseksi sijoittuvan ratkaisutavasta tasatilanteessa.</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_5">
+                                <content>
+                                    <p>Energiaviraston on tehtävä kilpailutuksen tuloksesta kirjallinen päätös.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Tarjous</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Kilpailutukseen osallistumiseksi on toimitettava tarjous Energiavirastolle sähköisesti viimeistään Energiaviraston ilmoittamana määräpäivänä ja sen ilmoittamalla tavalla. Tarjous koostuu tarjotusta hyödyntämismaksusta, laadullisten tekijöiden arvioinnissa tarvittavista tiedoista sekä muista osallistujaa ja sen toimintaa koskevista tiedoista, jotka ovat tarpeen tarjousten arvioinnissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Tarjoaja ei määräpäivän jälkeen saa muuttaa tarjoustaan oma-aloitteisesti eikä peruuttaa tarjoustaan. Jos samanaikaisesti järjestetään yhtä useamman talousvyöhykkeen merituulivoima-alueen kilpailutus ja tarjoaja osallistuu useamman alueen kilpailutukseen kuin tarjoaja 5 §:n 2 momentin rajauksen mukaan voisi voittaa, tarjouksessa on ilmoitettava alueiden ensisijaisuusjärjestys.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_3">
+                            <content>
+                                <p>Tarjouksesta ja sen sisällöstä voidaan antaa tarkempia säännöksiä valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Kilpailutukseen osallistuminen</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1v20251147" finlex:originalVersion="@20251147" finlex:originalVersionLabel="5.12.2025/1147">
+                            <content>
+                                <p>Oikeus osallistua kilpailutukseen on yrityksellä, yhteisöllä ja niiden ryhmittymällä. Osallistujalla on oltava riittävä osaaminen, kokemus, luotettavuus ja taloudelliset valmiudet merituulivoimahankkeen edistämiseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Oikeutta osallistua kilpailutukseen yksin tai osana ryhmittymää ei ole, jos yhteisöllä, yrityksellä tai sen konserniyrityksellä on yksin tai yhdessä vähintään kolme hyödyntämislupaa sellaisille talousvyöhykkeen merituulivoima-alueille, joilla ei ole otettu tuulivoimapuistoa suunniteltuun käyttöönsä, tai jos yhteisö, yritys tai sen konserniyritys on aiemmin voittanut kilpailutuksen, joka koskee suurimmalta osaltaan kilpailutettavana olevaa talousvyöhykkeen merituulivoima-aluetta, mutta ei ole ottanut alueella tuulivoimapuistoa suunniteltuun käyttöönsä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <intro eId="chp_2__sec_7__subsec_3__intro">
+                                <p>Kilpailutuksen osallistujat eivät saa tehdä kilpailutukseen liittyvää kiellettyä yhteistyötä. Kiellettynä yhteistyönä pidetään:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tarjousten sisältöä koskevien sopimusten tekemistä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tarjousten sisältöä koskevaa tietojen vaihtoa kilpailutuksen aikana tai ennen sitä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>muuta osallistujien välistä toimintaa, jonka tarkoituksena on vaikuttaa kilpailutuksen kulkuun ja lopputulokseen, kuin 1 ja 2 kohdassa tarkoitettua toimintaa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_4">
+                            <content>
+                                <p>Tarkempia säännöksiä kilpailutukseen osallistumisen edellytyksistä ja osallistujalta edellytettävistä valmiuksista voidaan antaa valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8v20251147" finlex:originalVersion="@20251147" finlex:originalVersionLabel="5.12.2025/1147">
+                        <num>8 §</num>
+                        <content>
+                            <p>
+                                8 § on kumottu L:lla 
+                                <ref href="#entryIntoForce_20251147">5.12.2025/1147</ref>.
+                            </p>
+                        </content>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Osallistumisvakuus</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Kilpailutuksen osallistujan on viimeistään 6 §:n 1 momentissa tarkoitettuna määräpäivänä annettava Energiaviraston hyväksi osallistumisvakuus. Vakuuden määrän on oltava riittävä varmistamaan osallistujan sitoutuminen hankkeen edistämiseen. Jos osallistuja ei ole asettanut vakuutta viimeistään määräpäivänä, Energiaviraston on jätettävä osallistujan tarjous huomiotta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Vakuudeksi hyväksytään omavelkainen takaus, pantattu talletus taikka vakuus, jonka Energiavirasto saa käyttöönsä vaatimuksen nojalla. Vakuuden antajan on oltava sellainen luotto- tai vakuutuslaitos tai muu ammattimainen rahoituslaitos, jolla on kotipaikka Euroopan talousalueeseen kuuluvassa valtiossa. Vakuuden tulee olla voimassa 12 kuukautta 6 §:n 1 momentissa tarkoitetusta määräpäivästä. Kilpailutuksen voittajan vakuuden tulee kuitenkin olla voimassa siihen asti, että 18 §:ssä tarkoitettu edistämisvakuus on asetettu. Jos vakuuden voimassaoloa jatketaan, uusiminen on tehtävä hyvissä ajoin ennen vakuuden voimassaolon päättymistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3">
+                            <content>
+                                <p>Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä vakuuden määrästä ja sen uusimisen määräajasta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Osallistumisvakuuden vapauttaminen ja realisointi</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <intro eId="chp_2__sec_10__subsec_1__intro">
+                                <p>Energiaviraston on vapautettava:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>muiden kuin voittavan tarjouksen tehneiden osallistujien osallistumisvakuudet kolmen kuukauden kuluessa siitä, kun se on tehnyt päätöksen kilpailutuksen tuloksesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>voittaneen tarjouksen tehneen osallistujan osallistumisvakuus, kun voittajan hanketta koskeva, 18 §:ssä tarkoitettu edistämisvakuus on annettu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>toiseksi sijoittuneen 16 §:n mukaisesti asettama uusi osallistumisvakuus, kun toiseksi sijoittuneen hanketta koskeva, 18 §:ssä tarkoitettu edistämisvakuus on annettu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kaikkien osallistuneiden osallistumisvakuudet, kun se on tehnyt päätöksen kilpailutuksen keskeyttämisestä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Jos kilpailutuksen voittaja tai uuden osallistumisvakuuden asettanut toiseksi sijoittunut on laiminlyönyt velvollisuutensa huolehtia osallistumisvakuutensa voimassaolosta, ei ole hakenut hyödyntämislupaa 16 §:ssä säädetyssä ajassa, ei ole antanut edistämisvakuutta 18 §:n 1 momentissa säädetyssä ajassa tai jos valtioneuvosto on tehnyt kielteisen hyödyntämislupapäätöksen, Energiavirastolla on oikeus ryhtyä osallistumisvakuuden realisointiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Poissulkemisperusteet</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>
+                                    Mitä julkisista hankinnoista ja käyttöoikeussopimuksista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/1397">(1397/2016)</ref>, jäljempänä 
+                                    <i>hankintalaki</i>, 80, 81, 88 ja 171 §:ssä säädetään, sovelletaan myös Energiavirastoon sen järjestäessä kilpailutusta.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_2v20251147" finlex:originalVersion="@20251147" finlex:originalVersionLabel="5.12.2025/1147">
+                            <content>
+                                <p>Energiaviraston tulee sulkea osallistuja kilpailutuksen ulkopuolelle, jos sen omistus muuttuu kilpailutuksen aikana siten, ettei se enää täytä kilpailutukseen osallistumisen edellytyksiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_3">
+                            <content>
+                                <p>Energiavirasto voi sulkea osallistujan kilpailutuksen ulkopuolelle, jos se on antanut oleellisesti vääriä tietoja kilpailutuksen kannalta merkityksellisistä seikoista tai tehnyt 7 §:n 3 momentissa tarkoitettua kiellettyä yhteistyötä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_4">
+                            <content>
+                                <p>Poissulkemispäätös voidaan panna täytäntöön valituksesta huolimatta, jollei muutoksenhakutuomioistuin toisin määrää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_2__sec_12__heading">Velvollisuus ilmoittaa Energiavirastolle muutoksista</heading>
+                        <subsection eId="chp_2__sec_12__subsec_1">
+                            <content>
+                                <p>Kilpailutuksen osallistujan on ilmoitettava välittömästi Energiavirastolle sen osakeomistuksessa tapahtuneista vähäistä suuremmista muutoksista, vastaavassa tosiasiallisessa vaikutusvallassa tapahtuneista muutoksista, muutoksista sen hallinto-, johto- tai valvontaelimen jäsenistössä tai edustus-, päätös- tai valvontavaltaa käyttävissä henkilöissä sekä muista muutoksista, jotka saattavat vaikuttaa kilpailutukseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_2__sec_13__heading">Kilpailutuksen keskeyttäminen</heading>
+                        <subsection eId="chp_2__sec_13__subsec_1">
+                            <content>
+                                <p>Energiaviraston on keskeytettävä kilpailutus, jos tarjottavalle hyödyntämismaksulle on säädetty 5 §:n 3 momentin 2 kohdassa tarkoitettu minimitaso eikä se täyty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_2__sec_14__heading">Julkisuus</heading>
+                        <subsection eId="chp_2__sec_14__subsec_1">
+                            <content>
+                                <p>
+                                    Tarjousten julkisuudesta säädetään viranomaisten toiminnan julkisuudesta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>. Asianosaisella ei ole kuitenkaan mainitun lain 11 §:n 1 momentissa säädetystä poiketen oikeutta toisen tarjoajan tai valtion liikesalaisuutta koskeviin tietoihin.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14__subsec_2">
+                            <content>
+                                <p>Energiavirasto voi salassapitosäännösten estämättä antaa muun kuin viimeisen kilpailutuskierroksen jälkeen tiedon kunkin annetun tarjouksen euromäärästä sekä euromääräiseen tarjoukseen yhdistetyn tiedon siitä, onko tarjouksen antajalle myönnetty talousvyöhykelain 6 §:n mukainen, merituulivoimaa koskeva hyödyntämisoikeus, joka ainakin osin koskee kilpailutettavaa aluetta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Hyödyntämislupa</heading>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Hyödyntämisluvan myöntäminen</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <intro eId="chp_3__sec_15__subsec_1__intro">
+                                <p>Valtioneuvoston on myönnettävä hyödyntämislupa kilpailutukseen osallistuneelle, jonka tarjous on voittanut kilpailutuksen, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>voittaja on toimittanut lupahakemuksen 16 §:ssä tarkoitetussa ajassa ja 9 §:ssä tarkoitettu osallistumisvakuus on voimassa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>voittaja on toimittanut hakemuksen arvioimiseksi tarvittavat tiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>luvan myöntämisen ei arvioida vaarantavan kansallista turvallisuutta; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>ei ole ilmennyt, että voittaja olisi antanut kilpailutuksessa vääriä tai puutteellisia tietoja kilpailutuksen lopputuloksen kannalta olennaisista seikoista taikka että voittajan kyky toimia kilpailutukseen annetun tarjouksen mukaisesti olisi olennaisesti heikentynyt.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_2">
+                            <content>
+                                <p>Hyödyntämislupaa ei kuitenkaan voida myöntää ryhmittymälle. Jos kilpailutuksen voittaja on ryhmittymä, hyödyntämislupa voidaan myöntää pelkästään kaikista ryhmittymän jäsenistä muodostetulle yritykselle tai yhteisölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_3">
+                            <content>
+                                <p>Hyödyntämislupa voidaan myöntää ehdollisena, vaikka 5 §:n 4 momentissa tarkoitettu päätös kilpailutuksen tuloksesta ei ole lainvoimainen. Hyödyntämislupaa ei voida kuitenkaan myöntää, jos kilpailutuksen tulosta koskevaan päätökseen on vaadittu oikaisua eikä oikaisuvaatimukseen ole annettu päätöstä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_4">
+                            <content>
+                                <p>Mitä tässä pykälässä säädetään kilpailutuksen voittajasta, sovelletaan myös kilpailutuksessa toiseksi sijoittuneeseen, jos sillä on oikeus hakea hyödyntämislupaa 16 §:n mukaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Hyödyntämislupahakemus</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Kilpailutuksen voittajan on haettava hyödyntämislupaa viimeistään neljän kuukauden kuluttua siitä, kun kilpailutuksen tulosta koskeva päätös on saanut lainvoiman. Hyödyntämislupaa voi hakea, vaikka päätös ei ole lainvoimainen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_2">
+                            <content>
+                                <p>Jos voittaja ei hae lupaa 1 momentissa tarkoitetussa ajassa, työ- ja elinkeinoministeriön tulee ilmoittaa viipymättä kilpailutuksessa toiseksi sijoittuneelle mahdollisuudesta hakea hyödyntämislupaa. Jos toiseksi sijoittunut haluaa hakea hyödyntämislupaa, sen on viimeistään kuuden kuukauden kuluttua ilmoituksen tiedoksisaannista haettava lupaa ja asetettava uusi osallistumisvakuus Energiaviraston hyväksi. Vakuuden tulee olla voimassa siihen asti, että 18 §:ssä tarkoitettu edistämisvakuus on asetettu. Muutoin toiseksi tulleen uuteen osallistumisvakuuteen sovelletaan 9 §:ää.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_3">
+                            <content>
+                                <p>Hyödyntämislupahakemus toimitetaan työ- ja elinkeinoministeriöön. Hakemuksessa on esitettävä selvitys, joka on tarpeen 15 §:ssä säädettyjen luvan myöntämisedellytysten täyttymisen varmistamiseksi sekä 17 §:ssä tarkoitettujen lupaehtojen antamista varten.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_4">
+                            <content>
+                                <p>Tarkempia säännöksiä hakemuksessa esitettävästä selvityksestä voidaan antaa valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Hyödyntämisluvan ehdot</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <intro eId="chp_3__sec_17__subsec_1__intro">
+                                <p>Hyödyntämisluvassa on annettava tarpeelliset ehdot:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>hakijan kilpailutukseen antamaan tarjoukseen sisältyneen tarjotun hyödyntämismaksun maksamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>hakijan kilpailutukseen antamaan tarjoukseen sisältyneiden laadullisten tekijöiden noudattamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>hankkeessa noudatettavista määräajoista, muista hankkeen edistymisen kannalta tarpeellisista seikoista sekä niistä raportoinnista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>hyödyntämiseen liittyvistä tutkimuksista ja niihin liittyvien tietojen toimittamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>edistämisvakuudesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_17__subsec_1__para_2_2">
+                                <num>6)</num>
+                                <content>
+                                    <p>muista seikoista, jotka ovat turvallisuuden tai talousvyöhykelain mukaan valtiolle kuuluvien oikeuksien tai velvollisuuksien kannalta tarpeellisia, kuin 1–5 kohdassa tarkoitetuista seikoista.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_3">
+                            <content>
+                                <p>Hyödyntämisluvan nojalla tehtyjen tutkimusten tulokset ja tutkimusaineisto on toimitettava työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_4">
+                            <content>
+                                <p>Hyödyntämislupa annetaan määräajaksi. Hyödyntämisluvan voimassaoloa voidaan rajata siten, että hyödyntämislupa koskee tietyn määräajan jälkeen vain aluetta, jolle merituulivoimahanke sijoittuu. Hyödyntämisluvassa voidaan määrätä, että tuotettu energia tai osa siitä on tuotava Suomeen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_3__sec_18__heading">Edistämisvakuus</heading>
+                        <subsection eId="chp_3__sec_18__subsec_1">
+                            <content>
+                                <p>Hyödyntämisluvan haltijan on kolmen kuukauden kuluessa hyödyntämislupapäätöksen antamisesta annettava Energiaviraston hyväksi vakuus merituulivoimahankkeen aktiivisen kehittämisen ja hyödyntämisluvan laadullisia tekijöitä ja määräaikoja koskevien ehtojen noudattamisen varmistamiseksi. Vakuuden määrän on oltava riittävä varmistamaan luvanhaltijan sitoutuminen hankkeen edistämiseen hyödyntämisluvassa määrätyllä tavalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_18__subsec_2">
+                            <content>
+                                <p>Vakuudeksi hyväksytään omavelkainen takaus, pantattu talletus taikka vakuus, jonka Energiavirasto saa käyttöönsä vaatimuksen nojalla. Vakuuden antajan on oltava sellainen luotto- tai vakuutuslaitos tai muu ammattimainen rahoituslaitos, jolla on kotipaikka Euroopan talousalueeseen kuuluvassa valtiossa. Vakuuden on oltava voimassa siihen asti, että tuulivoimapuisto on otettu suunniteltuun käyttöönsä. Jos vakuuden voimassaoloa jatketaan, uusiminen on tehtävä hyvissä ajoin ennen vakuuden voimassaolon päättymistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_18__subsec_3">
+                            <content>
+                                <p>Vakuutta tulee kerryttää vuoden välein hyödyntämisluvassa määrättävään ajankohtaan saakka. Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä vakuuden määrän laskemisesta ja kerryttämisestä sekä vakuuden uusimisen määräajasta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_3__sec_19__heading">Edistämisvakuuden vapauttaminen ja realisointi</heading>
+                        <subsection eId="chp_3__sec_19__subsec_1">
+                            <content>
+                                <p>Energiaviraston on hakemuksesta vapautettava vakuus, kun tuulivoimapuisto on otettu suunniteltuun käyttöönsä ja hyödyntämisluvan haltija on täyttänyt laadullisia tekijöitä ja määräaikoja koskevat velvoitteensa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_19__subsec_2">
+                            <content>
+                                <p>Energiavirastolla on oikeus ryhtyä vakuuden realisointiin, jos hyödyntämislupa on peruttu tai siitä on luovuttu. Energiavirastolla on lisäksi oikeus ryhtyä vakuuden realisointiin kokonaan tai osittain, jos hankkeessa on rikottu hyödyntämisluvan laadullisia tekijöitä tai määräaikoja koskevia ehtoja eikä luvanhaltija tilanteessa, jossa rikkomus on korjattavissa, kehotuksesta huolimatta kohtuullisessa määräajassa korjaa menettelyään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_3__sec_20__heading">Hyödyntämismaksu</heading>
+                        <subsection eId="chp_3__sec_20__subsec_1">
+                            <content>
+                                <p>Hyödyntämisluvan haltija on velvollinen suorittamaan Energiavirastolle hyödyntämismaksun oikeudesta talousvyöhykkeen tuulienergian hyödyntämiseen. Hyödyntämismaksu on luvanhaltijan kilpailutukseen antamaan tarjoukseen sisältynyt tarjottu hyödyntämismaksu. Velvollisuutta hyödyntämismaksun maksamiseen ei kuitenkaan ole, jos luvanhaltijan tarjoukseen sisältyvä tarjottu hyödyntämismaksu on ollut nolla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_20__subsec_2">
+                            <content>
+                                <p>Energiavirasto tulouttaa hyödyntämismaksun valtiolle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_20__subsec_3">
+                            <content>
+                                <p>
+                                    Jos maksua ei suoriteta viimeistään eräpäivänä, maksamattomalle määrälle peritään vuotuista viivästyskorkoa korkolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">(633/1982) 4 §:ssä</ref>
+                                     tarkoitetun korkokannan mukaan. Maksu on suoraan ulosottokelpoinen. Sen perimisestä säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_3__sec_21__heading">Hyödyntämisluvan muuttaminen</heading>
+                        <subsection eId="chp_3__sec_21__subsec_1">
+                            <intro eId="chp_3__sec_21__subsec_1__intro">
+                                <p>Hyödyntämisluvan ehtoja voidaan muuttaa, jos se on tarpeen:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_21__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>sen varmistamiseksi, ettei kansallinen turvallisuus vaarannu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_21__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>luvan myöntämisen jälkeen Euroopan unionin säädöksessä tai kansainvälisessä sopimusvelvoitteessa tapahtuneen muutoksen vuoksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_21__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>luvan myöntämisen jälkeen tapahtuneen toiminnan ulkopuolisten olosuhteiden olennaisen muutoksen vuoksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_21__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>17 §:n 3 momentissa tarkoitetun alueen rajaamisen vuoksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_21__subsec_2">
+                            <content>
+                                <p>Hyödyntämisluvan ehtoja voidaan muuttaa myös luvanhaltijan hakemuksesta. Ehtoja, jotka koskevat laadullisten tekijöiden noudattamista, voidaan kuitenkin muuttaa vain 1 momentissa tarkoitetuissa tilanteissa erityisestä syystä. Hakemus toimitetaan työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_21__subsec_3">
+                            <content>
+                                <p>Kansalliseen turvallisuuteen liittyvän tämän pykälän mukaisen päätöksen tekee valtioneuvosto. Muussa tapauksessa päätöksen tekee työ- ja elinkeinoministeriö.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_3__sec_22__heading">Hyödyntämisluvan siirtäminen</heading>
+                        <subsection eId="chp_3__sec_22__subsec_1">
+                            <intro eId="chp_3__sec_22__subsec_1__intro">
+                                <p>Valtioneuvosto voi luvanhaltijan hakemuksesta siirtää hyödyntämisluvan toiselle yritykselle tai yhteisölle, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_22__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>siirron ei arvioida vaarantavan kansallista turvallisuutta; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_22__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>toimintaa voidaan jatkaa lupaehtojen mukaisena eikä valtioneuvostolla ole perusteita epäillä, ettei siirronsaaja kykenisi niitä noudattamaan.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_22__subsec_2">
+                            <content>
+                                <p>Luvanhaltija voi pyytää valtioneuvostolta siirtoa koskevan ennakkopäätöksen. Siirto- ja ennakkopäätöshakemus toimitetaan työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_22__subsec_3">
+                            <content>
+                                <p>Siirtopäätöksellä kaikki hyödyntämislupaan sisältyvät ja tämän lain hyödyntämisluvan haltijaa koskevat oikeudet ja velvollisuudet siirtyvät siirronsaajalle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_22__subsec_4">
+                            <content>
+                                <p>Hyödyntämislupaa ei saa siirtää yritykselle tai yhteisölle, jolla on yksin tai yhdessä konserniyrityksensä kanssa vähintään kolme hyödyntämislupaa sellaisille talousvyöhykkeen merituulivoima-alueille, joilla ei ole otettu tuulivoimapuistoa suunniteltuun käyttöönsä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_3__sec_23__heading">Ilmoitus- ja tiedonantovelvollisuus</heading>
+                        <subsection eId="chp_3__sec_23__subsec_1">
+                            <content>
+                                <p>Hyödyntämisluvan haltijan on ilmoitettava sen osakeomistuksessa tapahtuneista vähäistä suuremmista muutoksista sekä vastaavassa tosiasiallisessa vaikutusvallassa tapahtuneista muutoksista välittömästi työ- ja elinkeinoministeriölle. Luvanhaltija voi pyytää valtioneuvostolta ennakkopäätöksen osakeomistuksen tai vastaavan tosiasiallisen vaikutusvallan muutoksen vaikutuksesta lupaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_23__subsec_2">
+                            <content>
+                                <p>Luvanhaltijan tulee antaa oikeat ja riittävät tiedot työ- ja elinkeinoministeriölle hyödyntämislupaan liittyvää siirto-, muutos- ja peruutusharkintaa varten ja Energiavirastolle ja Rajavartiolaitokselle lupapäätöksen noudattamisen valvontaa varten.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_3__sec_24__heading">Hyödyntämisluvan peruuttaminen</heading>
+                        <subsection eId="chp_3__sec_24__subsec_1">
+                            <intro eId="chp_3__sec_24__subsec_1__intro">
+                                <p>Valtioneuvosto voi peruuttaa hyödyntämisluvan, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_24__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>luvanhaltija on rikkonut tämän lain säännöksiä tai olennaisesti rikkonut hyödyntämisluvan ehtoja eikä kehotuksesta huolimatta kohtuullisessa määräajassa korjaa menettelyään;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_24__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kansallisen turvallisuuden arvioidaan vaarantuvan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_24__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>luvanhaltija on kilpailutuksessa antanut vääriä tai puutteellisia tietoja kilpailutuksen lopputuloksen kannalta olennaisista seikoista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_24__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>luvanhaltija siirtää luvan toiselle 22 §:n vastaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_24__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>luvan nojalla ei harjoiteta toimintaa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_24__subsec_2">
+                            <content>
+                                <p>Valtioneuvoston on peruutettava hyödyntämislupa, jos luvanhaltija ei aseta edistämisvakuutta tai kerrytä sitä 18 §:ssä säädetyssä ajassa eikä kehotuksesta huolimatta kohtuullisessa määräajassa korjaa menettelyään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_3__sec_25__heading">Hyödyntämisluvasta luopuminen</heading>
+                        <subsection eId="chp_3__sec_25__subsec_1">
+                            <content>
+                                <p>Luvanhaltija voi luopua hyödyntämisluvasta ilmoittamalla asiasta työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_4__sec_26">
+                        <num>26 §</num>
+                        <heading eId="chp_4__sec_26__heading">Hankintalain soveltaminen</heading>
+                        <subsection eId="chp_4__sec_26__subsec_1">
+                            <content>
+                                <p>Sen lisäksi mitä 2 luvussa säädetään, sovelletaan kilpailutusmenettelyssä hankintalain 28, 68, 69 ja 82 §:ää, 92 §:n 2–4 momenttia, 120 ja 121 §:ää sekä 123 §:n 1–2 momenttia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_26__subsec_2">
+                            <content>
+                                <p>Sen lisäksi mitä 3 luvussa säädetään, sovelletaan hyödyntämislupaprosessiin ja hyödyntämislupaan, mitä hankintalain 77 §:n 2 momentissa, 117 ja 120 §:ssä, 129 §:n 1 momentissa sekä 136 ja 137 §:ssä säädetään hankintamenettelystä, hankintasopimuksesta ja käyttöoikeussopimuksesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_26__subsec_3">
+                            <content>
+                                <p>Energiavirastoon sovelletaan, mitä hankintalain 172 §:n 2 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_4__sec_27__heading">Valvonta</heading>
+                        <subsection eId="chp_4__sec_27__subsec_1">
+                            <content>
+                                <p>Tämän lain mukaisia valvontaviranomaisia ovat Rajavartiolaitos ja Energiavirasto. Hyödyntämisluvan noudattamista talousvyöhykkeellä ja sitä, että hyödyntämislupaa edellyttävällä toiminnalla on hyödyntämislupa, valvoo Rajavartiolaitos. Muilta osin tämän lain noudattamista valvoo Energiavirasto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_27__subsec_2">
+                            <content>
+                                <p>Rajavartioviranomaisella on oikeus määrätä välittömästi lopetettavaksi hyödyntämislupaa edellyttävä toiminta, jota harjoitetaan ilman lupaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_27__subsec_3">
+                            <content>
+                                <p>Työ- ja elinkeinoministeriön on ilmoitettava valvontaviranomaisille hyödyntämislupapäätöksestä, 21 §:ssä tarkoitetusta muutospäätöksestä, 22 §:ssä tarkoitetusta siirtopäätöksestä, 24 §:ssä tarkoitetusta peruutuksesta ja 25 §:ssä tarkoitetusta luopumisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_4__sec_28__heading">Valvontaviranomaisten pääsyoikeus aluksille</heading>
+                        <subsection eId="chp_4__sec_28__subsec_1">
+                            <content>
+                                <p>Hyödyntämisluvan nojalla harjoitettavaa toimintaa tämän lain tai muun lain nojalla valvovilla viranomaisilla on oikeus päästä hyödyntämisluvan haltijan käyttämille aluksille niiden käydessä valvottavalla kohteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_29">
+                        <num>29 §</num>
+                        <heading eId="chp_4__sec_29__heading">Tarkastusoikeus</heading>
+                        <subsection eId="chp_4__sec_29__subsec_1">
+                            <content>
+                                <p>
+                                    Valvontaviranomaisilla on oikeus päästä hyödyntämisluvan haltijan hallinnassa oleviin tiloihin, jos se on tässä laissa tarkoitetun valvonnan kannalta tarpeen, sekä tehdä siellä tarkastuksia ja ryhtyä muihin valvonnan edellyttämiin toimenpiteisiin. Tarkastuksessa on noudatettava, mitä hallintolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:ssä</ref>
+                                     säädetään. Pysyväisluonteiseen asumiseen tarkoitettuihin tiloihin valvontatoimenpiteet voidaan kuitenkin ulottaa vain, jos on syytä epäillä, että on tehty rikoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_16__sec_8">(39/1889) 16 luvun 8 §:ssä</ref>
+                                     tai 33 luvun 1 §:ssä tarkoitettu rikos, ja tarkastus on välttämätön tarkastuksen kohteena olevien seikkojen selvittämiseksi.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_29__subsec_2">
+                            <content>
+                                <p>Valvontaviranomaisilla on tarkastusta suorittaessaan oikeus ottaa hyödyntämisluvan haltijan asiakirjat ja muuta aineistoa haltuunsa, jos se on tarkastuksen tavoitteiden toteuttamisen kannalta välttämätöntä. Aineisto tulee palauttaa viipymättä, kun tarkastuksen suorittaminen ei enää edellytä aineiston hallussapitoa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_29__subsec_3">
+                            <content>
+                                <p>Hyödyntämisluvan haltijan tulee avustaa valvontaviranomaisia tarkastuksen suorittamisessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_30">
+                        <num>30 §</num>
+                        <heading eId="chp_4__sec_30__heading">Uhkasakko</heading>
+                        <subsection eId="chp_4__sec_30__subsec_1">
+                            <content>
+                                <p>
+                                    Jos hyödyntämisluvan haltija rikkoo luvan ehtoja, Energiavirasto voi velvoittaa luvanhaltijan korjaamaan rikkomuksen. Päätöksen ehtojen noudattamisen tehosteeksi voidaan asettaa uhkasakko. Uhkasakosta säädetään uhkasakkolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1990/1113">(1113/1990)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_31">
+                        <num>31 §</num>
+                        <heading eId="chp_4__sec_31__heading">Tiedonsaantioikeus</heading>
+                        <subsection eId="chp_4__sec_31__subsec_1">
+                            <content>
+                                <p>Energiavirastolla, työ- ja elinkeinoministeriöllä ja Rajavartiolaitoksella on oikeus pyynnöstä saada salassapitosäännösten estämättä viranomaisilta, julkista tehtävää hoitavilta ja toiminnanharjoittajilta tietoja, jotka ovat välttämättömiä kilpailutukseen annetun tarjouksen arvioimista, hyödyntämisluvan myöntämistä, hyödyntämisluvan ehtojen noudattamisen varmistamista sekä muiden tämän lain mukaisten tehtävien suorittamista varten ja jotka lisäksi koskevat kilpailutuksen osallistujaa, hyödyntämisluvan hakijaa, hyödyntämisluvan haltijaa, hyödyntämisluvan siirronsaajaa, näiden omistajia sekä hyödyntämisluvan haltijan mahdollista uutta omistajaa, jota koskien hyödyntämisluvan haltija on pyytänyt ennakkopäätöstä 23 §:n mukaisesti, sekä edellä mainittujen tahojen toimintaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_31__subsec_2">
+                            <content>
+                                <p>Työ- ja elinkeinoministeriöllä ja valtioneuvostolla on oikeus pyynnöstä saada salassapitosäännösten estämättä viranomaisilta tietoja, jotka ovat välttämättömiä tämän lain mukaista kansallisen turvallisuuden arviointia varten, ja 23 §:n 1 momentin mukaista ennakkopäätöstä varten.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_32">
+                        <num>32 §</num>
+                        <heading eId="chp_4__sec_32__heading">Muutoksenhaku</heading>
+                        <subsection eId="chp_4__sec_32__subsec_1">
+                            <content>
+                                <p>Energiaviraston 5 §:n 4 momentissa tarkoitettuun kilpailutuksen tulosta koskevaan päätökseen, 10 §:n 1 momentissa tarkoitettuun osallistumisvakuuden vapauttamista koskevaan päätökseen, 11 §:ssä tarkoitettuun kilpailutuksen ulkopuolelle sulkemista koskevaan päätökseen ja 19 §:n 1 momentissa tarkoitettuun edistämisvakuuden vapauttamista koskevaan päätökseen saa vaatia oikaisua. Oikaisuvaatimuksesta säädetään hallintolaissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_32__subsec_2">
+                            <content>
+                                <p>
+                                    Oikaisuvaatimuksen johdosta annettuun päätökseen 5 §:n 4 momentissa tarkoitetussa kilpailutuksen tulosta koskevassa asiassa ja 11 §:ssä tarkoitetussa kilpailutuksen ulkopuolelle sulkemista koskevassa asiassa saa hakea muutosta valittamalla markkinaoikeuteen. Valitus on käsiteltävä kiireellisenä. Asian käsittelystä markkinaoikeudessa säädetään oikeudenkäynnistä markkinaoikeudessa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/100">(100/2013)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_32__subsec_3">
+                            <content>
+                                <p>Markkinaoikeuden päätökseen 2 momentissa tarkoitetussa asiassa saa hakea muutosta valittamalla korkeimpaan hallinto-oikeuteen vain, jos korkein hallinto-oikeus myöntää valitusluvan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_32__subsec_4">
+                            <content>
+                                <p>
+                                    Muutoin muutoksenhaussa hallintotuomioistuimeen sovelletaan, mitä oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>
+                                     säädetään. Muutoksenhaussa uhkasakon asettamista ja maksettavaksi tuomitsemista koskevaan päätökseen sovelletaan kuitenkin, mitä uhkasakkolaissa säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_33">
+                        <num>33 §</num>
+                        <heading eId="chp_4__sec_33__heading">Vahingonkorvaus</heading>
+                        <subsection eId="chp_4__sec_33__subsec_1">
+                            <content>
+                                <p>Joka tämän lain, Euroopan unionin lainsäädännön taikka Maailman kauppajärjestön julkisia hankintoja koskevan sopimuksen vastaisella menettelyllä aiheuttaa tarjoajalle vahinkoa, on velvollinen korvaamaan aiheuttamansa vahingon.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_33__subsec_2">
+                            <content>
+                                <p>Kun vahingonkorvausvaatimus koskee tarjousmenettelystä aiheutuneita kuluja, korvauksen tuomitsemiseksi riittää, että tarjoaja näyttää toteen 1 momentissa tarkoitetun virheellisen menettelyn ja sen, että virheettömässä menettelyssä hänellä olisi ollut todellinen mahdollisuus voittaa tarjouskilpailu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_33__subsec_3">
+                            <content>
+                                <p>
+                                    Vahingonkorvausasioissa toimivaltainen tuomioistuin on 
+                                    <ref href="/akn/fi/act/statute-consolidated/1734/4-000#chp_10">oikeudenkäymiskaaren 10 luvussa</ref>
+                                     tarkoitettu käräjäoikeus.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_34">
+                        <num>34 §</num>
+                        <heading eId="chp_4__sec_34__heading">Rangaistussäännökset</heading>
+                        <subsection eId="chp_4__sec_34__subsec_1">
+                            <intro eId="chp_4__sec_34__subsec_1__intro">
+                                <p>Joka tahallaan tai huolimattomuudesta </p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_34__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ryhtyy tämän lain soveltamisalaan 1 §:n mukaisesti kuuluvaan toimintaan ilman 15 §:ssä tarkoitettua valtioneuvoston myöntämää hyödyntämislupaa,</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_34__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>laiminlyö 15 §:ssä tarkoitetun hyödyntämisluvan muun kuin laadullisia tekijöitä tai määräaikoja koskevan lupaehdon noudattamisen tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_34__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>laiminlyö 23 §:n 1 momentissa säädetyn ilmoitusvelvollisuuden,</p>
+                                </content>
+                            </paragraph>
+                            <wrapUp eId="chp_4__sec_34__subsec_1__wrapUp">
+                                <p>
+                                    on tuomittava 
+                                    <i>talousvyöhykkeen merituulivoimalain rikkomisesta</i>
+                                     sakkoon.
+                                </p>
+                            </wrapUp>
+                        </subsection>
+                        <subsection eId="chp_4__sec_34__subsec_3">
+                            <content>
+                                <p>Edellä 1 momentin 2 ja 3 kohdassa tarkoitetusta teosta ei kuitenkaan tuomita rangaistusta, jos teko huomioon ottaen sen haitallisuus ja vahingollisuus ja muut tekoon liittyvät seikat on kokonaisuutena arvostellen vähäinen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_35" finlex:entryIntoForce="true" finlex:vsId="937/2024">
+                        <num>35 §</num>
+                        <heading eId="chp_4__sec_35__heading">Voimaantulo</heading>
+                        <subsection eId="chp_4__sec_35__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/147">HE 147/2024</ref>
+                        </p>
+                        <p>TaVM 21/2024</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+165/2024">EV 165/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20251147" name="entryIntoForce">
+                    <heading>5.12.2025/1147:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/148">HE 148/2025</ref>, TaVM 17/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+138/2025">EV 138/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,752 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1388/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1388"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1388/ajantasa"/>
+                    <FRBRdate date="2001-12-21" name="dateIssued"/>
+                    <FRBRdate date="2001-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1388"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1388/fin@20251105/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1388/fin@20251105"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1388/ajantasa/2025-12-05/fin"/>
+                    <FRBRdate date="2001-12-21" name="dateIssued"/>
+                    <FRBRdate date="2025-12-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251105"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/1388/fin@20251105/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/1388/fin@20251105.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/1388/ajantasa/2025-12-05/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1943/662">662/1943</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1105">1105/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/25">25/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-11-01">1.11.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 9 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2010/525">525/2010</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-09-01">1.9.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 ja 7 §:ää sekä 8 ja 9 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/797">797/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 9 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/449">449/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-06-16">16.6.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2001/1388/swe@">
+                        <finlex:ref href="corrigenda/fs20011388_1.pdf">1388/2001</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1388/2001</docNumber>
+                <docTitle>Laki arvonimistä suoritettavasta verosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Arvonimistä suoritettava vero</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Avoimesta kirjeestä, jolla tasavallan presidentti myöntää arvonimistä annetussa tasavallan presidentin asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/381">(381/2000)</ref>
+                                 tarkoitetun arvonimen, suoritetaan veroa valtiolle sen mukaan kuin tässä laissa säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20251105" finlex:originalVersion="@20251105" finlex:originalVersionLabel="5.12.2025/1105">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20251105__headingv20251105">Veron määrä</heading>
+                    <subsection eId="sec_2v20251105__subsec_1v20251105">
+                        <content>
+                            <p>Avoimesta kirjeestä, jolla myönnetään arvonimistä annetun tasavallan presidentin asetuksen liitteessä mainittu arvonimi, suoritetaan veroa seuraavasti:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>I veroluokka</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>II veroluokka</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Vero euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>Vero euroa</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 1 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>65 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>16 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 2 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>45 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>11 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 3 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>33 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>8 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 4 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>26 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>7 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 5 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>22 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>6 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 6 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>16 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>4 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 7 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>12 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>3 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 8 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>8 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>2 000</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 9 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>6 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>1 500</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 10 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>4 500</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>1 100</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 11 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>3 600</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>900</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 12 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>1 500</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>500</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 13 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>1 000</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>350</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 14 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>800</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>300</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>Ryhmään 15 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-33">
+                                        <p>500</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-33">
+                                        <p>250</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 16 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-33">
+                                        <p>300</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>200</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20251105__subsec_2v20251105">
+                        <content>
+                            <p>
+                                Veroa suoritetaan II veroluokan mukaisesti, jos arvonimen saaja on päätoimisessa virka- tai työsuhteessa tai muussa siihen verrattavassa palvelussuhteessa julkisyhteisöön tai jos hän on siirtynyt eläkkeelle julkisyhteisön päätoimisesta palveluksesta. 
+                                <i>Julkisyhteisöllä</i>
+                                 tarkoitetaan tässä laissa erityisesti valtiota ja sen virastoja ja laitoksia, hyvinvointialuetta, hyvinvointiyhtymää, Ahvenanmaan maakuntaa, kuntaa, kuntayhtymää, Suomen evankelis-luterilaista kirkkoa, Suomen ortodoksista kirkkoa, itsenäistä julkisoikeudellista laitosta, säätiötä tai rahastoa sekä sellaista eläkelaitosta, eläkesäätiötä tai eläkekassaa, joka on perustettu edellä mainittujen yhteisöjen palveluksessa olevia varten. Veroa suoritetaan II veroluokan mukaisesti myös, jos arvonimen saaja on päätoimisessa virka- tai työsuhteessa tai muussa siihen verrattavassa palvelussuhteessa yliopistolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2009/558">(558/2009)</ref>
+                                 tarkoitettuun yliopistoon, ammattikorkeakoululaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/932">(932/2014)</ref>
+                                 tarkoitettuun ammattikorkeakouluun, Euroopan unioniin taikka sellaiseen kansainväliseen järjestöön tai kansainväliseen toimielimeen, jonka toimintaan Suomi jäsenvaltiona osallistuu, tai jos hän on siirtynyt eläkkeelle tällaisen yhteisön päätoimisesta palveluksesta. Muissa tilanteissa veroa suoritetaan I veroluokan mukaisesti.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L:lla 
+                            <ref href="/akn/fi/act/statute/2025/1105">1105/2025</ref>
+                             muutettu 2 § tulee voimaan 1.1.2026. Aiempi sanamuoto kuuluu:
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Veron määrä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Avoimesta kirjeestä, jolla myönnetään arvonimistä annetun tasavallan presidentin asetuksen 2 §:n liitteessä 1 mainittu arvonimi, suoritetaan veroa seuraavasti:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Jos arvonimen saaja ei ole päätoimisessa virka- tai työsuhteessa taikka muussa siihen verrattavassa palvelussuhteessa valtioon, kuntaan tai kirkkoon</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Jos arvonimen saaja on päätoimisessa virka- tai työsuhteessa taikka muussa siihen verrattavassa palvelussuhteessa valtioon, kuntaan tai kirkkoon</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Vero euroa </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Vero euroa </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 1 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>48 400 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>12 100 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 2 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>33 300 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>8 300 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 3 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>24 200 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>6 000 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 4 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>19 300 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>4 800 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 5 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>16 400 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>4 100 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 6 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>12 000 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>3 000 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 7 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>8 700 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>2 200 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 8 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>6 200 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>1 550 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 9 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>4 250 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>1 100 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 10 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>3 300 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>820 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 11 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>2 700 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>680 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 12 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>1 100 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>270 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 13 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>770 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>200 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 14 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>640 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>160 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 15 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>330 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>80 </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>Ryhmään 16 kuuluvat arvonimet</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>70 </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-33">
+                                        <p>50 </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Avoimesta kirjeestä, jolla myönnetään arvonimi valtion, kunnan tai kirkon palveluksesta eläkkeelle siirtyneelle henkilölle, suoritetaan samansuuruinen vero kuin avoimesta kirjeestä, jolla myönnetään arvonimi virka- tai työsuhteessa taikka muussa siihen verrattavassa palvelussuhteessa valtioon, kuntaan tai kirkkoon olevalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Verovelvollinen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Arvonimeä koskevan esityksen tekijä on velvollinen suorittamaan veron avoimesta kirjeestä, jolla myönnetään arvonimi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Veron määrääminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valtioneuvoston kanslia määrää veron avoimesta kirjeestä, jolla arvonimi myönnetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Veron maksaminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Vero maksetaan valtiovarainministeriön määräämään maksupaikkaan. Veron määrännyt viranomainen tekee asiakirjoihin merkinnän maksetusta verosta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v20100525" finlex:originalVersion="@20100525" finlex:originalVersionLabel="11.6.2010/525">
+                        <content>
+                            <p>Verohallinto antaa tarkemmat määräykset veron maksamisesta ja asiakirjoihin tehtävistä merkinnöistä sekä muista menettelyn yksityiskohdista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20220449" finlex:originalVersion="@20220449" finlex:originalVersionLabel="10.6.2022/449">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20220449__headingv20220449">Muutoksenhaku</heading>
+                    <subsection eId="sec_6v20220449__subsec_1v20220449">
+                        <content>
+                            <p>
+                                Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>. Valitus on kuitenkin tehtävä 60 päivän kuluessa päivästä, jona vero on suoritettu tai olisi ollut suoritettava.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Oikeus muutoksenhakuun</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Verovelvollinen saa hakea muutosta velvollisuuteen suorittaa vero tai suoritettavan veron määrään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2v20100525" finlex:originalVersion="@20100525" finlex:originalVersionLabel="11.6.2010/525">
+                        <content>
+                            <p>Valtion puolesta oikeus muutoksenhakuun on Veronsaajien oikeudenvalvontayksiköllä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20100525" finlex:originalVersion="@20100525" finlex:originalVersionLabel="11.6.2010/525">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20100525__headingv20100525">Veron palauttaminen ja maksuunpano muutoksenhaun perusteella</heading>
+                    <subsection eId="sec_8v20100525__subsec_1v20100525">
+                        <content>
+                            <p>Verohallinnon on palautettava muutoksenhaun perusteella palautettava vero korkoineen tai pantava maksuun muutoksenhaun perusteella maksuunpantava vero viivästysseuraamuksineen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20100525__subsec_2v20100525">
+                        <content>
+                            <p>Jos veroa palautetaan muutoksenhaun perusteella, palautettavalle verolle maksetaan säädettyä korkoa veron maksupäivästä palautuspäivään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9v20180025" finlex:originalVersion="@20180025" finlex:originalVersionLabel="12.1.2018/25">
+                    <num>9 §</num>
+                    <heading eId="sec_9v20180025__headingv20180025">Veronkantolain säännösten soveltaminen</heading>
+                    <subsection eId="sec_9v20180025__subsec_1v20180025">
+                        <content>
+                            <p>
+                                Veron palauttamisessa ja Verohallinnolle maksettavan veron kannossa ja perinnässä noudatetaan veronkantolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2018/11">(11/2018)</ref>
+                                 säännöksiä, jollei tässä laissa tai sen nojalla toisin säädetä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="1388/2001">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan 6 päivänä elokuuta 1943 annettu leimaverolaki 
+                                <ref href="/akn/fi/act/statute-consolidated/1943/662">(662/1943)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Tätä lakia sovelletaan avoimeen kirjeeseen, jolla arvonimi myönnetään lain tultua voimaan. Leimaveron palauttamista, maksuunpanoa ja muutoksenhakua koskevia leimaverolain säännöksiä sovelletaan kuitenkin leimaveroon, joka on suoritettu tai olisi ollut suoritettava ennen tämän lain voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/195">HE 195/2001</ref>
+                        </p>
+                        <p>VaVM 35/2001</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+186/2001">EV 186/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20100525" name="entryIntoForce">
+                    <heading>11.6.2010/525:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä syyskuuta 2010.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/288">HE 288/2009</ref>, VaVM 12/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+37/2010">EV 37/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20160797" name="entryIntoForce">
+                    <heading>9.9.2016/797:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/29">HE 29/2016</ref>, VaVM 9/2016, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+104/2016">EV 104/2016</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20180025" name="entryIntoForce">
+                    <heading>12.1.2018/25:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä marraskuuta 2019.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2017/97">HE 97/2017</ref>, VaVM 26/2017, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+182/2017">EV 182/2017</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20220449" name="entryIntoForce">
+                    <heading>10.6.2022/449:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 16 päivänä kesäkuuta 2022.</p>
+                        <p>Haettaessa muutosta ennen tämän lain voimaantuloa tehtyyn päätökseen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2021/90">HE 90/2021</ref>, LaVM 7/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+55/2022">EV 55/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20251105" name="entryIntoForce">
+                    <heading>5.12.2025/1105:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026. </p>
+                        <p>Ennen tämän lain voimaantuloa saapuneisiin arvonimihakemuksiin sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/136">HE 136/2025</ref>, VaVM 17/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+130/2025">EV 130/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

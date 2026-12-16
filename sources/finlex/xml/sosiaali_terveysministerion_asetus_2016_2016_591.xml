@@ -1,0 +1,961 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/591/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/591"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/591/ajantasa"/>
+                    <FRBRdate date="2016-06-30" name="dateIssued"/>
+                    <FRBRdate date="2016-07-04" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="591"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/591/fin@20250396/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/591/fin@20250396"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/591/ajantasa/2025-06-10/fin"/>
+                    <FRBRdate date="2016-06-30" name="dateIssued"/>
+                    <FRBRdate date="2025-06-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250396"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/591/fin@20250396/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/591/fin@20250396.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/591/ajantasa/2025-06-10/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-07-04" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Terveydensuojelu" value="/akn/ontology/concept/statute-keyword.3846"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tupakointi" value="/akn/ontology/concept/statute-keyword.3963"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-08-15"/>
+                    <finlex:noteEditorial>8 §:n 3 mom. voimassa 20.5.2019 saakka</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:noteEditorial>nimike muutettu A:lla 296/2022</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/296">296/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-05-01">1.5.2023</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. nimike, 6 §:ää sekä 11 §; lis. 3 a ja 3 b luku sekä 22 a ja 22 b §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/396">396/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-02-01">1.2.2026</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 luvun otsikko ja 20 §:ää sekä 22 a ja 22 b §; lis. 14 a § ja 3 c luku</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/1375">1375/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 6 ja 22 §, lis. 10 a–10 d §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/549">549/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>591/2016</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus tupakkatuotteiden ja vastaavien tuotteiden sekä niiden vähittäismyyntipakkausten merkinnöistä ja muusta ulkoasusta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu A:lla 
+                <ref href="/akn/fi/act/statute/2022/296">296/2022</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään tupakkalain 
+                    <ref href="/akn/fi/act/statute-consolidated/2016/549">(549/2016)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Tupakkatuotteen vähittäismyyntipakkauksen varoitusmerkinnät</heading>
+                    <section eId="chp_1__sec_1v20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20161375__headingv20161375">Yleisvaroitus ja tiedotusviesti</heading>
+                        <subsection eId="chp_1__sec_1v20161375__subsec_1v20161375">
+                            <intro eId="chp_1__sec_1v20161375__subsec_1v20161375__introv20161375">
+                                <p>Poltettavaksi tarkoitetun tupakkatuotteen vähittäismyyntipakkauksessa on oltava:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_1v20161375__subsec_1v20161375__para_1v20161375">
+                                <num>1)</num>
+                                <content>
+                                    <p>yleisvaroitus, jonka teksti on ”Tupakointi tappaa”;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1v20161375__subsec_1v20161375__para_2v20161375">
+                                <num>2)</num>
+                                <content>
+                                    <p>tiedotusviesti, jonka teksti on ”Tupakansavussa on yli 70 tunnetusti syöpää aiheuttavaa ainetta”.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 § </num>
+                        <heading eId="chp_1__sec_2__heading">Yleisvaroituksen ja tiedotusviestin kirjasintyyppi ja -koko</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Yleisvaroituksen ja tiedotusviestin teksti on:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>painettava mustalla, lihavoidulla Helvetica-kirjasimella valkoiselle taustalle;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>painettava kirjasimella, jonka pistekoko on sellainen, että teksti peittää mahdollisimman suuren osan sille varatusta alueesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>sijoitettava keskelle niille varattua aluetta, ja suorakulmaisessa vähittäismyyntipakkauksessa tekstin on oltava yhdensuuntainen vähittäismyyntipakkauksen sivulaitojen kanssa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Yleisvaroituksen ja tiedotusviestin sijoittelu savukkeiden vähittäismyyntipakkauksessa</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Savukkeiden vähittäismyyntipakkauksessa yleisvaroitus on sijoitettava yhden sivupinnan alaosaan ja tiedotusviesti toisen sivupinnan alaosaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Savukkeiden kovassa vähittäismyyntipakkauksessa, jossa on saranoitu läppäkansi ja jonka sivupinnat jakautuvat kahtia, kun pakkaus avataan, yleisvaroitus ja tiedotusviesti on sijoitettava jakautuvien sivupintojen tilavampiin osiin. Tällaisessa vähittäismyyntipakkauksessa yleisvaroitus on sijoitettava myös yläosan pinnan sisäpuolelle kohtaan, joka tulee näkyviin, kun pakkaus avataan. Tällaisen vähittäismyyntipakkauksen sivupintojen korkeuden on oltava vähintään 16 millimetriä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Yleisvaroituksen ja tiedotusviestin sijoittelu kääretupakan vähittäismyyntipakkauksessa</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Suorakulmaisessa kääretupakan vähittäismyyntipakkauksessa yleisvaroitus on sijoitettava yhden sivupinnan alaosaan ja tiedotusviesti toisen sivupinnan alaosaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_2">
+                            <content>
+                                <p>Lieriömäisessä kääretupakan vähittäismyyntipakkauksessa yleisvaroitus on sijoitettava kannen ulkopintaan ja tiedotusviesti kannen sisäpintaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_3">
+                            <content>
+                                <p>Pussimaisessa kääretupakan vähittäismyyntipakkauksessa yleisvaroitus ja tiedotusviesti on sijoitettava sellaisille pinnoille, joilla nämä terveysvaroitukset näkyvät kokonaan. Yleisvaroituksen ja tiedotusviestin tarkemmasta sijoittelusta pussimaiseen kääretupakan vähittäismyyntipakkaukseen säädetään yleisvaroituksen ja tiedotusviestin täsmällisestä paikasta pussimaisissa pakkauksissa markkinoidun kääretupakan osalta annetussa komission täytäntöönpanopäätöksessä (EU) 2015/1735.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_1__sec_5__heading">Yleisvaroituksen ja tiedotusviestin koko</heading>
+                        <subsection eId="chp_1__sec_5__subsec_1">
+                            <content>
+                                <p>Yleisvaroituksen ja tiedotusviestin on katettava 50 prosenttia niistä pinnoista, joille ne painetaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_2">
+                            <content>
+                                <p>Edellä 3 §:n 1 momentissa ja 4 §:n 1 momentissa tarkoitetuissa vähittäismyyntipakkauksissa yleisvaroituksen ja tiedotusviestin on oltava vähintään 20 millimetriä korkeita.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_6v20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>6 §</num>
+                        <heading eId="chp_1__sec_6v20161375__headingv20161375">Yhdistettyjen terveysvaroitusten sisältö</heading>
+                        <subsection eId="chp_1__sec_6v20161375__subsec_1v20161375">
+                            <intro eId="chp_1__sec_6v20161375__subsec_1v20161375__introv20161375">
+                                <p>Poltettavaksi tarkoitetun tupakkatuotteen vähittäismyyntipakkauksessa on oltava yhdistetyt terveysvaroitukset, joissa on:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375">
+                                <num>1)</num>
+                                <intro eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__introv20161375">
+                                    <p>jokin seuraavista varoitusteksteistä:</p>
+                                </intro>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_av20161375">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>Tupakointi aiheuttaa 90 prosenttia keuhkosyövistä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_bv20161375">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>Tupakointi aiheuttaa suun ja kurkun syöpiä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_cv20161375">
+                                    <num>c)</num>
+                                    <content>
+                                        <p>Tupakointi vahingoittaa keuhkojasi;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_dv20161375">
+                                    <num>d)</num>
+                                    <content>
+                                        <p>Tupakointi aiheuttaa sydänkohtauksia;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_ev20161375">
+                                    <num>e)</num>
+                                    <content>
+                                        <p>Tupakointi aiheuttaa halvauksia ja vammoja;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_fv20161375">
+                                    <num>f)</num>
+                                    <content>
+                                        <p>Tupakointi tukkii verisuonia;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_gv20161375">
+                                    <num>g)</num>
+                                    <content>
+                                        <p>Tupakointi lisää sokeutumisriskiä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_hv20161375">
+                                    <num>h)</num>
+                                    <content>
+                                        <p>Tupakointi vahingoittaa hampaita ja ikeniä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_iv20161375">
+                                    <num>i)</num>
+                                    <content>
+                                        <p>Tupakointi voi tappaa syntymättömän lapsesi;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_jv20161375">
+                                    <num>j)</num>
+                                    <content>
+                                        <p>Tupakansavusi vahingoittaa lapsiasi, perhettäsi ja ystäviäsi;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_kv20161375">
+                                    <num>k)</num>
+                                    <content>
+                                        <p>Tupakoijan lapset alkavat polttaa muita herkemmin;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_lv20161375">
+                                    <num>l)</num>
+                                    <content>
+                                        <p>Lopeta nyt – pysy elossa läheisiäsi varten;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_mv20161375">
+                                    <num>m)</num>
+                                    <content>
+                                        <p>Tupakointi heikentää hedelmällisyyttä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_1v20161375__subpara_nv20161375">
+                                    <num>n)</num>
+                                    <content>
+                                        <p>Tupakointi lisää impotenssiriskiä;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_2v20161375">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        1 kohdassa tarkoitettua varoitustekstiä vastaava värivalokuva, josta säädetään tupakkatuotteiden ja vastaavien tuotteiden valmistamista, esittämistapaa ja myyntiä koskevien jäsenvaltioiden lakien, asetusten ja hallinnollisten määräysten lähentämisestä sekä direktiivin 2001/37/EY kumoamisesta annetun Euroopan parlamentin ja neuvoston direktiivin 2014/40/EU (<i>tupakkatuotedirektiivi</i>) liitteessä II;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_6v20161375__subsec_1v20161375__para_3v20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        seuraava tupakoinnin lopettamista koskeva tieto: ”Tukea lopettamiseen: 
+                                        <a href="http://www.lopetan.fi">www.lopetan.fi</a>
+                                        ”.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_1__sec_7__heading">Yhdistettyjen terveysvaroitusten vuorottelu</heading>
+                        <subsection eId="chp_1__sec_7__subsec_1">
+                            <content>
+                                <p>Yhdistettyjen terveysvaroitusten varoitustekstejä ja niitä vastaavia valokuvia on vuoroteltava niin, että ne esiintyvät yhtä monessa tupakkatuotteen tuotemerkin vähittäismyyntipakkauksessa kymmenen prosentin tarkkuudella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_2">
+                            <content>
+                                <p>Yhdistetyt terveysvaroitukset ryhmitellään kolmeen tupakkatuotedirektiivin liitteessä II tarkoitettuun kokonaisuuteen. Kokonaisuuksia on vuoroteltava vuosittain.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_1__sec_8__heading">Yhdistettyjen terveysvaroitusten sijoittelu</heading>
+                        <subsection eId="chp_1__sec_8__subsec_1">
+                            <content>
+                                <p>Tupakkatuotteen vähittäismyyntipakkauksessa on oltava kaksi yhdistettyä terveysvaroitusta, joista yksi on sijoitettava pakkauksen etupinnalle ja toinen pakkauksen takapinnalle. Lieriömäisessä vähittäismyyntipakkauksessa on oltava kaksi yhdistettyä terveysvaroitusta tasaisen välimatkan päässä toisistaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_8__subsec_2">
+                            <content>
+                                <p>Yhdistetyt terveysvaroitukset on sijoitettava vähittäismyyntipakkauksen pintojen ylälaitaan samansuuntaisesti kuin muut pakkauksen kyseisillä pinnoilla olevat tiedot. Yhdistettyjen terveysvaroitusten on oltava samanlaisia vähittäismyyntipakkauksen molemmilla puolilla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_8__subsec_3">
+                            <content>
+                                <p>
+                                    Jos tupakkaverosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/1470#sec_11">(1470/1994) 11 §:ssä</ref>
+                                     tarkoitettu hintalipuke on kiinnitetty tai vähittäismyyntihinta painettu kartongista tehdyn vähittäismyyntipakkauksen ylälaitaan, yhdistetty terveysvaroitus, jonka on näyttävä vähittäismyyntipakkauksen takapinnalla, saadaan 2 momentista poiketen sijoittaa suoraan hintalipukkeen tai vähittäismyyntihintaa koskevan tekstin alle. Jos vähittäismyyntipakkaus on pehmeää materiaalia, tupakkaverosta annetun lain 11 §:ssä tarkoitetun hintalipukkeen tai vähittäismyyntihintaa koskevan tekstin sekä yhdistetyn terveysvaroituksen yläreunan väliin saa 2 momentista poiketen jäädä suorakaiteen muotoinen, enintään 13 millimetrin korkuinen alue. Tässä momentissa tarkoitettuja poikkeuksia sovellettaessa tupakkatuotteen tuotemerkkejä tai logoja ei saa sijoittaa yhdistettyjen terveysvaroitusten yläpuolelle.
+                                </p>
+                            </content>
+                        </subsection>
+                        <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                            <content>
+                                <p>3 momentti on voimassa 20.5.2019 saakka.</p>
+                            </content>
+                        </hcontainer>
+                    </section>
+                    <section eId="chp_1__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_1__sec_9__heading">Yhdistettyjen terveysvaroitusten koko</heading>
+                        <subsection eId="chp_1__sec_9__subsec_1">
+                            <content>
+                                <p>Yhdistettyjen terveysvaroitusten on katettava 65 prosenttia niistä pinnoista, joille ne painetaan. Lieriömäisessä vähittäismyyntipakkauksessa yhdistettyjen terveysvaroitusten on katettava 65 prosenttia kaarevan pinnan puoliskosta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_9__subsec_2">
+                            <content>
+                                <p>Savukkeiden vähittäismyyntipakkauksessa yhdistettyjen terveysvaroitusten on oltava vähintään 44 millimetriä korkeita ja 52 millimetriä leveitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_1__sec_10__heading">Yhdistettyjen terveysvaroitusten ulkoasua koskeva tarkempi sääntely</heading>
+                        <subsection eId="chp_1__sec_10__subsec_1">
+                            <content>
+                                <p>Yhdistettyjen terveysvaroitusten ulkoasusta säädetään tarkemmin poltettavaksi tarkoitettuja tupakkatuotteita koskevien yhdistettyjen terveysvaroitusten teknisistä eritelmistä ulkoasun, suunnittelun ja muodon osalta annetussa komission täytäntöönpanopäätöksessä (EU) 2015/1842.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_10av20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>10 a §</num>
+                        <heading eId="chp_1__sec_10av20161375__headingv20161375">Savuttomia tupakkatuotteita koskeva varoitusmerkintä</heading>
+                        <subsection eId="chp_1__sec_10av20161375__subsec_1v20161375">
+                            <content>
+                                <p>Savuttoman tupakkatuotteen vähittäismyyntipakkauksessa on oltava seuraava varoitusmerkintä: ”Tämä tupakkatuote vaarantaa terveytesi ja aiheuttaa riippuvuutta”.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_10bv20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>10 b §</num>
+                        <heading eId="chp_1__sec_10bv20161375__headingv20161375">Savuttomia tupakkatuotteita koskevan varoitusmerkinnän kirjasintyyppi ja -koko</heading>
+                        <subsection eId="chp_1__sec_10bv20161375__subsec_1v20161375">
+                            <intro eId="chp_1__sec_10bv20161375__subsec_1v20161375__introv20161375">
+                                <p>Edellä 10 a §:ssä tarkoitetun varoitusmerkinnän teksti on painettava:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_10bv20161375__subsec_1v20161375__para_1v20161375">
+                                <num>1)</num>
+                                <content>
+                                    <p>mustalla, lihavoidulla Helvetica-kirjasimella valkoiselle taustalle;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_10bv20161375__subsec_1v20161375__para_2v20161375">
+                                <num>2)</num>
+                                <content>
+                                    <p>kirjasimella, jonka pistekoko on sellainen, että teksti peittää mahdollisimman suuren osan sille varatusta alueesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_10cv20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>10 c §</num>
+                        <heading eId="chp_1__sec_10cv20161375__headingv20161375">Savuttomia tupakkatuotteita koskevan varoitusmerkinnän sijoittelu</heading>
+                        <subsection eId="chp_1__sec_10cv20161375__subsec_1v20161375">
+                            <content>
+                                <p>Edellä 10 a §:ssä tarkoitettu varoitusmerkintä on sijoitettava vähittäismyyntipakkauksen kahdelle suurimmalle pinnalle. Varoitusteksti on sijoitettava keskelle sille varattua aluetta, ja sen on oltava yhdensuuntainen pinnalla olevan päätekstin kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_10dv20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>10 d §</num>
+                        <heading eId="chp_1__sec_10dv20161375__headingv20161375">Savuttomia tupakkatuotteita koskevan varoitusmerkinnän koko</heading>
+                        <subsection eId="chp_1__sec_10dv20161375__subsec_1v20161375">
+                            <content>
+                                <p>Edellä 10 a §:ssä tarkoitetun varoitusmerkinnän on katettava 32 prosenttia siitä pinnasta, jolle se sijoitetaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__headingv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        Sähkösavukkeen, täyttösäiliön ja savuttoman nikotiinituotteen vähittäismyyntipakkauksen varoitusmerkintä 
+                        <ref href="#entryIntoForce_20250396">(10.6.2025/396)</ref>
+                    </heading>
+                    <section eId="chp_2__sec_11v20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11v20220296__headingv20220296">Nikotiinia koskeva varoitusmerkintä</heading>
+                        <subsection eId="chp_2__sec_11v20220296__subsec_1v20220296">
+                            <content>
+                                <p>Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksessa on oltava seuraava nikotiinia koskeva varoitusmerkintä, jonka teksti on: ”Tämä tuote sisältää nikotiinia, joka on voimakkaasti riippuvuutta aiheuttava aine”.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_2__sec_12__heading">Nikotiinia koskevan varoitusmerkinnän kirjasintyyppi ja -koko</heading>
+                        <subsection eId="chp_2__sec_12__subsec_1">
+                            <intro eId="chp_2__sec_12__subsec_1__intro">
+                                <p>Edellä 11 §:ssä tarkoitetun varoitusmerkinnän teksti on painettava:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_12__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>mustalla, lihavoidulla Helvetica-kirjasimella valkoiselle taustalle;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_12__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kirjasimella, jonka pistekoko on sellainen, että teksti peittää mahdollisimman suuren osan sille varatusta alueesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_2__sec_13__heading">Nikotiinia koskevan varoitusmerkinnän sijoittelu</heading>
+                        <subsection eId="chp_2__sec_13__subsec_1">
+                            <content>
+                                <p>Edellä 11 §:ssä tarkoitettu varoitusmerkintä on sijoitettava sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen kahdelle suurimmalle pinnalle. Varoitusteksti on sijoitettava keskelle sille varattua aluetta, ja sen on oltava yhdensuuntainen pinnalla olevan päätekstin kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_2__sec_14__heading">Nikotiinia koskevan varoitusmerkinnän koko</heading>
+                        <subsection eId="chp_2__sec_14__subsec_1">
+                            <content>
+                                <p>Edellä 11 §:ssä tarkoitetun varoitusmerkinnän on katettava 32 prosenttia siitä pinnasta, jolle se sijoitetaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_14av20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>14 a §</num>
+                        <heading eId="chp_2__sec_14av20250396__headingv20250396">Savuttoman nikotiinituotteen vähittäismyyntipakkauksen varoitusmerkintä</heading>
+                        <subsection eId="chp_2__sec_14av20250396__subsec_1v20250396">
+                            <content>
+                                <p>
+                                    Mitä 11–14 §:ssä säädetään sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkaukseen vaadittavasta varoitusmerkinnästä, sovelletaan myös varoitusmerkintään, joka tupakkalain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/549#sec_39a">(549/2016) 39 a §:n</ref>
+                                     1 momentin 5 kohdan mukaan vaaditaan savuttoman nikotiinituotteen vähittäismyyntipakkaukseen.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_2__sec_15__heading">Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen lehtinen</heading>
+                        <subsection eId="chp_2__sec_15__subsec_1">
+                            <intro eId="chp_2__sec_15__subsec_1__intro">
+                                <p>Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksessa on oltava lehtinen, joka sisältää suomeksi ja ruotsiksi:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tuotteen käyttöä ja säilyttämistä koskevat ohjeet, joissa mainitaan, että tuotetta ei suositella nuorille eikä tupakoimattomille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tiedot sairauksista ja muista terveydentilaan liittyvistä olosuhteista, jotka estävät tuotteen käytön;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>erityisille riskiryhmille suunnatut varoitukset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tiedot tuotteen mahdollisista haittavaikutuksista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>tiedot riippuvuuden aiheutumisesta ja myrkyllisyydestä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_15__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>valmistajan tai maahantuojan sekä EU:ssa sijaitsevan yhteyshenkilön yhteystiedot.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Poltettavaksi tarkoitetun kasviperäisen tuotteen vähittäismyyntipakkauksen varoitusmerkintä</heading>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Polttamista koskeva varoitusmerkintä</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Poltettavaksi tarkoitetun kasviperäisen tuotteen vähittäismyyntipakkauksessa on oltava tuotteen polttamista koskeva varoitusmerkintä, jonka teksti on: ”Tämän tuotteen polttaminen vaarantaa terveytesi”.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Polttamista koskevan varoitusmerkinnän kirjasintyyppi ja -koko</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Edellä 16 §:ssä tarkoitetun varoitusmerkinnän tekstin kirjasintyyppiin ja -kokoon sovelletaan, mitä 12 §:ssä säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_3__sec_18__heading">Polttamista koskevan varoitusmerkinnän sijoittelu</heading>
+                        <subsection eId="chp_3__sec_18__subsec_1">
+                            <content>
+                                <p>Edellä 16 §:ssä tarkoitettu varoitusmerkintä on sijoitettava vähittäismyyntipakkauksen etu- ja takapinnoille. Varoitusteksti on sijoitettava keskelle sille varattua aluetta, ja sen on oltava yhdensuuntainen pinnalla olevan päätekstin kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_3__sec_19__heading">Polttamista koskevan varoitusmerkinnän koko</heading>
+                        <subsection eId="chp_3__sec_19__subsec_1">
+                            <content>
+                                <p>Edellä 16 §:ssä tarkoitetun varoitusmerkinnän on katettava 32 prosenttia siitä pinnasta, jolle se sijoitetaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3av20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                    <num>3 a luku</num>
+                    <heading eId="chp_3av20220296__headingv20220296">Vähittäismyyntipakkauksen sallitut merkinnät ja muu ulkoasu</heading>
+                    <section eId="chp_3av20220296__sec_19av20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 a §</num>
+                        <heading eId="chp_3av20220296__sec_19av20220296__headingv20220296">Tupakkatuotteen vähittäismyyntipakkauksen sallitut merkinnät</heading>
+                        <subsection eId="chp_3av20220296__sec_19av20220296__subsec_1v20220296">
+                            <content>
+                                <p>Tupakkalain 32 §:n 3 momentissa tarkoitetut merkinnät saa painaa enintään kerran vähittäismyyntipakkauksen kahdelle pinnalle. Merkinnät on painettava Helvetica-kirjasimella, joka on mattapintainen ja väriltään Pantone Cool Gray 2 C. Merkintöjen pistekoko saa olla enintään 10. Mitä tässä momentissa säädetään, ei kuitenkaan koske vähittäismyyntipakkauksen viivakoodia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19av20220296__subsec_2v20220296">
+                            <content>
+                                <p>Tuotenimen saa esittää enintään yhdellä rivillä. Mahdollisen versionimen saa esittää enintään yhdellä rivillä heti tuotenimen alapuolella. Tuotenimen ja mahdollisen versionimen tekstin on oltava samansuuntainen 1 ja 6 §:ssä tarkoitettujen merkintöjen kanssa. Merkintöjen on koostuttava pienistä kirjaimista ensimmäistä kirjainta lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19av20220296__subsec_3v20220296">
+                            <content>
+                                <p>Viivakoodin saa painaa vähittäismyyntipakkaukseen vain kerran. Viivakoodin on oltava väriltään joko musta valkoisella taustalla taikka mattapintainen Pantone Cool Gray 2 C tai Pantone 448 C valkoisella taustalla. Viivakoodi on painettava vähittäismyyntipakkauksen pohjaan, takapinnalle tai sivupinnalle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3av20220296__sec_19bv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 b §</num>
+                        <heading eId="chp_3av20220296__sec_19bv20220296__headingv20220296">Tupakkatuotteen vähittäismyyntipakkauksen muu ulkoasu</heading>
+                        <subsection eId="chp_3av20220296__sec_19bv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Savukkeen vähittäismyyntipakkauksen on oltava muodoltaan suorakulmainen särmiö. Muun tupakkatuotteen vähittäismyyntipakkauksen on oltava muodoltaan suorakulmainen särmiö taikka lieriömäinen tai pussimainen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19bv20220296__subsec_2v20220296">
+                            <content>
+                                <p>Tupakkatuotteen vähittäismyyntipakkauksen on oltava sileä- ja mattapintainen ja väriltään Pantone 448 C.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19bv20220296__subsec_3v20220296">
+                            <content>
+                                <p>Savukkeen vähittäismyyntipakkauksen on oltava kartonkia tai pehmeää materiaalia. Muun tupakkatuotteen vähittäismyyntipakkauksen on oltava kartonkia, pehmeää materiaalia, metallia tai puuta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19bv20220296__subsec_4v20220296">
+                            <content>
+                                <p>Vähittäismyyntipakkauksen kääreen on oltava sileä, läpinäkyvä ja väritön, eikä siinä saa olla merkintöjä. Kääreen repäisynauhan on oltava sileä sekä läpinäkyvä ja väritön taikka musta. Se saa olla enintään kolme millimetriä leveä, ja sen on oltava samansuuntainen pakkauksen yläreunan kanssa. Repäisynauhassa saa olla enintään 23 millimetriä pitkä jatkuva läpinäkyvä ja väritön taikka musta viiva, jolla nauhan alkukohta merkitään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19bv20220296__subsec_5v20220296">
+                            <content>
+                                <p>Vähittäismyyntipakkauksen sisäpinnan on oltava väriltään Pantone 448 C tai valkoinen. Vähittäismyyntipakkauksen sisäpuolella saa olla valkoinen tai hopeanvärinen suojapaperi. Pehmeää materiaalia olevassa savukkeen vähittäismyyntipakkauksessa suojapaperi saa näkyä pakkauksen yläpinnassa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3av20220296__sec_19cv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 c §</num>
+                        <heading eId="chp_3av20220296__sec_19cv20220296__headingv20220296">Savukkeen vähittäismyyntipakkauksen avausmekanismi</heading>
+                        <subsection eId="chp_3av20220296__sec_19cv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Savukkeen vähittäismyyntipakkauksessa ei saa olla avausmekanismia, joka voidaan sulkea tai sinetöidä ensimmäisen avauskerran jälkeen, lukuun ottamatta läppäkantta ja kovan rasian saranoitua kantta. Jos vähittäismyyntipakkauksessa on läppäkansi tai saranoitu kansi, kansi saa olla saranoitu vain vähittäismyyntipakkauksen takapuolella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3av20220296__sec_19dv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 d §</num>
+                        <heading eId="chp_3av20220296__sec_19dv20220296__headingv20220296">Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen sallitut merkinnät</heading>
+                        <subsection eId="chp_3av20220296__sec_19dv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Tupakkalain 36 §:n 4 momentissa tarkoitetut merkinnät saa painaa enintään kerran vähittäismyyntipakkauksen kahdelle pinnalle. Merkinnät on painettava Helvetica-kirjasimella, joka on mattapintainen ja väriltään Pantone Cool Gray 2 C. Merkintöjen pistekoko saa olla enintään 10. Mitä tässä momentissa säädetään, ei kuitenkaan koske vähittäismyyntipakkauksen viivakoodia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19dv20220296__subsec_2v20220296">
+                            <content>
+                                <p>Tuotenimen saa esittää enintään yhdellä rivillä. Mahdollisen versionimen saa esittää enintään yhdellä rivillä heti tuotenimen alapuolella. Tuotenimen ja mahdollisen versionimen tekstin on oltava samansuuntainen 11 §:ssä tarkoitetun merkinnän kanssa. Merkintöjen on koostuttava pienistä kirjaimista ensimmäistä kirjainta lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19dv20220296__subsec_3v20220296">
+                            <content>
+                                <p>Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen viivakoodia koskee, mitä 19 a §:n 3 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3av20220296__sec_19ev20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 e §</num>
+                        <heading eId="chp_3av20220296__sec_19ev20220296__headingv20220296">Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen muu ulkoasu</heading>
+                        <subsection eId="chp_3av20220296__sec_19ev20220296__subsec_1v20220296">
+                            <intro eId="chp_3av20220296__sec_19ev20220296__subsec_1v20220296__introv20220296">
+                                <p>Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen on oltava:</p>
+                            </intro>
+                            <paragraph eId="chp_3av20220296__sec_19ev20220296__subsec_1v20220296__para_1v20220296">
+                                <num>1)</num>
+                                <content>
+                                    <p>muodoltaan suorakulmainen särmiö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3av20220296__sec_19ev20220296__subsec_1v20220296__para_2v20220296">
+                                <num>2)</num>
+                                <content>
+                                    <p>väriltään Pantone 448 C; vähittäismyyntipakkauksen sisäpinnan on oltava väriltään Pantone 448 C tai valkoinen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3av20220296__sec_19ev20220296__subsec_1v20220296__para_3v20220296">
+                                <num>3)</num>
+                                <content>
+                                    <p>materiaaliltaan sileä- ja mattapintaista kartonkia.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3av20220296__sec_19ev20220296__subsec_2v20220296">
+                            <content>
+                                <p>Sähkösavukkeen ja täyttösäiliön vähittäismyyntipakkauksen käärettä ja sen repäisynauhaa koskee, mitä 19 b §:n 4 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3bv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                    <num>3 b luku</num>
+                    <heading eId="chp_3bv20220296__headingv20220296">Savukkeen, täyttösäiliön ja nikotiininesteen sallitut merkinnät ja muu ulkoasu</heading>
+                    <section eId="chp_3bv20220296__sec_19fv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 f §</num>
+                        <heading eId="chp_3bv20220296__sec_19fv20220296__headingv20220296">Savukkeen merkinnät ja muu ulkoasu</heading>
+                        <subsection eId="chp_3bv20220296__sec_19fv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Savukkeen on oltava tasa- ja mattapintainen ja valkoinen. Savukepaperin osa, joka peittää filtterin, saa kuitenkin muistuttaa korkkipuuta. Savukkeen filtterin on oltava valkoinen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3bv20220296__sec_19fv20220296__subsec_2v20220296">
+                            <content>
+                                <p>Tuotenimen saa painaa savukkeeseen enintään kerran. Tuotenimi on painettava mustalla, mattapintaisella Helvetica-kirjasimella, jonka pistekoko on enintään 8. Merkintä on painettava savukkeen pituuteen nähden poikittain, ja se saa sijaita enintään 38 millimetrin etäisyydellä savukkeen siitä päästä, jota ei ole tarkoitettu sytytettäväksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3bv20220296__sec_19gv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 g §</num>
+                        <heading eId="chp_3bv20220296__sec_19gv20220296__headingv20220296">Täyttösäiliön merkinnät ja muu ulkoasu</heading>
+                        <subsection eId="chp_3bv20220296__sec_19gv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Täyttösäiliön on oltava muodoltaan suora ympyrälieriö, jossa on suppilomainen suutin. Täyttösäiliön on oltava läpinäkyvä ja väritön ja pinnaltaan tasainen. Täyttösäiliön korkin on oltava läpinäkyvä, valkoinen tai musta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3bv20220296__sec_19gv20220296__subsec_2v20220296">
+                            <content>
+                                <p>Jos täyttösäiliössä on etiketti, sen taustan on oltava saman värinen kuin tuotteen vähittäismyyntipakkauksen. Tätä vaatimusta ei kuitenkaan sovelleta aineiden ja seosten luokituksesta, merkinnöistä ja pakkaamisesta sekä direktiivien 67/548/ETY ja 1999/45/EY muuttamisesta ja kumoamisesta ja asetuksen (EY) N:o 1907/2006 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 1272/2008 mukaisiin merkintöihin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3bv20220296__sec_19gv20220296__subsec_3v20220296">
+                            <content>
+                                <p>Tupakkalain 36 b §:n 2 momentissa tarkoitetut merkinnät saa painaa täyttösäiliöön tai sen etikettiin enintään kerran. Merkinnät on painettava Helvetica-kirjasimella, joka on mattapintainen ja väriltään musta tai Pantone Cool Gray 2 C. Merkintöjen pistekoko saa olla enintään 10 pistettä. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3bv20220296__sec_19gv20220296__subsec_4v20220296">
+                            <content>
+                                <p>Tuotenimen saa esittää enintään yhdellä rivillä. Mahdollisen versionimen saa esittää enintään yhdellä rivillä heti tuotenimen alapuolella. Merkintöjen on koostuttava pienistä kirjaimista ensimmäistä kirjainta lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3bv20220296__sec_19hv20220296" finlex:originalVersion="@20220296" finlex:originalVersionLabel="26.4.2022/296">
+                        <num>19 h §</num>
+                        <heading eId="chp_3bv20220296__sec_19hv20220296__headingv20220296">Nikotiininesteen väri</heading>
+                        <subsection eId="chp_3bv20220296__sec_19hv20220296__subsec_1v20220296">
+                            <content>
+                                <p>Nikotiinineste saa olla väriltään vain kellertävää tai väritöntä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3cv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                    <num>3 c luku</num>
+                    <heading eId="chp_3cv20250396__headingv20250396">Savuttoman nikotiinituotteen ja sen vähittäismyyntipakkauksen sallitut merkinnät ja muu ulkoasu</heading>
+                    <section eId="chp_3cv20250396__sec_19iv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>19 i §</num>
+                        <heading eId="chp_3cv20250396__sec_19iv20250396__headingv20250396">Savuttoman nikotiinituotteen vähittäismyyntipakkauksen sallitut merkinnät</heading>
+                        <subsection eId="chp_3cv20250396__sec_19iv20250396__subsec_1v20250396">
+                            <content>
+                                <p>Tupakkalain 39 a §:n 3 momentissa tarkoitetut merkinnät saa painaa enintään kerran vähittäismyyntipakkauksen kahdelle pinnalle. Merkinnät on painettava Helvetica-kirjasimella, joka on mattapintainen ja väriltään Pantone Cool Gray 2 C. Merkintöjen pistekoko saa olla enintään 10. Mitä tässä momentissa säädetään, ei kuitenkaan koske vähittäismyyntipakkauksen viivakoodia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3cv20250396__sec_19iv20250396__subsec_2v20250396">
+                            <content>
+                                <p>Tuotenimen saa esittää enintään yhdellä rivillä. Mahdollisen versionimen saa esittää enintään yhdellä rivillä heti tuotenimen alapuolella. Tuotenimen ja mahdollisen versionimen tekstin on oltava samansuuntainen tupakkalain 39 a §:n 1 momentin 5 kohdassa tarkoitetun merkinnän kanssa. Merkintöjen on koostuttava pienistä kirjaimista ensimmäistä kirjainta lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3cv20250396__sec_19iv20250396__subsec_3v20250396">
+                            <content>
+                                <p>Savuttoman nikotiinituotteen vähittäismyyntipakkauksen viivakoodia koskee, mitä 19 a §:n 3 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3cv20250396__sec_19jv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>19 j §</num>
+                        <heading eId="chp_3cv20250396__sec_19jv20250396__headingv20250396">Savuttoman nikotiinituotteen vähittäismyyntipakkauksen muu ulkoasu</heading>
+                        <subsection eId="chp_3cv20250396__sec_19jv20250396__subsec_1v20250396">
+                            <intro eId="chp_3cv20250396__sec_19jv20250396__subsec_1v20250396__introv20250396">
+                                <p>Savuttoman nikotiinituotteen vähittäismyyntipakkauksen on oltava:</p>
+                            </intro>
+                            <paragraph eId="chp_3cv20250396__sec_19jv20250396__subsec_1v20250396__para_1v20250396">
+                                <num>1)</num>
+                                <content>
+                                    <p>muodoltaan suora ympyrälieriö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3cv20250396__sec_19jv20250396__subsec_1v20250396__para_2v20250396">
+                                <num>2)</num>
+                                <content>
+                                    <p>väriltään Pantone 448 C; vähittäismyyntipakkauksen sisäpinnan on oltava väriltään Pantone 448 C tai valkoinen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3cv20250396__sec_19jv20250396__subsec_1v20250396__para_3v20250396">
+                                <num>3)</num>
+                                <content>
+                                    <p>materiaaliltaan sileä- ja mattapintaista muovia tai kartonkia.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3cv20250396__sec_19jv20250396__subsec_2v20250396">
+                            <content>
+                                <p>Savuttoman nikotiinituotteen vähittäismyyntipakkauksen käärettä ja sen repäisynauhaa koskee, mitä 19 b §:n 4 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3cv20250396__sec_19kv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>19 k §</num>
+                        <heading eId="chp_3cv20250396__sec_19kv20250396__headingv20250396">Savuttoman nikotiinituotteen merkinnät ja muu ulkoasu</heading>
+                        <subsection eId="chp_3cv20250396__sec_19kv20250396__subsec_1v20250396">
+                            <content>
+                                <p>Savutonta nikotiinituotetta ei saa värjätä. Sen on oltava tasa- ja mattapintaista sekä koostumukseltaan tasaista. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3cv20250396__sec_19kv20250396__subsec_2v20250396">
+                            <content>
+                                <p>Valmiiksi annosyksikköön pakatun savuttoman nikotiinituotteen on oltava muodoltaan suorakulmio. Annosyksikön materiaalin on oltava väriltään valkoista, eikä siinä saa olla merkintöjä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_4__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20__heading">Varoitusmerkinnän kiinnittäminen</heading>
+                        <subsection eId="chp_4__sec_20__subsec_1">
+                            <content>
+                                <p>Tässä asetuksessa tarkoitetut varoitusmerkinnät on sijoitettava vähittäismyyntipakkauksen ulkopinnalle, jollei tässä asetuksessa toisin säädetä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_2">
+                            <content>
+                                <p>Edellä 1 luvussa tarkoitetut varoitusmerkinnät on painettava pysyvästi niin, että niitä ei voida irrottaa. Muihin vähittäismyyntipakkauksiin kuin savukkeiden vähittäismyyntipakkauksissa ja pussimaisiin kääretupakan vähittäismyyntipakkauksiin varoitusmerkinnät voidaan kuitenkin kiinnittää sellaisilla tarroilla, joita ei voida irrottaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_3v20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                            <content>
+                                <p>Edellä 1 luvussa tai tupakkalain 39 a §:n 1 momentin 5 kohdassa tarkoitettuja varoitusmerkintöjä ei saa peittää, ja niiden on oltava täysin näkyvissä. Ne eivät saa peittää tupakkaverosta annetun lain 11 §:ssä tarkoitettua hintalipuketta tai vähittäismyyntihintaa koskevaa tekstiä. Edellä 1 luvussa tarkoitetut varoitusmerkinnät eivät saa peittää myöskään tupakkalain 32 §:n 1 momentin 2 kohdassa tarkoitettua paikannus- ja jäljitysmerkintöjä ja turvaominaisuuksia taikka häiritä niiden lukemista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_4">
+                            <content>
+                                <p>Edellä 1 luvussa tarkoitetut varoitusmerkinnät on kiinnitettävä niin, että ne eivät rikkoudu, kun vähittäismyyntipakkaus avataan. Tämä ei kuitenkaan koske sellaista vähittäismyyntipakkausta, jossa on läppäkansi ja jonka varoitusmerkintöjen graafinen koskemattomuus ja näkyvyys on varmistettu.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21__heading">Varoitusmerkinnän kehystäminen</heading>
+                        <subsection eId="chp_4__sec_21__subsec_1">
+                            <content>
+                                <p>Edellä 1 luvussa tarkoitetut varoitusmerkinnät on kehystettävä mustalla rajauksella, jonka leveys on yksi millimetri. Rajauksen on oltava merkinnälle varatun pinta-alan sisäpuolella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22v20161375" finlex:originalVersion="@20161375" finlex:originalVersionLabel="29.12.2016/1375">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22v20161375__headingv20161375">Varoitusmerkinnän koon laskeminen</heading>
+                        <subsection eId="chp_4__sec_22v20161375__subsec_1v20161375">
+                            <content>
+                                <p>Edellä 1, 6, 10 a, 11 ja 16 §:ssä tarkoitettujen varoitusmerkintöjen koko on laskettava suhteessa pakkauksen pintoihin pakkauksen ollessa suljettuna.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22av20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>22 a §</num>
+                        <heading eId="chp_4__sec_22av20250396__headingv20250396">Merkintöjen korostamisen kielto</heading>
+                        <subsection eId="chp_4__sec_22av20250396__subsec_1v20250396">
+                            <content>
+                                <p>Edellä 3 a–3 c luvussa tarkoitettuja merkintöjä ei saa lihavoida, kursivoida, alleviivata tai muulla tavoin korostaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22bv20250396" finlex:originalVersion="@20250396" finlex:originalVersionLabel="10.6.2025/396">
+                        <num>22 b §</num>
+                        <heading eId="chp_4__sec_22bv20250396__headingv20250396">Tuotetietoja koskevien merkintöjen kiinnittäminen</heading>
+                        <subsection eId="chp_4__sec_22bv20250396__subsec_1v20250396">
+                            <content>
+                                <p>Tupakkalain 32 §:n 3 momentissa, 36 §:n 4 momentissa, 36 b §:n 2 momentissa ja 39 a §:n 3 momentissa tarkoitetut merkinnät saa painamisen sijasta kiinnittää vähittäismyyntipakkauksiin sellaisilla tarroilla, joita ei voida irrottaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_4__sec_23__heading">Myyntipäällykset</heading>
+                        <subsection eId="chp_4__sec_23__subsec_1">
+                            <content>
+                                <p>Mitä tässä asetuksessa säädetään vähittäismyyntipakkauksesta, koskee myös myyntipäällystä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5" finlex:entryIntoForce="true" finlex:vsId="591/2016">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Voimaantulo</heading>
+                    <section eId="chp_5__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_5__sec_24__heading">Voimaantulo</heading>
+                        <subsection eId="chp_5__sec_24__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 15 päivänä elokuuta 2016.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_24__subsec_2">
+                            <content>
+                                <p>Kun yhdistettyjä terveysvaroituksia vuorotellaan 7 §:n 2 momentissa tarkoitetulla tavalla, on ensin käytettävä tupakkatuotedirektiivin liitteessä II tarkoitettua kokonaisuutta 1 ja sen jälkeen edettävä numerojärjestyksessä. Kun kaikki kokonaisuudet on käytetty, kokonaisuuksien vuorottelu on aloitettava alusta. Uusi kokonaisuus on otettava käyttöön 20 päivänä toukokuuta kunakin vuonna. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_24__subsec_3">
+                            <content>
+                                <p>Edellä 8 §:n 3 momentti voimassa 20 päivään toukokuuta 2019.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2014/40/EU (32014L0040); EUVL L 127, 29.4.2014, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20161375" name="entryIntoForce">
+                    <heading>29.12.2016/1375:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        <p>
+                            Savuttomia tupakkatuotteita saa myydä ja muutoin luovuttaa kuluttajille tupakkalain 
+                            <ref href="/akn/fi/act/statute-consolidated/1976/693">(693/1976)</ref>
+                             ja sen nojalla annettujen säännösten mukaisissa vähittäismyyntipakkauksissa 20 päivään toukokuuta 2017, jos tuotteet on valmistettu tai luovutettu vapaaseen liikkuvuuteen ennen 20 päivää toukokuuta 2016.
+                        </p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2014/40/EU (32014L0040); EUVL L 127, 29.4.2014, s. 1</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20220296" name="entryIntoForce">
+                    <heading>26.4.2022/296:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2023. Tämän asetuksen 6 §:n 3 kohta tulee kuitenkin voimaan 20 päivänä toukokuuta 2023.</p>
+                        <p>Ilmoitettu Euroopan parlamentin ja neuvoston direktiivin (EU) 2015/1535 mukaisesti</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250396" name="entryIntoForce">
+                    <heading>10.6.2025/396:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2026. Tämän asetuksen 3 c luku sekä 22 a ja 22 b § tulevat kuitenkin voimaan vasta 1 päivänä elokuuta 2026.</p>
+                        <p>Ilmoitettu Euroopan parlamentin ja neuvoston direktiivin (EU) 2015/1535 mukaisesti</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

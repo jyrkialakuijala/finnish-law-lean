@@ -1,0 +1,684 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/388/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/388"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/388/ajantasa"/>
+                    <FRBRdate date="2002-05-23" name="dateIssued"/>
+                    <FRBRdate date="2002-05-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="388"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/388/fin@20091008/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/388/fin@20091008"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/388/ajantasa/2009-12-03/fin"/>
+                    <FRBRdate date="2002-05-23" name="dateIssued"/>
+                    <FRBRdate date="2009-12-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20091008"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/388/fin@20091008/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/388/fin@20091008.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/388/ajantasa/2009-12-03/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-05-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Oikeusapu" value="/akn/ontology/concept/statute-keyword.2864"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-06-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 1041/2024 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/867">867/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-01-01">1.1.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2004/997">997/2004</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2004-11-30">30.11.2004</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää sekä 17 ja 19 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1008">1008/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2005/1208">1208/2005</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-01-01">1.1.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 26 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/257">257/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>388/2002</docNumber>
+                <docTitle>Valtioneuvoston asetus oikeusavusta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2024/1041">1041/2024</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti, joka on tehty oikeusministeriön esittelystä,</p>
+                <p>
+                    <i>säädetään</i>
+                     5 päivänä huhtikuuta 2002 annetun oikeusapulain 
+                    <ref href="/akn/fi/act/statute-consolidated/2002/257#sec_3">(257/2002) 3 §</ref>
+                     2 momentin, 10 § 1 momentin, 12 §:n ja 29 §:n nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Oikeusapu myönnetään hakijan käyttövaran ja varallisuuden perusteella siten kuin tässä asetuksessa säädetään. Oikeusavun saajan omavastuu oikeusavusta muodostuu perusomavastuusta ja lisäomavastuusta siten kuin 5–7 §:ssä säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                        <content>
+                            <p>
+                                Oikeusavun myöntämisen lähtökohtana on hakijan ilmoitus ja hänen esittämänsä selvitys tuloista, elatusvelvollisuudesta, menoista, varallisuudesta sekä selvitys asiasta, johon oikeusapua haetaan. Oikeusavun edellytykset on selvitettävä mahdollisimman luotettavasti ottaen huomioon, mitä oikeusapulain 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/257#sec_10">(257/2002) 10 §:n</ref>
+                                 2 momentissa säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                        <content>
+                            <p>Käyttövara lasketaan vähentämällä kuukausittaisista tuloista ennakonpidätyksen tai ennakonkannon mukainen vero ja työntekijän lakisääteiset maksut. Tuloista vähennetään myös kohtuulliset asumismenot, päivähoitomaksut, elatusapumaksut, ulosottosuoritukset sekä velkajärjestelyn maksuohjelman mukaiset suoritukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v20070867" finlex:originalVersion="@20070867" finlex:originalVersionLabel="27.9.2007/867">
+                        <content>
+                            <p>Kun hakijan taloudessa on huollettavia, tuloista vähennetään 300 euroa lasta kohti. Elatusapu, elatustuki, perhe-eläke, lapsilisä ja kotihoidon tuki otetaan tuloina huomioon huoltajan käyttövaraa laskettaessa. Jos huollettavalla muutoin on säännölliset, omaan elatukseen riittävät tulot, hänen osaltaan ei tehdä vähennystä. Vähennys voidaan tehdä myös 18 vuotta täyttäneestä lapsesta, jota hakija tosiasiallisesti elättää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                        <content>
+                            <p>
+                                <i>
+                                    3 momentti on kumottu A:lla 
+                                    <ref href="#entryIntoForce_20091008">3.12.2009/1008</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Alle 18-vuotiaan hakiessa oikeusapua hänen huoltajiensa käyttövaraa ei oteta huomioon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Jos oikeusapu määräytyy oikeusapulain 3 §:n 1 momentin mukaan vain hakijan taloudellisen aseman perusteella, lasketaan käyttövara ja varallisuus yksinäiselle henkilölle säädettyjen perusteiden mukaan. Tällöin käyttövaraa laskettaessa hyväksytään 2 §:n mukaisista menoista ne, jotka hakija tosiasiallisesti maksaa. Huollettavina otetaan huomioon lapset, joiden katsotaan olevan hakijan elatuksen varassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20091008__subsec_2v20091008">
+                        <content>
+                            <p>Lisäomavastuu määräytyy 1 momentin mukaan, jos hakijan puolison varallisuuden huomioon ottaminen olisi erityisestä syystä kohtuutonta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>5 §</num>
+                    <subsection eId="sec_5v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Perusomavastuu on oikeusavun saajan maksettavaksi tuleva prosenttiosuus avustajan palkkiosta ja kulukorvauksesta arvonlisäveroineen. Se määräytyy hakijan käyttövaran mukaan seuraavasti:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>Yksinäisen henkilön käyttövara</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>Perusomavastuu </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 600 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p> 0 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 800 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>20 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 900 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>30 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 050 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>40 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 150 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>55 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 300 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>75 %</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>Puolisoiden käyttövara henkilöltä</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>Perusomavastuu </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 550 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p> 0 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 700 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>20 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 800 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>30 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 000 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>40 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 100 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>55 % </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>enintään 1 200 euroa</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>75 %</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Oikeusapua ei myönnetä, jos yksinäisen henkilön käyttövara on yli 1 300 euroa tai puolisoiden käyttövara on yli 1 200 euroa henkilöltä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>7 §</num>
+                    <subsection eId="sec_7v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Lisäomavastuu tulee oikeusavun saajan maksettavaksi, jos hänellä ja hänen puolisollaan on muuta kuin 2 momentissa tarkoitettua varallisuutta, jonka arvo on yli 5 000 euroa. Lisäomavastuu on puolet 5 000 euroa ylittävästä varallisuudesta. Varallisuus lasketaan vähentämällä sen käyvästä arvosta siihen kohdistuvat velat. Lisäomavastuulla katetaan sitä osaa avustajan palkkiosta ja kulukorvauksesta, joka jää jäljelle sen jälkeen kun siitä on vähennetty 5 §:n mukainen perusomavastuu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20091008__subsec_2v20091008">
+                        <intro eId="sec_7v20091008__subsec_2v20091008__introv20091008">
+                            <p>Lisäomavastuuta kerryttävää varallisuutta eivät ole:</p>
+                        </intro>
+                        <paragraph eId="sec_7v20091008__subsec_2v20091008__para_1v20091008">
+                            <num>1)</num>
+                            <content>
+                                <p>perheen vakinainen asunto, tavanomainen vapaa-ajan asunto ja auto, jos niiden arvo on kohtuullinen suhteessa perheen kokoon ja tarpeeseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20091008__subsec_2v20091008__para_2v20091008">
+                            <num>2)</num>
+                            <content>
+                                <p>osuus kuolinpesästä siltä osin kuin sen varallisuus muodostuu muusta omaisuudesta kuin talletuksista ja niihin rinnastettavasta varallisuudesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20091008__subsec_2v20091008__para_3v20091008">
+                            <num>3)</num>
+                            <content>
+                                <p>elinkeinotoimintaan tai maatalouden harjoittamiseen liittyvä omaisuus siltä osin kuin sen myymisestä aiheutuisi merkittävää haittaa elinkeinotoiminnalle tai maatalouden harjoittamiselle.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7v20091008__subsec_3v20091008">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitetun varallisuuden hankkimiseksi otettua velkaa ei oteta huomioon lisäomavastuuosuutta laskettaessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                        <content>
+                            <p>Hakijan on oikeusaputoimiston pyynnöstä esitettävä tuloista ja vähennettäväksi vaadittavista menoista tositteet sekä selvitys omaisuudesta ja veloista. Oikeusaputoimisto tarkastaa tulot kuitenkin ensisijaisesti viimeksi vahvistetusta verotuksesta, jos kuukausittaiset tulot verojen ja työntekijän lakisääteisten maksujen jälkeen ovat yksinäisellä henkilöllä enintään 600 euroa kuukaudessa ja puolisoilla enintään 550 euroa henkilöä kohden.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Hakijan on selvitettävä vakuutuksensa, joihin mahdollisesti liittyy sellainen oikeusturvavakuutus, joka kattaa oikeusapuhakemuksen kohteena olevan oikeudellisen asian, sekä esitettävä tarvittaessa vakuutusyhtiön päätös. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>9 §</num>
+                    <subsection eId="sec_9v20091008__subsec_1v20091008">
+                        <intro eId="sec_9v20091008__subsec_1v20091008__introv20091008">
+                            <p>Esittäessään yksityisen avustajan määräämistä hakijan on perusteltava avustajan tarve ja esitettävä riittävä selvitys asiasta, johon oikeusapua haetaan. Tuomioistuinasiassa selvitystä on esitettävä seuraavasti:</p>
+                        </intro>
+                        <paragraph eId="sec_9v20091008__subsec_1v20091008__para_1v20091008">
+                            <num>1)</num>
+                            <content>
+                                <p>riita-asiassa kantajan ja vastaajan on esitettävä haastehakemus tai sen luonnos, haastehakemukseen annettu vastaus tai sen luonnos tai erityisestä syystä muu riittävä selvitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9v20091008__subsec_1v20091008__para_2v20091008">
+                            <num>2)</num>
+                            <content>
+                                <p>rikosasiassa vastaajan ja asianomistajan on esitettävä syyttäjän keskeiset vaatimukset, asianomistajan keskeiset vaatimukset, lääkärinlausunnon keskeinen sisältö tai muu riittävä selvitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9v20091008__subsec_1v20091008__para_3v20091008">
+                            <num>3)</num>
+                            <content>
+                                <p>hakemusasiassa hakijan ja asiaan osallisen on esitettävä hakemus, vastaus tai muu riittävä selvitys.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Tuloina otetaan huomioon muun muassa seuraavat tulolajit:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ansiotulo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>korko-, osinko-, vuokra- ja muut pääomatulot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>yritystoiminnasta ja ammatinharjoittamisesta saadut tulot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>elatusavut ja elatustuet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>työttömyyspäiväraha ja työttömyyskassa-avustus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tapaturmavakuutuksen päiväraha ja elinkorko;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>sairausvakuutuslain mukainen päivä- ja äitiysraha;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>kansaneläke ja ansioeläke;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>opintotuki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>lapsilisä ja kotihoidontuki.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                        <content>
+                            <p>Tuloista yleensä riippumatonta tiettyyn tarkoitukseen myönnettyä sosiaalista etuutta ei oteta huomioon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Mikäli palkansaajan tulot vaihtelevat, käyttövaran laskemisen perusteeksi otetaan viimeisten kuuden kuukauden tulot. Yrittäjän kuukausittaiset käyttövarat lasketaan lopullisessa verotuksessa vahvistettujen vuosittaisten ansio- ja pääomatulojen perusteella. Jos toiminnassa on tapahtunut olennaisia muutoksia viimeksi toimitetun verotuksen jälkeen, käyttövarojen laskennan perusteeksi voidaan ottaa ennakonkannon mukaiset tulot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1v20070867" finlex:originalVersion="@20070867" finlex:originalVersionLabel="27.9.2007/867">
+                        <content>
+                            <p>Asumismenoina hyväksytään kohtuullinen vuokra, vastike ja omakotitalon hoitomenot. Ilman selvitystä omakotitalon kuukausittaisina hoitomenoina hyväksytään enintään 250 euroa. Omistusasunnon asumismenona hyväksytään asuntolainan kuukausittaiset korot. Asumismenot voidaan jättää hyväksymättä siltä osin kuin asunto on perheen kokoon nähden ylimitoitettu. Asumistuki ja opintorahan asumislisä vähennetään asumismenoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Asumismenoina käyttövaralaskelmassa voidaan huomioida myös laitoshoidossa olevan hakijan tai hänen puolisonsa hoitomaksut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Elatusapuna hyväksytään hakijan ja hänen puolisonsa tuomioistuimen päätöksen tai vahvistetun sopimuksen mukaiset kuukausittaiset suoritukset. Hyväksyä voidaan myös luotettavan selvityksen mukaan säännönmukaisesti ilman tuomiosta tai sopimusta maksettu elatusapu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Ulosottosuorituksena hyväksytään ulosottoon kuukausittain säännöllisesti maksettu suoritus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>
+                                Yksityishenkilön velkajärjestelystä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1993/57">(57/1993)</ref>
+                                 mukaisessa maksuohjelmassa vahvistetut suoritukset velkojille hyväksytään edellyttäen, että velallinen on noudattanut maksuohjelmaa. Samoin edellytyksin hyväksytään suoritukset, jotka perustuvat yksityishenkilön velkajärjestelystä annetussa laissa tarkoitettuun velallisen kaikki velat kattavaan kirjalliseen sovintoratkaisuun.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_3">
+                        <content>
+                            <p>Kun oikeusapua haetaan yksityishenkilön velkajärjestelystä annetun lain mukaisessa asiassa, vähennetään käyttövaralaskelmassa myös ne varat, jotka velallinen tosiasiallisesti käyttää velanhoitomenoihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>15 §</num>
+                    <content>
+                        <p>
+                            15 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20091008">3.12.2009/1008</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_16v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>16 §</num>
+                    <content>
+                        <p>
+                            16 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20091008">3.12.2009/1008</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_17v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>17 §</num>
+                    <subsection eId="sec_17v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Jos oikeusapua haetaan perunkirjoitusta varten, 7 §:n mukaiseen lisäomavastuuosuuteen lisätään täysimääräisesti vainajan varat ennen velkojen kattamista. Varattoman pesän perunkirjoitusasiassa Valtiokonttorille tai muulle perunkirjoitusvelvolliselle voidaan erityisistä syistä antaa korvauksetta oikeusapua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18v20091008" finlex:originalVersion="@20091008" finlex:originalVersionLabel="3.12.2009/1008">
+                    <num>18 §</num>
+                    <subsection eId="sec_18v20091008__subsec_1v20091008">
+                        <content>
+                            <p>Kun oikeusapu on myönnetty perinnönjakoa tai ositusta koskevassa asiassa, asian päätyttyä lasketaan hakijan saama perintö tai tasinko hänen varoikseen ja vahvistetaan oikeusavun saajan lopullinen lisäomavastuuosuus siten kuin 7 §:ssä säädetään. Samoin menetellään, kun oikeusavun saaja saa rahanarvoisen hyödyn muussa asiassa, jossa oikeusapu on myönnetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19v20040997" finlex:originalVersion="@20040997" finlex:originalVersionLabel="25.11.2004/997">
+                    <num>19 §</num>
+                    <subsection eId="sec_19v20040997__subsec_1v20040997">
+                        <content>
+                            <p>Oikeussuojakeinojen parantamisesta rajat ylittävissä riita-asioissa vahvistamalla oikeusapuun kyseisissä riita-asioissa liittyvät yhteiset vähimmäisvaatimukset annetussa neuvoston direktiivissä 2003/8/EY tarkoitettuina lähettävinä viranomaisina toimivat oikeusaputoimistot. Perheoikeudellisissa asioissa lähettävänä viranomaisena voi toimia myös oikeusministeriö. Mainitussa direktiivissä tarkoitettuna vastaanottavana viranomaisena toimii Helsingin oikeusaputoimisto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19v20040997__subsec_2v20040997">
+                        <content>
+                            <p>Oikeusapuhakemus ja sen liitteet voidaan toimittaa 1 momentissa tarkoitetulle vastaanottavalle viranomaiselle myös englanninkielisinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20v20070867" finlex:originalVersion="@20070867" finlex:originalVersionLabel="27.9.2007/867">
+                    <num>20 §</num>
+                    <subsection eId="sec_20v20070867__subsec_1v20070867">
+                        <content>
+                            <p>Oikeusapumaksu on 70 euroa. Oikeusapumaksua ei peritä, jos hakija saa korvauksetonta oikeusapua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <subsection eId="sec_21__subsec_1">
+                        <content>
+                            <p>Oikeusapu voidaan oikeusapupäätöksessä rajata määrättyihin toimenpiteisiin ja määrättyyn tuntimäärään, jos se on perusteltua ottaen huomioon asian laatu ja merkitys, riidan kohteen arvo sekä olosuhteet kokonaisuudessaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_22">
+                    <num>22 §</num>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Tuomioistuimen on toimitettava ratkaisupyynnön perusteella tekemänsä päätös tiedoksi oikeusaputoimistolle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_2">
+                        <content>
+                            <p>Oikeusaputoimiston on toimitettava päätöksensä oikeusavun muuttamisesta tai lakkauttamisesta tiedoksi pääasiaa käsittelevälle tuomioistuimelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_23">
+                    <num>23 §</num>
+                    <subsection eId="sec_23__subsec_1">
+                        <content>
+                            <p>Muutoksenhakua tai vastauksen antamista varten säädettynä aikana käsitellyn ratkaisupyynnön johdosta annettu päätös oikeusavun myöntämisestä on viran puolesta toimitettava muutoksenhakutuomioistuimeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_24">
+                    <num>24 §</num>
+                    <subsection eId="sec_24__subsec_1">
+                        <content>
+                            <p>Kun muutoksenhakutuomioistuin myöntää oikeusapua taannehtivasti koskemaan sellaisia yksityisen avustajan palkkio- ja kulukorvauksia ja muita kustannuksia, jotka oikeusavun saajan vastapuoli on alemman oikeusasteen lainvoimaisella tuomiolla velvoitettu oikeudenkäyntikulujen korvauksena suorittamaan oikeusavun saajalle, sen tulee ilmoittaa päätöksestään oikeusrekisterikeskukselle. Oikeusrekisterikeskus perii saatavan valtiolle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_25">
+                    <num>25 §</num>
+                    <subsection eId="sec_25__subsec_1">
+                        <content>
+                            <p>Kun asiassa, johon on myönnetty oikeusapua, on myönnetty vakuutusetu sen jälkeen kun pääasia on lainvoimaisesti ratkaistu, oikeusaputoimisto perii vakuutusyhtiöltä valtion varoista oikeusapuna suoritettavaksi määrätyn tai oikeusaputoimiston palkkiota ja kuluja vastaavan korvauksen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_26">
+                    <num>26 §</num>
+                    <subsection eId="sec_26__subsec_1">
+                        <content>
+                            <p>Oikeusaputoimisto antaa epäillyn pyynnöstä tämän asetuksen mukaisista oikeusavun taloudellisista edellytyksistä selvityksen, jonka perusteella tuomioistuin voi määrätä oikeudenkäynnistä rikosasioissa annetun lain 2 luvun 11 §:ssä tarkoitetun korvauksen rikoksesta tuomitun puolustajalle valtion varoista maksetuista korvauksista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_2v20051208" finlex:originalVersion="@20051208" finlex:originalVersionLabel="29.12.2005/1208">
+                        <content>
+                            <p>
+                                Oikeusaputoimisto antaa korvauksenhakijan pyynnöstä tämän asetuksen mukaisista oikeusavun taloudellisista edellytyksistä selvityksen, jonka perusteella Valtiokonttori voi ratkaista hakijan oikeuden korvaukseen hakemuskuluista rikosvahinkolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/1204#sec_29">(1204/2005) 29 §:n</ref>
+                                 1 momentin nojalla.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_27">
+                    <num>27 §</num>
+                    <subsection eId="sec_27__subsec_1">
+                        <content>
+                            <p>Oikeusapuhakemus, 26 §:n mukainen selvitys, päätös oikeusavun myöntämisestä sekä ratkaisupyyntö tulee mahdollisuuksien mukaan laatia oikeusministeriön näitä asiakirjoja varten vahvistamien kaavojen mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_28">
+                    <num>28 §</num>
+                    <subsection eId="sec_28__subsec_1">
+                        <content>
+                            <p>Tarkempia määräyksiä tämän asetuksen soveltamisesta antaa tarvittaessa oikeusministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_29" finlex:entryIntoForce="true" finlex:vsId="388/2002">
+                    <num>29 §</num>
+                    <subsection eId="sec_29__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_29__subsec_2">
+                        <content>
+                            <p>Asetusta sovelletaan myönnettäessä oikeusapua mainitun päivämäärän jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20040997" name="entryIntoForce">
+                    <heading>25.11.2004/997:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 30 päivänä marraskuuta 2004.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20051208" name="entryIntoForce">
+                    <heading>29.12.2005/1208:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2006.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20070867" name="entryIntoForce">
+                    <heading>27.9.2007/867:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2008.</p>
+                        <p>Asetusta sovelletaan myönnettäessä oikeusapua mainitun päivämäärän jälkeen.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20091008" name="entryIntoForce">
+                    <heading>3.12.2009/1008:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa myönnettyyn oikeusapuun sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,886 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1571/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1571"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1571/ajantasa"/>
+                    <FRBRdate date="2011-12-29" name="dateIssued"/>
+                    <FRBRdate date="2011-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1571"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1571/fin@20251183/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1571/fin@20251183"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1571/ajantasa/2025-12-11/fin"/>
+                    <FRBRdate date="2011-12-29" name="dateIssued"/>
+                    <FRBRdate date="2025-12-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251183"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2011/1571/fin@20251183/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2011/1571/fin@20251183.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2011/1571/ajantasa/2025-12-11/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2011-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2011</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2012-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1183">1183/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 17 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/621">621/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1571/2011</docNumber>
+                <docTitle>Valtioneuvoston asetus kaivosturvallisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty työ- ja elinkeinoministeriön esittelystä, säädetään kaivoslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/621">(621/2011)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä asetuksessa säädetään kaivoksen suunnittelusta ja rakentamisesta, sisäisestä pelastussuunnitelmasta ja henkilöstön kouluttamisesta, kaivoskartasta, kaivosturvallisuusluvasta sekä kaivosturvallisuuden valvonnasta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Kaivoksen suunnittelu, mitoitus ja rakentaminen</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Kaivos tulee suunnitella, mitoittaa ja rakentaa siten, että:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>maanalaisissa kaivoksissa ei pääse syntymään kaasu- tai pölyräjähdyksiä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>maanalaisten kaivosten ilma on riittävän happipitoista eikä siinä esiinny haitallisessa määrin ilman epäpuhtauksia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>maanalaisten kaivosten poistoilma on niin johdettu, etteivät sen sisältämät pöly, radon ja ilman epäpuhtaudet aiheuta vaaraa kaivoksessa tai sen ympäristössä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kaivoksen jokaiselta päätasolta on vähintään kaksi kulkuyhteyttä maan pinnalle, joista toista kulkuyhteyttä myöten tulee päästä poistumaan jalkaisin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>valaistus on riittävää normaali- ja poikkeustilanteissa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>kaivoksessa on tarpeen mukaan erillisiä palonkestäviä suojapaikkoja, joissa on ylipaine kaivoksen ilmanvaihtojärjestelmään nähden, kaksi toisistaan riippumatonta viestintäjärjestelmää ja varastoitua hengitysilmaa alueella kerrallaan työskentelevälle henkilömäärälle vähintään yhden työvuoron ajaksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>kaivoksessa olevat aukot ja muut paikat, joissa putoamisvaara on olemassa, aidataan ja peitetään asianmukaisesti tai reunustetaan korokkeella;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>kalliotilojen, perien ja tunneleiden sijoituksessa ja muodossa huomioidaan kallion jännitystila, rakenne ja laatu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>kalliotilat, perät ja tunnelit lujitetaan tarvittaessa luotettavalla tavalla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>louhoksen täytössä otetaan huomioon hydrostaattisen paineen muodostumisen mahdollisuus täyttömenetelmää valittaessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>kaivokseen tulevat pohja- ja pintavedet hallitaan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_12">
+                                <num>12)</num>
+                                <content>
+                                    <p>avolouhoksen pengerkorkeus ja kokonaiskaltevuus on sellainen, että seinää voidaan pitää turvallisena.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>Avolouhos on ympäristön turvallisuuden sitä edellyttäessä aidattava.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Toimintaperiaatteet onnettomuuksien ehkäisemiseksi</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan tulee laatia asiakirja, jossa selostetaan kaivoksen onnettomuuksien ehkäisemistä koskevat toimintaperiaatteet. Asiakirjan laatimisessa on otettava huomioon liitteessä 1 esitetyt toimintaperiaatteita koskevat vaatimukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Toimintaperiaateasiakirja tai yhteenveto asiakirjasta on liitettävä kaivosturvallisuuslupahakemukseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Kaivoksen sisäinen pelastussuunnitelma ja henkilöstön kouluttaminen</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Sisäisen pelastussuunnitelman laatiminen</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>
+                                    Kaivoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/621#sec_115">(621/2011) 115 §:ssä</ref>
+                                     tarkoitettua kaivoksen sisäistä pelastussuunnitelma laadittaessa on pyrittävä kuulemaan kaivoksessa työskentelevää henkilökuntaa ja alueella työskenteleviä alihankkijoita sekä ottamaan huomioon pelastustoimen järjestelyt.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Toiminnanharjoittajan on toimitettava kaivoksen sisäinen pelastussuunnitelma pelastusviranomaiselle, joka voi tarvittaessa vaatia suunnitelmaan täydennyksiä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Sisäisen pelastussuunnitelman sisältö</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>Kaivoksen sisäisessä pelastussuunnitelmassa on selvitettävä kaivoslain 115 §:ssä mainittujen tietojen lisäksi ainakin:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ilmoituksen teko pelastuslaitokselle viivytyksettä ja luotettavalla tavalla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>hälytysjärjestelmä ja toimintaohjeet hälytyksen sattuessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kaivoksen kulunvalvontajärjestelmä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>niiden pelastustoiminnasta ja paloturvallisuudesta vastaavien henkilöiden varaaminen, kouluttaminen, nimet ja tehtävät, joilla on valtuudet käynnistää pelastustoimet ja jotka ovat vastuussa laitoksen sisäisistä pelastustoimista sekä pelastustyöhön koulutettu henkilöstö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>henkilökunnan kouluttaminen tehtäviin, jotka heidän edellytetään suorittavan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>ohjeet erilaisia ennakoituja onnettomuus-, vaara- ja vahinkotilanteita varten;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>kaivoksen tilat, kulkuväylät, poistumis- ja suojautumismahdollisuudet;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>tuuletuksen säätely poistumisreittien käyttökelpoisuuden säilyttämiseksi ja palon tukahduttamiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>automaattinen ja kauko-ohjattu sammutusjärjestelmä, pelastusvälineet ja alkusammutus-, pelastus- ja raivauskalusto, henkilönsuojaimet ja ensiaputarvikkeet sekä muu kaivokselle varattu tarvittava materiaali ja sen sijainti, määrä ja käyttö sen mukaan kuin ennakoitujen vaaratilanteiden perusteella on tarpeen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>kaivoksessa varastoitavien kemikaalien ja räjähteiden sijainti ja määrä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>kaivoksessa olevien laitteiden ja rakennelmien tiedot ja sijainti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_12">
+                                <num>12)</num>
+                                <content>
+                                    <p>toimenpiteet onnettomuuden jälkien korjaamiseksi ja ympäristön puhdistamiseksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Kouluttaminen ja harjoitusten järjestäminen sisäisestä pelastussuunnitelmasta</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan tulee järjestää riittävästi koulutusta ja tiedottamista kaivoksen sisäisestä pelastussuunnitelmasta jokaiselle kaivoksessa työskentelevälle. Kaivoksessa on ainakin kerran vuodessa järjestettävä pelastus- ja paloharjoitus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan on vuosittain varmistettava pelastussuunnitelman toimivuus yhteistyössä pelastusviranomaisen kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Sisäisen pelastussuunnitelman päivittäminen</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Kaivoksen sisäinen pelastussuunnitelma tulee päivittää tarpeen mukaan, kuitenkin vähintään kerran vuodessa. Päivittämisessä on otettava huomioon kaivoksessa ja pelastustoimen järjestelyissä tapahtuneet muutokset, teknisen tietämyksen lisääntyminen ja tiedon lisääntyminen toimenpiteistä, jotka onnettomuuksien torjumisessa on toteutettava.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Päivitetty pelastussuunnitelma tulee toimittaa pelastusviranomaiselle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Kaivoksessa työskentelevien henkilöiden osaaminen ja koulutus</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <intro eId="chp_2__sec_8__subsec_1__intro">
+                                <p>Kaivostoiminnan harjoittajan tulee huolehtia siitä, että kaikki kaivoksessa toimivat henkilöt:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ovat riittävästi tietoisia kaivosturvallisuudesta ja kaivosturvallisuuden edellyttämistä toimenpiteistä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ovat saaneet kirjalliset työohjeet;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>ovat saaneet koulutusta ja ohjeistuksen kaivoksen turvallisuuden ja heidän työtehtäviensä edellyttämässä laajuudessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>noudattavat annettua opastusta ja ohjeistusta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan tulee määrittää yksintyöskentelyn vaatiman lisäohjeistuksen sekä -koulutuksen tarve.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Kaivosturvallisuuden vastuuhenkilön koulutus ja pätevyys</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan on huolehdittava siitä, että kaivosturvallisuuden vastuuhenkilöllä on mahdollisuus hoitaa tehtävänsä annettujen säännösten ja määräysten samoin kuin lupapäätöksen ehtojen tarkoittamalla tavalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Kaivosturvallisuuden vastuuhenkilöllä tulee olla tehtävään sopiva koulutus, hänen tulee tuntea riittävästi kaivostoimintaa ja hänellä tulee olla riittävä käytännön kokemus kaivostoiminnasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3">
+                            <content>
+                                <p>Vastuuhenkilön on valvottava, että henkilökunta koulutetaan turvalliseen työskentelyyn.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Kaivoskartta</heading>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Kaivoskartan laatiminen ja ajantasaisena pitäminen</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan on laadittava vuosittain kaivoslain 119 §:ssä tarkoitettu kaivoskartta selityksineen sellaisesta kaivoksesta ja kaivosalueesta, jossa edellisenä vuonna on tehty kaivostyötä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>Kartan tulee osoittaa, miten pitkälle kaivoksessa ja kaivosalueella tehdyt kaivostyöt niihin liittyvine tutkimustöineen ovat kulloinkin edistyneet.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_3">
+                            <content>
+                                <p>Kartta on laadittava tarkoituksenmukaiseen mittakaavaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Kaivoskartan sisältö</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <intro eId="chp_3__sec_11__subsec_1__intro">
+                                <p>Kaivoskartan tulee sisältää seuraavat tiedot:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>topografinen kartta, jolle merkitään kaivospiirien, kiinteistöjen ja tilusten rajat, kaivosaukot, maa- ja kallioleikkaukset, sivukivi- ja rikastushiekkavarastot, rakennukset, tiet, vesistöt, korkeuskäyrät, kiintopisteet, sähköjohdot ja muut vastaavat tiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>geologinen kartta, jolle merkitään kivilajihavainnot ja kivilajien suuntautuneisuus, rikkonaisuus ja muut rakenteet, maanpinnalta kairattujen tutkimusreikien sijainnit ja suunnat, käytettävissä olevat tiedot maanpeitteen paksuudesta, leikkaus- ja projektiotasojen sekä projisoitujen pintojen sijainnit sekä muut tarpeelliseksi katsotut tiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>vaakaleikkaukset, joille merkitään louhittujen tilojen ääriviivat, geologiset havainnot mukaan lukien kivilajien suuntautuneisuus, rikkonaisuus sekä muut rakenteet, kiintopisteet, tarpeellinen määrä korkeusarvoja, tutkimusreiät, pystyleikkausten ja projisoitujen pintojen sijainnit sekä muut tarpeelliseksi katsotut tiedot; leikkaus tehdään jokaisen louhintateknisesti tärkeän tason kohdalta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>pystyleikkaukset, joille merkitään maan- ja kalliopinnan sekä louhittujen tilojen ääriviivat leikkaustasossa, geologiset havainnot, tutkimusreiät sekä projisoitujen pintojen sijainnit;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>tarvittaessa pysty- tai vaakatasolle projisoidut kuvat louhittujen tilojen ääriviivoista sellaisinaan taikka vaaka- ja pystyleikkauksessa esitettyjen projisoitujen pintojen kohdalta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>muut esiintymän ymmärtämiseksi tarpeelliset tiedot.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <intro eId="chp_3__sec_11__subsec_2__intro">
+                                <p>Kaivoskarttaan on kaivosoikeuden raukeamistilanteessa sisällytettävä lisäksi:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>sortuma- ja painumavaaralliset alueet, putoamis- ja uppoamisvaaralliset alueet, varastokasat sekä muut kaivosalueen turvallisuuteen vaikuttavat asiat;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>maanalaisten tilojen projektio maanpintalehdellä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>alueen myöhempää maankäyttöä rajoittavat asiat;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>esiintymän hyödyntämistilanne ja tiedot jäljellejäävän kaivosmineraalin hyödyntämismahdollisuuksista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_11__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>mahdollisimman täydelliset tiedot syväkairauksessa tavattujen kivilajien geologisesta kuvauksesta ja kaivosmineraalipitoisuudesta sekä mahdollisesta geofysikaalisesta kartasta ja muista kaivoskivennäisesiintymän tutkimustiedoista.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Mittausjärjestelmä</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Kaivoskartan selityksessä on esitettävä kiintopisteiden koordinaatit sekä valtakunnan koordinaatistossa että kaivoksen mittausjärjestelmässä sekä muut tiedot, jotka ovat tarpeen kaivoskartan ja louhittavan kivennäisesiintymän laadun ymmärtämiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Kaivoskartan tallentaminen, säilyttäminen ja arkistointi</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Yksi kappale kaivoskartasta on tehtävä siten, että se voidaan tallentaa arkistointikelpoisessa tai sähköisessä muodossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>Kaivoskartta ja selitys tai jäljennös siitä on säilytettävä kaivoksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_3">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan on tallennettava kunkin kalenterivuoden lopussa ajantasainen kaivoskartta ja sen selitykset arkistointikelpoisessa tai sähköisessä muodossa ja toimitettava ne vuosittain ennen toukokuun 1 päivää kaivosviranomaiselle tiedoksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_4">
+                            <content>
+                                <p>Jos kaivostyö keskeytetään toistaiseksi, tai lopetetaan, taikka kaivosoikeus raukeaa, kaivostoiminnan harjoittajan on toimitettava kaivoksen lopetustilanteen mukainen kaivoskartta selityksineen pysyvään arkistointiin kelpaavassa muodossa kaivosviranomaiselle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Yleissuunnitelma ja valvonta</heading>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14__heading">Yleissuunnitelma </heading>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <intro eId="chp_4__sec_14__subsec_1__intro">
+                                <p>Sen lisäksi, mitä kaivoslain 122 §:n 3 momentissa säädetään, kaivoksen yleissuunnitelmassa on tarpeellisine perusteluineen esitettävä:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>avolouhoksen reunojen, kuilujen, nousujen, vinoperien, sivukivi- ja maanläjitysalueiden, rikastushiekka-altaiden, liikenneväylien, kaivosalueen ja lähiympäristön rakennusten sijainti maan päällä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>pinta- ja pohjavesien järjestelyt;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>avolouhosten ja maanalaisten louhosten rajat;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>vedenpoiston ja ilmanvaihdon yleisjärjestelyt;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>korjaamo- ja huoltotilat sekä räjähde- ja muut varastot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>rakentamisaikataulu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>sähkönjakelu-, viestintä-, lämmitys- ja valaistusjärjestelmät;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>muut kaivosturvallisuuslupaharkinnassa tarpeelliset seikat.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitettuja tietoja ei tarvitse sisällyttää yleissuunnitelmaan, jos tiedot on toimitettu jo aikaisemmin kaivoslain 34 §:n mukaisen kaivoslupahakemuksen yhteydessä eikä niihin ole tullut muutoksia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15__heading">Tarkastusohjelma </heading>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>Kaivosviranomainen tekee kaivoksille tarkastusohjelman.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_2">
+                            <content>
+                                <p>Kaivosviranomainen tarkastaa kaivokset kerran vuodessa tai muuten säännöllisin väliajoin. Tarkastusvälin pituuteen vaikuttavat kaivostoiminnan laajuus ja olosuhteet kaivoksessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_3">
+                            <content>
+                                <p>Kaivosviranomainen voi pidentää 2 momentissa tarkoitettua tarkastusväliä, jos kaivoksella on käytössään osoitettuja, järjestelmällisiä menettelyitä, joiden perusteella kaivosviranomainen voi varmistua kaivoksen teknisestä turvallisuudesta, toimintaperiaatteista ja johtamisjärjestelmistä sekä niiden toimivuudesta taikka jos kaivoksen onnettomuusvaarojen järjestelmällisen arvion perusteella kaivokselle on laadittu muu ohjelma.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_4">
+                            <content>
+                                <p>Kaivosviranomainen voi lyhentää tarkastusväliä, jos se turvallisuuden varmistamiseksi on tarpeellista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Tarkastuksen sisältö</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>Kaivosviranomaisen on tarkastettava kaivoksen tekninen toteutus, toimintaperiaatteet ja johtamisjärjestelmät säännöllisesti tarkastusohjelman mukaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16__subsec_2">
+                            <intro eId="chp_4__sec_16__subsec_2__intro">
+                                <p>Kaivosviranomaisen on varmistettava, että kaivostoiminnassa noudatetaan 2 §:ssä säädettyjä vaatimuksia. Sen lisäksi on tarkastettava ainakin, että:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>hakemuksessa, ilmoituksessa tai muussa kaivosviranomaiselle toimitetussa selvityksessä esitetyt tiedot vastaavat kaivoksessa vallitsevaa tilannetta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kaivokselle annetussa lupapäätöksessä asetetut ehdot täyttyvät;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kaivokselle tehdyt muutokset on toteutettu säännösten mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>toimintaperiaatteita onnettomuuksien ehkäisemiseksi noudatetaan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>riittävät toimenpiteet onnettomuuksien ennalta ehkäisemiseksi on toteutettu huomioiden kaivoksessa harjoitettu toiminta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>kaivoksen alueella ja sen ulkopuolella on varauduttu riittäviin toimenpiteisiin onnettomuuksien seurausten rajoittamiseksi;</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16__subsec_3">
+                            <content>
+                                <p>Edellä 2 momentissa säädettyjen vaatimusten toteutumista arvioidessaan kaivosviranomainen voi ottaa huomioon myös muun viranomaisen tarkastuksesta saadut tulokset.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Tarkastuksen ajankohta ja tarkastuksesta ilmoittaminen</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <content>
+                                <p>Kaivosviranomaisen on tarkastettava kaivos tai sen osa ensimmäisen kerran kaivosturvallisuusluvan myöntämisen jälkeen ennen kaivoksen käyttöönottoa. Muut tarkastukset tehdään tarkastusohjelman mukaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_2v20251183" finlex:originalVersion="@20251183" finlex:originalVersionLabel="11.12.2025/1183">
+                            <content>
+                                <p>Kaivosviranomaisen on ilmoitettava tarkastuksesta työsuojeluviranomaiselle ja asianomaiselle pelastusviranomaiselle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_4__sec_18__heading">Tarkastuskertomus</heading>
+                        <subsection eId="chp_4__sec_18__subsec_1">
+                            <content>
+                                <p>Kaivosviranomaisen on laadittava kunkin tarkastuksen jälkeen tarkastuskertomus, johon merkitään tarkastetut kohteet sekä havaitut puutteet.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18__subsec_2">
+                            <content>
+                                <p>Tarkastuskertomus toimitetaan kaivostoiminnan harjoittajalle sekä työsuojelu- ja pelastusviranomaiselle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18__subsec_3">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan on annettava asetetussa määräajassa selvitys tarkastuksessa havaittujen puutteiden korjaamisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_5__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_5__sec_19__heading">Onnettomuudesta ilmoittaminen</heading>
+                        <subsection eId="chp_5__sec_19__subsec_1">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan tulee tehdä ilmoitus kuolemaan tai vakavaan vammaan johtaneesta kaivoksessa sattuneesta tapaturmasta välittömästi. Erillinen selvitys tapaturmasta tulee toimittaa ilman aiheetonta viivettä kaivosviranomaiselle selvityksen valmistuttua.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_19__subsec_2">
+                            <content>
+                                <p>Kaivostoiminnan harjoittajan tulee ilmoittaa kaivosviranomaiselle kaivoksen tai sen ympäristön turvallisuuteen oleellisesti vaikuttaneesta sortumasta, veden tai liejun purkauksesta, tulipalosta tai räjähdysonnettomuudesta taikka niihin verrattavasta onnettomuudesta tai sellaisen uhasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_19__subsec_3">
+                            <intro eId="chp_5__sec_19__subsec_3__intro">
+                                <p>Kaivoksessa sattuneesta onnettomuudesta, vaaratilanteesta ja tapaturmasta kaivosviranomaiselle tehtävään ilmoitukseen tulee liittää selvitys, jossa:</p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_19__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kuvataan onnettomuustilanne ja olosuhteet onnettomuuden sattuessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_19__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>selvitetään onnettomuuden välittömät vaikutukset ja odotettavissa olevat vaikutukset ihmisiin, ympäristöön ja omaisuuteen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_19__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kuvataan pelastus- ja torjuntatoimenpiteet, joihin on ryhdytty onnettomuuden takia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_19__subsec_3__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>selvitetään, mihin toimenpiteisiin aiotaan ryhtyä onnettomuudesta aiheutuvien pitkäaikaisvaikutusten ehkäisemiseksi ja vastaavien onnettomuuksien toistumisen ehkäisemiseksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_5__sec_19__subsec_4">
+                            <content>
+                                <p>Jos myöhempi tutkimus paljastaa uusia seikkoja 1 momentissa tarkoitetussa selvityksessä ilmoitetuista asioista tai niistä tehdyistä johtopäätöksistä, kaivostoiminnan harjoittajan on toimitettava kaivosviranomaiselle ajan tasalle saatettu selvitys.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <section eId="sec_20" finlex:entryIntoForce="true" finlex:vsId="1571/2011">
+                    <num>20 §</num>
+                    <heading eId="sec_20__heading">Voimaantulo</heading>
+                    <subsection eId="sec_20__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2012.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_2">
+                        <content>
+                            <p>Kaivostoiminnan harjoittajan on viimeistään 30 päivänä huhtikuuta 2012 toimitettava kaivoskartta kaivosviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21" finlex:entryIntoForce="true" finlex:vsId="1571/2011">
+                    <num>21 §</num>
+                    <heading eId="sec_21__heading">Siirtymäsäännös</heading>
+                    <subsection eId="sec_21__subsec_1">
+                        <intro eId="sec_21__subsec_1__intro">
+                            <p>
+                                Kumotun kaivoslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1965/503">(503/1965)</ref>
+                                 nojalla myönnetyn kaivosoikeuden haltijan on kaivoslain 181 §:n 3 momentissa tarkoitetussa selvityksessä ilmoitettava, miten on huolehdittu:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_21__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>siitä, ettei kaivostoiminta vaaranna ihmisten terveyttä tai yleistä turvallisuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>parhaalla mahdollisella tavalla siitä, ettei kaivosmineraalien louhinnassa ja hyödyntämisessä tapahdu ilmeistä tuhlausta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>järjestelmällisesti siitä, ettei kaivoksen tai esiintymän mahdollista tulevaa käyttöä tai louhimistyötä vaaranneta tai vaikeuteta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>kaivoslain 112 §:n mukaisesta yleisestä kaivoksen turvallisuusvelvoitteesta ja kaivoslain 113 §:n mukaisista kaivosturvallisuuden edellyttämistä toimenpiteistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>kaivoslain 114 §:n mukaisesti kaivosturvallisuutta vaarantavien seikkojen selvittämisestä ja arvioimisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>siitä, että kaivoksella on tehty kaivoslain 115 §:n mukainen kaivoksen sisäinen pelastussuunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>kaivoslain 117 ja 118 §:n mukaisista organisaatiota ja henkilöstöä sekä kaivosturvallisuuden vastuuhenkilöä koskevista asioista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>siitä, etteivät asiattomat pääse kaivokseen tai kaivosalueelle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>siitä, että kaivoksen suunnittelussa, rakentamisessa ja toiminnassa on otettu huomioon kaivoksen lopettaminen ja kaivoksen sulkeminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>kaivosten nostolaitosten, laitteistojen ja laitteiden turvallisuudesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading>Liite 1</heading>
+                    <content>
+                        <p>
+                            <b>Kaivoksen onnettomuuksien ehkäisemistä koskevien toimintaperiaatteiden vaatimukset</b>
+                        </p>
+                        <p>Kaivostoiminnan harjoittajan laatimia onnettomuuksien ehkäisemistoimintaperiaatteita toteutettaessa tulee ottaa huomioon seuraavat seikat. Asetuksen 4 §:n tarkoittaman asiakirjan laadinnassa otetaan huomioon kaivoksessa esiintyvän onnettomuusvaaran suuruus.</p>
+                        <p>1. Onnettomuuksien ehkäisemiseen tähtäävät toimintaperiaatteet tulee esittää kirjallisesti, ja niihin tulee sisältyä kaivostoiminnan harjoittajan vahvistamat onnettomuuksien vaaran rajoittamista koskevat yleiset päämäärät ja toimintatavat.</p>
+                        <p>
+                            2. Toimintaperiaatteiden (<i>turvallisuusjohtamisjärjestelmä</i>) tulee sisältää se osa yleistä johtamisjärjestelmää, johon kuuluvat sekä organisaatiorakenne että vastuualueet, käytännöt, menettelyt, menetelmät ja voimavarat, jotka mahdollistavat onnettomuuksien ehkäisemistoimintaperiaatteiden määrittelyn ja täytäntöönpanon. Kuvauksesta tulee käydä ilmi 9 §:ssä tarkoitetun vastuuhenkilön ja muiden vastuuhenkilön apuna toimivien henkilöiden nimet ja vastuualueet.
+                        </p>
+                        <p>
+                            3. Toimintaperiaatteiden (<i>turvallisuusjohtamisjärjestelmän</i>) tulee kattaa seuraavat alueet:
+                        </p>
+                        <p>a) organisaatio ja henkilökunta: kaikilla organisaatiotasoilla onnettomuusvaarojen hallintaan osallistuvan henkilöstön tehtävät ja vastuualueet, henkilöstön koulutustarpeen määrittäminen ja koulutuksen järjestäminen sekä henkilöstön että tuotantolaitoksessa työskentelevien alihankkijoiden henkilöstön osallistuminen;</p>
+                        <p>b) onnettomuusvaarojen tunnistaminen ja arviointi: sellaisten menettelytapojen vahvistaminen ja käyttöönotto, joilla järjestelmällisesti tunnistetaan normaalissa tai normaalista poikkeavassa toiminnassa mahdollisesti esiintyvät onnettomuusvaarat sekä arvioidaan niiden todennäköisyys ja vakavuus;</p>
+                        <p>c) toimintojen ohjaus: kaivoksen ja sen laitteiden turvallista käyttöä ja kunnossapitoa koskevien menettelytapojen käyttöönotto ja ohjeiden antaminen;</p>
+                        <p>d) muutosten hallinta: menettelytavat kaivoksessa tehtävien muutosten suunnitteluun ja hallintaa;</p>
+                        <p>
+                            e) toimintaperiaatteiden (<i>turvallisuusjohtamisjärjestelmän</i>) toiminnan ja tulosten arviointi: menettelytavat onnettomuuksien ehkäisemiseksi laadittujen toimintaperiaatteiden toteutumista kuvaavien tulosten ja tavoitteiden käyttöönottamiseksi; näihin menettelytapoihin tulee kuulua toiminnanharjoittajien ilmoitusjärjestelmä onnettomuuksista ja läheltä piti -tapauksista, varsinkin jos turvallisuustoimissa on ollut puutteellisuuksia, sekä niiden tutkinta ja seurantamenettelyt ottaen huomioon aiemmat kokemukset;
+                        </p>
+                        <p>
+                            f) auditointi ja katselmus: sellaisten menettelytapojen vahvistaminen ja käyttöönotto, joilla voidaan säännöllisin väliajoin järjestelmällisesti arvioida onnettomuuksien ehkäisemistoimintaperiaatteiden (<i>turvallisuusjohtamisjärjestelmän</i>) tehoa ja asianmukaisuutta; johdon tekemä dokumentoitu katselmus toimintaperiaatteiden ja turvallisuusjohtamisjärjestelmän tasosta ja niiden saattamisesta ajan tasalle.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20251183" name="entryIntoForce">
+                    <heading>11.12.2025/1183:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,738 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/955/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/955"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/955/ajantasa"/>
+                    <FRBRdate date="2020-12-11" name="dateIssued"/>
+                    <FRBRdate date="2020-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="955"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/955/fin@20260909/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/955/fin@20260909"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/955/ajantasa/2020-12-11/fin"/>
+                    <FRBRdate date="2020-12-11" name="dateIssued"/>
+                    <FRBRdate date="2026-10-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200955"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/955/fin@20260909/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/955/fin@20260909.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/955/ajantasa/2020-12-11/fin/xml"/>
+                    <FRBRdate date="2026-10-23" name="dateProduced"/>
+                    <FRBRdate date="2020-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Henkilörekisteri" value="/akn/ontology/concept/statute-keyword.1559"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Henkilötieto" value="/akn/ontology/concept/statute-keyword.1565"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Oikeushallinto" value="/akn/ontology/concept/statute-keyword.2868"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tietosuoja" value="/akn/ontology/concept/statute-keyword.3876"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tietokanta" value="/akn/ontology/concept/statute-keyword.5408"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/372">372/2010</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/1177">1177/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/909">909/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2027-01-01">1.1.2027</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 ja 11 §:ää sekä 5, 7 ja 14 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2020/955/swe@">
+                        <finlex:datePublished date="2024-02-26">26.2.2024</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20200955_1.pdf">955/2020</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2020/955/fin@">
+                        <finlex:datePublished date="2024-02-26">26.2.2024</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20200955_1.pdf">955/2020</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2020/955/swe@">
+                        <finlex:datePublished date="2024-02-26">26.2.2024</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20200955_1.pdf">955/2020</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>955/2020</docNumber>
+                <docTitle>Laki oikeushallinnon valtakunnallisesta tietovarannosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Lain soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä laissa säädetään lainkäyttöasioiden käsittelyä ja täytäntöönpanoa sekä oikeusministeriön hallinnonalan tutkimus- ja suunnittelutoimintaa palvelevasta oikeushallinnon valtakunnallisesta tietovarannosta, siihen tallennettavista tiedoista, tallennettujen tietojen luovuttamisesta ja muusta käsittelystä sekä tuomioistuinten, Syyttäjälaitoksen ja oikeusaputoimistojen velvollisuudesta liittyä tietovarantoon ja toimittaa siihen tietoja.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>Oikeushallinnon viranomaiselle tehdyn tai sille siirretyn tietopyynnön käsittelystä ja ratkaisusta, joka koskee kyseisessä viranomaisessa vireillä olevaan tai olleeseen asiaan kuuluvia asiakirjoja taikka tiedonsaantia tällaisista asioista pidetystä viranomaisen diaarista tai muusta asiarekisteristä, säädetään erikseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Suhde muuhun lainsäädäntöön</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>
+                                    Sen lisäksi, mitä tässä laissa säädetään, tietojen luovuttamisesta oikeushallinnon valtakunnallisesta tietovarannosta ja siihen tallennettujen tietojen julkisuudesta säädetään viranomaisten toiminnan julkisuudesta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>. Henkilötietojen käsittelystä säädetään luonnollisten henkilöiden suojelusta henkilötietojen käsittelyssä sekä näiden tietojen vapaasta liikkuvuudesta ja direktiivin 95/46/EY kumoamisesta annetussa Euroopan parlamentin ja neuvoston asetuksessa (EU) 2016/679 (yleinen tietosuoja-asetus), jäljempänä 
+                                    <i>tietosuoja-asetus</i>, tietosuojalaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2018/1050">(1050/2018)</ref>
+                                     sekä henkilötietojen käsittelystä rikosasioissa ja kansallisen turvallisuuden ylläpitämisen yhteydessä annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2018/1054">(1054/2018)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Määritelmät</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <intro eId="chp_1__sec_3__subsec_1__intro">
+                                <p>Tässä laissa tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>tuomioistuimella</i>
+                                         yleisiä tuomioistuimia, yleisiä hallintotuomioistuimia ja
+erityistuomioistuimia;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_2v20260909" finlex:originalVersion="@20260909" finlex:originalVersionLabel="16.10.2026/909">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>oikeushallinnon viranomaisella</i>
+                                         Tuomioistuinvirastoa, tuomioistuinta, Syyttäjälaitosta ja
+Oikeuspalveluvirastoa sekä oikeusaputoimistoa silloin, kun se käsittelee ja ratkaisee
+oikeusapulaissa 
+                                        <ref href="/akn/fi/act/statute/2002/257">(257/2002)</ref>
+                                         tarkoitettuja asioita.
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                                <content>
+                                    <p>
+                                        L:lla 
+                                        <ref href="/akn/fi/act/statute/2026/909">909/2026</ref>
+                                         muutettu 2 kohta tulee voimaan
+1.1.2027. Aiempi sanamuoto kuuluu:
+                                    </p>
+                                </content>
+                            </hcontainer>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>oikeushallinnon viranomaisella</i>
+                                         tuomioistuinta ja Syyttäjälaitosta sekä oikeusaputoimistoa
+silloin, kun se käsittelee ja ratkaisee oikeusapulaissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2002/257">(257/2002)</ref>
+                                         tarkoitettuja asioita.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Tietovarannon rakenne ja ylläpito</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Tietovarannon yleinen rakenne</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Tietovaranto muodostuu ratkaisu- ja päätösilmoitusjärjestelmästä, diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä sekä raportointi- ja tilastointijärjestelmästä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5v20260909" finlex:originalVersion="@20260909" finlex:originalVersionLabel="16.10.2026/909">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5v20260909__heading">Velvollisuus liittyä tietovarantoon</heading>
+                        <subsection eId="chp_2__sec_5v20260909__subsec_1v20260909">
+                            <content>
+                                <p>Tuomioistuimilla, Syyttäjälaitoksella ja oikeusaputoimistoilla on velvollisuus liittyä
+tietovarantoon sekä välittää sen kautta ilmoituksia ja tietoja muille viranomaisille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <hcontainer eId="note_3" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                L:lla 
+                                <ref href="/akn/fi/act/statute/2026/909">909/2026</ref>
+                                 muutettu 5 § tulee voimaan
+1.1.2027. Aiempi sanamuoto kuuluu:
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Velvollisuus liittyä tietovarantoon</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Oikeushallinnon viranomaisella on velvollisuus liittyä tietovarantoon sekä välittää sen kautta ilmoituksia ja tietoja muille viranomaisille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Velvollisuus toimittaa tietoja tietovarantoon</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Tuomioistuimen on salassapitosäännösten estämättä tallennettava tekemänsä ratkaisu tai tiedot sen lopputuloksesta ratkaisu- ja päätösilmoitusjärjestelmään sekä tehtävä siihen ratkaisemastaan asiasta ne merkinnät, jotka ovat välttämättömiä sille laissa säädetyn ilmoitusvelvollisuuden täyttämiseksi. Edellä tarkoitetut tiedot voidaan toimittaa Oikeusrekisterikeskukselle muulla tavalla kuin tallentamalla tietovarantoon merkitsemistä varten tai tietojen välittämiseksi toiselle viranomaiselle, jos ratkaisun tai tietojen tallentaminen suoraan tietovarantoon ei ole teknisesti tai taloudellisesti tarkoituksenmukaista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Syyttäjälaitoksen ja oikeusaputoimiston on salassapitosäännösten estämättä tallennettava tekemänsä ratkaisu tai sitä koskevat tiedot ratkaisu- ja päätösilmoitusjärjestelmään. Edellä tarkoitetut tiedot voidaan toimittaa Oikeusrekisterikeskukselle muulla tavalla kuin tallentamalla tietovarantoon merkitsemistä varten, jos ratkaisun tai tietojen tallentaminen suoraan tietovarantoon ei ole teknisesti tai taloudellisesti tarkoituksenmukaista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_3">
+                            <intro eId="chp_2__sec_6__subsec_3__intro">
+                                <p>Oikeusministeriön asetuksella säädetään:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_6__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tavasta, jolla tiedot toimitetaan tietovarantoon;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ajankohdista, jolloin tietovarantoon on tehtävä merkinnät tai tiedot muutoin toimitettava;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>merkintöjen muodosta tai tietojen toimittamisessa käytettävistä lomakkeista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_3__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>merkintöjen tekemisessä noudatettavista muista kuin 1–3 kohdassa tarkoitetuista teknisistä vaatimuksista.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7v20260909" finlex:originalVersion="@20260909" finlex:originalVersionLabel="16.10.2026/909">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7v20260909__heading">Tietovarannon rekisterinpitäjät</heading>
+                        <subsection eId="chp_2__sec_7v20260909__subsec_1v20260909">
+                            <content>
+                                <p>Oikeusrekisterikeskus, Tuomioistuinvirasto, tuomioistuimet, Syyttäjälaitos ja
+Oikeuspalveluvirasto ovat valtakunnallisen tietovarannon yhteisrekisterinpitäjiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7v20260909__subsec_2v20260909">
+                            <content>
+                                <p>Edellä 1 momentissa mainitut viranomaiset vastaavat rekisterinpitäjän velvollisuuksista siltä
+osin kuin on kyse henkilötietojen käsittelystä, jonka tarkoitusten ja keinojen määrittämiseen ne
+osallistuvat omien lakisääteisten tehtäviensä hoitamiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7v20260909__subsec_3v20260909">
+                            <content>
+                                <p>Sen lisäksi, mitä 2 momentissa säädetään, tuomioistuimet, Syyttäjälaitos ja Oikeuspalveluvirasto
+vastaavat rekisterinpitäjinä siitä, että niiden valtakunnalliseen tietovarantoon tallentamat tiedot
+ovat täsmällisiä ja tarvittaessa päivitettyjä, sekä havaitsemiensa virheiden oikaisusta viipymättä.
+Oikeusrekisterikeskus vastaa näiden tietojen edelleen välittämisestä tietovarannosta muihin
+tietojärjestelmiin tiedot luovuttaneen viranomaisen tekemien merkintöjen mukaisesti sekä muista
+tietovarantoon liittyvistä rekisterinpitäjän velvollisuuksista, joita ei ole jaettu
+rekisterinpitäjien kesken.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <hcontainer eId="note_4" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                L:lla 
+                                <ref href="/akn/fi/act/statute/2026/909">909/2026</ref>
+                                 muutettu 7 § tulee voimaan
+1.1.2027. Aiempi sanamuoto kuuluu:
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Tietovarannon ylläpitoon ja kehittämiseen liittyvät vastuut</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Oikeusrekisterikeskus toimii tietovarannon rekisterinpitäjänä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Oikeusministeriö huolehtii tietovarannon kehittämisestä ja käyttöpalvelujen järjestämisestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <intro eId="chp_2__sec_7__subsec_3__intro">
+                                <p>Tietovarantoon tietoja tallentanut viranomainen on velvollinen huolehtimaan siitä, että:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>sen tallentamat tiedot vastaavat viranomaisen ratkaisuja ja sen omiin rekistereihin tekemiä merkintöjä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tietovarantoon on tehty tarpeelliset merkinnät tietojen oikeaksi välittämiseksi; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>merkinnät on tehty rekisterinpitäjän asettamien teknisten vaatimusten mukaisesti.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Tietovarannon käyttötarkoitus ja tietosisältö</heading>
+                    <section eId="chp_3__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_3__sec_8__heading">Tietovarannon käyttötarkoitus</heading>
+                        <subsection eId="chp_3__sec_8__subsec_1">
+                            <content>
+                                <p>Ratkaisu- ja päätösilmoitusjärjestelmän käyttötarkoituksena on välittää tietoja oikeushallinnon viranomaisten ratkaisuista niiden täytäntöön panemiseksi, merkinnän tekemiseksi viranomaisen rekisteriin, oikeusavun piiriin kuuluvien palkkioiden ja korvausten maksamiseksi sekä tietojen käyttämiseksi Syyttäjälaitoksen toiminnassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_2">
+                            <content>
+                                <p>Diaari- ja asianhallintatietojen valtakunnallisen käsittelyjärjestelmän käyttötarkoituksena on välittää oikeushallinnon viranomaisille tietoja vireillä olevan asian käsittelyn järjestämiseksi, selvittämiseksi ja ratkaisemiseksi ja valvonta- tai kehittämistehtävän suorittamiseksi sekä välittää yleisölle tietoja tuomioistuinten käsittelyssä olevista ja olleista asioista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_3">
+                            <content>
+                                <p>Raportointi- ja tilastointijärjestelmän käyttötarkoituksena on tuottaa tilastoja ja muita tietoaineistoja oikeusoloista oikeusministeriölle, Tuomioistuinvirastolle ja oikeushallinnon viranomaisille niiden toiminnan suunnittelua ja seurantaa varten sekä hallinnonalalla toimivien tutkimus- ja selvitystehtäviä hoitavien yksiköiden käyttöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Tietovarantoon tallennettavat tiedot</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>Ratkaisu- ja päätösilmoitusjärjestelmään saa tallentaa oikeushallinnon viranomaisen ratkaisun tai tiedot sen lopputuloksesta sekä oikeushallinnon viranomaisen ilmoittamia tai järjestelmään tallentamia tietoja laissa säädetyn ilmoitusvelvollisuuden toteuttamiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_2">
+                            <content>
+                                <p>Diaari- ja asianhallintatietojen valtakunnalliseen käsittelyjärjestelmään saa tallentaa tietoja oikeushallinnon viranomaisissa vireillä olevista asioista, niiden käsittelystä ja tehdyistä ratkaisuista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_3">
+                            <content>
+                                <p>Raportointi- ja tilastointijärjestelmään saa tallentaa tietoja oikeusministeriön hallinnonalan viranomaisten asianhallintajärjestelmistä sekä tietoja muista näiden viranomaisten käsittelemistä asioista ja asioiden käsittelystä sekä niitä tietoja, jotka on poistettu ratkaisu- ja päätösilmoitusjärjestelmästä tai diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä, sekä tietoja Oikeusrekisterikeskuksen muista lain nojalla ylläpitämistä rekistereistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_4">
+                            <content>
+                                <p>Tietovarantoon saa tallentaa oikeushallinnon viranomaisen käsittelemästä asiasta asiaa käsitelleen viranomaisen nimen, asian ja ratkaisun tunnistetiedot, viranomaisen ratkaisun tai tiedot sen lopputuloksesta, tiedot ratkaisun lainvoimaisuudesta ja tietojen välittämiseksi tarpeelliset tiedot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Tietovarantoon tallennettavat henkilötiedot</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Asianosaisesta luonnollisesta henkilöstä saa tietovarantoon perustietoina tallentaa henkilön nimen, henkilötunnuksen tai, jos sitä ei ole käytettävissä, tiedot syntymäajasta ja -paikasta, tiedot osoitteesta ja puhelinnumerosta tai muista yhteystiedoista sekä muut tietovarannon käyttötarkoituksen kannalta tarpeelliset tiedot. Muusta asiaan osallisesta saa tallentaa ne tiedot, jotka ovat tarpeen tietovarannon käyttötarkoituksen kannalta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>Asiaan osallisesta luonnollisesta henkilöstä saa ratkaisu- ja päätösilmoitusjärjestelmään tallentaa kuitenkin vain sellaisia tietosuoja-asetuksen 9 artiklassa ja henkilötietojen käsittelystä rikosasioissa ja kansallisen turvallisuuden ylläpitämisen yhteydessä annetun lain 11 §:ssä tarkoitettuja erityisiin henkilötietoryhmiin kuuluvia tietoja, jotka on tallennettava tuomioistuimen diaari- tai muuhun asiakirjarekisteriin tai jotka ilmenevät oikeushallinnon viranomaisen ratkaisusta ja jotka ovat tarpeellisia tuomion täytäntöön panemiseksi, merkinnän tekemiseksi viranomaisen rekisteriin tai muiden oikeushallinnon viranomaisten laissa säädettyjen tehtävien hoitamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Tietojen käyttö ja luovuttaminen</heading>
+                    <section eId="chp_4__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_4__sec_11__heading">Tietoja tallentaneen viranomaisen oikeus käyttää tallentamiaan tietoja</heading>
+                        <subsection eId="chp_4__sec_11__subsec_1">
+                            <content>
+                                <p>Oikeushallinnon viranomainen saa salassapitosäännösten estämättä käyttää tietovarantoon tallentamiaan tietoja niiden käyttötarkoituksen mukaisesti lakisääteisten tehtäviensä hoitamisessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_11__subsec_2v20260909" finlex:originalVersion="@20260909" finlex:originalVersionLabel="16.10.2026/909">
+                            <content>
+                                <p>Oikeushallinnon viranomainen saa salassapitosäännösten estämättä käyttää tietovarantoon
+tallentamiaan tietoja 1 momentissa säädetystä poiketen viranomaisen valvonta-, suunnittelu- tai
+kehittämistehtävän hoitamiseksi ja viranhaltijoiden oikeusturvan varmistamiseksi siltä osin kuin
+tiedot ovat tähän tarkoitukseen välttämättömiä.</p>
+                            </content>
+                        </subsection>
+                        <hcontainer eId="note_5" finlex:outline="huomautus" name="noteAuthorial">
+                            <content>
+                                <p>
+                                    L:lla 
+                                    <ref href="/akn/fi/act/statute/2026/909">909/2026</ref>
+                                     lisätty 2 momentti tulee voimaan
+1.1.2027.
+                                </p>
+                            </content>
+                        </hcontainer>
+                    </section>
+                    <section eId="chp_4__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_4__sec_12__heading">Oikeus hakea esiin ja käyttää tietovarantoon tallennettuja tietoja</heading>
+                        <subsection eId="chp_4__sec_12__subsec_1">
+                            <intro eId="chp_4__sec_12__subsec_1__intro">
+                                <p>Oikeushallinnon viranomainen saa salassapitosäännösten estämättä hakea esiin ja käyttää toisen oikeushallinnon viranomaisen ratkaisu- ja päätösilmoitusjärjestelmään tai diaari- ja asianhallintatietojen valtakunnalliseen käsittelyjärjestelmään tallentamia tietoja, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_12__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>viranomaisen on lain mukaan otettava sellaiset tiedot huomioon vireillä olevan asian selvittämisessä ja ratkaisemisessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_12__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tiedot ovat tarpeen asiaa koskevien diaarimerkintöjen tekemiseksi tai muutoin vireillä olevan asian käsittelyn järjestämiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_12__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>tietoja hakee ja käyttää Syyttäjälaitos sille säädetyn valvonta- ja kehittämistehtävän suorittamiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_12__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tietojen hakija on tuomioistuin, haettavat tiedot ovat muun tuomioistuimen kuin korkeimman oikeuden tai korkeimman hallinto-oikeuden tallentamia, tiedot sisältyvät ratkaisutietoihin tai ratkaisuasiakirjoihin ja tiedot ovat tarpeen oikeuskäytännön yhtenäisyyden varmistamiseksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_2">
+                            <content>
+                                <p>Mitä edellä 1 momentin 4 kohdassa säädetään, ei sovelleta, jos tiedot koskevat siviili- tai sotilastiedustelua, maanpetos- tai valtiopetosrikoksia, anonyymiä todistelua, salaisia pakkokeinoja tai salaista tiedonhankintaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_3">
+                            <content>
+                                <p>Tuomioistuimen oikeudesta saada toiselta tuomioistuimelta salassa pidettävä oikeudenkäyntiasiakirja oikeuskäytännön yhtenäisyyden varmistamiseksi säädetään erikseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_4">
+                            <content>
+                                <p>
+                                    Hovioikeus saa salassapitosäännösten estämättä hakea esiin ja käyttää ratkaisu- ja päätösilmoitusjärjestelmään tallennettuja sellaisia tietoja, joita se tarvitsee sille tuomioistuinlain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/673">(673/2016)</ref>
+                                     mukaan kuuluvan valvontatehtävän suorittamiseksi.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_5">
+                            <content>
+                                <p>Korkein oikeus, korkein hallinto-oikeus ja Syyttäjälaitos saavat salassapitosäännösten estämättä hakea esiin ja käyttää tuomioistuin- ja syyttäjäntoiminnan suunnittelua ja seurantaa varten välttämättömiä tietoja, jotka syyttäjät tai tuomioistuimet ovat tallentaneet raportointi- ja tilastointijärjestelmään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_6">
+                            <content>
+                                <p>Oikeusministeriö saa salassapitosäännösten estämättä hakea esiin ja käyttää toimintansa sekä oikeusministeriön hallinnonalan toiminnan suunnittelua ja seurantaa varten raportointi- ja tilastointijärjestelmään tallennettuja tietoja.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_12__subsec_7">
+                            <content>
+                                <p>Tuomioistuinvirasto saa salassapitosäännösten estämättä hakea esiin ja käyttää tuomioistuintoiminnan suunnittelua ja seurantaa varten tietoja, jotka tuomioistuimet ovat tallentaneet raportointi- ja tilastointijärjestelmään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_4__sec_13__heading">Oikeusrekisterikeskuksen oikeus raportointi- ja tilastointijärjestelmään siirrettyjen tietojen käyttöön </heading>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Oikeusrekisterikeskus saa salassapitosäännösten estämättä käyttää ratkaisu- ja päätösilmoitusjärjestelmästä tai diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä poistettuja ja raportointi- ja tilastointijärjestelmään siirrettyjä sellaisia tietoja, jotka yksittäistapauksessa ovat tarpeen välitettävien tai rekisteröitävien tietojen oikeellisuuden varmistamiseksi tai Oikeusrekisterikeskuksen tehtäväksi säädetyn asian ratkaisemiseksi, jos tällaisten tietojen käyttämisestä ratkaisun perusteena säädetään laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_14v20260909" finlex:originalVersion="@20260909" finlex:originalVersionLabel="16.10.2026/909">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14v20260909__heading">Tietojen luovuttamisesta päättäminen</heading>
+                        <subsection eId="chp_4__sec_14v20260909__subsec_1v20260909">
+                            <content>
+                                <p>Oikeusrekisterikeskus päättää tietojen luovuttamisesta tietovarannosta, sanotun kuitenkaan
+rajoittamatta oikeushallinnon viranomaisen oikeutta luovuttaa tietovarantoon tallentamiaan tietoja
+viranomaisten toiminnan julkisuudesta annetun lain ja oikeudenkäynnin julkisuutta koskevien
+säännösten nojalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14v20260909__subsec_2v20260909">
+                            <content>
+                                <p>Oikeusrekisterikeskus voi siirtää asianomaiselle viranomaiselle käsiteltäväksi tietopyynnön, joka
+koskee oikeusaputoimistossa, Syyttäjälaitoksessa tai tuomioistuimessa vireillä olevaa tai käsiteltyä
+asiaa taikka merkintöjä, joita koskevien tietojen antamista tuomioistuin on rajoittanut 16 §:n 2
+momentin nojalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <hcontainer eId="note_6" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                L:lla 
+                                <ref href="/akn/fi/act/statute/2026/909">909/2026</ref>
+                                 muutettu 14 § tulee voimaan
+1.1.2027. Aiempi sanamuoto kuuluu:
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14__heading">Tietojen luovuttamisesta päättäminen</heading>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <content>
+                                <p>Oikeusrekisterikeskus päättää tietojen luovuttamisesta tietovarannosta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_2">
+                            <content>
+                                <p>Oikeusrekisterikeskus voi siirtää asianomaiselle viranomaiselle käsiteltäväksi tietopyynnön, joka koskee oikeusaputoimistossa, Syyttäjälaitoksessa tai tuomioistuimessa vireillä ollutta tai käsiteltyä asiaa taikka merkintöjä, joita koskevien tietojen antamista tuomioistuin on rajoittanut 16 §:n 2 momentin nojalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15__heading">Tietojen luovuttaminen</heading>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>Sen lisäksi, mitä viranomaisten toiminnan julkisuudesta annetussa laissa säädetään, Oikeusrekisterikeskus saa salassapitosäännösten estämättä luovuttaa ratkaisu- ja päätösilmoitusjärjestelmästä luottotietotoiminnan harjoittajalle, luotto- ja vakuutuslaitoksille ja muille, jotka tarvitsevat tietoja luoton myöntämistä ja valvontaa varten, luottotietoina käytettäviksi sellaiset tiedot maksun laiminlyönnistä, jotka lain mukaan saadaan tallentaa luottotietorekisteriin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_2">
+                            <content>
+                                <p>Ratkaisu- ja päätösilmoitusjärjestelmään ja diaari- ja asianhallintatietojen valtakunnalliseen käsittelyjärjestelmään tallennettuja rikostuomioihin ja rikkomuksiin tai niihin liittyviin turvaamistoimiin liittyviä henkilötietoja saa luovuttaa henkilöä koskevaa päätöksentekoa tai arviointia varten vain, jos tiedon pyytäjällä on oikeus saada tietoja rikosrekisteristä, jollei laissa erikseen toisin säädetä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_3">
+                            <content>
+                                <p>Oikeusrekisterikeskus voi salassapitosäännösten estämättä tuottaa tietovarannosta tietoaineistoja noudattaen, mitä viranomaisten toiminnan julkisuudesta annetun lain 21 §:ssä säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Tietojen luovuttaminen yleisen tiedonsaantioikeuden perusteella</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <intro eId="chp_4__sec_16__subsec_1__intro">
+                                <p>Oikeusrekisterikeskus saa sen estämättä, mitä viranomaisten toiminnan julkisuudesta annetun lain 24 §:n 1 momentin 28 kohdassa säädetään tietojen salassapidosta, luovuttaa diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä oikeudenkäynnin perustietoja tai muita tuomioistuimen diaaritietoja, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_16__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>luovutettavat tiedot tuomioistuimen hallussa ovat oikeudenkäynnin julkisuudesta annettujen säännösten mukaan julkisia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tuomioistuin ei ole 2 momentin mukaisesti rajoittanut tiedon antamista valtakunnallisesta käsittelyjärjestelmästä; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_16__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>hakuperusteena ei käytetä henkilön nimeä tai muuta henkilön tunnistetietoa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16__subsec_2">
+                            <content>
+                                <p>Hallintotuomioistuin ja vakuutusoikeus voivat rajoittaa tiedon antamista yleisen tiedonsaantioikeuden perusteella diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä siihen merkitsemästään asianosaisesta tai muusta asiaan osallisesta. Yleinen tuomioistuin voi vastaavasti rajoittaa tiedon antamista merkitsemästään turvapaikanhakijasta tai asianomistajasta rikosasiassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16__subsec_3">
+                            <content>
+                                <p>Oikeusrekisterikeskus voi sen estämättä, mitä 1 momentin 3 kohdassa säädetään, luovuttaa journalistisiin tarkoituksiin sellaisia oikeudenkäynnin perustietoja ja muita diaaritietoja diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä, jotka tuomioistuimessa ovat julkisia ja joiden antamista tuomioistuin ei ole rajoittanut 2 momentin nojalla. Tiedot voidaan luovuttaa myös sähköisessä muodossa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Tietojen luovuttaminen sähköisessä muodossa</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <intro eId="chp_4__sec_17__subsec_1__intro">
+                                <p>Oikeusrekisterikeskus voi luovuttaa tietoja sähköisessä muodossa:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ratkaisu- ja päätösilmoitusjärjestelmästä viranomaiselle oikeushallinnon viranomaisen ratkaisun täytäntöön panemiseksi tai merkinnän tekemiseksi viranomaisen rekisteriin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ratkaisu- ja päätösilmoitusjärjestelmästä sekä diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä oikeuskanslerille ja eduskunnan oikeusasiamiehelle oikeushallinnon viranomaisiin kohdistuvaa laillisuusvalvontaa varten sekä valvontatoiminnan suunnittelemiseksi ja vireillä olevan asian käsittelemiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>ratkaisu- ja päätösilmoitusjärjestelmästä 15 §:n 1 momentissa tarkoitetuissa tapauksissa niille, jotka säännönmukaisesti tarvitsevat tietoja luoton myöntämistä ja valvontaa varten tai jotka harjoittavat luottotietotoimintaa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_5__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_5__sec_18__heading">Tietojen poistaminen</heading>
+                        <subsection eId="chp_5__sec_18__subsec_1">
+                            <content>
+                                <p>Oikeusrekisterikeskuksen on poistettava henkilötiedot ratkaisu- ja päätösilmoitusjärjestelmästä sekä diaari- ja asianhallintatietojen valtakunnallisesta käsittelyjärjestelmästä kymmenen vuoden kuluessa siitä, kun asia on ratkaistu.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_5__sec_19__heading">Viittaus rikoslakiin</heading>
+                        <subsection eId="chp_5__sec_19__subsec_1">
+                            <content>
+                                <p>
+                                    Rangaistus tietosuojarikoksesta säädetään rikoslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_38__sec_9">(39/1889) 38 luvun 9 §:ssä</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_20" finlex:entryIntoForce="true" finlex:vsId="955/2020">
+                        <num>20 §</num>
+                        <heading eId="chp_5__sec_20__heading">Voimaantulo</heading>
+                        <subsection eId="chp_5__sec_20__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_20__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä lailla kumotaan oikeushallinnon valtakunnallisesta tietojärjestelmästä annettu laki 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/372">(372/2010)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_20__subsec_3">
+                            <content>
+                                <p>Muualla laissa tai asetuksessa olevalla viittauksella oikeushallinnon valtakunnalliseen tietojärjestelmään tarkoitetaan tämän lain voimaan tultua viittausta oikeushallinnon valtakunnalliseen tietovarantoon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Direktiiviviittaus 
+                            <ref href="/akn/fi/act/statute-consolidated/2020/955">(955/2020)</ref>
+                             on lisätty oikaisuna.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/110">HE 110/2020</ref>
+                        </p>
+                        <p>LaVM 11/2020</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+137/2020">EV 137/2020</a>
+                        </p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2016/680 (32016L0680); EUVL L 119, 4.5.2016, s. 89</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20260909" name="entryIntoForce">
+                    <heading>16.10.2026/909:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2027.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/77">HE 77/2026</ref>, LaVM 18/2026, EV 124/2026,
+Euroopan parlamentin ja neuvoston direktiivi (EU) 2016/680, EUVL L 119, 4.5.2016, s. 89
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

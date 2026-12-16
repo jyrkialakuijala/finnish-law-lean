@@ -1,0 +1,608 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1197/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1197"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1197/ajantasa"/>
+                    <FRBRdate date="2014-12-19" name="dateIssued"/>
+                    <FRBRdate date="2014-12-23" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1197"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1197/fin@20231206/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1197/fin@20231206"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1197/ajantasa/2023-12-21/fin"/>
+                    <FRBRdate date="2014-12-19" name="dateIssued"/>
+                    <FRBRdate date="2023-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20231206"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1197/fin@20231206/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1197/fin@20231206.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1197/ajantasa/2023-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-12-23" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maksu" value="/akn/ontology/concept/statute-keyword.2627"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtion virasto ja laitos" value="/akn/ontology/concept/statute-keyword.4293"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rahoitusvakausviranomainen" value="/akn/ontology/concept/statute-keyword.5984"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/249">249/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-04-01">1.4.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/1206">1206/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-01-01">1.1.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 3 §; muutt. 1, 2 ja 7 §:ää sekä 4 ja 5 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/668">668/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-07-11">11.7.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 6 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/194">194/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-03-01">1.3.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/29">29/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-01-31">31.1.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 8 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/1175">1175/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 2, 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/360">360/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-06-21">21.6.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 4 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1197/2014</docNumber>
+                <docTitle>Laki Rahoitusvakausviraston hallintomaksusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Maksuvelvollinen</heading>
+                    <subsection eId="sec_1__subsec_1v20170360" finlex:originalVersion="@20170360" finlex:originalVersionLabel="16.6.2017/360">
+                        <intro eId="sec_1__subsec_1v20170360__introv20170360">
+                            <p>
+                                Rahoitusvakausviranomaisesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/1195">(1195/2014)</ref>
+                                 tarkoitetun Rahoitusvakausviraston, jäljempänä 
+                                <i>virasto</i>, ja rahoitusvakausrahaston hallintomaksun on velvollinen suorittamaan:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_1v20170360">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    luottolaitostoiminnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_1__sec_7">(610/2014) 1 luvun 7 §:ssä</ref>
+                                     tarkoitettu luottolaitos ja kolmannen maan luottolaitoksen sivuliike;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_2v20170360">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/1194#chp_1__sec_3">(1194/2014) 1 luvun 3 §:n</ref>
+                                     1 momentissa tarkoitettu sijoituspalveluyritys sekä kolmannen maan sijoituspalveluyritys;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_3v20170360">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    Finanssivalvonnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2008/878#sec_59a">(878/2008) 59 a §:ssä</ref>
+                                     tarkoitettu ETA-luottolaitoksen merkittävä sivuliike, jonka markkinaosuus Suomessa yleisötalletuksilla mitattuna on enintään 10 prosenttia (<i>ulkomaisen ETA-luottolaitoksen sivuliike, luokka A</i>);
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_4v20170360">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    Finanssivalvonnasta annetun lain 59 a §:ssä tarkoitettu ETA-luottolaitoksen merkittävä sivuliike, jonka markkinaosuus Suomessa yleisötalletuksilla mitattuna on yli 10 prosenttia (<i>ulkomaisen ETA-luottolaitoksen sivuliike, luokka B</i>)
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_5v20230194" finlex:originalVersion="@20230194" finlex:originalVersionLabel="16.2.2023/194">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    arvo-osuusjärjestelmästä ja selvitystoiminnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2017/348#chp_1__sec_3">(348/2017) 1 luvun 3 §:n</ref>
+                                     5 kohdassa tarkoitettu arvopaperikeskus;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_6v20230194" finlex:originalVersion="@20230194" finlex:originalVersionLabel="16.2.2023/194">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    keskusvastapuolten elvytys- ja kriisinratkaisukehyksestä sekä asetusten (EU) N:o 1095/2010, (EU) N:o 648/2012, (EU) N:o 600/2014, (EU) N:o 806/2014 ja (EU) 2015/2365 sekä direktiivien 2002/47/EY, 2004/25/EY, 2007/36/EY, 2014/59/EU ja (EU) 2017/1132 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) 2021/23, jäljempänä 
+                                    <i>keskusvastapuolten elvytys- ja kriisinratkaisuasetus</i>, 2 artiklan 12 alakohdassa tarkoitettu määritysosapuoli, jonka keskusvastapuolen kriisinratkaisukollegiossa virasto on jäsenenä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_7v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                            <num>7)</num>
+                            <content>
+                                <p>arvo-osuusjärjestelmästä ja selvitystoiminnasta annetussa laissa tarkoitettu keskusvastapuoli; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1v20170360__para_8v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                            <num>8)</num>
+                            <content>
+                                <p>talletuspankkien yhteenliittymän keskusyhteisö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Hallintomaksun maksuunpanosta vastaa virasto. Hallintomaksu suoritetaan valtiokonttorille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Hallintomaksulla ei kateta rahoitusvakausrahaston sijoitustoiminnasta aiheutuvia kustannuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Hallintomaksu</heading>
+                    <subsection eId="sec_2__subsec_1v20161175" finlex:originalVersion="@20161175" finlex:originalVersionLabel="16.12.2016/1175">
+                        <content>
+                            <p>Hallintomaksu määrätään kalenterivuosittain perusmaksuna tai yhdistettynä perusmaksuna ja suhteellisena maksuna siten kuin tässä laissa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Perusmaksu on euromääräinen kiinteä maksu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Suhteellinen maksu lasketaan maksuvelvollisen viimeksi vahvistetun tilinpäätöksen mukaisen taseen loppusumman tai liikevaihdon perusteella siten kuin tässä laissa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Sijoituspalveluyrityksen liikevaihdoksi katsotaan tuloslaskelman mukaisten tuottojen yhteismäärä siten, että arvopaperikaupan ja valuuttatoiminnan osalta mukaan luetaan nettotuotot. Jos nettotuotto on negatiivinen, se merkitään nollaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_5v20161175" finlex:originalVersion="@20161175" finlex:originalVersionLabel="16.12.2016/1175">
+                        <content>
+                            <p>ETA-luottolaitoksen sivuliikkeen laskennalliseksi taseeksi katsotaan Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 575/2013 mukaisista laitosten vakavaraisuusvalvontaan liittyvää raportointia koskevista teknisistä täytäntöönpanostandardeista annetun komission täytäntöönpanoasetuksen (EU) N:o 680/2014 mukaisesti annettavien tietojen perusteella laskettavien kokonaisvarojen määrä. Kolmannen maan luottolaitoksen sivuliikkeen laskennalliseksi taseeksi katsotaan sivuliikkeen kokonaisvarojen vastaava määrä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_6v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                        <content>
+                            <p>Talletuspankkien yhteenliittymään kuuluville jäsenluottolaitoksille ja keskusyhteisölle lasketaan yhteinen hallintomaksu niin kuin yhteenliittymä olisi yksi luottolaitos. Hallintomaksu muodostuu yhteenliittymän keskusyhteisön ja jäsenluottolaitosten yhteenlasketuista perusmaksuista sekä 4 §:n 2 kohdassa säädetystä suhteellisesta hallintomaksusta. Yhteenliittymän hallintomaksun suorittaa yhteenliittymän keskusyhteisö. Keskusyhteisön suorittama perusmaksu jaetaan maksuvelvollisten lukumäärän perusteella ja suhteellinen hallintomaksu jäsenluottolaitosten taseiden suhteessa jäsenluottolaitosten kesken maksettavaksi. Viraston luvalla hallintomaksu voidaan jakaa myös muulla tavalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_7">
+                        <content>
+                            <p>Jos maksuvelvollisuus syntyy useammalla kuin yhdellä tässä laissa säädetyistä perusteista, maksu peritään, jollei jäljempänä toisin säädetä, vain kerran ja sen perusteen mukaan, joka johtaa korkeimpaan maksuun.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                    <num>3 §</num>
+                    <content>
+                        <p>
+                            3 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20231206">21.12.2023/1206</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_4v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20231206__headingv20231206">Suhteellinen hallintomaksu</heading>
+                    <subsection eId="sec_4v20231206__subsec_1v20231206">
+                        <intro eId="sec_4v20231206__subsec_1v20231206__introv20231206">
+                            <p>Suhteellisen hallintomaksun määrä on:</p>
+                        </intro>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_1v20231206">
+                            <num>1)</num>
+                            <content>
+                                <p>luottolaitostoiminnasta annetussa laissa tarkoitetun talletuspankin ja luottoyhteisön osalta 0,0015 prosenttia taseen loppusummasta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_2v20231206">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    talletuspankkien yhteenliittymästä annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/599">(599/2010)</ref>
+                                     tarkoitetun yhteenliittymän osalta 0,0015 prosenttia jäsenluottolaitosten yhteenlaskettujen taseiden loppusummasta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_3v20231206">
+                            <num>3)</num>
+                            <content>
+                                <p>ulkomaisen ETA-luottolaitoksen luokkaan A kuuluvan sivuliikkeen osalta 0,0004 prosenttia laskennallisen taseen loppusummasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_4v20231206">
+                            <num>4)</num>
+                            <content>
+                                <p>ulkomaisen ETA-luottolaitoksen luokkaan B kuuluvan sivuliikkeen osalta 0,0011 prosenttia laskennallisen taseen loppusummasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_5v20231206">
+                            <num>5)</num>
+                            <content>
+                                <p>kolmannen maan luottolaitoksen sivuliikkeen osalta 0,0011 prosenttia laskennallisen taseen loppusummasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4v20231206__subsec_1v20231206__para_6v20231206">
+                            <num>6)</num>
+                            <content>
+                                <p>luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetussa laissa tarkoitetun sijoituspalveluyrityksen tai kolmannen maan sijoituspalveluyrityksen osalta 0,056 prosenttia liikevaihdosta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20231206__headingv20231206">Perusmaksu</heading>
+                    <subsection eId="sec_5v20231206__subsec_1v20231206">
+                        <intro eId="sec_5v20231206__subsec_1v20231206__introv20231206">
+                            <p>Perusmaksun määrä on:</p>
+                        </intro>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_1v20231206">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    liikepankeista ja muista osakeyhtiömuotoisista luottolaitoksista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/1501">(1501/2001)</ref>
+                                     tarkoitetun liikepankin, säästöpankkilaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/1502">(1502/2001)</ref>
+                                     tarkoitetun säästöpankin ja säästöpankkiosakeyhtiön, osuuspankeista ja muista osuuskuntamuotoisista luottolaitoksista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/423">(423/2013)</ref>
+                                     tarkoitetun osuuspankin, osuuspankkiosakeyhtiön ja osuuskuntamuotoisen luottolaitoksen sekä muiden luottolaitosten osalta 1 850 euroa; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_2v20231206">
+                            <num>2)</num>
+                            <content>
+                                <p>talletuspankkien yhteenliittymästä annetussa laissa tarkoitetun talletuspankkien yhteenliittymän keskusyhteisön osalta 1 850 euroa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_3v20231206">
+                            <num>3)</num>
+                            <content>
+                                <p>luottolaitoksen omistusyhteisön osalta 1 850 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_4v20231206">
+                            <num>4)</num>
+                            <content>
+                                <p>ulkomaisen ETA-luottolaitoksen luokkaan A tai B kuuluvan sivuliikkeen osalta 1 850 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_5v20231206">
+                            <num>5)</num>
+                            <content>
+                                <p>kolmannen maan luottolaitoksen sivuliikkeen osalta 1 850 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_6v20231206">
+                            <num>6)</num>
+                            <content>
+                                <p>luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetussa laissa tarkoitetun sijoituspalveluyrityksen tai kolmannen maan sijoituspalveluyrityksen osalta 1 850 euroa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_7v20231206">
+                            <num>7)</num>
+                            <content>
+                                <p>arvopaperikeskuksen osalta 46 000 euroa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_8v20231206">
+                            <num>8)</num>
+                            <content>
+                                <p>sellaisen keskusvastapuolten elvytys- ja kriisinratkaisuasetuksen 2 artiklan 12 alakohdassa tarkoitetun määritysosapuolen, jonka keskusvastapuolen kriisinratkaisukollegiossa virasto on jäsenenä, osalta 18 500 euroa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5v20231206__subsec_1v20231206__para_9v20231206">
+                            <num>9)</num>
+                            <content>
+                                <p>arvo-osuusjärjestelmästä ja selvitystoiminnasta annetussa laissa tarkoitetun keskusvastapuolen osalta 185 000 euroa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5v20231206__subsec_2v20231206">
+                        <content>
+                            <p>Jos luottolaitoksen omistusyhteisö on samalla toisen konsernin tytäryhteisö, sen emoyhteisöltä ei peritä maksua samalla perusteella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Hallintomaksun alentaminen</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Jos hallintomaksuina perittävä määrä yhdessä viraston muiden tuottojen kanssa olisi todennäköisesti suurempi kuin viraston hyväksytyn talousarvion mukaiset kustannukset (<i>ylite</i>), viraston on tarvittaessa määrättävä 2 §:n mukainen hallintomaksu siten alennettuna, ettei ylitettä todennäköisesti synny.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Edellä 1 momenttia sovellettaessa on otettava huomioon tuottojen lisäyksenä edellisiltä kalenterivuosilta syntynyt ylite sekä tuottojen vähennyksenä määrä, jolla hallintomaksuina perittävä määrä yhdessä viraston muiden tuottojen kanssa on ollut pienempi kuin viraston hyväksytyn talousarvion mukaiset kustannukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Viraston on alennettava kunkin maksuvelvollisen hallintomaksua samassa suhteessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6av20220668" finlex:originalVersion="@20220668" finlex:originalVersionLabel="8.7.2022/668">
+                    <num>6 a §</num>
+                    <heading eId="sec_6av20220668__headingv20220668">Kustannukset huoltovarmuustilijärjestelmän käytöstä ja perustamisesta</heading>
+                    <subsection eId="sec_6av20220668__subsec_1v20220668">
+                        <content>
+                            <p>
+                                Luottolaitoksen ja Finanssivalvonnasta annetun lain 59 a §:ssä säädetyn mukaisesti merkittäväksi nimetyn sivuliikkeen on suoritettava virastolle kustannukset, jotka virastolle on syntynyt eräistä huoltovarmuuden turvaamisen järjestelyistä rahoitusalalla 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/666">(666/2022)</ref>
+                                 annetun lain 3 §:ssä tarkoitetun huoltovarmuustilijärjestelmän käytöstä kyseisen luottolaitoksen tai merkittävän sivuliikkeen osalta. Maksun perusteista ja maksun määräämisestä säädetään valtion maksuperustelaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/150">(150/1992)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6av20220668__subsec_2v20220668">
+                        <content>
+                            <p>Huoltovarmuustilijärjestelmän perustamisesta aiheutuvia kustannuksia ei oteta huomioon viraston kustannuksina alennettaessa hallintomaksua 6 §:ssä säädetyllä tavalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Hallintomaksun määrääminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Hallintomaksun määrää maksettavaksi virasto. Hallintomaksu erääntyy maksettavaksi viraston määräämänä ajankohtana, kuitenkin aikaisintaan kalenterivuoden kesäkuun viimeisenä päivänä. Viraston on lähetettävä maksupäätös maksuvelvolliselle viimeistään 30 päivää ennen ensimmäistä eräpäivää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                        <content>
+                            <p>Sille, joka tulee maksuvelvolliseksi kesken kalenterivuoden, ensimmäinen hallintomaksu määrätään kertomalla koko kalenterivuoden maksun kahdestoistaosa niiden kalenterikuukausien lukumäärällä, jotka kokonaan tai osittain sisältyvät maksuvelvollisuuden alkamisen ja ensimmäisen kalenterivuoden päättymisen väliseen aikaan. Tässä momentissa tarkoitettu ensimmäinen hallintomaksu erääntyy maksettavaksi maksuvelvollisuuden alkamista seuraavan kalenterikuukauden viimeisenä päivänä, ei kuitenkaan ennen kalenterivuoden kesäkuun viimeistä päivää. Jos uuden maksuvelvollisen osalta ei ole käytettävissä tietoa 4 §:ssä säädetyn suhteellisen hallintomaksun perusteena olevasta taseesta, laskennallisesta taseesta, yhteenlasketusta taseesta tai liikevaihdosta, ensimmäinen hallintomaksu voidaan määrätä samanaikaisesti ja samoilla perusteilla kuin seuraavan vuoden hallintomaksu. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3v20231206" finlex:originalVersion="@20231206" finlex:originalVersionLabel="21.12.2023/1206">
+                        <content>
+                            <p>Jos maksuvelvollisuus päättyy kesken kalenterivuoden, maksuvelvollinen on velvollinen suorittamaan koko vuoden suhteellisesta hallintomaksusta niin monta kahdestoistaosaa kuin kalenterivuoden alun ja maksuvelvollisuuden päättymisen väliseen aikaan sisältyy kalenterikuukausia kokonaan tai osittain. Hakijalle palautetaan niin monta kahdestoistaosaa jo peritystä suhteellisesta hallintomaksusta kuin maksuvelvollisuuden päättymisen ja kalenterivuoden päättymisen väliseen aikaan sisältyy täysiä kalenterikuukausia. Perusmaksua ei palauteta, jos maksuvelvollisuus päättyy kesken kalenterivuoden.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Tieto maksuvelvollisen hallintomaksun määrästä on julkinen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_5">
+                        <content>
+                            <p>Virasto voi antaa tarkempia määräyksiä maksumenettelystä, maksun suorittamisesta useammassa kuin yhdessä erässä sekä hallintomaksun määräämiseksi tarvittavien tietojen toimittamistavasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20200029" finlex:originalVersion="@20200029" finlex:originalVersionLabel="17.1.2020/29">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20200029__headingv20200029">Muutoksenhaku</heading>
+                    <subsection eId="sec_8v20200029__subsec_1v20200029">
+                        <content>
+                            <p>
+                                Viraston tässä laissa tarkoitettuun päätökseen saa vaatia oikaisua. Oikaisuvaatimuksesta säädetään hallintolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20200029__subsec_2v20200029">
+                        <content>
+                            <p>
+                                Viraston oikaisuvaatimukseen antamaan päätökseen saa hakea muutosta valittamalla Helsingin hallinto-oikeuteen. Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Hallintomaksun viivästyskorko ja periminen ulosottotoimin</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Jos hallintomaksu viivästyy, sille on maksettava korkolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">(633/1982) 4 §:n</ref>
+                                 1 momentin mukainen viivästyskorko.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>
+                                Tämän lain perusteella määrätty hallintomaksu korkoineen on suoraan ulosottokelpoinen. Maksun perimisestä säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/706">(706/2007)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Viraston tietojensaantioikeus</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Virastolla on salassapitosäännösten estämättä oikeus saada 1 §:ssä tarkoitetulta maksuvelvolliselta hallintomaksun määräämiseksi välttämättömät tiedot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11" finlex:entryIntoForce="true" finlex:vsId="1197/2014">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Voimaantulo</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2015.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/175">HE 175/2014</ref>
+                        </p>
+                        <p>TaVM 20/2014</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+191/2014">EV 191/2014</a>
+                        </p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2014/59/EU  (32014L0059); EUVL L 173, 12.6.2014, s. 190</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20161175" name="entryIntoForce">
+                    <heading>16.12.2016/1175:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/189">HE 189/2016</ref>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+180/2016">EV 180/2016</a>, TaVM 27/2016
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20170360" name="entryIntoForce">
+                    <heading>16.6.2017/360:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 21 päivänä kesäkuuta 2017. </p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/28">HE 28/2016</ref>, TaVM 7/2017, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+44/2017">EV 44/2017</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200029" name="entryIntoForce">
+                    <heading>17.1.2020/29:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 31 päivänä tammikuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2019/55">HE 55/2019</ref>, LaVM 2/2019, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+67/2019">EV 67/2019</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20210249" name="entryIntoForce">
+                    <heading>26.3.2021/249:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2021.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/171">HE 171/2020</ref>, TaVM 3/2021, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+12/2021">EV 12/2021</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20220668" name="entryIntoForce">
+                    <heading>8.7.2022/668:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 11 päivänä heinäkuuta 2022.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/104">HE 104/2022</ref>, TaVM 18/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+99/2022">EV 99/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20230194" name="entryIntoForce">
+                    <heading>16.2.2023/194:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä maaliskuuta 2023.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/212">HE 212/2022</ref>, TaVM 39/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+257/2022">EV 257/2022</a>, Euroopan parlamentin ja neuvoston asetus (EU) 2021/23  (32021R0023); EUVL L 22, 22.1.2021, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20231206" name="entryIntoForce">
+                    <heading>21.12.2023/1206:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2023/45">HE 45/2023</ref>, TaVM 6/2023, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+41/2023">EV 41/2023</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

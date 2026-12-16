@@ -1,0 +1,487 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1311/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1311"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1311/ajantasa"/>
+                    <FRBRdate date="2002-12-30" name="dateIssued"/>
+                    <FRBRdate date="2002-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1311"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1311/fin@20151379/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1311/fin@20151379"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1311/ajantasa/2015-12-02/fin"/>
+                    <FRBRdate date="2002-12-30" name="dateIssued"/>
+                    <FRBRdate date="2015-12-02" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20151379"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1311/fin@20151379/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1311/fin@20151379.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1311/ajantasa/2015-12-02/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/1306">1306/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/1379">1379/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 ja 10 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1311/2002</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus koulutusrahaston säännöiksi</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 30 joulukuuta 2002 koulutusrahastosta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2002/1306">(1306/2002)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Koulutusrahaston tehtävät</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Koulutusrahasto on työmarkkinaosapuolten hallinnoima rahasto, jonka tehtävänä on myöntää ja maksaa aikuiskoulutustuesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/1276">(1276/2000)</ref>
+                                 mukainen aikuiskoulutustuki sekä tukea työelämän tutkintojärjestelmän kehittämistä myöntämällä ammattitutkintostipendejä ja suorittaa muut koulutusrahastosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/1306">(1306/2002)</ref>
+                                 mukaiset tehtävät.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Rahaston tehtävänä on lisäksi tiedottaa etuuksista, antaa neuvontapalvelua ja tehdä ehdotuksia toimialaansa koskevan lainsäädännön kehittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Hallintoneuvosto</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Rahaston hallintoneuvostossa on kaksitoista jäsentä, joista kuusi edustaa työnantajia ja kuusi palkansaajia. Jäsenille nimitetään henkilökohtaiset varajäsenet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Hallintoneuvoston jäsenen toimikausi on kolme kalenterivuotta. Jos hallintoneuvoston jäsenen paikka vapautuu kesken toimikauden, täytetään paikka toimikauden jäljellä olevaksi ajaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Hallintoneuvosto valitsee keskuudestaan kalenterivuodeksi kerrallaan puheenjohtajan ja varapuheenjohtajan, joista toisen tulee edustaa työnantajia ja toisen palkansaajia. Puheenjohtajuus on vuorovuosin työnantajien ja palkansaajien edustajilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Hallintoneuvoston ja hallituksen puheenjohtajuus määräytyy siten, että samanaikaisesti toisen puheenjohtajana on työnantajien edustaja ja toisen palkansaajien edustaja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Päätöksenteko hallintoneuvostossa</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Hallintoneuvoston varsinainen kokous pidetään kahdesti vuodessa, kevätkokous viimeistään toukokuussa ja syyskokous viimeistään marraskuussa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Hallintoneuvoston ylimääräinen kokous pidetään, milloin hallintoneuvoston puheenjohtaja tai hallitus pitää sitä tarpeellisena tai milloin vähintään kaksi hallintoneuvoston jäsentä pyytää sitä kirjallisesti ilmoitetun asian vuoksi. Kokouskutsu on toimitettava hallintoneuvoston jäsenille viimeistään seitsemän päivää ennen kokousta. Kutsussa on mainittava kokouksessa käsiteltävät asiat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Hallintoneuvoston kokous on päätösvaltainen, kun puheenjohtaja tai varapuheenjohtaja ja vähintään kuusi muuta jäsentä on läsnä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Päätökseksi tulee se mielipide, jota enemmistö on kannattanut. Äänten jakautuessa tasan ratkaisee puheenjohtajan mielipide. Äänten jakautuessa vaalissa tasan, ratkaistaan tulos arvalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Hallintoneuvoston tehtävät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Hallintoneuvosto valvoo rahaston hallituksen toimintaa. Hallintoneuvosto voi antaa hallitukselle ohjeita asioissa, jotka ovat laajakantoisia tai periaatteellisesti tärkeitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Hallintoneuvoston kevätkokouksessa:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>esitellään tilinpäätös ja toimintakertomus edelliseltä kalenterivuodelta,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>esitellään tilintarkastajan lausunto rahaston hallinnosta ja tileistä,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>päätetään edellisen kalenterivuoden tilinpäätöksen vahvistamisesta,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>päätetään vastuuvapauden myöntämisestä hallituksen jäsenille ja toimitusjohtajalle,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>käsitellään muut kokouskutsussa mainitut asiat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <intro eId="sec_4__subsec_3__intro">
+                            <p>Hallintoneuvoston syyskokouksessa:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>päätetään rahaston talousarvio seuraavaksi kalenterivuodeksi,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>päätetään hallintoneuvoston ja hallituksen jäsenten sekä tilintarkastajan palkkiot ja matkakustannusten korvausperusteet,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>valitaan hallituksen jäsenet ja varajäsenet seuraavaksi kalenterivuodeksi,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valitaan tilintarkastaja ja hänelle varamies tai tilintarkastusyhteisö seuraavaksi kalenterivuodeksi,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>valitaan hallintoneuvoston puheenjohtaja ja varapuheenjohtaja seuraavaksi kalenterivuodeksi,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_3__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>käsitellään muut kokouskutsussa mainitut asiat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Hallitus</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Hallintoneuvosto nimittää hallituksen jäsenet työnantajien ja palkansaajien edustavimpien keskusjärjestöjen ehdotuksesta. Hallituksessa on kahdeksan jäsentä, joista neljä edustaa työnantajia ja neljä palkansaajia. Jäsenille nimitetään henkilökohtaiset varajäsenet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Hallituksen jäsenen toimikausi on kalenterivuosi. Jos hallituksen jäsenen paikka vapautuu kesken toimikauden, täytetään paikka toimikauden jäljellä olevaksi ajaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Hallitus valitsee keskuudestaan puheenjohtajan ja varapuheenjohtajan, Puheenjohtajaksi valitaan vuorovuosina työnantajia ja palkansaajia edustava henkilö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Päätöksenteko hallituksessa</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Hallitus kokoontuu tarvittaessa puheenjohtajan tai hänen estyneenä ollessa varapuheenjohtajan kutsusta. Kokouskutsu on toimitettava hallituksen jäsenille viimeistään kolme päivää ennen kokousta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Hallitus on päätösvaltainen, kun puheenjohtaja tai varapuheenjohtaja mukaan lukien vähintään kaksi työnantajia ja palkansaajia edustavaa jäsentä on läsnä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Päätökseksi tulee se mielipide, jota enemmistö on kannattanut. Äänten jakautuessa tasan ratkaisee puheenjohtajan mielipide. Äänten jakautuessa vaalissa tasan, ratkaistaan tulos arvalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20151379" finlex:originalVersion="@20151379" finlex:originalVersionLabel="2.12.2015/1379">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20151379__headingv20151379">Hallituksen ja toimitusjohtajan tehtävät</heading>
+                    <subsection eId="sec_7v20151379__subsec_1v20151379">
+                        <intro eId="sec_7v20151379__subsec_1v20151379__introv20151379">
+                            <p>Hallitus johtaa ja kehittää rahaston toimintaa. Hallituksen tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_1v20151379">
+                            <num>1)</num>
+                            <content>
+                                <p>laatia vuosittain rahaston talousarvio,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_2v20151379">
+                            <num>2)</num>
+                            <content>
+                                <p>laatia vuosittain rahaston tilinpäätös ja toimintakertomus,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_3v20151379">
+                            <num>3)</num>
+                            <content>
+                                <p>päättää rahaston varojen sijoittamisesta,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_4v20151379">
+                            <num>4)</num>
+                            <content>
+                                <p>päättää rahaston toimitusjohtajan ja muiden johtajien valinnasta, työsuhteen päättämisestä sekä työsuhteen ehdoista,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_5v20151379">
+                            <num>5)</num>
+                            <content>
+                                <p>päättää rahaston osalta etuuksia koskevien säädösten soveltamisen periaatteista ja valvoa etuuksien myöntämistä,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_1v20151379__para_6v20151379">
+                            <num>6)</num>
+                            <content>
+                                <p>päättää muut periaatteellista laatua olevat tai muuten tärkeät asiat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7v20151379__subsec_2v20151379">
+                        <intro eId="sec_7v20151379__subsec_2v20151379__introv20151379">
+                            <p>Toimitusjohtajan tehtävänä on: </p>
+                        </intro>
+                        <paragraph eId="sec_7v20151379__subsec_2v20151379__para_1v20151379">
+                            <num>1)</num>
+                            <content>
+                                <p>johtaa ja kehittää rahaston operatiivista toimintaa hallituksen määrittelemän strategian ja linjausten mukaisesti, </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_2v20151379__para_2v20151379">
+                            <num>2)</num>
+                            <content>
+                                <p>vastata siitä, että rahaston kirjanpito on lain mukainen ja varainhoito luotettavalla tavalla järjestetty, </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_2v20151379__para_3v20151379">
+                            <num>3)</num>
+                            <content>
+                                <p>johtaa rahaston henkilöstöä ja päättää rahaston toimihenkilöiden valinnasta, työsuhteen päättämisestä sekä työsuhteen ehdoista, </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v20151379__subsec_2v20151379__para_4v20151379">
+                            <num>4)</num>
+                            <content>
+                                <p>antaa hallitukselle ja sen jäsenelle tiedot, jotka ovat tarpeen hallituksen tehtävien hoitamiseksi. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7v20151379__subsec_3v20151379">
+                        <content>
+                            <p>Mitä tässä asetuksessa säädetään toimitusjohtajasta, sovelletaan myös hänen sijaiseensa, kun tämä hoitaa tehtävää toimitusjohtajan ollessa estynyt.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Rahaston nimen kirjoittaminen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Rahaston nimen kirjoittavat hallituksen määräämä tai määräämät henkilöt.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kirjanpito, tilinpäätös ja tilintarkastus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Rahaston on kirjanpidossaan noudatettava soveltuvin osin, mitä kirjanpitolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/1336">(1336/1997)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Rahaston tilikausi on kalenterivuosi. Tilinpäätös, joka käsittää tuloslaskelman, taseen ja niiden liitetiedot sekä toimintakertomuksen, on laadittava tilivuotta seuraavan maaliskuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>
+                                Rahaston tilintarkastuksen toimittamisessa noudatetaan soveltuvin osin tilintarkastuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/936">(936/1994)</ref>
+                                 säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Tilintarkastaja toimittaa rahaston tilintarkastuksen vuosittain tilivuotta seuraavan huhtikuun loppuun mennessä. Tilintarkastaja antaa hallintoneuvostolle tilintarkastuskertomuksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_5">
+                        <content>
+                            <p>Hallintoneuvosto päättää tilinpäätöksen vahvistamisesta ja vastuuvapauden myöntämisestä hallituksen jäsenille ja toimitusjohtajalle tilivuotta seuraavan toukokuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20151379" finlex:originalVersion="@20151379" finlex:originalVersionLabel="2.12.2015/1379">
+                    <num>10 §</num>
+                    <heading eId="sec_10v20151379__headingv20151379">Valvonnassa tarpeellisten tietojen toimittaminen</heading>
+                    <subsection eId="sec_10v20151379__subsec_1v20151379">
+                        <content>
+                            <p>Rahaston tulee lähettää Finanssivalvonnalle tilinpäätös ja tilintarkastajan lausunto tilivuotta seuraavan kesäkuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20151379__subsec_2v20151379">
+                        <content>
+                            <p>Rahaston tulee antaa Finanssivalvonnalle muutkin sen pyytämät tiedot rahaston valvontaa varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Ammattitutkintostipendin myöntäminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Ammattitutkintostipendin myönnetään koulutusrahastosta annetun lain 5 §:ssä tarkoitetun tutkinnon suorittaneelle henkilölle. Tutkinnon suorittamispäivänä pidetään sitä päivää, jolloin hakijan tutkintotodistus on päivätty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Ammattitutkintostipendin suuruus</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Ammattitutkintostipendi on kertakorvaus näyttötutkinnon suorittamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Ammattitutkintostipendin hakeminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Ammattitutkintostipendi haetaan rahaston vahvistamalla lomakkeella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Varat</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Rahaston varoja on hoidettava tuloa tuottavasti ja turvaavasti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Rahastolla on maksuvalmiuden turvaamiseksi tasausrahasto, jonka suuruudesta päättää hallintoneuvosto ja käytöstä hallitus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Sääntöjen muuttaminen</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Hallintoneuvosto päättää hallituksen esityksen perusteella rahaston sääntöjen muuttamisesta ja tekee muutosta koskevan esityksen sosiaali- ja terveysministeriölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16" finlex:entryIntoForce="true" finlex:vsId="1311/2002">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Sääntöjen voimaantulo</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Nämä säännöt tulevat voimaan 1 päivänä tammikuuta 2003. Ennen sääntöjen voimaantuloa voidaan ryhtyä sääntöjen edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20151379" name="entryIntoForce">
+                    <heading>2.12.2015/1379:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

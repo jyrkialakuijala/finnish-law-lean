@@ -1,0 +1,389 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1408/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1408"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1408/ajantasa"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1408"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1408/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1408/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1408/ajantasa/2010-12-30/fin"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20101408"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1408/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1408/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1408/ajantasa/2010-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kunta" value="/akn/ontology/concept/statute-keyword.2224"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kuntaselvitys" value="/akn/ontology/concept/statute-keyword.2229"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kaupunki" value="/akn/ontology/concept/statute-keyword.5871"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-01-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1408/2010</docNumber>
+                <docTitle>Laki selvitysmenettelystä yhteistyön edistämiseksi eräillä kaupunkiseuduilla</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämän lain tarkoituksena on kaupunkiseutujen elinvoiman, kilpailukyvyn ja toimivuuden turvaamiseksi edistää seudun kuntien maankäytön, asumisen ja liikenteen yhteensovittamista sekä palveluiden käyttöä kuntarajoista riippumatta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Lain soveltamisalaan kuuluvat kaupunkiseudut</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tämän lain mukaisen selvitysmenettelyn kohteena voivat olla seuraavat kaupunkiseudut ja niihin kuuluvat kunnat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Espoon, Helsingin, Kauniaisten ja Vantaan kaupungit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Turun, Kaarinan, Naantalin ja Raision kaupungit sekä Auran, Liedon ja Ruskon kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Porvoon kaupunki sekä Askolan ja Myrskylän kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Porin ja Ulvilan kaupungit sekä Luvian, Merikarvian, Nakkilan, Pomarkun ja Siikaisen kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>Hämeenlinnan kaupunki sekä Hattulan ja Janakkalan kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>Tampereen, Nokian, Oriveden ja Ylöjärven kaupungit sekä Kangasalan, Lempäälän, Pirkkalan ja Vesilahden kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>Lahden ja Orimattilan kaupungit sekä Asikkalan, Hollolan, Hämeenkosken, Kärkölän ja Nastolan kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>Kotkan ja Haminan kaupungit sekä Pyhtään kunta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>Lappeenrannan kaupunki sekä Lemin ja Taipalsaaren kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>Mikkelin kaupunki sekä Hirvensalmen ja Ristiinan kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>Kuopion kaupunki sekä Maaningan ja Siilinjärven kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>Joensuun kaupunki sekä Kontiolahden ja Liperin kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>Jyväskylän kaupunki sekä Laukaan, Muuramen, Petäjäveden ja Toivakan kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>Seinäjoen ja Lapuan kaupungit sekä Ilmajoen kunta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>Vaasan kaupunki sekä Isonkyrön, Korsnäsin, Laihian, Maalahden, Mustasaaren, Vähäkyrön ja Vöyrin kunnat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>Kokkolan kaupunki ja Kruunupyyn kunta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>Oulun kaupunki sekä Hailuodon, Haukiputaan, Kempeleen, Kiimingin, Limingan, Lumijoen, Muhoksen, Oulunsalon, Tyrnävän ja Yli-Iin kunnat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Valtiovarainministeriö voi 3 §:ssä tarkoitetun selvitysmenettelyn käynnistäessään mainitun pykälän 1 momentissa säädetyillä perusteilla päättää, että kaupunkiseutuun kuuluu myös muita kuin tämän pykälän 1 momentissa mainittuja kuntia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentissa säädettyyn kaupunkiseutuun voidaan seudun kuntien yhteisellä päätöksellä ottaa mukaan myös muita kuin 1 momentissa mainittuja kuntia. Selvitysmenettelyn kohteena voi olla myös muu kuin 1 momentissa mainittu kaupunkiseutu, jos kaupunkiseudun kunnat sitä yhteisesti esittävät.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Selvitysmenettelyn käynnistäminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Valtiovarainministeriö voi käynnistää 
+                                <i>selvitysmenettelyn</i>
+                                 asettamalla yhden tai useamman 
+                                <i>kaupunkiseutuselvittäjän</i>
+                                 yhdessä seudun kuntien kanssa selvittämään, miten kuntien yhteistyönä voidaan sovittaa yhteen kaupunkiseudun maankäyttöä, asumista ja liikennettä sekä miten palveluiden käyttöä kuntarajoista riippumatta tulisi edistää. Valtiovarainministeriö voi käynnistää menettelyn, jos se on tarpeen ja sillä arvioidaan 2 momentissa tarkoitetun kuulemismenettelyn perusteella saavutettavan tuloksia seudun yhdyskuntarakenteen ja palveluiden tasapainoisen kehityksen vaatiman yhteistyön edistämiseksi. Selvitysmenettely voidaan käynnistää yhden tai useamman seudun kunnan esityksestä. Valtiovarainministeriö voi myös omasta aloitteestaan käynnistää selvitysmenettelyn.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Ennen selvitysmenettelyn käynnistämistä valtiovarainministeriön tulee kuulla kaupunkiseudun kuntia, asianomaista maakunnan liittoa, ympäristöministeriötä, liikenne- ja viestintäministeriötä, työ- ja elinkeinoministeriötä, opetus- ja kulttuuriministeriötä sekä sosiaali- ja terveysministeriötä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Kaupunkiseutuselvittäjän tehtävät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjän tehtävänä on kaupunkiseudun elinvoimaisuuden ja kilpailukyvyn turvaamiseksi yhteistyössä seudun kuntien kanssa asettamispäätöksessä edellytetyllä tavalla kartoittaa maankäytön, asumisen ja liikenteen yhteensovittamisen sekä palveluiden käytön kehittämistarpeet seudulla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <intro eId="sec_4__subsec_2__intro">
+                            <p>Kaupunkiseutuselvittäjän tulee 1 momentissa tarkoitetun kartoituksen perusteella tehdä ehdotus:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>seudun kuntien yhteistyön kehittämisen tavoitteista, keinoista ja aikataulusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>miten seudun kuntien yhteistyön valmistelu ja päätöksenteko selvitysmenettelyn jälkeen järjestetään ja rahoitetaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>yhteistyön seurannasta kunnissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>muista tarpeelliseksi katsomistaan seudun kuntien yhteistyön kehittämiseen liittyvistä asioista.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Valtiovarainministeriö voi selvitysmenettelyn käynnistäessään antaa tarkempia määräyksiä selvittäjän 1 momentissa säädetyistä tehtävistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Kunnan velvollisuus osallistua selvitysmenettelyyn</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Kaupunkiseudun kuntien on osallistuttava selvitysmenettelyyn ja tuettava kaupunkiseutuselvittäjää hänelle 4 §:ssä säädettyjen tehtävien hoitamisessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Kunnat ja kaupunkiseutuselvittäjä sopivat selvitysmenettelyn edellyttämästä valmisteluorganisaatiosta menettelyn aikana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjällä on salassapitoa koskevien säännösten estämättä oikeus saada viranomaisilta tehtävänsä suorittamista varten tarpeelliset kuntien ja kuntakonserniin kuuluvien yhteisöjen hallintoa ja taloutta koskevat tiedot sekä maankäyttöön, asumiseen, liikenteeseen ja palveluihin liittyvät suunnitelmat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Kaupunkiseutuselvittäjän ehdotusten käsittely</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjä tekee 4 §:ssä säädetyt ehdotuksensa kaupunkiseudun kunnille. Kuntien valtuustojen tulee tehdä päätökset kaupunkiseutuselvittäjän ehdotusten käyttöönotosta kolmen kuukauden kuluessa ehdotusten tekemisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos kunta ei tee 1 momentissa tarkoitettua päätöstä, sen tulee mainitussa momentissa säädetyssä määräajassa antaa valtuuston päätöksellä kaupunkiseutuselvittäjälle perusteltu lausunto siitä, miltä osin kaupunkiseutuselvittäjän ehdotuksia ei voida ottaa käyttöön. Kaupunkiseutuselvittäjä voi tämän jälkeen tehdä kunnille uudet ehdotukset, joiden käsittelystä on voimassa, mitä edellä tässä pykälässä säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjä toimittaa saatuaan työnsä päätökseen ehdotuksensa ja valtuustojen niihin antamat lausunnot valtiovarainministeriölle. Valtiovarainministeriö käsittelee ehdotukset yhteistyössä ympäristöministeriön, liikenne- ja viestintäministeriön, työ- ja elinkeinoministeriön, opetus- ja kulttuuriministeriön sekä sosiaali- ja terveysministeriön kanssa. Ehdotuksista kuullaan asianomaista maakunnan liittoa ja Suomen Kuntaliittoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Kaupunkiseutuselvittäjän ehdotusten täytäntöönpanon seuranta</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Seudun kuntien tulee seurata kaupunkiseutuselvittäjän ehdotusten täytäntöönpanoa siten kuin kunnat ovat kaupunkiseutuselvittäjän 4 §:n 2 momentin 4 kohdan mukaisen ehdotuksen perusteella päättäneet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Seudun kuntien tulee yhdessä antaa valtiovarainministeriölle vuosittain selvitys kaupunkiseutuselvittäjän ehdotusten täytäntöönpanosta siten kuin valtiovarainministeriö tarkemmin määrää. Selvityksen käsittelystä ja kuulemisesta on voimassa, mitä 6 §:n 3 momentissa säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Kaupunkiseutuselvittäjän kelpoisuus ja oikeudellinen asema</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjällä tulee olla tehtävän hoitamiseen riittävä asiantuntemus ja kokemus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Kaupunkiseutuselvittäjä voidaan ottaa virkasuhteeseen. Kaupunkiseutuselvittäjään, jota ei ole otettu virkasuhteeseen, sovelletaan hänen tämän lain mukaisia tehtäviä hoitaessaan rikosoikeudellista virkavastuuta koskevia säännöksiä sekä vahingonkorvauslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>
+                                 säännöksiä julkisyhteisön ja virkamiehen korvausvastuusta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjälle maksettavasta palkasta, palkkiosta tai muusta korvauksesta päättää valtiovarainministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kustannusten korvaaminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Kaupunkiseutuselvittäjän palkkauskustannukset ja muut 4 §:ssä säädetyistä tehtävistä aiheutuvat kaupunkiseutuselvittäjän kustannukset maksetaan valtion varoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Muutoksenhakukielto</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Valtiovarainministeriön 3 §:n nojalla tekemään päätökseen, joka koskee kaupunkiseutuselvittäjän asettamista, ei saa hakea muutosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11" finlex:entryIntoForce="true" finlex:vsId="1408/2010">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Voimaantulo</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/234">HE 234/2010</ref>
+                        </p>
+                        <p>HaVM 24/2010</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+226/2010">EV 226/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

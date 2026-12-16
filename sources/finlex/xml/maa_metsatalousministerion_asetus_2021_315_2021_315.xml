@@ -1,0 +1,669 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/315/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/315"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/315/ajantasa"/>
+                    <FRBRdate date="2021-04-13" name="dateIssued"/>
+                    <FRBRdate date="2021-04-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="315"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/315/fin@20251010/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/315/fin@20251010"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/315/ajantasa/2025-11-13/fin"/>
+                    <FRBRdate date="2021-04-13" name="dateIssued"/>
+                    <FRBRdate date="2025-11-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251010"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/315/fin@20251010/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/315/fin@20251010.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/315/ajantasa/2025-11-13/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2021-04-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2021</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-04-21"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2021/297">297/2021</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/842">842/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-10-10">10.10.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 ja 16 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1010">1010/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4, 8 ja 16 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/2">2/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2021/315/swe@">
+                        <finlex:datePublished date="2026-03-02">2.3.2026</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20210315_1.pdf">315/2021</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>315/2021</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön asetus elintarvikevalvonnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriön päätöksen mukaisesti säädetään elintarvikelain 
+                    <ref href="/akn/fi/act/statute-consolidated/2021/297#sec_22">(297/2021) 22 §:n</ref>
+                     2 momentin ja 49 §:n 1 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Soveltamisala</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä asetuksessa säädetään hyväksytyn elintarvikehuoneiston ja itujen alkutuotantopaikan hyväksymispäätöksestä sekä lihantarkastuksesta ja siihen liittyvistä toimenpiteistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>Tällä asetuksella täydennetään komission delegoidun asetuksen (EU) 2019/624 ja komission täytäntöönpanoasetuksen (EU) 2019/627 vaatimuksia. Lisäksi tällä asetuksella säädetään edellä mainittujen asetusten mahdollistamista kansallisista poikkeuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Hyväksymispäätökset</heading>
+                    <section eId="chp_2__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_2__sec_2__heading">Itujen alkutuotantopaikan hyväksymistä koskeva päätös</heading>
+                        <subsection eId="chp_2__sec_2__subsec_1">
+                            <intro eId="chp_2__sec_2__subsec_1__intro">
+                                <p>Itujen alkutuotantopaikan hyväksymispäätöksestä on käytävä ilmi:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>toimijan nimi ja yhteystiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>toimijan yritys- ja yhteisötunnus, tilatunnus tai asiakastunnus, taikka näiden puuttuessa henkilötunnus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>alkutuotantopaikan nimi ja yhteystiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>alkutuotantopaikan käyntiosoite ja kunta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>päätöksen perusteena käytetyt hakemusasiakirjat;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>tiedot hyväksytyistä tai ehdollisesti hyväksytyistä toiminnoista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>tehdyt tarkastukset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>selvitys toimijan kuulemisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>mahdollisten tutkimusten ja selvitysten tulokset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_2__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>mahdollisesti annetut määräykset tai toimintaa koskevat ehdot taikka kiellot ja niiden perustelut.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_2__subsec_2">
+                            <content>
+                                <p>Jos itujen alkutuotantopaikka on hyväksytty ehdollisesti, päätöksestä on käytävä ilmi edellä 1 momentissa edellytetyt tiedot. Ehdollisessa hyväksymisessä on noudatettava Euroopan parlamentin ja neuvoston asetuksen (EU) 2017/625 148 artiklan 4 kohdan ehtoja.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3__heading">Hyväksymistä edellyttävän elintarvikehuoneiston hyväksymistä koskeva päätös</heading>
+                        <subsection eId="chp_2__sec_3__subsec_1">
+                            <intro eId="chp_2__sec_3__subsec_1__intro">
+                                <p>Elintarvikehuoneiston hyväksymispäätöksestä on käytävä ilmi:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>toimijan nimi ja yhteystiedot. Lisäksi toimijan kotikunta silloin, kun toimijalla on liikkuva elintarvikehuoneisto;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>toimijan yritys- ja yhteisötunnus tai sen puuttuessa henkilötunnus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>elintarvikehuoneiston nimi ja yhteystiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>elintarvikehuoneiston käyntiosoite ja kunta lukuun ottamatta liikkuvaa elintarvikehuoneistoa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>päätöksen perusteena käytetyt hakemusasiakirjat;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>tiedot hyväksytyistä tai ehdollisesti hyväksytyistä toiminnoista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>pyydetyt lausunnot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>tehdyt tarkastukset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>selvitys toimijan kuulemisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>mahdollisten tutkimusten ja selvitysten tulokset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>mahdollisesti annetut määräykset tai toimintaa koskevat ehdot, kiellot, mukautukset ja poikkeukset sekä niiden perustelut.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_2">
+                            <content>
+                                <p>Jos elintarvikehuoneisto on hyväksytty ehdollisesti Euroopan parlamentin ja neuvoston asetuksen (EU) 2017/625 148 artiklan 4 kohdan mukaisesti, päätöksestä on käytävä ilmi edellä 1 momentissa edellytetyt tiedot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Lihantarkastus ja siihen liittyvät toimenpiteet</heading>
+                    <section eId="chp_3__sec_4v20251010" finlex:originalVersion="@20251010" finlex:originalVersionLabel="13.11.2025/1010">
+                        <num>4 §</num>
+                        <heading eId="chp_3__sec_4v20251010__headingv20251010">Teurastamon ja poroteurastamon henkilökunta</heading>
+                        <subsection eId="chp_3__sec_4v20251010__subsec_1v20251010">
+                            <content>
+                                <p>Ruokavirasto voi sallia, että siipikarjan ja tarhattujen jäniseläinten teurastamon henkilökunta avustaa virkaeläinlääkäriä lihantarkastuksessa Euroopan parlamentin ja neuvoston asetuksen (EU) 2017/625 18 artiklan 3 kohdan mukaisesti. Lihantarkastuksessa voivat avustaa vain henkilöt, jotka suorittavat hyväksytysti virkaeläinlääkärin järjestämät suoritusarvioinnit.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_4v20251010__subsec_2v20251010">
+                            <content>
+                                <p>
+                                    Ruokavirasto voi sallia, että poroteurastamon henkilökunta avustaa virkaeläinlääkäriä 
+                                    <i>post mortem</i>
+                                     -tarkastuksessa Euroopan parlamentin ja neuvoston asetuksen (EU) 2017/625 18 artiklan 3 kohdan ja komission delegoidun asetuksen (EU) 2019/624 12 artiklan 1 kohdan c alakohdan mukaisesti.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_3__sec_5__heading">Pienteurastamoiden post mortem -tarkastuksen poikkeukset</heading>
+                        <subsection eId="chp_3__sec_5__subsec_1">
+                            <content>
+                                <p>
+                                    Komission delegoidun asetuksen (EU) 2019/624 7 artiklan 1 kohdan b alakohdan ja komission täytäntöönpanoasetuksen (EU) 2019/627 13 artiklan 2 kohdan nojalla Ruokavirasto voi pienteurastamon hakemuksesta ottaa käyttöön edellä mainittujen kohtien mahdollistamat virkaeläinlääkärin läsnäoloa ja 
+                                    <i>post mortem</i>
+                                     -tarkastuksen ajankohtaa koskevat poikkeukset pienteurastamossa, jossa teurastetaan vuosittain enintään 3 000 eläinyksikköä sorkka- ja kavioeläimiä tai 200 000 siipikarjaan kuuluvaa lintua.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_3__sec_6__heading">Raadonavaus</heading>
+                        <subsection eId="chp_3__sec_6__subsec_1">
+                            <content>
+                                <p>Virkaeläinlääkärin on tehtävä teurastamossa ja poroteurastamossa raadonavaus kaikille itsestään kuolleille eläimille, mukaan lukien kuljetuksen aikana itsestään kuolleet eläimet. Lisäksi virkaeläinlääkärin on tehtävä raadonavaus eläinten hyvinvointiin liittyvistä syistä lopetetuille eläimille, jos niissä epäillään eläimestä ihmiseen tai toiseen eläimeen tarttuvaa tautia. Siipikarjasta ja tarhatuista jäniseläimistä voidaan vaihtoehtoisesti tutkia edustava otos.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_7v20220842" finlex:originalVersion="@20220842" finlex:originalVersionLabel="3.10.2022/842">
+                        <num>7 §</num>
+                        <heading eId="chp_3__sec_7v20220842__headingv20220842">Elintarvikeketjutietojen toimittamista koskeva poikkeus</heading>
+                        <subsection eId="chp_3__sec_7v20220842__subsec_1v20220842">
+                            <content>
+                                <p>Alkuperätilan yhteydessä olevassa pienteurastamossa toimiva virkaeläinlääkäri voi sallia, että kyseisellä alkuperätilalla kasvatettujen eläinten elintarvikeketjutiedot säilytetään alkuperätilalla eikä niitä toimiteta pienteurastamoon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_8v20251010" finlex:originalVersion="@20251010" finlex:originalVersionLabel="13.11.2025/1010">
+                        <num>8 §</num>
+                        <heading eId="chp_3__sec_8v20251010__headingv20251010">Rekisteröinnin ja eläinten merkintöjen puutteista ilmoittaminen</heading>
+                        <subsection eId="chp_3__sec_8v20251010__subsec_1v20251010">
+                            <content>
+                                <p>Virkaeläinlääkärin on ilmoitettava puutteellisesti merkityistä tai rekisteröidyistä eläimistä viipymättä Ruokavirastolle. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_3__sec_9__heading">Tarhatun riistan ante mortem -tarkastusta koskevat poikkeukset</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>
+                                    Tarhatun riistan 
+                                    <i>ante mortem</i>
+                                     -tarkastus voidaan tehdä enintään 28 vuorokautta ennen teurastusta komission delegoidun asetuksen (EU) 2019/624 6 artiklan 5 kohdan mukaisesti.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_2">
+                            <content>
+                                <p>
+                                    <i>Ante mortem</i>
+                                     -tarkastus voidaan jättää tekemättä 1.5.–30.9. välisenä aikana komission delegoidun asetuksen (EU) 2019/624 12 artiklan 1 kohdan b alakohdan mukaisesti sellaisille yksittäisille poroille, jotka asettuvat poronhoitoalueella viljelyksille tai pihoille ja joita ei saada kiinni eikä palaamaan niiden luontaisille laidunalueille ja jotka lopetetaan ampumalla.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Post mortem -tarkastukseen liittyvät toimenpiteet</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <intro eId="chp_3__sec_10__subsec_1__intro">
+                                <p>Ruho ja elimet on hylättävä kokonaan silloin, kun</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        todetaan jokin sellainen seikka, jonka perusteella eläin olisi pitänyt hylätä 
+                                        <i>ante mortem</i>
+                                         - tarkastuksen perusteella;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        todetaan, että eläin on teurastettu eläimelle annetun lääkkeen varoajan aikana. Eläinten lääkitsemisestä annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2014/387#sec_12">(387/2014) 12 §:n</ref>
+                                         2 momentin mukaan hätäteurastetun eläimen ruhoa ja muita elintarvikkeeksi kelpaavia eläimen osia ei kuitenkaan hylätä muun kuin estrogeenisesti, androgeenisesti tai gestageenisesti vaikuttavaa ainetta tai beeta-agonisteja sisältävän lääkkeen varoaikana, edellyttäen, että lain 12 §:n 3 momentin ehdot täyttyvät.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <intro eId="chp_3__sec_10__subsec_2__intro">
+                                <p>Seuraavat elimet on hylättävä:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_10__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>yli viisivuotiaiden hevoseläinten maksa ja kaikenikäisten hevoseläinten munuaiset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>yli neljävuotiaiden nautojen munuaiset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>yli vuoden ikäisten luonnonvaraisten hirvieläinten maksa ja munuaiset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>luonnonvaraisten jäniseläinten munuaiset.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Leimasinten säilytys ja ruhojen leimaus</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <content>
+                                <p>Käsikäyttöiset terveysmerkkileimasimet on säilytettävä virkaeläinlääkärin valvonnassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>
+                                    Ruho saadaan leimata vasta 
+                                    <i>post mortem</i>
+                                     -tarkastuksessa hylättyjen osien poistamisen jälkeen.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Hyväksytyn lihan erityiset käsittelyvaatimukset</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Virkaeläinlääkärin on määrättävä liha kuumennettavaksi tai pakastettavaksi silloin kun se on tarpeen elintarviketurvallisuuden takaamiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>Kuumennettavaksi määrätty liha tai sitä sisältävät valmisteet on kuumennettava Suomessa sijaitsevassa lihavalmisteiden valmistukseen hyväksytyssä elintarvikehuoneistossa kauttaaltaan vähintään 70°C:seen. Pakastettavaksi määrätty liha on pakastettava Suomessa sijaitsevassa lihan pakastamiseen hyväksytyssä elintarvikehuoneistossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_3">
+                            <intro eId="chp_3__sec_12__subsec_3__intro">
+                                <p>Virkaeläinlääkärin on määrättävä liha kuumennettavaksi muun muassa silloin, kun</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_12__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>eläin on peräisin pitopaikasta, jota koskee todetun tai epäillyn salmonellatartunnan takia tehty päätös taudin leviämisen estämiseksi. Vaatimus ei koske eläimiä, jotka ovat peräisin pitopaikan sellaisesta epidemiologisesta yksiköstä, joka on todettu salmonellatartunnasta vapaaksi ja johon eläinterveysviranomainen on myöntänyt poikkeusluvan kiellosta viedä eläimiä pois pitopaikasta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>post mortem</i>
+                                         -tarkastuksen yhteydessä suoritetussa bakteriologisessa tutkimuksessa on todettu salmonella muusta kuin steriilisti lihaksen sisältä otetusta näytteestä;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>salmonellavalvontaohjelmaan kuuluvan lintuerän salmonellatutkimustulokset eivät ole käytettävissä tai lintuerässä on todettu salmonellabakteeri.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Erityisesti käsiteltäväksi määrätyn lihan merkintävaatimukset</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Edellä 12 §:ssä kuumennettavaksi määrätty liha on merkittävä lisämerkinnällä KUUMENNUS. Pakastettavaksi määrätty liha on merkittävä lisämerkinnällä PAKASTUS. Lisämerkintöjen kirjainten tulee olla vähintään 1,5 senttimetriä korkeita isoja kirjaimia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>Lisämerkinnät on painettava ruhossa tai ruhon osissa terveysmerkkien välittömään läheisyyteen. Pakatun tai käärityn lihan osalta lisämerkintöjen on oltava kääreissä tai pakkauksissa olevien tunnistusmerkkien välittömässä läheisyydessä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_3">
+                            <content>
+                                <p>Lisämerkintää ei käytetä enää kuumennus- tai pakastuskäsittelyn jälkeen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Lihantarkastuksesta annettavat tiedot</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <content>
+                                <p>Sen lisäksi mitä komission täytäntöönpanoasetuksen (EU) 2019/627 39 artiklassa säädetään, virkaeläinlääkärin on toimitettava elintarvikelain 42 §:n tarkoittamalle asianosaiselle tiedot lihantarkastuksessa hylätyistä eläimistä ja lihasta sekä hylkäysten syyt ja lihalle määrätyt erityiset käsittelyt.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_2">
+                            <intro eId="chp_3__sec_14__subsec_2__intro">
+                                <p>Elintarvikelain 42 §:n mukaisessa kirjallisessa lihantarkastuspäätöksessä on oltava seuraavat tiedot:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>päätöksen tehnyt viranomainen ja päätöksen tekemisen ajankohta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>asianosaiset, joihin päätös välittömästi kohdistuu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>riittävät eläin- tai eräkohtaiset yksilöintitiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>päätöksen kohteena olevien ruhojen tai lihan määrä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>hylkäyssyy tai miten asia on muutoin ratkaistu;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>sen henkilön nimi ja yhteystiedot, jolta asianosainen voi pyytää tarvittaessa lisätietoja päätöksestä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_3">
+                            <content>
+                                <p>Silloin kun teurastamo- tai poroteurastamotoimija on lain tarkoittama asianosainen, jolle kirjallinen lihantarkastuspäätös ja 1 momentissa tarkoitetut tiedot annetaan, virkaeläinlääkärin on todennettava, että teurastamo- tai poroteurastamotoimija toimittaa kyseiset tiedot alkutuotannon toimijalle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Virallisen valvonnan kirjaaminen</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <intro eId="chp_3__sec_15__subsec_1__intro">
+                                <p>Sen lisäksi, mitä komission täytäntöönpanoasetuksen (EU) 2019/627 39 artiklassa säädetään, virkaeläinlääkärin on kirjattava:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tiedot puutteellisesti merkityistä ja rekisteröidyistä eläimistä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>virkaeläinlääkärin myöntämät poikkeusluvat koskien elintarvikeketjutietojen toimittamisajankohtaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>14 §:ssä luetellut lihantarkastuksesta annettavat tiedot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>raadonavausten tulokset;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>lihantarkastukseen liittyvät toimenpiteet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_2">
+                            <content>
+                                <p>Edellä tämän asetuksen 14 §:ssä luetellut lihantarkastuksesta annettavat tiedot sekä 6 §:n mukaisten raadonavausten tulokset on säilytettävä kuusi vuotta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16v20251010" finlex:originalVersion="@20251010" finlex:originalVersionLabel="13.11.2025/1010">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16v20251010__headingv20251010">Lihantarkastusyhteenveto</heading>
+                        <subsection eId="chp_3__sec_16v20251010__subsec_1v20251010">
+                            <content>
+                                <p>Teurastamossa toimivan virkaeläinlääkärin on laadittava lihantarkastuksesta kalenterikuukausittain teurastamokohtainen yhteenveto. Riistan käsittelylaitoksessa toimivan virkaeläinlääkärin on laadittava vastaava lihantarkastusyhteenveto riistan käsittelylaitoksen toimintakuukausilta. Kuukausiyhteenveto on toimitettava Ruokavirastolle seuraavan kuukauden kymmenen ensimmäisen arkipäivän aikana. Lisäksi virkaeläinlääkärin on laadittava ja toimitettava vuosiyhteenveto seuraavan vuoden tammikuun aikana Ruokavirastolle. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16v20251010__subsec_2v20251010">
+                            <content>
+                                <p>Poroteurastamossa toimivan virkaeläinlääkärin on vastaavasti laadittava ja toimitettava kuukausi- ja vuosiyhteenvedot Ruokavirastolle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16v20251010__subsec_3v20251010">
+                            <content>
+                                <p>Ruokaviraston on vuosittain julkaistava koonnos lihantarkastuksesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4" finlex:entryIntoForce="true" finlex:vsId="315/2021">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Voimaantulo</heading>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Voimaantulo</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 21 päivänä huhtikuuta 2021.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan maa- ja metsätalousministeriön asetus lihantarkastuksesta 
+                                    <ref href="/akn/fi/act/statute-consolidated/2020/2">(2/2020)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EY) N:o 852/2004  (32004R0852); EYVL N:o 226, 25.6.2004, s. 3–21</p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EY) N:o 853/2004  (32004R0853); EYVL N:o 226, 25.6.2004, s. 22–82</p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EU) 2017/625  (32017R0625); EUVL L 95, 7.4.2017, s. 1–142</p>
+                        <p>Komission delegoitu asetus (EU) 2019/624  (32019R0624); EUVL L 131, 17.5.2019, s.1–17</p>
+                        <p>Komission delegoitu asetus (EU) 2019/625  (32019R0625); EUVL L 131, 17.5.2019, s. 18–30</p>
+                        <p>Komission täytäntöönpanoasetus (EU) 2019/627  (32019R0627); EUVL L 131, 17.5.2019, s. 51–100</p>
+                        <p>Komission täytäntöönpanoasetus (EU) 2020/2235  (32020R2235); EUVL L 442, 30.12.2020, s. 1–409</p>
+                        <p>Komission asetus (EU) N:o 210/2013  (32013R0210); EUVL L 68, 12.3.2013, s. 24–25</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20220842" name="entryIntoForce">
+                    <heading>3.10.2022/842:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 10 päivänä lokakuuta 2022.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20251010" name="entryIntoForce">
+                    <heading>13.11.2025/1010:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

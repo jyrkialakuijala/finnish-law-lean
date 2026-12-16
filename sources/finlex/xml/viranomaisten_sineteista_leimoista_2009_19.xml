@@ -1,0 +1,322 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/19/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/19"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/19/ajantasa"/>
+                    <FRBRdate date="2009-01-23" name="dateIssued"/>
+                    <FRBRdate date="2009-01-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="19"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/19/fin@20190036/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/19/fin@20190036"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/19/ajantasa/2019-01-11/fin"/>
+                    <FRBRdate date="2009-01-23" name="dateIssued"/>
+                    <FRBRdate date="2019-01-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20190036"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/19/fin@20190036/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/19/fin@20190036.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/19/ajantasa/2019-01-11/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-01-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Sinetti" value="/akn/ontology/concept/statute-keyword.3550"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Viraston sinetti" value="/akn/ontology/concept/statute-keyword.4480"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.prime-ministers-office" href="/akn/ontology/organization/fi.prime-ministers-office" showAs="Valtioneuvoston kanslia"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.prime-ministers-office"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2009-06-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/36">36/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-10-01">1.10.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/346">346/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1985/185">185/1985</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>19/2009</docNumber>
+                <docTitle>Laki viranomaisten sineteistä ja leimoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tässä laissa säädetään ylimpien valtioelinten, valtion viranomaisten ja Suomen Pankin asiakirjojen oikeellisuuden varmentamiseen käytettävistä sineteistä ja leimoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Mitä tässä laissa säädetään sineteistä ja leimoista, sovelletaan myös muihin leimoja ja sinettejä korvaaviin tai täydentäviin asiakirjan oikeellisuuden varmentamiseksi käytettäviin optisiin merkintöihin ja painojälkiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Tämä laki ei koske sinettejä ja leimoja, joita käytetään Suomen valtiota velvoittavien kansainvälisten sopimusten nojalla tai vakiintunutta kansainvälistä käytäntöä noudattaen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Sähköisistä allekirjoituksista ja sähköiseen asiointiin liittyvistä varmenteista säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>sinetillä asiakirjan oikeellisuuden takeena käytettävää lakkaan tai määrämuotoiseen paperiin painettavaa kuvaa ja tekstiä tai valmiiksi paperiin painettua kuvaa ja tekstiä; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>leimalla asiakirjan oikeellisuuden takeena käytettävää sinetin sijasta musteella aikaan saatavaa vastaavaa kuvaa ja tekstiä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Sinettien ja leimojen tunnuskuvat</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Suomen vaakunan tunnuskuvaa voivat käyttää sineteissään ja leimoissaan vain tässä laissa tarkoitetut valtioelimet, valtion viranomaiset ja Suomen Pankki.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Suomen vaakunan tunnuskuvaa käyttävät aina sineteissään ja leimoissaan:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tasavallan presidentti ja tasavallan presidentin kanslia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valtioneuvosto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ministeriöt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valtioneuvoston oikeuskansleri ja oikeuskanslerinvirasto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>korkein oikeus ja korkein hallintooikeus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_6v20190036" finlex:originalVersion="@20190036" finlex:originalVersionLabel="11.1.2019/36">
+                            <num>6)</num>
+                            <content>
+                                <p>valtakunnansyyttäjä ja valtakunnansyyttäjän toimisto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>Helsingin yliopiston kansleri;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>Suomen Pankki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>puolustusvoimat ja Rajavartiolaitos; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>Suomen ulkomaanedustustot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Eduskunta sekä eduskunnan kanslia ja eduskunnan yhteydessä toimivat muut virastot käyttävät sineteissään ja leimoissaan vakiintuneita tunnuskuviaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Muut kuin 2 ja 3 momentissa mainitut valtion viranomaiset voivat käyttää myös muita vahvistettuja tunnuskuvia sineteissään ja leimoissaan Suomen vaakunan tunnuskuvan sijaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Vahvistaminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Ministeriö vahvistaa omat sinettinsä ja leimansa sekä hallinnonalansa virastojen ja laitosten käyttämät sinetit ja leimat. Valtioneuvoston kanslia vahvistaa valtioneuvoston sinetit ja leimat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Eduskunta, eduskunnan kanslia ja eduskunnan yhteydessä toimivat muut virastot ja laitokset, tasavallan presidentti ja tasavallan presidentin kanslia, valtioneuvoston oikeuskansleri ja oikeuskanslerinvirasto, Suomen Pankki ja yliopistolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/645#sec_1">(645/1997) 1 §:ssä</ref>
+                                 tarkoitetut yliopistot vahvistavat omat sinettinsä ja leimansa sekä antavat niitä koskevat tarkemmat määräykset. Määräyksissä on otettava soveltuvin osin huomioon mitä tämän lain 6 §:n nojalla säädetään valtion viranomaisten sineteistä ja leimoista.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Ennen sellaisen sinetin tai leiman vahvistamista, jossa on kuva tai muita merkkejä kuin viranomaisen nimi tai sen lyhenne, on asiasta pyydettävä Kansallisarkiston lausunto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Hävittäminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Käytöstä poistettavat sinetit ja leimat sekä niiden tekemisen mahdollistavat erityiset välineet on hävitettävä. Sinetin tai leiman vahvistava taho päättää hävittämisestä varattuaan Kansallisarkistolle tilaisuuden ottaa talteen hävitettävää aineistoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tarkemmat säännökset</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Valtioneuvoston asetuksella säädetään muiden valtion viranomaisten paitsi eduskunnan sekä eduskunnan kanslian ja eduskunnan yhteydessä toimivien muiden virastojen sinettien ja leimojen muodosta, koosta, tekstistä, väreistä, tunnuskuvista, vahvistamisesta ja hävittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="19/2009">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Voimaantulo ja siirtymäsäännökset</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 2009.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan virastojen sineteistä annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/1985/185">(185/1985)</ref>. Kumotun päätöksen säännöksiä, jotka koskevat evankelis-luterilaista kirkkoa, sovelletaan kuitenkin kolmen vuoden ajan lain voimaantulosta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Ennen tämän lain voimaantuloa virastojen sineteistä annetun valtioneuvoston päätöksen nojalla vahvistettuja leimoja ja sinettejä voidaan käyttää lain voimaantulon jälkeen ilman uutta vahvistamista, jos ne eivät ole tämän lain tai sen nojalla annettujen säännösten vastaisia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Viranomaisten tulee korvata tämän lain vastaiset sinetit ja leimat tämän lain mukaisilla sineteillä ja leimoilla kahden vuoden kuluessa lain voimaantulosta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_5">
+                        <content>
+                            <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2008/94">HE 94/2008</ref>
+                        </p>
+                        <p>HaVM 24/2008</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+182/2008">EV 182/2008</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20190036" name="entryIntoForce">
+                    <heading>11.1.2019/36:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä lokakuuta 2019.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/17">HE 17/2018</ref>, Pevl 25/2018, LaVM 5/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+134/2018">EV 134/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,4 +1,6 @@
 import FinnishLaw.Core.Provenance
+import FinnishLaw.Core.ProvenanceExpandedA
+import FinnishLaw.Core.ProvenanceExpandedB
 import FinnishLaw.Core.Time
 import FinnishLaw.Core.Money
 import FinnishLaw.Core.Deontic
@@ -139,4 +141,16 @@ import FinnishLaw.Tax.OmaAloitteisetValmisteverotJaPerinta
 import FinnishLaw.Tax.YleVakuutusKonserniJaKansainvalinenVero
 import FinnishLaw.Tax.AvainhenkiloVahimmaisveroJaOsakesaastotili
 import FinnishLaw.Tax.DAC7CESOPAhvenanmaaJaVeroriidat
+import FinnishLaw.Ministries.Oikeusministerio
+import FinnishLaw.Ministries.TyoJaElinkeinoministerio
+import FinnishLaw.Ministries.MaaJaMetsatalousministerio
+import FinnishLaw.Ministries.SosiaaliJaTerveysministerio
+import FinnishLaw.Ministries.Valtiovarainministerio
+import FinnishLaw.Ministries.Ymparistoministerio
+import FinnishLaw.Ministries.LiikenneJaViestintaministerio
+import FinnishLaw.Ministries.Ulkoministerio
+import FinnishLaw.Ministries.Sisaministerio
+import FinnishLaw.Ministries.OpetusJaKulttuuriministerio
+import FinnishLaw.Ministries.Puolustusministerio
+import FinnishLaw.Ministries.ValtioneuvostoJaEduskunta
 import FinnishLaw.Examples.CaseStudies

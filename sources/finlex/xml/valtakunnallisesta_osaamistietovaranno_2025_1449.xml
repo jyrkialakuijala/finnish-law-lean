@@ -1,0 +1,340 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1449/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1449"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1449/ajantasa"/>
+                    <FRBRdate date="2025-12-30" name="dateIssued"/>
+                    <FRBRdate date="2025-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1449"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1449/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1449/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1449/ajantasa/2025-12-30/fin"/>
+                    <FRBRdate date="2025-12-30" name="dateIssued"/>
+                    <FRBRdate date="2025-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251449"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/1449/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/1449/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1449/ajantasa/2025-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-01-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1449/2025</docNumber>
+                <docTitle>Laki valtakunnallisesta osaamistietovarannosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Osaamistietovarannon tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Valtakunnallisen osaamistietovarannon tarkoituksena on mahdollistaa henkilöiden tallentaa ja ylläpitää tietoa omasta osaamisestaan ja työuraan ja koulutukseen liittyvistä kiinnostuksenkohteistaan ja suunnitelmistaan. Osaamistietovaranto on osa digitaalista palvelua, jäljempänä 
+                                <i>palvelu</i>, jonka tarkoitus on tukea henkilöitä koulutukseen ja työelämään hakeutumisessa, niihin liittyvissä siirtymissä, oman osaamisen ylläpitämisessä sekä omien koulutus- ja uratietojen hyödyntämisessä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Lisäksi tietovarannon tarkoituksena on tarjota tietopohjaa opetuksen, koulutuksen, ohjauksen ja osaamisen tilannekuvan ylläpitämiseksi ja niiden kehittämisen ja ennakoinnin tueksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Yhteisrekisterinpitäjät ja vastuunjako</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tietovarannon yhteisrekisterinpitäjiä ovat Opetushallitus ja Työllisyys-, kehittämis- ja hallintokeskus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Opetushallitus vastaa luonnollisten henkilöiden suojelusta henkilötietojen käsittelyssä sekä näiden tietojen vapaasta liikkuvuudesta ja direktiivin 95/46/EY kumoamisesta (yleinen tietosuoja-asetus) annetun Euroopan parlamentin ja neuvoston asetuksen (EU) 2016/679, jäljempänä 
+                                <i>yleinen tietosuoja-asetus</i>, III luvussa tarkoitetuista rekisteröityjen oikeuksien toteuttamisesta ja muista asetuksessa ja tietosuojalaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2018/1050">(1050/2018)</ref>
+                                 säädetyistä rekisterinpitäjän vastuista, jollei niitä ole tässä pykälässä säädetty yhteisrekisterinpitäjien yhdessä vastattaviksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <intro eId="sec_2__subsec_3__intro">
+                            <p>Yhteisrekisterinpitäjät määrittelevät yhdessä henkilötietojen käsittelyn tarkoitukset ja keinot yleisen tietosuoja-asetuksen 4 artiklan 7 kohdassa ja 26 artiklassa tarkoitetulla tavalla. Lisäksi yhteisrekisterinpitäjät vastaavat yhdessä yleisen tietosuoja-asetuksen:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>5 artiklan 2 kohdassa säädetystä osoitusvelvollisuudesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>6 artiklassa tarkoitetusta käsittelyn lainmukaisuudesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>rekisteröidyn tunnistamistarpeen arvioinnista 11 artiklan ja muun lainsäädännön mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>IV luvun 1 jaksossa säädetyistä rekisterinpitäjää ja henkilötietojen käsittelijää koskevista yleisistä velvollisuuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_3__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>33 ja 34 artiklassa säädetyistä tietoturvaloukkauksia koskevista ilmoitusvelvollisuuksista; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_3__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>IV luvun 3 jaksossa tarkoitetuista tietosuojan vaikutustenarvioinnista ja ennakkokuulemisesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Lisäksi yhteisrekisterinpitäjät vastaavat yhdessä tietosuojalain 6 §:n 2 momentin 9–11 kohdassa tarkoitettujen erityisten menettelysääntöjen toteuttamisesta, tietosuojan vaikutustenarvioinnin laatimisesta ja muista menettelyllisistä ja organisatorisista toimenpiteistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Osaamistietovarantoon tallennettavat tiedot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Henkilö saa tallentaa itsestään osaamistietovarantoon tiedot, jotka henkilö itse sitä varten vapaaehtoisesti päättää. Tietojen tulee liittyä hänen koulutus- ja työhistoriaansa, osaamisiinsa ja koulutusta, työuraa ja osaamista koskeviin suunnitelmiinsa ja tavoitteisiinsa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Tietovarantoon ei saa antaa salassa pidettäviä tai erityisiin henkilötietoryhmiin kuuluvia tietoja. Henkilö saa kuitenkin halutessaan antaa tietovarantoon koulutus- ja työhistoriansa, osaamistensa ja koulutukseen, työuraan ja osaamiseen liittyvien suunnitelmiensa ja tavoitteidensa kannalta välttämätöntä tietoa:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hänelle suoritetun psykologisen testin ja soveltuvuuskokeen sisältämistä, osaamiseen ja kiinnostukseen kohdentuvista huomioista ja henkilökohtaisista vahvuuksista ja kehittämiskohteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sanallisista arvioista, joita hänen osaamiseensa, tietoihinsa tai taitoihinsa liittyvistä henkilökohtaisista ominaisuuksista sisältyy hänen oppilaitokselta saamiinsa todistuksiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>osallistumisestaan yhdistystoimintaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>vapaa-ajan harrastuksistaan.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Opetushallitus saa lisäksi tallentaa tietovarantoon palvelun toiminnallisuuksia koskevat valinnat ja tiedot henkilön maantieteellisestä alueesta, iästä ja kielestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Ennen tietojen antamista Opetushallituksen on tiedotettava henkilölle tämän antamia tietoja koskevista rajoituksista, vaikutuksesta hänen henkilötietojensa suojaan ja hänen mahdollisuudestaan hallinnoida tietojaan palvelussa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tietojen säilytysaika</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Osaamistietovarantoon henkilöstä tallennetut tiedot säilytetään, kunnes tämä itse ne poistaa. Jos henkilö ei kuitenkaan ole kirjautunut palveluun viiden vuoden aikana, Opetushallituksen on lähetettävä hänelle muistutus tallennetuista tiedoista. Ellei henkilö muistutuksen jälkeenkään kirjaudu palveluun vuoden kuluessa, Opetushallituksen on poistettava hänen tietonsa. Lisäksi Opetushallituksen on poistettava osaamistietovarannosta sellaisten henkilöiden tiedot, jotka eivät enää ole elossa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Opetushallitus ja Työllisyys-, kehittämis- ja hallintokeskus voivat tarvittaessa määrittää tiedoille muita säilytysaikoja julkisen hallinnon tiedonhallinnasta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/906#sec_21">(906/2019) 21 §:n</ref>
+                                 1 momentissa tarkoitetuilla perusteilla.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tietojen automaattinen käsittely</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Henkilön antamia ja tallentamia tietoja ja hänen valitsemiaan rajauksia saadaan käsitellä yleisen tietosuoja-asetuksen 22 artiklan 1 kohdassa tarkoitetulla tavalla pelkästään automaattisesti koulutus- ja työmahdollisuuksien kartoittamiseksi ja esittämiseksi. Tällainen käsittely edellyttää, että henkilö valitsee palvelussa automaattisen käsittelyn hyödyntämisen tähän tarkoitukseen nimenomaisesti jokaisella kerralla hyödyntäessään automaattista käsittelyä. Ennen valinnan tekemistä Opetushallituksen on selkeästi ilmoitettava automaattisesta käsittelystä henkilölle palvelussa. Henkilölle esitettävän mahdollisuuden yhteydessä hänelle on palvelussa annettava tietoa siitä, miten siinä on huomioitu hänen tietojaan ja valitsemiaan rajauksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tietojen anonymisointi</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Opetushallitus saa muuttaa osaamistietovarannon tietoja sellaiseen muotoon, ettei henkilöä voida enää tunnistaa:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>palvelun yhteyteen kuuluvan avoimen tietopalvelun tuottamiseksi sekä muuta yleisen edun mukaista opetuksen, koulutuksen ja osaamisen arviointia, tutkimusta, kehittämistä, tilastointia, muuta seurantaa, ohjausta ja suunnittelua ja tietojen arkistointia varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>palvelun toiminnallisuuksien kehittämistä varten.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tietojen käsittely tekoälytoiminnallisuuksien kehittämiseen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Ellei tekoälyä hyödyntäviä palvelun toiminnallisuuksia voida riittävästi kehittää 6 §:ssä tarkoitetuilla tiedoilla, kehittämiseen saadaan käyttää osaamistietovarannon sisältämiä henkilötietoja luovuttamatta niitä kuitenkaan kolmansille osapuolille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Henkilöllä on oikeus kieltää tietojensa käyttäminen tekoälyä hyödyntävien palvelun toiminnallisuuksien kehittämiseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Oikeus saada ja viedä omia tietoja rekisterien välillä</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>
+                                Salassapitosäännösten estämättä henkilöllä on oikeus saada tietojaan tuoduksi valtakunnallisista opinto-, koulutus- ja tutkintorekistereistä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2017/884">(884/2017)</ref>
+                                 tarkoitetuista rekistereistä ja tietovarannoista osaamistietovarantoon.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Salassapitosäännösten estämättä henkilöllä on oikeus saada tietojaan tuoduksi työvoimapalveluiden järjestämisestä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/380#chp_14">(380/2023) 14 luvussa</ref>
+                                 tarkoitetusta työnhakuprofiilista osaamistietovarantoon. Lisäksi henkilöllä on oikeus saada tietojaan viedyksi osaamistietovarannosta työnhakuprofiiliin.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tietojen luovuttaminen</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Poiketen siitä, mitä viranomaisten toiminnan julkisuudesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>
+                                 ja muualla laissa säädetään tietojen luovuttamisesta, Opetushallitus ei saa luovuttaa osaamistietovarannon sisältämiä henkilötietoja, jollei henkilö tai hänen huoltajansa tai muu laillinen edustajansa ole antanut suostumusta siihen ennen tietojen luovuttamista. Mitä tässä pykälässä säädetään tietojen luovuttamisesta, koskee myös tiedon antamista muulla tavoin.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Suostumuksen voi antaa osaamistietovarannossa olevien tietojen luovuttamiseen viranomaiselle tai muulle taholle henkilön omia tarkoituksia varten, myös salassapitosäännösten estämättä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Lisäksi suostumuksen voi antaa tietojen luovuttamiseen opetuksen, koulutuksen ja osaamisen arviointia, kehittämistä, muuta seurantaa, ohjausta ja suunnittelua varten. Tällöin salassapitosäännösten estämättä saadaan luovuttaa vain välttämättömät tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Tässä pykälässä tarkoitetun suostumuksen voi antaa ja sen voi milloin tahansa perua palvelun kautta. Suostumuksen tulee olla annettu vapaaehtoisesti ja nimenomaisesti sekä tietoisena siitä, mihin tarkoituksiin tietoja voidaan käyttää ja luovuttaa. Suostumus ja ilmoitus sen perumisesta on säilytettävä yhtä pitkään kuin henkilöön yhdistettävissä olevat tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_5">
+                        <content>
+                            <p>Mitä 1 momentissa säädetään viranomaisten toiminnan julkisuudesta annetusta laista ja muusta laista poikkeamisesta, ei kuitenkaan koske tietojen luovuttamista yleisen edun mukaisia arkistointitarkoituksia, tieteellisiä ja historiallisia tutkimustarkoituksia eikä tilastollisia tarkoituksia varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="1449/2025">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/133">HE 133/2025</ref>
+                        </p>
+                        <p>SiVM 12/2025</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+182/2025">EV 182/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,371 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/1039/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/1039"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/1039/ajantasa"/>
+                    <FRBRdate date="1997-11-28" name="dateIssued"/>
+                    <FRBRdate date="1997-12-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1039"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/1039/fin@20161308/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/1039/fin@20161308"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/1039/ajantasa/2016-12-21/fin"/>
+                    <FRBRdate date="1997-11-28" name="dateIssued"/>
+                    <FRBRdate date="2016-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20161308"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/1039/fin@20161308/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/1039/fin@20161308.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/1039/ajantasa/2016-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1997-12-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kuntoutus" value="/akn/ontology/concept/statute-keyword.2234"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rintamaveteraani" value="/akn/ontology/concept/statute-keyword.3393"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1997</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1998-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/1025">1025/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2000-01-01">1.1.2000</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2004/984">984/2004</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2005-01-01">1.1.2005</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 2 §:ää sekä 9 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/1308">1308/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 8 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2016/1308/swe@">
+                        <finlex:datePublished date="2017-01-18">18.1.2017</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20161308_1.pdf">1308/2016</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1039/1997</docNumber>
+                <docTitle>Laki eräissä Suomen sotiin liittyneissä tehtävissä palvelleiden kuntoutuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1v20040984" finlex:originalVersion="@20040984" finlex:originalVersionLabel="19.11.2004/984">
+                        <content>
+                            <p>Eräissä vuosien 1939–1945 sotien aikana tai niiden jälkeen sotiin liittyneissä tehtävissä palvellut ja Neuvostoliiton partisaani-iskujen kohteeksi joutunut voi saada kuntoutusta siten kuin tässä laissa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20040984" finlex:originalVersion="@20040984" finlex:originalVersionLabel="19.11.2004/984">
+                        <intro eId="sec_1__subsec_2v20040984__introv20040984">
+                            <p>Kuntoutusta voi saada:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_1v20040984">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    se, jolle olisi annettu rintamasotilastunnuksesta annetussa asetuksessa 
+                                    <ref href="/akn/fi/act/statute/1969/772">(772/1969)</ref>
+                                     tarkoitettu rintamasotilastunnus, rintamapalvelustunnuksesta annetussa asetuksessa 
+                                    <ref href="/akn/fi/act/statute/1978/554">(554/1978)</ref>
+                                     tarkoitettu rintamapalvelustunnus tai rintamatunnuksesta annetussa asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1988/256">(256/1988)</ref>
+                                     tarkoitettu rintamatunnus, jos hän olisi hakenut sitä mainitussa asetuksessa säädettynä määräaikana;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_2v20040984">
+                            <num>2)</num>
+                            <content>
+                                <p>se, joka vuosien 1939–1945 sotien aikana on palvellut ulkomaalaisena vapaaehtoisena osallistuen varsinaisiin sotatoimiin Suomen puolustusvoimien joukoissa ja joka asuu Suomessa tai entisen Neuvostoliiton alueella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_3v20040984">
+                            <num>3)</num>
+                            <content>
+                                <p>se, joka vuosina 1939–1945 puolustusvoimien alaisena on osallistunut merimiinojen raivaukseen tai raivausesteiden purkamiseen merivoimien alusyksikössä tai maamiinojen raivaukseen Pohjois-Suomessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_4v20040984">
+                            <num>4)</num>
+                            <content>
+                                <p>se, joka vuosien 1939–1945 sotien aikana on palvellut sairaanhoitotehtävissä puolustusvoimien hoitopaikassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_5v20040984">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    se, joka vuosien 1939–1945 sotien aikana on palvellut puolustusvoimien koulutuskeskuksessa asevelvollisuuslain 
+                                    <ref href="/akn/fi/act/statute/1932/219">(219/ 1932)</ref>
+                                     nojalla määrättynä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_6v20040984">
+                            <num>6)</num>
+                            <content>
+                                <p>se, joka vuosien 1939–1945 sotien aikana on osallistunut karjan evakuointiin rintamapalvelustunnuksesta annetussa asetuksessa tarkoitetuissa tehtävissä eikä ole oikeutettu kuntoutukseen 1 kohdan perusteella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_7v20040984">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    se, joka on saanut valtion korvauksen valtion korvauksesta eräille Neuvostoliiton partisaani-iskujen kohteeksi joutuneille henkilöille annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/697">(697/2003)</ref>
+                                     nojalla; ja
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v20040984__para_8v20040984">
+                            <num>8)</num>
+                            <content>
+                                <p>se, joka olisi ollut oikeutettu 7 kohdassa mainittuun korvaukseen, jos hän olisi hakenut korvausta mainitussa laissa säädettynä määräaikana.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Kuntoutusta ei kuitenkaan voi saada se, jolla on oikeus saada kuntoutusta rintamaveteraanien kuntoutuksesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1988/1184">(1184/1988)</ref>, sotilasvammalain 
+                                <ref href="/akn/fi/act/statute-consolidated/1948/404">(404/1948)</ref>, liikennevakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1959/279">(279/1959)</ref>, tapaturmavakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1948/608">(608/1948)</ref>
+                                 tai maatalousyrittäjien tapaturmavakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1981/1026">(1026/1981)</ref>
+                                 taikka näitä vastaavan aikaisemman lain nojalla.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Kuntoutukseen hyväksytyn laitoskuntoutusjakso voidaan jakaa aviopuolison kanssa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__headingv20040984" finlex:originalVersion="@20040984" finlex:originalVersionLabel="19.11.2004/984">
+                        Todistus perusteesta 
+                        <ref href="#entryIntoForce_20040984">(19.11.2004/984)</ref>
+                    </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kuntoutuksen saamiseksi 1 §:n 2 momentin 1 tai 3–5 kohdassa tarkoitetun henkilön tulee osoittaa, että hän on osallistunut asianomaiseen palvelukseen. Palvelus osoitetaan todistuksella, jonka antaa hakemuksesta Sota-arkisto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v19991025" finlex:originalVersion="@19991025" finlex:originalVersionLabel="5.11.1999/1025">
+                        <content>
+                            <p>Hakemus todistuksen saamiseksi on toimitettava Sota-arkistolle viimeistään 31 päivänä joulukuuta 2004.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3v20040984" finlex:originalVersion="@20040984" finlex:originalVersionLabel="19.11.2004/984">
+                        <content>
+                            <p>Kuntoutuksen saamiseksi 1 §:n 2 momentin 6 kohdassa tarkoitetun henkilön tulee luotettavalla tavalla selvittää, että hän on osallistunut asianomaiseen tehtävään. Kuntoutuksen saamiseksi 1 §:n 2 momentin 8 kohdan perusteella osoitettavasta selvityksestä säädetään laissa valtion korvauksesta eräille Neuvostoliiton partisaani-iskujen kohteeksi joutuneille henkilöille. Kuntoutuksen saamiseksi tässä momentissa tarkoitettu selvitys on toimitettava Valtiokonttoriin viimeistään 31 päivänä joulukuuta 2006.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kuntoutuksen tavoite ja valintaperusteet</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Kuntoutuksen tarkoituksena on kuntoutettavan toimintakyvyn edistäminen ja säilyttäminen niin, että hän mahdollisimman pitkään selviytyy itsenäisesti jokapäiväisistä toiminnoistaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kuntoutukseen voidaan valita sellainen 2 §:ssä tarkoitetun todistuksen saanut tai 1 §:n 2 momentin 2 kohdassa tarkoitettu henkilö, jolle kuntoutuksen antaminen toimintakyvyn edistämiseksi, säilyttämiseksi tai muusta syystä on tarpeellista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Kuntoutukseen hyväksyttäviä valittaessa tulee ottaa huomioon kuntoutuksen tarve ja kiireellisyys. Erityistä huomiota on kiinnitettävä siihen, että sillä, jonka vamma tai sairaus aiheuttaa toimintakyvyn häiriötä, on mahdollisuus päästä kuntoutukseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Kuntoutuspalvelut ja palvelujen tuottajat</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämän lain nojalla annettavista kuntoutuspalveluista on voimassa, mitä rintamaveteraanien kuntoutuksesta annetussa laissa ja sen nojalla säädetään kuntoutuksen antamistavoista, sisällöstä ja määrästä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Kuntoutusta voivat antaa rintamaveteraanien kuntoutuksesta annetun lain 4 §:ssä tarkoitetut palvelujen tuottajat. Ulkomaalaisen kuntoutus voidaan kuitenkin järjestää myös kuntoutettavan kotimaassa sijaitsevassa Valtiokonttorin hyväksymässä kuntoutusyksikössä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Asiakasmaksut</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämän lain nojalla järjestettävästä kuntoutuksesta ja siihen liittyvästä ylläpidosta ei peritä maksua tai korvausta kuntoutukseen oikeutetulta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Matkakustannusten korvaaminen kuntoutettavalle</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämän lain nojalla ei korvata kuntoutukseen liittyvistä matkoista Suomessa asuvalle kuntoutettavalle aiheutuneita kustannuksia. Valtiokonttori voi päättää, että ulkomailla vakinaisesti asuvalle Suomessa annettavaan kuntoutukseen liittyvistä matkoista aiheutuneet välttämättömät matkakustannukset korvataan osittain tai kokonaan, jos korvaamiseen on erityistä syytä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Kuntoutuksen järjestämiseen liittyvä hallinto</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Kuntoutukseen otettavat hyväksyy Valtiokonttori. Valtiokonttori vastaa muutenkin tässä laissa tarkoitetun kuntoutuksen järjestämiseen liittyvistä hallinnollisista tehtävistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20161308" finlex:originalVersion="@20161308" finlex:originalVersionLabel="21.12.2016/1308">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20161308__headingv20161308">Rahoitus</heading>
+                    <subsection eId="sec_8v20161308__subsec_1v20161308">
+                        <content>
+                            <p>
+                                Kuntoutuksesta ja siihen liittyvästä ylläpidosta sekä 6 §:ssä tarkoitetuista korvattavista matkakustannuksista aiheutuvat menot korvataan arpajaislain 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/1047#sec_17">(1047/2001) 17 §:ssä</ref>
+                                 tarkoitetusta rahapeliyhtiön tuotosta valtion vuotuiseen talousarvioon tarkoitusta varten varatun määrärahan rajoissa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9v20040984" finlex:originalVersion="@20040984" finlex:originalVersionLabel="19.11.2004/984">
+                    <num>9 §</num>
+                    <heading eId="sec_9v20040984__headingv20040984">Muutoksenhaku</heading>
+                    <subsection eId="sec_9v20040984__subsec_1v20040984">
+                        <content>
+                            <p>
+                                Sota-arkiston 2 §:n nojalla tekemästä päätöksestä saa valittaa hallinto-oikeuteen siten kuin hallintolainkäyttölaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/586">(586/1996)</ref>
+                                 säädetään. Valtiokonttorin 2, 6 tai 7 §:n nojalla tekemästä päätöksestä saa valittaa vakuutusoikeuteen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="1039/1997">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1998.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1997/155">HE 155/1997</ref>
+                        </p>
+                        <p>StVM 19/1997</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+151/1997">EV 151/1997</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19991025" name="entryIntoForce">
+                    <heading>5.11.1999/1025:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2000.</p>
+                        <p>Ennen tämän lain voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimiin.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1999/65">HE 65/1999</ref>, StVM 8/1999, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+27/1999">EV 27/1999</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20040984" name="entryIntoForce">
+                    <heading>19.11.2004/984:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2005.</p>
+                        <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2004/161">HE 161/2004</ref>, StVM 21/2004, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+130/2004">EV 130/2004</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20161308" name="entryIntoForce">
+                    <heading>21.12.2016/1308:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/132">HE 132/2016</ref>, HaVM 25/2016, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+240/2016">EV 240/2016</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

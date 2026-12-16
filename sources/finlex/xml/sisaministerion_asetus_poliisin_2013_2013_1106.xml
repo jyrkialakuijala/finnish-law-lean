@@ -1,0 +1,744 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/1106/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/1106"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/1106/ajantasa"/>
+                    <FRBRdate date="2013-12-19" name="dateIssued"/>
+                    <FRBRdate date="2013-12-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1106"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/1106/fin@20200606/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/1106/fin@20200606"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/1106/ajantasa/2020-08-14/fin"/>
+                    <FRBRdate date="2013-12-19" name="dateIssued"/>
+                    <FRBRdate date="2020-08-14" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200606"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/1106/fin@20200606/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/1106/fin@20200606.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/1106/ajantasa/2020-08-14/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2013-12-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2013</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/998">998/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-11-01">1.11.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 15 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/50">50/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-02-01">1.2.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 8 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/62">62/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-03-01">1.3.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 15 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/606">606/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-10-01">1.10.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/872">872/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2019/998/fin@">
+                        <finlex:datePublished date="2019-11-14">14.11.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20190998_1.pdf">998/2019</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2020/62/swe@">
+                        <finlex:datePublished date="2020-03-10">10.3.2020</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20200062.pdf">62/2020</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2019/998/fin@">
+                        <finlex:datePublished date="2019-11-14">14.11.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20190998_1.pdf">998/2019</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1106/2013</docNumber>
+                <docTitle>Sisäministeriön asetus poliisin virkapuvusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään poliisilain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/872#chp_9__sec_10">(872/2011) 9 luvun 10 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Virkapuvun käyttö virkatehtävissä</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Poliisimiehen sekä ylivartijan ja vartijan on käytettävä virkatehtävässään virkapukua, kun virkatehtävän luonteen tai laadun vuoksi on tarpeellista, että hänet voidaan välittömästi tunnistaa virkamieheksi tai jos virkatehtävä edellyttää virkamiehen vaatetukselta virkavaatteen mukaisia suojaominaisuuksia tai toiminnallisia ominaisuuksia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Virkapuku</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Poliisin virkapukuun kuuluvien asusteiden sekä niissä käytettävien tunnusten ja merkkien on oltava tämän asetuksen mukaisia. Virkapukineet hyväksyy Poliisihallitus ja lisäksi asusteiden, varusteiden sekä tunnusten ja merkkien on oltava valmistettu Poliisihallituksen hyväksymistä kangaslaaduista, väreistä, materiaaleista ja tarvikkeista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3v20200606" finlex:originalVersion="@20200606" finlex:originalVersionLabel="14.8.2020/606">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3v20200606__headingv20200606">Virkavaatteet ja -asusteet</heading>
+                        <subsection eId="chp_1__sec_3v20200606__subsec_1v20200606">
+                            <intro eId="chp_1__sec_3v20200606__subsec_1v20200606__introv20200606">
+                                <p>Virkapukuun kuuluvat seuraavat vaatteet ja asusteet:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_1v20200606">
+                                <content>
+                                    <p>- päällystakki ja irtovuori</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_2v20200606">
+                                <content>
+                                    <p>- virkatakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_3v20200606">
+                                <content>
+                                    <p>- virkapusero</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_4v20200606">
+                                <content>
+                                    <p>- vierailutakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_5v20200606">
+                                <content>
+                                    <p>- virkahousut</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_6v20200606">
+                                <content>
+                                    <p>- virkahame</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_7v20200606">
+                                <content>
+                                    <p>- naisten virkaliivi</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_8v20200606">
+                                <content>
+                                    <p>- raskausajan virkaliivi ja -housut</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_9v20200606">
+                                <content>
+                                    <p>- kenttähaalari 2010</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_10v20200606">
+                                <content>
+                                    <p>- kenttäkuoripusero 2010</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_11v20200606">
+                                <content>
+                                    <p>- kenttälämpöpusero 2010</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_12v20200606">
+                                <content>
+                                    <p>- kenttähaalari</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_13v20200606">
+                                <content>
+                                    <p>- kesäkenttähaalari</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_14v20200606">
+                                <content>
+                                    <p>- kenttäpusero</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_15v20200606">
+                                <content>
+                                    <p>- kenttähousut</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_16v20200606">
+                                <content>
+                                    <p>- kenttähousut, kesämalli</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_17v20200606">
+                                <content>
+                                    <p>- toppatakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_18v20200606">
+                                <content>
+                                    <p>- toppahousut</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_19v20200606">
+                                <content>
+                                    <p>- virkapaita, lyhyt- ja pitkähihainen</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_20v20200606">
+                                <content>
+                                    <p>- pikeepaita, lyhyt- ja pitkähihainen</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_21v20200606">
+                                <content>
+                                    <p>- villapusero ja kauluri</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_22v20200606">
+                                <content>
+                                    <p>- kenttäpipo</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_23v20200606">
+                                <content>
+                                    <p>- turkislakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_24v20200606">
+                                <content>
+                                    <p>- lippalakki, kesä- ja talvimalli</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_25v20200606">
+                                <content>
+                                    <p>- palveluslakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_26v20200606">
+                                <content>
+                                    <p>- virkalakki</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_27v20200606">
+                                <content>
+                                    <p>- sadeasu</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_28v20200606">
+                                <content>
+                                    <p>- varsikengät</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_29v20200606">
+                                <content>
+                                    <p>- työkäsineet</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3v20200606__subsec_1v20200606__para_30v20200606">
+                                <content>
+                                    <p>- virka-asemaa osoittavat tunnukset ja nimilaatta tai muu yksilöivä tunnistemerkki.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Erityisvaatteet ja suojavaatteet</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <intro eId="chp_1__sec_4__subsec_1__intro">
+                                <p>Poliisitoiminnassa voidaan käyttää 3 §:ssä tarkoitettujen virka-asusteiden lisäksi seuraavia erityisvaatteita ja suojavaatteita:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_4__subsec_1__para_1">
+                                <num>1)</num>
+                                <intro eId="chp_1__sec_4__subsec_1__para_1__intro">
+                                    <p>erityisvaatteet</p>
+                                </intro>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_a">
+                                    <content>
+                                        <p>- moottoripyöräpoliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_b">
+                                    <content>
+                                        <p>- moottorikelkkapoliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_c">
+                                    <content>
+                                        <p>- venepoliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_d">
+                                    <content>
+                                        <p>- ratsupoliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_e">
+                                    <content>
+                                        <p>- polkupyöräpoliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_f">
+                                    <content>
+                                        <p>- kansainvälisissä tehtävissä toimivan poliisin vaatteet</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_g">
+                                    <content>
+                                        <p>- JOUHA-haalari</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_h">
+                                    <content>
+                                        <p>- TEPO-haalari</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_i">
+                                    <content>
+                                        <p>- VATI-asu</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_1__subpara_j">
+                                    <content>
+                                        <p>- maasto- ja lumipuku</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_1__para_2">
+                                <num>2)</num>
+                                <intro eId="chp_1__sec_4__subsec_1__para_2__intro">
+                                    <p>suojavaatteet</p>
+                                </intro>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_a">
+                                    <content>
+                                        <p>- kevyt suojaliivi</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_b">
+                                    <content>
+                                        <p>- taktinen suojaliivi</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_c">
+                                    <content>
+                                        <p>- tunnisteliivi</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_d">
+                                    <content>
+                                        <p>- heijastinliivi</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_e">
+                                    <content>
+                                        <p>- heijastinhansikkaat</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_2__subpara_2__subpara_f">
+                                    <content>
+                                        <p>- huomiovaatteet.</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_2">
+                            <content>
+                                <p>Erityisvaatteita voivat hankkia vain 1 momentin 1 kohdassa mainittuihin erityisryhmiin kuuluvat poliisimiehet.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_1__sec_5__heading">Naisen virkapukua koskeva erityissäännös</heading>
+                        <subsection eId="chp_1__sec_5__subsec_1">
+                            <content>
+                                <p>Naisen virkapuvussa voidaan käyttää tummansinisestä virkapukukankaasta valmistettua liiviä. Suorien housujen sijasta voidaan käyttää samasta kankaasta valmistettua polveen ulottuvaa hametta, jonka kanssa käytetään ruskeita sukkahousuja ja mustia, ilman koristeita olevia avokkaita.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_1__sec_6__heading">Poliisiammattikorkeakoulun opiskelijan virkapuku</heading>
+                        <subsection eId="chp_1__sec_6__subsec_1">
+                            <content>
+                                <p>
+                                    Muun kuin poliisimiehen virassa olevan Poliisiammattikorkeakoulun opiskelijan, joka suorittaa poliisilaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/872">(872/2011)</ref>
+                                     tarkoitettuna poliisimiehenä toimimiseen kelpoisuuden tuottavaa tutkintoa, virkapuku on poliisin virkapuku, jossa on samanlaiset merkit kuin nuoremman konstaapelin virkapuvussa.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_1__sec_7__heading">Vartijan virkapuku</heading>
+                        <subsection eId="chp_1__sec_7__subsec_1">
+                            <content>
+                                <p>Tässä asetuksessa tarkoitetaan vartijalla ylivartijaa ja vartijaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_2">
+                            <content>
+                                <p>Vartijan virkapuku on poliisin virkapuku varustettuna ylivartija- tai vartija-asemaa osoittavilla merkeillä. Vartijan virkapuvussa käytetään nuoremman konstaapelin olkalaattoja ja ylivartijan virkapuvussa vanhemman konstaapelin olkalaattoja.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_3">
+                            <content>
+                                <p>Kenttähaalarin, kesäkenttähaalarin, kenttäpuseron, toppatakin, virkapaidan, pikeepaidan ja villapuseron hihoissa on poliisin tunnuskuvalla varustetut hihamerkit, joiden alapuolella on laatta, jossa lukee VARTIJA - VÄKTARE. Lisäksi vartijan virkavaatteissa on oikean rintataskun yläpuolella poliisimerkin tilalla vastaavanlainen laatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_4">
+                            <content>
+                                <p>Vartijan päähineen merkkinä on hopeanvärinen valtakunnan vaakuna ilman lehviä ja tummansinistä alustaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_5">
+                            <content>
+                                <p>Vartijan kenttäpusakan selässä on teksti VARTIJA.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_6">
+                            <content>
+                                <p>Muutoin noudatetaan soveltuvin osin, mitä tässä asetuksessa säädetään poliisin virkapuvusta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Virkapuvussa käytettävät virka-asemaa osoittavat tunnukset ja muut merkit</heading>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Kenttähaalarin, kesäkenttähaalarin, kenttäpuseron, toppatakin sekä virka- ja vierailutakin kaulusmerkit</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1v20160050" finlex:originalVersion="@20160050" finlex:originalVersionLabel="25.1.2016/50">
+                            <content>
+                                <p>Kenttähaalarin, kesäkenttähaalarin, kenttäpuseron, toppatakin sekä virkapuseron sekä virka- ja vierailutakin kauluksissa on pohjalaatalla 30 mm:n korkuiset poliisin tunnukset, joiden alaosaa ympäröi tammenlehväseppele. Tunnus ja seppele on päällystöllä hopealangalla ja muilla vaaleanharmaalla silkkilangalla ommeltu. Pohjalaatta on viisikulmainen, korkeudeltaan 50 mm. Sisäministeriön poliisiosastoon kuuluvilla poliisimiehillä pohjalaatan väri on musta, Poliisihallitukseen kuuluvilla poliisimiehillä pohjalaatan väri on helmenharmaa, Poliisiammattikorkeakoulun poliisimiehillä vihreä ja muilla poliisimiehillä kirkkaansininen. Kenttähaalari 2010:n, kenttäkuoripuseron 2010:n ja kenttälämpöpusero 2010:n kaulusmerkin pohjalaatan väri on musta, tunnuksen ja seppeleen väri grafiitin harmaa, molemmat heijastamattomia. Päällystön pohjalaattaa ympäröi noin 2 mm:n levyinen punos, joka on poliisiylijohtajalla, poliisijohtajalla, Poliisiammattikorkeakoulun rehtorilla sekä poliisipäälliköllä, keskusrikospoliisin päälliköllä ja suojelupoliisin päälliköllä hopeanvärinen ja muilla sininen. Kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä ja kenttälämpöpusero 2010:ssä kyseinen punos on musta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Juhlatakissa on brodeerattu hopeanharmaa 35 mm korkea tammenlehvien ympäröimä poliisin virallinen tunnuskuva.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Virka-, vierailu- ja juhlatakissa käytettävät virka-asemaa osoittavat merkit</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Virka-, vierailu- ja juhlatakin hihoissa on hihankäänteestä 90 mm ylöspäin alkavalla, hihan ulkosivulla saumasta saumaan ulottuvalla kirkkaansinisellä laatalla samanpituiset kaluunat, jotka alkavat 3 mm laatan vaakasuorasta reunasta ja joiden väli on 3 mm. Laatan yläreuna on 3 mm kaluunoiden yläpuolella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <intro eId="chp_2__sec_9__subsec_2__intro">
+                                <p>Kaluunoita on:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>poliisiylijohtajalla yksi 50 mm:n levyinen, mustapohjainen hopeanvärinen tammenlehväkaluuna ja sen yläpuolella kolme 10 mm:n levyistä tammenlehväkaluuna;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>poliisijohtajalla, keskusrikospoliisin ja suojelupoliisin päälliköllä, Poliisiammattikorkeakoulun rehtorilla sekä Helsingin poliisilaitoksen poliisipäälliköllä yksi 50 mm:n levyinen tammenlehväkaluuna ja sen yläpuolella kaksi 10 mm:n levyistä tammenlehväkaluunaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>muulla kuin 2 kohdassa tarkoitetulla poliisipäälliköllä yksi 50 mm:n levyinen tammenlehväkaluuna ja sen yläpuolella yksi 10 mm:n levyinen tammenlehväkaluuna;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>poliisiylitarkastajalla, Helsingin poliisilaitoksen apulaispoliisipäälliköllä ja valtakunnallisen yksikön apulaispäälliköllä yksi 50 mm:n levyinen tammenlehväkaluuna;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>muulla kuin 4 kohdassa tarkoitetulla apulaispoliisipäälliköllä yksi 30 mm:n levyinen tammenlehväkaluuna ja sen alapuolella kolme 10 mm:n levyistä tammenlehväkaluunaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>poliisitarkastajalla ja poliisilakimiehellä yksi 30 mm:n levyinen tammenlehväkaluuna ja sen alapuolella kaksi 10 mm:n levyistä tammenlehväkaluunaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>ylikomisariolla yksi 30 mm:n levyinen tammenlehväkaluuna ja sen alapuolella yksi 10 mm:n levyinen tammenlehväkaluuna;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>komisariolla kaksi 10 mm:n levyistä tammenlehväkaluunaa ja niiden välissä yksi 3 mm:n levyinen hopeanvärinen kaluuna;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>ylikonstaapelilla yksi harmaa 10 mm:n levyinen kaluunanauha ja sen yläpuolella keskellä kaksi saman levyisestä kaluunasta muodostettua sisäkkäin olevaa kolmiota, joista ulomman kanta on 70 mm ja sivujen pituus 60 mm ja kolmioiden väli 3 mm; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_2__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>vanhemmalla konstaapelilla yksi vaakasuora 10 mm:n levyinen harmaa kaluunanauha.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3">
+                            <content>
+                                <p>Nuoremmalla konstaapelilla ei ole virka-asemaa osoittavia merkkejä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_4">
+                            <content>
+                                <p>Vierailu- ja juhlatakin olkalaatoissa käytetään virka-aseman mukaista metallista tunnusta, joka sijoitetaan 2 cm:n etäisyydelle olkapoletin ja hihan yhdistävästä saumasta. Päällystöllä tunnuksena käytetään 35 mm:n pituista hopeanväristä olkaleijonaa ja alipäällystöllä ja miehistöllä hopeanväristä poliisin tunnuskuvaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Kenttähaalarissa, kesäkenttähaalarissa, kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä, kenttälämpöpusero 2010:ssä, kenttäpuserossa, toppatakissa, virkapuserossa, virkapaidassa, pikeepaidassa, villapuserossa ja naisten liivissä käytettävät merkit</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Kenttähaalarin, kesäkenttähaalarin, kenttäpuseron, toppatakin, virkapuseron, virkapaidan, pikeepaidan, villapuseron ja naisten liivin olkalaatoissa ovat virka-asemaa osoittavat kaluunanauhat ilman kirkkaansinistä pohjalaattaa. Ylikonstaapelin ja vanhemman konstaapelin olkalaatoissa käytetään 5 mm leveitä hopeanharmaalla langalla brodeerattuja kaluunoita. Päällystöllä on virka-asemaa osoittavien merkkien yläpuolella 35 mm:n pituiset hopeanväriset olkaleijonat ja alipäällystöllä sekä miehistöllä palvelusvaatteissa hopeanväriset poliisin tunnuskuvat.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Hihoissa suoraan olkapään suunnassa noin 55 mm olkapään alapuolella on vaaleanharmaalla silkkilangalla ommeltu poliisin tunnuskuva kirkkaansinisellä pohjalla. Kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä ja kenttälämpöpusero 2010:ssä kyseinen poliisin tunnuskuva on mustalle pohjalle grafiitin harmaalla langalla ommeltu, molemmat heijastamattomia. Pohjalaatan korkeus on 110 mm ja leveys 70 mm.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Päällystakissa käytettävät merkit</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Päällystakin hihoissa on virka-asemaa osoittavat merkit ilman kirkkaansinistä pohjalaattaa. Kaluunat on kiinnitetty kankaanväriselle laatalle, jonka alareuna on 50 mm hihansuun yläpuolella. Laatta on kiinnitetty hihaan kahdella pienellä takin napilla. Olkalaatoissa ja kauluksissa ei ole merkkejä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_2__sec_12__heading">Juhlalakin merkit</heading>
+                        <subsection eId="chp_2__sec_12__subsec_1">
+                            <intro eId="chp_2__sec_12__subsec_1__intro">
+                                <p>Juhlalakin etupuolella on:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_12__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>päällystöllä lakin alaosassa tummansinisestä kankaasta valmistettuun, mustan silkkipunoksen ympäröimään laattaan kiinnitettynä emalinen, väritetty valtakunnan vaakuna hopealangasta ommellun kuusenhavuseppeleen sisällä ja tämän yläpuolella valko-sini-valkoinen hopeareunainen 20 mm:n läpimittainen virkakokardi; havuseppeleen korkeus ja leveys on noin 50 mm;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_12__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>alipäällystöllä samanlaiset merkit kuin päällystöllä, kuitenkin ilman virkakokardia; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_12__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>miehistöllä hopeanvärisestä metallista valmistettu kuusenhavuseppele tummansinisellä pohjalla, jonka sisällä emalinen väritetty valtakunnan vaakuna; ilman virkakokardia.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_12__subsec_2">
+                            <content>
+                                <p>Poliisiylijohtajalla, poliisijohtajalla, keskusrikospoliisin ja suojelupoliisin päälliköllä, Poliisiammattikorkeakoulun rehtorilla, Helsingin poliisilaitoksen poliisipäälliköllä sekä muulla poliisipäälliköllä on lakin lipan ylä- ja alareunassa hopealangasta ja helmistä kirjailtu 12 mm leveä tammenlehväaiheinen lippakoriste. Poliisiylitarkastajalla, Helsingin poliisilaitoksen apulaispoliisipäälliköllä ja valtakunnallisen yksikön apulaispäälliköllä on samanlainen koriste lipan alareunassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_12__subsec_3">
+                            <content>
+                                <p>Poliisiylijohtajalla, poliisijohtajalla, poliisiylitarkastajalla, poliisitarkastajalla, poliisilakimiehellä, poliisipäälliköllä ja apulaispoliisipäälliköllä, keskusrikospoliisin ja suojelupoliisin päälliköllä ja apulaispäälliköllä, Poliisiammattikorkeakoulun rehtorilla sekä ylikomisariolla on lakissa kaksi kahdella pienikokoisella vaakunanapilla kiinnitettyä, 4 mm:n paksuisesta valkoisesta silkkipunoksesta valmistettua leukanauhaa. Komisariolla on yksi 5 mm:n paksuinen valkoisesta silkkipunoksesta valmistettu leukanauha.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_12__subsec_4">
+                            <content>
+                                <p>Alipäällystöllä leukanauhana on kaksi vaakunanapilla kiinnitettävää 4 mm:n paksuista mustaa silkkipunosta ja miehistöllä 5 mm:n paksuinen vaakunanapilla kiinnitettävä musta silkkipunos.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_2__sec_13__heading">Virka- ja lippalakin merkit</heading>
+                        <subsection eId="chp_2__sec_13__subsec_1">
+                            <content>
+                                <p>Virkalakissa ja lippalakissa käytetään etupuolella samanlaisia merkkejä kuin juhlalakissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_2__sec_14__heading">Palvelus- ja turkislakin merkit</heading>
+                        <subsection eId="chp_2__sec_14__subsec_1">
+                            <content>
+                                <p>Palvelus- ja turkislakissa on samanlaiset merkit kuin juhlalakissa lukuun ottamatta punosnauhaa ja lipankoristeita.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_2__sec_15__heading">Muut tunnukset</heading>
+                        <subsection eId="chp_2__sec_15__subsec_1">
+                            <content>
+                                <p>Kenttähaalarissa, kesäkenttähaalarissa, kenttäpuserossa, toppatakissa, virkapuserossa ja virkapaidassa on oikean rintataskun yläpuolella ja pikeepaidassa, villapuserossa ja naisten liivissä oikealla puolella sinisellä 82 mm leveällä ja 42 mm korkealla kangaslaatalla vaalea teksti: POLIISI - POLIS. Kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä ja kenttälämpöpusero 2010:ssä kyseinen teksti on grafiitin harmaa, mustalla pohjalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_2v20200606" finlex:originalVersion="@20200606" finlex:originalVersionLabel="14.8.2020/606">
+                            <content>
+                                <p>Kenttähaalarin, kesäkenttähaalarin, kenttäpuseron, toppatakin, virkapuseron ja virkapaidan oikean rintataskun yläpuolella kohdistettuna keskikohdalle tai rintataskun kannessa sekä villapuserossa, pikeepaidassa ja naisten liivissä oikealla puolella vähintään 80 mm leveä ja vähintään 25 mm korkea sininen nimilaatta, jossa on vaalealla tekstillä ainakin poliisimiehen sukunimi tai muu yksilöivä tunnistemerkki. Kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä ja kenttälämpöpusero 2010:ssä kyseinen teksti on grafiitin harmaa, mustalla pohjalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_3">
+                            <content>
+                                <p>Kenttähaalarissa, kesäkenttähaalarissa, kenttähaalari 2010:ssä, kenttäkuoripusero 2010:ssä, kenttälämpöpusero 2010:ssä, kenttäpuserossa ja toppatakissa on selkäpuolella teksti POLIISI.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_4v20200606" finlex:originalVersion="@20200606" finlex:originalVersionLabel="14.8.2020/606">
+                            <content>
+                                <p>Kenttävaatteissa ja villapuserossa käytetään tarrakiinnityksellä asennettua tai ommeltua kankaista brodeerattua nimilaattaa tai muuta yksilöivää tunnistemerkkiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_5v20200606" finlex:originalVersion="@20200606" finlex:originalVersionLabel="14.8.2020/606">
+                            <content>
+                                <p>Virkatakissa, virkapaidassa, virkapuserossa ja naisten liivissä käytetään muovista nimilaattaa tai muuta yksilöivää tunnistemerkkiä kiinnitettynä oikealle puolelle rintataskun kanteen tai taskun puuttuessa vastaavalle kohdalle. Sisäpalveluksessa voidaan villapuserossa käyttää myös muovista nimilaattaa tai muuta yksilöivää tunnistemerkkiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_6v20200062" finlex:originalVersion="@20200062" finlex:originalVersionLabel="4.2.2020/62">
+                            <content>
+                                <p>Virkapukineiden vasemmassa hihassa poliisin tunnuskuvan yläpuolella voi olla lisäksi vaakasuorassa Suomen kansallislippu niin, että 2/3 lipusta sijoittuu hihan keskiviivan etupuolelle. Lipun korkeus on 30 millimetriä ja leveys 45 millimetriä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_16v20200606" finlex:originalVersion="@20200606" finlex:originalVersionLabel="14.8.2020/606">
+                        <num>16 §</num>
+                        <heading eId="chp_2__sec_16v20200606__headingv20200606">Erityisvarusteissa käytettävät merkit</heading>
+                        <subsection eId="chp_2__sec_16v20200606__subsec_1v20200606">
+                            <content>
+                                <p>Moottoripyörän- ja moottorikelkankuljettajan ajopuvun olkalaatoissa ovat virka-asemaa osoittavat merkit ilman kirkkaansinistä pohjalaattaa. Ajopuvun hihoissa on poliisin tunnuskuva kirkkaansinisellä pohjalla sekä oikealla rintataskun yläpuolella sininen POLIISI - POLIS -kangaslaatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_16v20200606__subsec_2v20200606">
+                            <content>
+                                <p>Erityisvarusteissa on oltava ainakin poliisin tunnuskuva tai poliisimiesasemaa osoittava muu tunnus sekä mahdollisuuksien mukaan POLIISI - POLIS -kangaslaatta ja nimilaatta tai muu yksilöivä tunnistemerkki.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3" finlex:entryIntoForce="true" finlex:vsId="1106/2013">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Voimaantulo</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2014.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_2">
+                            <content>
+                                <p>Tämän asetuksen edellyttämät muutokset virka-, vierailu- ja juhlavaatteissa ja -asusteissa käytettäviin virka-asemaa osoittaviin tunnuksiin ja merkkeihin on tehtävä 31 päivään joulukuuta 2014 mennessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20160050" name="entryIntoForce">
+                    <heading>25.1.2016/50:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2016.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190998" name="entryIntoForce">
+                    <heading>27.9.2019/998:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2019.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200062" name="entryIntoForce">
+                    <heading>4.2.2020/62:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 2020.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200606" name="entryIntoForce">
+                    <heading>14.8.2020/606:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä lokakuuta 2020.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

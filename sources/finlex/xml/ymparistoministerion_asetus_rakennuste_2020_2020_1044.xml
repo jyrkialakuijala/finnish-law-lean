@@ -1,0 +1,1501 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1044/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1044"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1044/ajantasa"/>
+                    <FRBRdate date="2020-12-18" name="dateIssued"/>
+                    <FRBRdate date="2020-12-22" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1044"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1044/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1044/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1044/ajantasa/2020-12-18/fin"/>
+                    <FRBRdate date="2020-12-18" name="dateIssued"/>
+                    <FRBRdate date="2020-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201044"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1044/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1044/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1044/ajantasa/2020-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-22" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-03-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1044/2020</docNumber>
+                <docTitle>Ympäristöministeriön asetus rakennusten vesi- ja viemärilaitteistoihin tarkoitettujen PE-putkien olennaisista teknisistä vaatimuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_117c">(132/1999) 117 c §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 
+                    <ref href="/akn/fi/act/statute/2012/958">(958/2012)</ref>
+                    :
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tämä asetus koskee rakennuksen ja kiinteistöllä sijaitsevien talousveden ja viemäriveden paineelliseen johtamiseen tarkoitettujen vesi- ja viemärilaitteistojen polyeteeniputkien (jäljempänä 
+                                <i>PE-putkien</i>) olennaisia teknisiä vaatimuksia. Tämä asetus kattaa nimelliskooltaan DN/OD 16–DN/OD 225 PE-putket.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen piiriin kuuluu kolme PE-putken rakennetyyppiä: yksikerroksinen putki, koekstrudoitu putki ja suojakuorella varustettu putki.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>PE-putkella</i>
+                                     paineputkikäyttöön luokitellusta polyeteenistä valmistettua sileää ekstrudoitua putkea. Talousvesiputken tunnusväri on sininen, paineviemäriputken tunnusväri on ruskea.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>Ekstrudoidulla putkella</i>
+                                     putkea, joka on valmistettu suulakepuristusmenetelmällä
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>Yksikerroksisella PE-putkella</i>
+                                     putkea, jonka seinämä on sisäpinnasta ulkopintaan samaa materiaalia,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>Koekstrudoidulla PE-putkella</i>
+                                     putkea, joka on suulakepuristettu kerroksittain saman MRS -luokituksen materiaalista,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>Suojakuorella varustetulla PE-putkella</i>
+                                     putkea, jonka ulkopinnassa on ohut kestomuovinen suojakerros,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>MRS-luokituksella</i>
+                                     putkimateriaalin pienintä vaadittua lujuutta,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>DN/OD:llä</i>
+                                     putken nimelliskokoa, joka perustuu ulkohalkaisijaan,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>d</i>
+                                    <sub>n</sub>
+                                     putken nimellisulkohalkaisijaa,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>e</i>
+                                    <sub>min</sub>
+                                     putken pienintä sallittua seinämänpaksuutta,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>e</i>
+                                    <sub>max</sub>
+                                     putken suurinta sallittua seinämänpaksuutta,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>
+                                    <i>d</i>
+                                    <sub>em, max</sub>
+                                     putken suurinta sallittua keskimääräistä ulkohalkaisijaa,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>
+                                    <i>SDR</i>
+                                    <i>vakiomittasuhteella</i>
+                                     lukua, joka on likimain yhtä kuin nimellisulkohalkaisijan 
+                                    <i>d</i>
+                                    <sub>n</sub>
+                                     ja seinämän nimellispaksuuden 
+                                    <i>e</i>
+                                    <sub>n</sub>
+                                     suhde. SDR:stä käytetään myös nimitystä seinämäsarja.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>
+                                    <i>Paineluokalla (PN)</i>
+                                     bareina ilmaistua nimellispainetta, joka vastaa sallittua käyttöpainetta veden lämpötilassa 20 celsiusastetta mitoitusperusteella 50 vuotta silloin, kun käytetään pienintä mitoituskerrointa C,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>
+                                    <i>Mitoituskerroin C:llä</i>
+                                     vakiokerrointa, jolla otetaan laskennassa huomioon muut, kuin alimman varmuusrajan mukaiset olosuhteet, ja joka määrittää mitoitusjännityksen putkelle,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>
+                                    <i>Sulaindeksillä (MFR-arvo)</i>
+                                     määrätyn muotoisesta ja kokoisesta suulakkeesta kymmenen minuutin aikana puristuvan muovin massaa lämpötilassa 190 celsiusastetta ja painon viisi kilogrammaa aiheuttamalla paineella,
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>
+                                    <i>Epäpyöreydellä</i>
+                                     samasta putken poikkileikkauskohdasta mitatun suurimman ja pienimmän halkaisijan erotusta.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Materiaalin koostumus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Raaka-ainesekoitteen on oltava joko PE 80 tai PE 100 paineputkiluokiteltua (<i>MRS-luokiteltua</i>) polyeteeniä. PE80 MRS-luokitellun materiaalin on kestettävä 50 vuotta 20 celsiusasteen lämpötilassa kahdeksan megapascalia kehäjännitystä ja vastaavasti PE100 MRS-luokitellun materiaalin on kesteättävä 50 vuotta 20 celsiusasteen lämpötilassa kymmenen megapascalia kehäjännitystä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Talousvesikäyttöön tarkoitetun yksikerroksisen tai koekstrudoidun putken valmistuksessa on käytettävä joko neitseellistä raaka-ainesekoitetta tai neitseellisen raaka-ainesekoitteen ja omasta tuotannosta saadun saman MRS-luokan kierrätysmateriaalin sekoitetta. Muuhun kuin talousveden johtamiseen tarkoitettu yksikerroksinen tai koekstrudoitu putki voidaan valmistaa neitseellisestä raaka-aineesta, neitseellisen ja omasta tuotannosta saadun saman MRS-luokan kierrätysmateriaalin sekoitteesta tai kokonaan oman tuotannon samasta MRS-luokitellusta raaka-ainesekoitteesta valmistetusta kierrätysmateriaalista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Suojakerroksen kanssa rouhitusta putkesta tehtyä kierrätysmateriaalia ei saa käyttää uusien putkien valmistukseen. Kierrätysmateriaalia, joka tehdään putkista, joiden suojakerros on poistettu ennen rouhimista, voi käyttää uusien putkien valmistuksessa toisen momentin vaatimusten mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Materiaalin ominaisuudet</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valmistettavien putkien raaka-ainesekoitteen sulaindeksin MFR-arvon on oltava vähintään 0,2 grammaa ja enintään 1,4 grammaa kymmenessä minuutissa. Raaka-ainesekoitteen sulaindeksi voi muuttua prosessoitaessa enintään 20 prosenttia. Putkesta määritetyn hapetuskestävyyden on oltava vähintään 20 minuuttia koelämpötilassa 200 celsius-astetta. Raaka-ainesekoitteen on neljältä sivulta pituussuuntaisesti uritetun putken muodossa vedessä testattuna kestettävä rikkoutumatta vähintään 500 tunnin ajan putken sisäinen veden koepaine 0,8 megapascalia (PE80 MRS-luokka) tai 0,92 megapascalia (PE100 MRS-luokka) koelämpötilassa 80 celsiusastetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Mustan PE-putken nokimustan on mikroskooppikuvasta tarkasteltuna oltava tasaisesti jakautunut sekä sen määrän on oltava 2–2,5 painoprosenttia. Mustan raaka-ainesekoitteen valmistuksessa käytetyn nokimustan keskimääräisen alkuperäisen partikkelikoon on oltava 10–25 nanometriä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Muunvärisessä raaka-ainesekoitteessa väriaineen on mikroskooppikuvasta tarkasteltuna oltava tasaisesti jakautunut. Muunvärisestä materiaalista valmistetun PE-putken on kestettävä auringonvaloa määrä, joka vastaa vähintään 3,5 gigajoulea neliömetrille tulevaa keinovalon kumulatiivista säteilymäärää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Pintojen ominaisuudet</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Putken sisä- ja ulkopintojen on oltava sileitä ja puhtaita, eikä niissä saa olla näkyviä virheitä, värivaihteluita, naarmuja tai pintavikoja. Putkien päiden on oltava siististi katkaistut kohtisuorasti putken pituusakseliin nähden. Raidoitettujen putkien raitojen on oltava pysyviä ja selvästi erottuvia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Mitat</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                PE-putken ulkohalkaisijoiden, paineluokkien (PN), seinämäsarjojen (SDR) ja seinämän paksuuksien (e) on oltava taulukon yksi mukaisia. Kiepillä ja kelalla toimitettavien putkien suurin sallittu epäpyöreys on kuusi prosenttia nimellisulkohalkaisijasta (d
+                                <sub>n</sub>) putkien valmistuspaikalla mitattuna.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Taulukko 1. Putkisarjat, paineluokat, ulkohalkaisijat ja seinämänpaksuudet. Mitat millimetreinä.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="3">
+                                        <p>Putkisarjat</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>SDR 9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>SDR 11</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>SDR 13,6</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>SDR 17</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>SDR 21</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>SDR 26</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="3">
+                                        <p>PE 80</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>PN 12,5</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>PN 10</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>PN 6</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-7">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-7">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="3">
+                                        <p>PE 100</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>PN 20</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                        <p>PN 16</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>PN 10</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>PN6</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            DN/OD, d
+                                            <sub>n</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            d
+                                            <sub>em,max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>Epäpyöreys enimmillään</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>min</sub>
+                                        </p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>
+                                            e
+                                            <sub>max</sub>
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>16</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>16,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>20</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>20,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>25</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>25,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>32</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>32,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>40</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>40,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>50</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>50,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,0</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>2,3</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>63</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>63,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,5</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>2,9</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>75</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>75,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,9</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>3,3</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>90</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>90,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>1,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,5</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>4,0</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>110</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>110,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>12,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>13,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,2</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>4,8</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>125</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>125,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>14,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>15,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>12,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,8</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>5,4</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>140</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>140,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>2,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>15,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>17,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>12,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>14,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>5,4</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>6,1</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>160</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>161,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>17,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>19,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>14,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>16,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>13,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,2</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>7,0</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>180</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>181,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>3,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>20,1</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>22,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>16,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>18,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>13,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>14,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>8,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>6,9</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>7,7</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>200</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>201,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>4,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>22,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>24,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>18,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>20,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>14,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>16,3</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>11,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>13,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>9,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>10,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-7">
+                                        <p>7,7</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-7">
+                                        <p>8,6</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>225</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>226,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>4,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>25,2</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>27,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>20,5</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>22,7</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>16,6</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>18,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>13,4</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>14,9</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>10,8</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>12,0</p>
+                                    </td>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-7">
+                                        <p>8,6</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-7">
+                                        <p>9,6</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Kelpoisuus talousveden johtamiseen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Talousvesikäyttöön tarkoitetuista PE-putkista ei saa siirtyä veteen terveydelle haitallisia aineita, eivätkä ne saa aiheuttaa veteen vierasta hajua, makua, ulkonäön muutosta tai terveydelle haitallisten mikrobien kasvua. Veden kanssa kosketuksiin joutuvien materiaalien on sovelluttava talousveden johtamiseen. PE-putken kelpoisuuden arviointi perustuu putken raaka-aineen koostumustietoihin sekä kemiallisiin ja aistinvaraisiin tutkimuksiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>
+                                PE-putkesta veteen liuenneiden orgaanisten yhdisteiden kokonaispitoisuus (TOC, Total Organic Carbon) ei saa ylittää migraatioarvoa kaksi ja puoli milligrammaa neliömetrille vuorokaudessa (2,5 mg/m
+                                <sup>2</sup>
+                                /d) kolmannen seisotuskokeen kylmässä, ionivaihdetussa testivedessä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Riippumattoman testipaneelin on arvioitava PE-putkesta veteen mahdollisesti siirtyneiden aineiden aiheuttama virhehaju ja -maku kylmästä testivedestä aistinvaraisella tutkimuksella. Testissä poikkeavan näytteen virhehajun ja -maun voimakkuutta on arvioitava nollasta kolmeen olevalla pisteasteikolla, joka esitetään taulukossa kaksi. Putkista veteen siirtyneen hajun ja maun on alitettava arvo 1,5.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Taulukko 2. Testiveden virhehajun ja -maun pisteasteikko.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Pistearvo</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Sanallinen voimakkuuden kuvaus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>0</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Ei virhehajua/-makua, samanlainen kuin vertailu</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>1</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Heikko virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>2</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Selvä virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-50">
+                                        <p>3</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>Voimakas virhehaju/-maku</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Pitkäaikaislujuus ja paineenkesto</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>PE-putken on oltava pitkäaikaislujuudeltaan sellainen, että se kestää nimellispainettaan vähintään 50 vuotta 20 celsiusasteen käyttölämpötilassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Murtovenymä</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>PE-putken murtovenymän on oltava vetokokeessa vähintään 350 prosenttia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Pituussuuntainen muodonpysyvyys</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>PE-putken on säilytettävä alkuperäinen muotonsa. Pituuden muutos voi olla enintään kolme prosenttia lämpökäsittelyn jälkeen lämpötilassa 110 celsiusastetta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Delaminoituminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Kerroksellisissa PE-putkissa ei saa esiintyä kerrosten välistä delaminoitumista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Rakenteen yhtenäisyys</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Koekstruoidun putken rakenteen rengasjäykkyyden on oltava vähintään 80 prosenttia alkuperäisestä jäykkyydestä lommahduskokeen jälkeen. Lommahduskokeessa puristuman on oltava 30 prosenttia putken ulkohalkaisijasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Teknisten ominaisuuksien kokeellinen määrittäminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Valmistajan on määritettävä tekniset ominaisuudet kokeellisesti. Kokeellinen määrittäminen on tehtävä Euroopan talousalueen jäsenmaassa tai Turkissa yleisesti hyväksyttyä menetelmää käyttäen. Selvitys teknisten ominaisuuksien määrittämisessä käytetyistä menetelmistä ja koetuloksista on toimitettava pyydettäessä rakennushankkeeseen ryhtyvälle sekä rakennus- ja markkinavalvontaviranomaiselle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Merkintä</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Valmistajan on merkittävä PE-putket pysyvästi niin, että ne ovat yksilöitävissä ja jäljitettävissä. Merkintöjen väli voi olla enintään yksi metri. Valmistajan on varmistettava, että merkinnän yksityiskohtien luettavuus säilyy varastoinnin, käsittelyn ja asennuksen jälkeen. Merkintä ei saa aiheuttaa säröjä tai putken toimintaa haittaavia vaurioita. Merkinnöistä on oltava luettavissa vähintään taulukossa kolme esitetyt tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Taulukko 3. Merkinnän vähimmäisvaatimukset.</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Merkintätieto</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Merkintä tai tunnus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Standardin numero</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Valmistajan nimi tai tuotemerkki</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>Nimi tai tunnus</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Nimellisulkohalkaisija ja seinämän nimellispaksuus</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>esim. 110 x 10 mm</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Seinämäsarja</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>esim. SDR 11</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Käyttöalue</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>W tai P tai W/P	a)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Materiaali ja luokitus</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>esim. PE100</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Paineluokka</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>esim. PN 10</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Valmistajan tietoja</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>b)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Putken tyyppi jos merkittävää</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>esim. Co-extruded tai peelable layer</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>a)	W= juomakelpoinen talousvesi; P= paineviemäri</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top" colspan="2">
+                                        <p>b)	Jäljitettävyyden todentamista varten tuotantoajan kohta, vuosi ja kuukausi numeroina tai koodina tuotantopaikan nimi tai koodi, jos tuotantoa eri paikoissa</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15" finlex:entryIntoForce="true" finlex:vsId="1044/2020">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Voimaantulo</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 2021.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

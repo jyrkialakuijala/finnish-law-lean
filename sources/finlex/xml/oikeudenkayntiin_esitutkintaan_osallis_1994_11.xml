@@ -1,0 +1,146 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/11/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/11"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/11/ajantasa"/>
+                    <FRBRdate date="1994-01-05" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="11"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/11/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/11/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/11/ajantasa/1994-01-05/fin"/>
+                    <FRBRdate date="1994-01-05" name="dateIssued"/>
+                    <FRBRdate date="1994-01-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19940011"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/11/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/11/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/11/ajantasa/1994-01-05/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Esitutkinta" value="/akn/ontology/concept/statute-keyword.1395"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Oikeudenkäynti" value="/akn/ontology/concept/statute-keyword.2863"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rikosasia" value="/akn/ontology/concept/statute-keyword.3379"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1994</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-15"/>
+                </finlex:inForce>
+                <finlex:commonName>Immuniteettilaki</finlex:commonName>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>11/1994</docNumber>
+                <docTitle>Laki oikeudenkäyntiin ja esitutkintaan osallistuvien henkilöiden koskemattomuudesta eräissä tapauksissa</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Sitä, joka Suomen viranomaisen kutsusta tai sen nimenomaisella suostumuksella saapuu toisesta valtiosta Suomeen kuultavaksi todistajana tai asiantuntijana oikeudenkäynnissä tai esitutkinnassa, ei saa sinä aikana, jonka hän tämän johdosta on Suomessa, asettaa syytteeseen, vangita tai rangaista eikä hänen vapauttaan muulla tavalla rajoittaa sellaisen rikoksen tai hänen muun käyttäytymisensä vuoksi, joka on tapahtunut ennen hänen lähtöään siitä valtiosta, josta hänet on kutsuttu. Tällaisen rikoksen tai muun käyttäytymisen johdosta häntä ei myöskään saa luovuttaa kolmannelle valtiolle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Vastaavan koskemattomuuden saa myös rikosasian asianomistaja ja muun kuin rikosasian asianosainen, joka Suomen tuomioistuimen määräyksestä tai esitutkintaviranomaisen kutsusta saapuu toisesta valtiosta Suomeen asiassa henkilökohtaisesti kuultavaksi, sekä muu henkilö, joka Suomen viranomaisen kutsusta tai sen nimenomaisella suostumuksella saapuu Suomeen muulla tavoin avustamaan asian selvittämisessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sitä, joka Suomen viranomaisen kutsusta saapuu toisesta valtiosta Suomeen vastaamaan tuomioistuimessa rikosasiassa tai rikoksesta epäiltynä kuultavaksi esitutkinnassa, ei saa sinä aikana, jonka hän kutsun johdosta on Suomessa, asettaa syytteeseen, vangita tai rangaista eikä hänen vapauttaan muulla tavalla rajoittaa sellaisen rikoksen tai muun hänen käyttäytymisensä vuoksi, joka on tapahtunut ennen hänen lähtöään siitä valtiosta, josta hänet on kutsuttu, ja jota ei ole kutsussa mainittu. Tällaisen rikoksen tai muun käyttäytymisen johdosta häntä ei myöskään saa luovuttaa kolmannelle valtiolle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Edellä 1 tai 2 §:ssä tarkoitettua henkilöä ei saa ilman hänen suostumustaan kuulla muussa kuin kutsussa mainitussa asiassa. Jos todistajalle tai asiantuntijalle on kutsussa ilmoitettu, mistä seikoista häntä halutaan kuulla, ei häntä saa ilman hänen suostumustaan kuulla muista seikoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Koskemattomuus lakkaa sen jälkeen kun 1 tai 2 §:ssä tarkoitetulla henkilöllä on ollut tilaisuus poistua maasta viidentoista päivän ajan siitä päivästä, jona hänelle on ilmoitettu, ettei hänen läsnäolonsa enää ole tarpeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Jos toisesta valtiosta saapuvan henkilön koskemattomuus on muun lain tai vieraan valtion kanssa tehdyn sopimuksen mukaan laajempi kuin tässä laissa säädetään, noudatetaan, mitä on erikseen säädetty tai sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="11/1994">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 15 päivänä tammikuuta 1994.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan 
+                                <ref href="/akn/fi/act/statute-consolidated/1889/39-001#chp_1__sec_11">rikoslain 1 luvun 11 §</ref>, sellaisena kuin se on muutettuna 20 päivänä kesäkuuta 1963, 23 päivänä toukokuuta 1975, 9 päivänä heinäkuuta 1976 ja 22 päivänä huhtikuuta 1988 annetuilla laeilla (320/63, 350/75, 602/76 ja 738/88).
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1993/62">HE 62/93</ref>
+                        </p>
+                        <p>LaVM 26/93</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

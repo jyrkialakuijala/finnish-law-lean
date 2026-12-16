@@ -1,0 +1,680 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/166/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/166"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/166/ajantasa"/>
+                    <FRBRdate date="2002-02-28" name="dateIssued"/>
+                    <FRBRdate date="2002-03-05" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="166"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/166/fin@20020841/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/166/fin@20020841"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/166/ajantasa/2002-10-03/fin"/>
+                    <FRBRdate date="2002-02-28" name="dateIssued"/>
+                    <FRBRdate date="2002-10-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20020841"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/166/fin@20020841/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/166/fin@20020841.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/166/ajantasa/2002-10-03/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-03-05" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Asunto" value="/akn/ontology/concept/statute-keyword.1177"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Korjausavustus" value="/akn/ontology/concept/statute-keyword.2095"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtionapu" value="/akn/ontology/concept/statute-keyword.4296"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-03-05"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/158">158/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1998/1031">1031/1998</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/841">841/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-10-15">15.10.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 19 ja 23 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>166/2002</docNumber>
+                <docTitle>Valtioneuvoston asetus asuntojen korjausavustusten jakoperusteista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty ympäristöministeriön esittelystä, säädetään 18 joulukuuta 1998 asuntojen korjausavustuksista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1998/1031#sec_2">(1031/1998) 2 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Soveltamisala</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Myönnettäessä asuntojen korjausavustuksista annetun lain mukaisia avustuksia lain 2 §:n 1 momentissa mainittuihin käyttötarkoituksiin noudatetaan, mitä tässä asetuksessa tarkemmin säädetään avustusten käyttötarkoituksista, avustusten enimmäismääristä ja muista myöntämisperusteista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Vanhusväestön ja vammaisten asuntojen avustus</heading>
+                    <section eId="chp_2__sec_2">
+                        <num>2 §</num>
+                        <subsection eId="chp_2__sec_2__subsec_1">
+                            <content>
+                                <p>Avustusta vanhusväestön ja vammaisten asuinrakennusten ja asuntojen korjaustoimintaan voidaan myöntää, jos asunnossa pysyvästi asuvasta ruokakunnasta vähintään yksi henkilö on 65-vuotias tai vanhempi taikka vammainen ja avustuksen myöntämistä voidaan pitää sosiaalisesti tarkoituksenmukaisena ja taloudellisesti tarpeellisena.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_3">
+                        <num>3 §</num>
+                        <subsection eId="chp_2__sec_3__subsec_1">
+                            <content>
+                                <p>Asunnossa asuvan ruokakunnan pysyvät tulot kuukaudessa eivät saa ylittää seuraavia henkilöluvusta riippuvia tulorajoja:</p>
+                                <table>
+                                    <tr>
+                                        <td class="align-left valign-top width-25">
+                                            <p>Henkilöluku4</p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>1</p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>2 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>3 </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-25">
+                                            <p>Tulot /kk 2 640</p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>870 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>1 550 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>2 070 </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_2">
+                            <content>
+                                <p>
+                                    Tuloiksi ei kuitenkaan lueta asumistukea eikä asumistukiasetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/1993/949#sec_1">(949/1993) 1 §:ssä</ref>
+                                     mainittuja tuloja.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_3">
+                            <content>
+                                <p>Tulojen enimmäismääriä korotetaan 520 eurolla kutakin lisähenkilöä kohden.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Jos ruokakuntaan kuuluu rintamaveteraani, 3 §:n 1 momentin tulorajojen asemasta sovelletaan seuraavia tulorajoja:</p>
+                                <table>
+                                    <tr>
+                                        <td class="align-left valign-top width-25">
+                                            <p>Henkilöluku 4</p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>1 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>2 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>3 </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-25">
+                                            <p>Tulot /kk 3 300</p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>1 090 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>1 930 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-25">
+                                            <p>2 590 </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Rintamaveteraanilla tarkoitetaan henkilöä, jolle on annettu rintamasotilas-, rintamapalvelus-, rintama- tai veteraanitunnus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Tukea ei voida myöntää, jos asunnossa pysyvästi asuvalla ruokakunnalla on varallisuutta siinä määrin, että se kykenee korjaamaan asuntonsa ilman avustusta. Varallisuutena otetaan tällöin huomioon ruokakunnan yhteenlaskettu varallisuus, jollei sen arvo ole vähäinen tai jollei se ole välttämätön ruokakunnan jäsenille elinkeinon tai ammatin harjoittamista varten saatavan kohtuullisen toimeentulon hankkimiseksi. Varallisuutena otetaan huomioon myös sellainen merkittävä omaisuus, joka on hakemuksen jättämistä edeltävän kahden vuoden aikana luovutettu vastikkeetta. Ruokakunnan omassa asuinkäytössä olevaa asuntoa ei oteta huomioon varallisuutta arvioitaessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Korjattavassa asunnossa pysyvästi asuvan ruokakunnan tulee täyttää tuen myöntämisperusteet.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Jos avustus myönnetään useampiasuntoisen vuokratalon korjaamiseen, tukea voidaan myöntää, jos yli puolet talossa asuvista ruokakunnista täyttää tuen myöntämisperusteet. Sama koskee asunto-osakeyhtiön asuinrakennuksen korjaamista, jos rakennusta korjataan yhtiön kunnossapitovastuulle kuuluvalta osalta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Avustusta myönnetään enintään 40 prosenttia hyväksytyistä korjauskustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Avustusta voidaan kuitenkin myöntää enintään 70 prosenttia hyväksytyistä korjauskustannuksista, jos ruokakuntaan kuuluva vanhus tai vammainen muutoin joutuisi välittömästi pysyväisluonteisesti muuttamaan pois asunnosta liikkumisesteitten vuoksi tai sen vuoksi, ettei asunnossa voida antaa hänen tarvitsemiaan sosiaali- ja terveydenhuollon palveluja. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Jos ruokakuntaan kuuluu rintamaveteraani, voidaan 1 momentissa mainitun avustuksen lisäksi myöntää veteraanilisää, jos se on ruokakunnan sosiaalinen tai taloudellinen asema huomioon ottaen erityisen tarpeellista. Veteraanilisää voidaan myöntää enintään 30 prosenttia hyväksytyistä korjauskustannuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Avustus hissiin ja liikuntaesteen poistamiseen</heading>
+                    <section eId="chp_3__sec_8">
+                        <num>8 §</num>
+                        <subsection eId="chp_3__sec_8__subsec_1">
+                            <content>
+                                <p>Avustusta voidaan myöntää hissin tai hissien rakentamiseksi olemassa olevaan kerrostaloon sekä hissin korjaukseen liikuntaesteen poistamiseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_2">
+                            <content>
+                                <p>Avustusta voidaan myöntää myös muuhun korjaustoimenpiteeseen, jolla tehdään mahdolliseksi liikuntaesteisen pääsy asuinrakennukseen, siinä oleviin asuntoihin tai muihin tiloihin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>Avustusta myönnetään enintään 40 prosenttia hyväksytystä hissin tai hissien rakentamis- ja asentamiskustannuksista tai muun korjaustoimenpiteen hyväksytyistä kustannuksista. Jos kyseessä on aravalainoitettu vuokratalo, avustusta voidaan kuitenkin myöntää enintään 50 prosenttia edellä mainituista kustannuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Avustukset käyttötarkoituksen muuttamiseksi</heading>
+                    <section eId="chp_4__sec_10">
+                        <num>10 §</num>
+                        <subsection eId="chp_4__sec_10__subsec_1">
+                            <content>
+                                <p>Avustusta rakennuksen käyttötarkoituksen muuttamiseen voidaan myöntää silloin, kun laitosrakennus muutetaan soveltuvaksi sosiaali- ja terveydenhuollon avopalvelujen erityisessä tarpeessa olevien henkilöiden asunnoiksi. Avustusta ei kuitenkaan myönnetä teollisuus-, liike- tai muussa yritystoiminnan käytössä olevan tai olleen laitosrakennuksen muuttamiseen asunnoiksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_10__subsec_2">
+                            <content>
+                                <p>Avustuksen myöntämisen edellytyksenä on, että rakennuksen sijaintikunta puoltaa avustuksen myöntämistä ja että asuntojen ylläpito- ja asumiskustannukset muodostuvat kohtuullisiksi. Rakennuksen hankintakustannukset ja korjauskustannukset yhdessä eivät saa ylittää vastaavanlaisen uuden asuinrakennuksen rakennuskustannuksia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_11">
+                        <num>11 §</num>
+                        <subsection eId="chp_4__sec_11__subsec_1">
+                            <content>
+                                <p>Avustusta asuinrakennuksen tilojen käyttötarkoituksen muuttamiseen voidaan myöntää, jos käyttötarkoituksen muuttaminen on tarpeen asumisen tukipalveluiden järjestämiseksi tai tuki- tai palveluasumista palvelevien yhteis- tai yleistilojen riittäväksi toteuttamiseksi asuinrakennuksessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_12">
+                        <num>12 §</num>
+                        <subsection eId="chp_4__sec_12__subsec_1">
+                            <content>
+                                <p>Avustusta käyttötarkoituksen muuttamiseen myönnetään enintään 20 prosenttia hyväksytyistä korjauskustannuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Avustus terveyshaitan poistamiseen</heading>
+                    <section eId="chp_5__sec_13">
+                        <num>13 §</num>
+                        <subsection eId="chp_5__sec_13__subsec_1">
+                            <content>
+                                <p>Avustusta terveyshaitan tai kosteusvaurion poistamisen edellyttämiin korjaustoimenpiteisiin voidaan myöntää, jos avustaminen on tarpeellista korjaustoimenpiteiden laajuuden sekä hakijaruokakunnan vaikean taloudellisen tilanteen vuoksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_13__subsec_2">
+                            <content>
+                                <p>Avustus voidaan myöntää vain erityisestä syystä, jos asuinrakennuksen tai asunnon saannosta on kulunut vähemmän kuin kolme vuotta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_14">
+                        <num>14 §</num>
+                        <subsection eId="chp_5__sec_14__subsec_1">
+                            <content>
+                                <p>Avustusta voidaan myöntää enintään 40 prosenttia terveyshaitan tai kosteusvaurion poistamisen edellyttämien korjaustoimenpiteiden hyväksytyistä kustannuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Avustus asunto-osakeyhtiölle</heading>
+                    <section eId="chp_6__sec_15">
+                        <num>15 §</num>
+                        <subsection eId="chp_6__sec_15__subsec_1">
+                            <content>
+                                <p>Asunto-osakeyhtiölle voidaan myöntää avustusta korjaustoimenpiteisiin edellyttäen, että asuinrakennus tai asuinrakennukset sijaitsevat Valtion asuntorahaston nimeämässä, erityisten kehittämistoimenpiteiden kohteena olevissa lähiöissä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_15__subsec_2">
+                            <intro eId="chp_6__sec_15__subsec_2__intro">
+                                <p>Avustusta voidaan myöntää seuraaviin toimenpiteisiin:</p>
+                            </intro>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>rakennuksen ulkovaipan korjaamiseen ja parantamiseen vesi- ja kosteuseristyksen, lämmöneristyksen, tiiviyden sekä rakenteen kunnon osalta. Ulkovaippaan kuuluviksi luetaan tässä asetuksessa vesikatto, yläpohja, alapohja, ulkoseinät, parvekkeet, ikkunat ja ulko-ovet;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>lämmitys- ja ilmanvaihtojärjestelmän parantamiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>vesi- ja viemärilaitteiden rakentamiseen tai parantamiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kiinteistön sähkö- ja telejärjestelmien korjaamiseen tai uusimiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>yhteistilojen parantamiseen tai rakentamiseen; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_15__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>piha-alueen parantamiseen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_16">
+                        <num>16 §</num>
+                        <subsection eId="chp_6__sec_16__subsec_1">
+                            <content>
+                                <p>Avustusta asunto-osakeyhtiölle korjaustoimenpiteeseen voidaan myöntää enintään 10 prosenttia hyväksytyistä korjauskustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_2">
+                            <intro eId="chp_6__sec_16__subsec_2__intro">
+                                <p>Avustusta voidaan kuitenkin myöntää enintään 20 prosenttia hyväksytyistä korjauskustannuksista, jos</p>
+                            </intro>
+                            <paragraph eId="chp_6__sec_16__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>hanke on hyväksytty koerakennuskohteeksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>korjattava rakennus on kulttuurihistoriallisesti tai rakennustaiteellisesti arvokas;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kustannukset aiheutuvat patteriverkoston perussäädöstä ja siihen liittyvistä venttiilikorjauksista tai ilmanvaihtojärjestelmän säädöstä ja ilmanvaihtokanavien puhdistuksesta; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kustannukset aiheutuvat poistoilman lämmön talteenoton rakentamisesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_17">
+                        <num>17 §</num>
+                        <subsection eId="chp_6__sec_17__subsec_1">
+                            <content>
+                                <p>
+                                    Asunto-osakeyhtiöllä tarkoitetaan tässä päätöksessä yhtiötä, johon sovelletaan asunto-osakeyhtiölakia 
+                                    <ref href="/akn/fi/act/statute-consolidated/1991/809">(809/1991)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_17__subsec_2">
+                            <content>
+                                <p>Avustus myönnetään asunto-osakeyhtiölle, jonka asuinrakennuksessa tai rakennuksissa on vähintään kaksi asuinhuoneistoa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_18">
+                        <num>18 §</num>
+                        <subsection eId="chp_6__sec_18__subsec_1">
+                            <content>
+                                <p>Korjaustoimenpiteitä koskevassa urakkatarjouspyynnössä tulee edellyttää, että urakoitsija liittää urakkatarjoukseensa verojäämätodistuksen ja todistuksen työnantajaeläkemaksuvelvoitteiden täyttämisestä. Asunto-osakeyhtiön on ennen urakkasopimuksen solmimista varmistettava, että valitulla urakoitsijalla ei ole laiminlyöntejä verojäämätodistuksessa ja työeläkelaitoksen antamassa todistuksessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_18__subsec_2">
+                            <content>
+                                <p>Asunto-osakeyhtiön on ennen avustuksen maksamista annettava vakuutus siitä, että se on toimittanut korjaustoimenpiteiden osalta maksetuista palkoista asianmukaisesti ennakonpidätykset ja lakisääteiset työnantajamaksunsa. Jos korjaustoimenpiteet teetetään urakkasopimuksen perusteella, asunto-osakeyhtiön on vaadittava mainittu vakuutus urakoitsijalta. Urakoitsijan tulee lisäksi ilmoittaa käyttämänsä aliurakoitsijat.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_18__subsec_3">
+                            <content>
+                                <p>Valtion asuntorahasto ohjaa tarkemmin tämän pykälän soveltamista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Avustukset suunnitelmallisen korjaus- toiminnan edistämiseksi</heading>
+                    <section eId="chp_7__sec_19">
+                        <num>19 §</num>
+                        <subsection eId="chp_7__sec_19__subsec_1">
+                            <content>
+                                <p>Avustusta asuinrakennukselle suoritettavan kuntoarvion kustannuksiin voidaan myöntää, jos kuntoarvio sisältää rakenteiden ja rakennusosien, lämmitys- ja ilmanvaihtojärjestelmän, vesi- ja viemärilaitteiden, sähköjärjestelmän sekä piha-alueen kunnon arvioinnin tekniseltä ja laajennetusti energiataloudelliselta sekä tarvittaessa toiminnalliselta kannalta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_19__subsec_2">
+                            <content>
+                                <p>Avustettavan kuntoarvion tason on vastattava vähimmäistasoa, joka on määritelty Rakennustietosäätiön ohjetiedostossa Asuinkerrostalon kuntoarvio, suoritusohje (KH 90-00294).</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_19__subsec_3v20020841" finlex:originalVersion="@20020841" finlex:originalVersionLabel="3.10.2002/841">
+                            <content>
+                                <p>Kokeiluluonteisesti voidaan myöntää Espoon, Helsingin, Tampereen, Turun ja Vantaan kaupungeissa sijaitseville asuinrakennuksille avustusta erillisen energiakatselmuksen kustannuksiin, jos omistaja on sitoutunut suorittamaan pitkäjänteisesti energiansäästötoimenpiteitä asuinrakennuksessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_20">
+                        <num>20 §</num>
+                        <subsection eId="chp_7__sec_20__subsec_1">
+                            <content>
+                                <p>Avustusta asuinrakennukselle suoritettavan kuntotutkimuksen kustannuksiin voidaan myöntää, kun kyseessä on betonijulkisivun, rapatun julkisivun, sisäilmaston, vesi- ja viemäriverkoston, sähköjärjestelmän tai kosteusvaurioituneen rakennuksen kuntotutkimus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_20__subsec_2">
+                            <content>
+                                <p>Avustuksen myöntämisen edellytyksenä on, että asuinrakennukselle on tehty kuntoarvio.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_21">
+                        <num>21 §</num>
+                        <subsection eId="chp_7__sec_21__subsec_1">
+                            <content>
+                                <p>Avustusta asuinrakennukselle laadittavan huoltokirjan kustannuksiin voidaan myöntää siltä osin, kuin kustannukset kohdistuvat huoltokirjan huolto-osaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_21__subsec_2">
+                            <content>
+                                <p>Avustuksen myöntämisen edellytyksenä on, että asuinrakennukselle on aiemmin tehty kuntoarvio tai että huoltokirjaan laaditaan sekä kuntoarviota vastaava kunnossapito-osa että huolto-osa. Lisäksi edellytetään, että huoltokirja koskee koko rakennusta ja että sen taso vastaa vähimmäistasoa, joka on määritelty Rakennustietosäätiön ohjetiedostossa Asuintalon huoltokirjan laadinta, käytössä oleva talo (KH 90-00267).</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_22">
+                        <num>22 §</num>
+                        <subsection eId="chp_7__sec_22__subsec_1">
+                            <content>
+                                <p>Avustusta perusparannustoimenpiteitten suunnitteluun voidaan myöntää, jos arvioidut perusparannuskustannukset ovat vähintään 50 euroa huoneistoalan neliömetriä kohden tai jos kyseessä on hissin rakentamisen suunnittelu vanhaan kerrostaloon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_23">
+                        <num>23 §</num>
+                        <subsection eId="chp_7__sec_23__subsec_1">
+                            <content>
+                                <p>Avustusta kuntoarvion kustannuksiin voidaan myöntää enintään 80 senttiä asuinrakennuksen huoneistoalan neliömetriä kohden, kuitenkin enintään 50 prosenttia kuntoarvion hyväksytyistä kustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_23__subsec_2">
+                            <content>
+                                <p>Avustusta kuntotutkimuksen kustannuksiin voidaan myöntää enintään 1 euro 35 senttiä asuinrakennuksen huoneistoalan neliömetriä kohden, kuitenkin enintään 30 prosenttia kuntotutkimuksen hyväksytyistä kustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_23__subsec_3">
+                            <content>
+                                <p>Avustusta huoltokirjan huolto-osan kustannuksiin voidaan myöntää enintään 50 senttiä asuinrakennuksen huoneistoalan neliömetriä kohden, kuitenkin enintään 50 prosenttia hyväksytyistä kustannuksista. Kunnossapito-osan laatimiseen voidaan myöntää kuntoarvioavustusta siten, kuin siitä on säädetty 19 §:ssä ja tämän pykälän 1 momentissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_23__subsec_4">
+                            <content>
+                                <p>Avustusta perusparannustoimenpiteitten suunnitteluun voidaan myöntää enintään 4 euroa 20 senttiä asuinrakennuksen huoneistoalan neliömetriä kohden, kuitenkin enintään 50 prosenttia hyväksytyistä suunnittelukustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_23__subsec_5v20020841" finlex:originalVersion="@20020841" finlex:originalVersionLabel="3.10.2002/841">
+                            <content>
+                                <p>Kokeiluluonteisen erillisen energiakatselmuksen kustannuksiin voidaan myöntää avustusta seuraavasti:</p>
+                                <table>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>
+                                                &gt;Asuinrakennuksen huoneistoala m
+                                                <sup>2</sup>
+                                            </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>alle 1000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>720 €</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>1000–3000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>960 €</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>yli 3000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>1 360 €, </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top" colspan="2">
+                                            <p>enintään kuitenkin 40 prosenttia energiakatselmuksen hyväksytyistä kustannuksista. Jos omistaja on liittynyt valtakunnalliseen alaa koskevaan energiansäästösopimukseen, avustusta voidaan kuitenkin myöntää seuraavasti:</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>
+                                                Asuinrakennuksen huoneistoala m
+                                                <sup>2</sup>
+                                            </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p/>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>alle 1000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>900 €</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>1000–3000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>1 200 €</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top width-50">
+                                            <p>yli 3000 </p>
+                                        </td>
+                                        <td class="align-left valign-top width-50">
+                                            <p>1 700 €, </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="align-left valign-top" colspan="2">
+                                            <p>enintään kuitenkin 50 prosenttia energiakatselmuksen hyväksytyistä kustannuksista.</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_8">
+                    <num>8 luku</num>
+                    <heading eId="chp_8__heading">Muut määräykset</heading>
+                    <section eId="chp_8__sec_24">
+                        <num>24 §</num>
+                        <subsection eId="chp_8__sec_24__subsec_1">
+                            <content>
+                                <p>Tässä asetuksessa tarkoitetun avustuksen sekä samaan tarkoitukseen valtion varoista myönnettyjen lainojen ja avustusten sekä lainojen, joiden koron maksuun myönnetään valtion varoista hyvitystä, yhteismäärä saa olla enintään 95 prosenttia korjauskustannuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_25">
+                        <num>25 §</num>
+                        <subsection eId="chp_8__sec_25__subsec_1">
+                            <content>
+                                <p>Valtion asuntorahasto ohjaa tarkemmin avustusten hakemista, myöntämistä ja maksamista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_9" finlex:entryIntoForce="true" finlex:vsId="166/2002">
+                    <num>9 luku</num>
+                    <heading eId="chp_9__heading">Voimaantulo</heading>
+                    <section eId="chp_9__sec_26">
+                        <num>26 §</num>
+                        <subsection eId="chp_9__sec_26__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 5 päivänä maaliskuuta 2002.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_9__sec_26__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan valtioneuvoston päätös asuntojen korjausavustusten jakoperusteista 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/158">(158/1999)</ref>
+                                     siihen myöhemmin tehtyine muutoksineen. Päätöksen nojalla myönnetyt, mutta maksamatta olevat avustukset maksetaan päätöksen mukaisesti, kuitenkin euroina.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20020841" name="entryIntoForce">
+                    <heading>3.10.2002/841:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä lokakuuta 2002.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,291 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/829/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/829"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/829/ajantasa"/>
+                    <FRBRdate date="2009-11-06" name="dateIssued"/>
+                    <FRBRdate date="2009-11-11" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="829"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/829/fin@20110657/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/829/fin@20110657"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/829/ajantasa/2011-06-17/fin"/>
+                    <FRBRdate date="2009-11-06" name="dateIssued"/>
+                    <FRBRdate date="2011-06-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20110657"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/829/fin@20110657/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/829/fin@20110657.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/829/ajantasa/2011-06-17/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-11-11" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Jätehuolto" value="/akn/ontology/concept/statute-keyword.1718"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Joukkoliikenne" value="/akn/ontology/concept/statute-keyword.1742"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Pääkaupunkiseutu" value="/akn/ontology/concept/statute-keyword.2960"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2009-11-15"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2011/657">657/2011</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2012-05-01">1.5.2012</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/1269">1269/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>829/2009</docNumber>
+                <docTitle>Laki pääkaupunkiseudun kuntien jätehuoltoa ja joukkoliikennettä koskevasta yhteistoiminnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Espoon, Helsingin, Kauniaisten ja Vantaan kaupunkien 
+                                <i>(pääkaupunkiseudun kunnat</i>) on hoidettava 2 ja 3 §:ssä tarkoitetut tehtävät yhteistoiminnassa siten kuin tässä laissa säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20110657" finlex:originalVersion="@20110657" finlex:originalVersionLabel="17.6.2011/657">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20110657__headingv20110657">Jätehuolto</heading>
+                    <subsection eId="sec_2v20110657__subsec_1v20110657">
+                        <content>
+                            <p>
+                                Pääkaupunkiseudun kuntien on hoidettava yhteistoiminnassa jätelaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/646">(646/2011)</ref>
+                                 tarkoitetut kunnan tehtävät lukuun ottamatta tehtäviä, jotka säädetään kunnan ympäristönsuojeluviranomaisen tehtäviksi. Tehtävien hoitamisesta vastaa kuntayhtymä. Kuntayhtymään sovelletaan, mitä kuntalain 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/365#chp_10">(365/1995) 10 luvussa</ref>
+                                 säädetään kuntayhtymästä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Joukkoliikenne</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Pääkaupunkiseudun kuntien on hoidettava yhteistoiminnassa kuntien aluetta koskeva:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>liikennejärjestelmän ja joukkoliikenteen suunnittelu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>joukkoliikenteen liikennepalveluiden suunnittelu ja hankinta; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>joukkoliikenteen taksa- ja lippujärjestelmästä sekä taksoista päättäminen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitettuja tehtäviä hoitaa kuntayhtymä. Kuntayhtymään sovelletaan, mitä kuntalain 10 luvussa säädetään kuntayhtymästä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>
+                                Kuntayhtymän toimintaan sovelletaan, mitä säädetään vesi- ja energiahuollon, liikenteen ja postipalvelujen alalla toimivien yksiköiden hankinnoista annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/349">(349/2007)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Kuntayhtymä voi toimialueellaan antaa liikenteenharjoittajalle enintään 15 vuoden ajaksi yksinoikeuden harjoittaa raitiovaunu- ja metroliikennettä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>
+                                Kuntayhtymä voi lisäksi ottaa sopimuksella hoitaakseen joukkoliikenteen tarkastusmaksusta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1979/469#sec_4">(469/1979) 4 §:ssä</ref>
+                                 tarkoitetun tarkastusmaksun perimisen myös muussa kuin alueen joukkoliikenteessä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Muut tehtävät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Kuntayhtymien jäsenkunnat voivat kuntayhtymän perussopimuksessa sopia, että kuntayhtymä voi ottaa hoitaakseen muitakin kuin 2 ja 3 §:ssä tarkoitettuja tehtäviä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Muut kunnat</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Kuntayhtymien jäsenkuntina voi olla myös muita kuin pääkaupunkiseudun kunnat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="829/2009">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 15 päivänä marraskuuta 2009. Lain muita säännöksiä kuin 8 §:n 1 momenttia sovelletaan kuitenkin vuoden 2010 alusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="829/2009">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Kumottava laki</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan Pääkaupunkiseudun yhteistyövaltuuskunnasta 30 päivänä joulukuuta 1996 annettu laki 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/1269">(1269/1996)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen. Lakia sovelletaan kuitenkin Pääkaupunkiseudun yhteistyövaltuuskuntaan vuoden 2009 loppuun saakka sekä vuoden 2009 tilinpäätöksen ja vastuuvapauden myöntämistä koskevan asian valmisteluun ja päätöksentekoon, kunnes tilinpäätöksestä ja vastuuvapaudesta on päätetty.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="829/2009">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Siirtymäsäännökset</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Pääkaupunkiseudun yhteistyövaltuuskunnan omaisuudesta, varoista, veloista ja vastuista on laadittava loppuselvitys vuoden 2009 loppuun mennessä. Omaisuus, varat, velat ja vastuut siirtyvät 2 ja 3 §:ssä tarkoitetuille kuntayhtymille loppuselvityksen mukaisesti vuoden 2010 alusta. Loppuselvityksestä päättää Pääkaupunkiseudun yhteistyövaltuuskunnan seutukokous. Loppuselvitys toimii omaisuuden saantokirjana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Jos loppuselvityksen laatimisen jälkeen syntyy epäselvyyttä yhteistyövaltuuskunnan omaisuuden, varojen, velkojen ja vastuiden siirtymisestä, omaisuus, varat, velat ja vastuut kuuluvat 2 §:ssä tarkoitetulle kuntayhtymälle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Kuntayhtymille 1 ja 2 momentin nojalla siirtyvä omaisuus, varat, velat ja vastuut jaetaan jäsenkuntien pääomaosuuksiksi kuntayhtymissä siten kuin kunnat vastaavat varoista ja veloista Pääkaupunkiseudun yhteistyövaltuuskunnasta annetun lain 7 §:n 2 momentin ja 9 §:n mukaan. Kuntayhtymien jäsenkunnat voivat sopia kuntayhtymän perussopimuksessa jäsenkuntien osuudesta kuntayhtymän varoihin ja vastuisiin muullakin tavalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Yhteistyövaltuuskunnan tilinpäätöksestä ja vastuuvapauden myöntämisestä vuodelle 2009 päättää seutukokous. Tilinpäätöksen laatii yhteistyövaltuuskunnan hallitus. Pääkaupunkiseudun yhteistyövaltuuskunnan tarkastuslautakunnan ja tilintarkastajien tehtävänä on hallinnon ja talouden tarkastus, kunnes vuoden 2009 tilinpäätös on hyväksytty ja vastuuvapaus tilivelvollisille on myönnetty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_5">
+                        <content>
+                            <p>Tässä pykälässä tarkoitetusta luovutuksesta, jolla yhteistyövaltuuskunnalta siirretään välittömästi ja pääasiallisesti sen käytössä olevan kiinteistön omistamista ja hallintaa harjoittavan osakeyhtiön osakkeita vastaanottavalle kuntayhtymälle, ei ole suoritettava varainsiirtoveroa. Veroa ei ole myöskään suoritettava muun osakeyhtiön osakkeiden vastaavasta luovutuksesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_6">
+                        <content>
+                            <p>Yhteistyövaltuuskunnalle myönnetyt viranomaisluvat siirtyvät tehtäväsiirron mukaisesti tehtävää hoitavalle 2 tai 3 §:ssä tarkoitetulle kuntayhtymälle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_7">
+                        <content>
+                            <p>
+                                Yhteistyövaltuuskunnan palveluksessa oleva henkilöstö siirtyy perustettavien kuntayhtymien palvelukseen ja siirto katsotaan työsopimuslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/55">(55/2001)</ref>
+                                 ja kunnallisesta viranhaltijasta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/304">(304/2003)</ref>
+                                 tarkoitetuksi liikkeenluovutukseksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_8">
+                        <content>
+                            <p>Ennen tämän lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/80">HE 80/2009</ref>
+                        </p>
+                        <p>HaVM 10/2009</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+124/2009">EV 124/2009</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20110657" name="entryIntoForce">
+                    <heading>17.6.2011/657:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 2012.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/199">HE 199/2010</ref>, YmVM 23/2010, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PeVL+58/2010">PeVL 58/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/HaVL+35/2010">HaVL 35/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/TaVL+30/2010">TaVL 30/2010</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+360/2010">EV 360/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

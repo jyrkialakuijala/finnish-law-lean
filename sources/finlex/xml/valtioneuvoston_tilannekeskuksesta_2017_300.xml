@@ -1,0 +1,213 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/300/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/300"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/300/ajantasa"/>
+                    <FRBRdate date="2017-05-24" name="dateIssued"/>
+                    <FRBRdate date="2017-05-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="300"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/300/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/300/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/300/ajantasa/2017-05-24/fin"/>
+                    <FRBRdate date="2017-05-24" name="dateIssued"/>
+                    <FRBRdate date="2017-05-24" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170300"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/300/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/300/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/300/ajantasa/2017-05-24/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2017-05-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtioneuvosto" value="/akn/ontology/concept/statute-keyword.4299"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.prime-ministers-office" href="/akn/ontology/organization/fi.prime-ministers-office" showAs="Valtioneuvoston kanslia"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.prime-ministers-office"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2017-07-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>300/2017</docNumber>
+                <docTitle>Laki valtioneuvoston tilannekeskuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Valtioneuvoston tilannekeskuksen tehtävät </heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtioneuvoston kansliassa on valtioneuvoston tilannekeskus. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Tasavallan presidentin ja valtioneuvoston päätöksenteon ja toiminnan tueksi valtioneuvoston tilannekeskuksen tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>koota ja analysoida tietoa turvallisuustilanteesta ja sellaisista häiriöistä ja niiden uhkista, jotka vaarantavat yhteiskunnan elintärkeitä toimintoja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    hoitaa ja koordinoida 1 kohdassa tarkoitettuihin tilanteisiin liittyvistä vallitsevista olosuhteista, tilanteen synnyttäneistä tapahtumista, tilannetta koskevista taustatiedoista ja tilanteen kehittymistä koskevista arvioista sekä eri toimijoiden toimintavalmiuksista laadittavan kuvauksen (<i>tilannekuva</i>) ylläpitämiseen, kokoamiseen, yhteensovittamiseen ja välittämiseen liittyviä poikkihallinnollisia tehtäviä; 
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jakaa 1 kohdassa tarkoitettua yhteen sovitettua tietoa tasavallan presidentille, valtioneuvostolle ja muille viranomaisille.   </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Velvollisuus ilmoittaa turvallisuustapahtumasta </heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Ministeriön ja hallinnonalan viraston ja laitoksen on ilmoitettava valtioneuvoston tilannekeskukselle sellaisesta toimialaansa koskevasta onnettomuudesta, vaaratilanteesta, poikkeuksellisesta tapahtumasta tai muusta vastaavasta häiriöstä tai häiriön uhkasta, jolla voi viranomaisen arvion mukaan olla merkitystä muodostettaessa tilannekuvaa (<i>turvallisuustapahtuma</i>). 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Valtioneuvoston tilannekeskuksen tiedonsaantioikeus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Valtioneuvoston tilannekeskuksella on sen estämättä, mitä tietojen salassa pitämisestä säädetään, oikeus saada viranomaiselta tilannekuvan kokoamiseksi luovuttavan viranomaisen välttämättömiksi arvioimat tiedot turvallisuustapahtumaan johtaneista olosuhteista, turvallisuustapahtuman paikasta ja ajankohdasta, turvallisuustapahtuman vaikutuksista, toimivaltaisen viranomaisen toimenpiteistä sekä muista näihin rinnastettavista seikoista. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitettu oikeus saada tietoja ei koske:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    viranomaisten toiminnan julkisuudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_24">(621/1999) 24 §:n</ref>
+                                     1 momentin 16 kohdassa salassa pidettäväksi säädettyjä tietoja eikä tietoja, jotka viranomainen on mainitun lain 28 §:n tai muun säännöksen perusteella tai tiedon antaneen suostumuksen perusteella saanut tieteellistä tutkimusta, tilastointia taikka viranomaisen suunnittelu- ja selvitystyötä varten;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>viranomaisten toiminnan julkisuudesta annetun lain 24 §:n 1 momentin 23–31, 31 a, 31 b ja 32 kohdassa tarkoitettuja tietoja eikä sellaisia muussa laissa salassa pidettäviksi säädettyjä tietoja, jotka vastaavat mainituissa lainkohdissa tarkoitettuja tietoja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    viranomaisen kansainvälisistä tietoturvallisuusvelvoitteista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/588">(588/2004)</ref>
+                                     soveltamisalaan kuuluvia taikka muita sellaisia tietoja, jotka toisen valtion viranomainen tai kansainvälinen toimielin on antanut viranomaiselle edellyttäen, että ne pidetään salassa ja että niitä käytetään vain tiettyä tarkoitusta varten, jos tiedot viranomaiselle luovuttanut toinen valtio tai toimielin ei anna luovuttamiseen suostumustaan;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tietoja salassa pidettävistä luottamuksellisista viesteistä, välitystiedoista, sijaintitiedoista tai luottamuksellisen radiolähetyksen sisällöstä ja olemassaolosta.  </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Salassa pidettävän tiedon luovuttaminen </heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Valtioneuvoston tilannekeskuksella on sen estämättä, mitä tietojen salassa pitämisestä säädetään, oikeus luovuttaa tämän lain nojalla saamiaan 3 §:ssä tarkoitettuja salassa pidettäviä tietoja tasavallan presidentille, valtioneuvostolle sekä toimivaltaisille viranomaisille, jos ne ovat välttämättömiä:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>turvallisuustilanteen edellyttämän päätöksenteon tueksi; tai </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>välittömän ja vakavan yleistä turvallisuutta uhkaavan vaaran torjumiseksi. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Valtioneuvoston tilannekeskus ei saa luovuttaa toisen valtion viranomaiselta saatuja tietoja edelleen vastoin tietoja luovutettaessa asetettuja ehtoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="300/2017">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo </heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 2017. </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/261">HE 261/2016</ref>
+                        </p>
+                        <p>HaVM 6/2017</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+28/2017">EV 28/2017</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

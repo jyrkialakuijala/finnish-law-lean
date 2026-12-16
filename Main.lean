@@ -138,6 +138,18 @@ open FinnishLaw.Property.RuokavirastoElainkuljetusJaElintarvikemarkkina
 open FinnishLaw.Public.PuhtaatAjoneuvotLaivavakiJaSaaristo
 open FinnishLaw.Public.LVVElinvoimakeskusTuoteturvaJaPalveluseteli
 open FinnishLaw.Public.TehoreserviCCSUusiutuvaLupaJaKaasulaite
+open FinnishLaw.Ministries.Oikeusministerio
+open FinnishLaw.Ministries.TyoJaElinkeinoministerio
+open FinnishLaw.Ministries.MaaJaMetsatalousministerio
+open FinnishLaw.Ministries.SosiaaliJaTerveysministerio
+open FinnishLaw.Ministries.Valtiovarainministerio
+open FinnishLaw.Ministries.Ymparistoministerio
+open FinnishLaw.Ministries.LiikenneJaViestintaministerio
+open FinnishLaw.Ministries.Ulkoministerio
+open FinnishLaw.Ministries.Sisaministerio
+open FinnishLaw.Ministries.OpetusJaKulttuuriministerio
+open FinnishLaw.Ministries.Puolustusministerio
+open FinnishLaw.Ministries.ValtioneuvostoJaEduskunta
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -920,7 +932,12 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.puolustusvoimienhenkilotietolaki,
   Statutes.kansainvalinenapulaki,
   Statutes.uusiutuvaenergialupamenettelylaki
-]
+] ++ oikeusministerioStatutes ++ tyoJaElinkeinoministerioStatutes ++
+  maaJaMetsatalousministerioStatutes ++ sosiaaliJaTerveysministerioStatutes ++
+  valtiovarainministerioStatutes ++ ymparistoministerioStatutes ++
+  liikenneJaViestintaministerioStatutes ++ ulkoministerioStatutes ++
+  sisaministerioStatutes ++ opetusJaKulttuuriministerioStatutes ++
+  puolustusministerioStatutes ++ valtioneuvostoJaEduskuntaStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1239,7 +1256,21 @@ def main : IO Unit := do
   IO.println s!"120. Elintarvikemarkkinalaki 2 a § & Eläinkuljetuslaki 14 §: perishable payment cap = {maxFoodMarketPaymentDays true}d (other {maxFoodMarketPaymentDays false}d)"
   IO.println s!"121. Laivaväen lääkärintarkastuslaki 10 § & Puhtaat ajoneuvot (740/2021) 6 §: adult cert = {seafarerMedicalCertValidityYears 30 false} yrs | 50g CO2 clean = {meetsCleanPassengerCarThreshold 50 false}"
   IO.println s!"122. LVV-laki (530/2025) & Palvelusetelilaki 6 §: nationwide LVV = {lvvJurisdictionIsNationwide} | voucher refusal requires county service = {countyMustArrangeAlternativeService true}"
-  IO.println s!"123. CCS-laki (416/2012) 4 § & Tehoreservilaki 4 §: EU storage lawful = {ccsGeologicalStorageSiteLawful true} | 2-yr reserve cadence ok = {powerReserveAssessmentCadenceCompliant 2}"   
+  IO.println s!"123. CCS-laki (416/2012) 4 § & Tehoreservilaki 4 §: EU storage lawful = {ccsGeologicalStorageSiteLawful true} | 2-yr reserve cadence ok = {powerReserveAssessmentCadenceCompliant 2}"
+
+  -- 124–135. Ring 19: 1,000-Statute All-Ministries Expansion (1,780 Finlex Statutes Total!)
+  IO.println s!"124. Oikeusministeriö ({oikeusministerioStatutes.length} acts): 9h combination-sentence curfew ok = {combinationSentenceCurfewLawful 9} | 4-unit group build = {groupBuildingActApplies 4}"
+  IO.println s!"125. Työ- ja elinkeinoministeriö ({tyoJaElinkeinoministerioStatutes.length} acts): 3-yr supply council = {supplyCouncilTermLawful2026 3} | AI Act supervision = {(temFlagshipStatute .aiActSupervision).sdkNumber}/{(temFlagshipStatute .aiActSupervision).year}"
+  IO.println s!"126. Maa- ja metsätalousministeriö ({maaJaMetsatalousministerioStatutes.length} acts): 75% consolidation share of 10k € = {formatEuroCents (landConsolidationStateShareCents (euros 10000))} | 40 m³ energy wood ok = {energyWoodGrantLotEligible 40}"
+  IO.println s!"127. Sosiaali- ja terveysministeriö ({sosiaaliJaTerveysministerioStatutes.length} acts): age-20 blaster ok = {blasterCertificateEligible 20 3 true true} | 1.3% road-safety levy = {formatEuroCents (roadSafetyLevyCents (euros 10000))}"
+  IO.println s!"128. Valtiovarainministeriö ({valtiovarainministerioStatutes.length} acts): 50M € green tax credit = {greenTransitionTaxCreditEligible (euros 50000000) false} | 30% windfall tax = {formatEuroCents (electricityWindfallTaxCents (euros 20000) (euros 100000))}"
+  IO.println s!"129. Ympäristöministeriö ({ymparistoministerioStatutes.length} acts): 20-mo 2025 home savings = {homeSavings2025DepositsMet 20} | 2025 mortgage guarantee = {formatEuroCents (mortgageGuarantee2025MaxPrincipalCents (euros 200000) (euros 250000))}"
+  IO.println s!"130. Liikenne- ja viestintäministeriö ({liikenneJaViestintaministerioStatutes.length} acts): 100 inspections fee = {formatEuroCents (vehicleInspectionSupervisionFeeCents 100)} | CRA 2026 = {(lvmFlagshipStatute .cyberResilience2026).sdkNumber}/{(lvmFlagshipStatute .cyberResilience2026).year}"
+  IO.println s!"131. Ulkoministeriö ({ulkoministerioStatutes.length} acts): 400kV/20km line = {crossBorderPowerLineExpropriationActApplies 400 20} | Finnfund 51% floor = {finnfundStateOwnershipFloorMet 5100}"
+  IO.println s!"132. Sisäministeriö ({sisaministerioStatutes.length} acts): >300k shots centre = {isShootingSportsCentre 300001 true} | 50 ha enclave ok = {municipalEnclaveTransferEligible 50 false}"
+  IO.println s!"133. Opetus- ja kulttuuriministeriö ({opetusJaKulttuuriministerioStatutes.length} acts): 80% archive subsidy cap = {formatEuroCents (maxPrivateArchiveSubsidyCents (euros 10000))} | max 40 trial providers ok = {vocationalSteeringTrialCapMet 40}"
+  IO.println s!"134. Puolustusministeriö ({puolustusministerioStatutes.length} acts): 12-mo security expropriation ban ok = {securityExpropriationTempBanValid 12} | reservist pay diff = {formatEuroCents (stateEmployeeReservistPayDifferentialCents (euros 3000) (euros 500))}"
+  IO.println s!"135. Valtioneuvosto & Eduskunta ({valtioneuvostoJaEduskuntaStatutes.length} acts): 12-mo ministerial cooling-off (738/2026) = {ministerialCoolingOffActApplies2026 12} | 14d security zone ok = {tempParliamentOrGovSecurityZoneValid 14}"    
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

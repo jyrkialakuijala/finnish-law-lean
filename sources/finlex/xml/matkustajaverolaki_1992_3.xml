@@ -1,0 +1,397 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/3/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/3"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/3/ajantasa"/>
+                    <FRBRdate date="1992-01-10" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="3"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/3/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/3/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/3/ajantasa/1992-01-10/fin"/>
+                    <FRBRdate date="1992-01-10" name="dateIssued"/>
+                    <FRBRdate date="1992-01-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19920003"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/3/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/3/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/3/ajantasa/1992-01-10/fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1992</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1992-01-15"/>
+                    <finlex:noteEditorial>ei sovelleta vuoden 1992 jälkeen alkaviin matkoihin</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/4">4/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>3/1992</docNumber>
+                <docTitle>Matkustajaverolaki</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading>Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading>Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä laissa säädetään valtiolle suoritettavasta matkustajaverosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading>Verovelvollisuus&amp;</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Matkustajaveroa on velvollinen suorittamaan matkatoimistoliikkeen harjoittaja, liikenteen harjoittaja ja liikenteen harjoittajan asiamies.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading>Veron peruste</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Matkustajaveroa suoritetaan jokaisesta matkustajasta, jolle verovelvollinen myy tai muutoin luovuttaa matkalipun, joka oikeuttaa Suomesta ulkomaille lähtevään tilauslento- tai laivamatkaan. Matkustajaveroa on suoritettava myös matkustajasta, jolle verovelvollinen välittää tai tilaa ulkomailta matkalipun, joka oikeuttaa Suomesta ulkomaille lähtevään tilauslento- tai laivamatkaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Matkustajaveroa ei suoriteta kahtatoista vuotta nuoremmasta lapsesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_3">
+                            <content>
+                                <p>Matkustajana ei pidetä aluksen miehistön jäsentä, joka suorittaa toimensa hoitamiseen liittyvää matkaa, eikä sellaista henkilöä, joka viranomaisen määräämänä on matkalla mukana tarkastaakseen tai valvoakseen aluksen tai sen laitteiden tai miehistön toimintaa matkan aikana tai on matkalla suorittamaan tällaista tehtävää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading>Veron määrä</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Matkustajavero on 200 markkaa tilauslennolla olevasta matkustajasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_2">
+                            <intro eId="chp_1__sec_4__subsec_2__intro">
+                                <p>Laivamatkoilla matkustajavero on:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_4__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>100 markkaa matkustajasta, jonka merimatka on yli 200 meripeninkulmaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>60 markkaa matkustajasta, jonka merimatka on yli 100 meripeninkulmaa mutta enintään 200 meripeninkulmaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>30 markkaa laivaristeilyn matkustajasta ja matkustajasta, jonka merimatka on enintään 100 meripeninkulmaa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_5">
+                        <num>5 §</num>
+                        <heading>Veroviranomaiset</heading>
+                        <subsection eId="chp_1__sec_5__subsec_1">
+                            <content>
+                                <p>Matkustajaverotuksen yleinen valvonta kuuluu verohallitukselle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_2">
+                            <content>
+                                <p>Lääninveroviraston tehtävänä on matkustajaveron määrääminen, veron suorittamisen ja maksamisen valvonta sekä veronkanto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_3">
+                            <content>
+                                <p>Verovelvollisia koskevat asiat kuuluvat sen lääninveroviraston käsiteltäviin, jonka toimialueella verovelvollisen kotikunta on. Kotikuntana pidetään kuntaa, jossa verovelvolliselle verotuslain (482/58) mukaan on määrättävä valtionvero. Jos verovelvollisella ei ole Suomessa kotikuntaa, verovelvollista koskevat asiat kuuluvat Uudenmaan lääninveroviraston käsiteltäviin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading>Matkustajaveron maksaminen</heading>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading>Veron maksaminen</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Matkustajavero maksetaan lääninverovirastolle kuukausittain viimeistään seuraavan kuukauden viimeisenä päivänä. Jos mainittu päivä on pyhäpäivä tai lauantai, veron saa maksaa ensimmäisenä arkipäivänä sen jälkeen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Veroa maksettaessa on annettava kuukausi-ilmoitus. Kuukausi-ilmoituksella annettavista tiedoista säädetään asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading>Veronoikaisu</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Verovelvollinen, joka on maksanut kalenterikuukaudelta liikaa matkustajaveroa, saa korjata virheen vähentämällä liikaa maksetun veron seuraavasta matkustajaveron maksuerästä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Jos verovelvollinen ei ole tehnyt 1 momentissa tarkoitettua korjausta, lääninverovirasto palauttaa liikaa maksetun veronhakemuksesta. Matkustajavero voidaan palauttaa kolmen vuoden kuluessa sen kalenterivuoden päättymisestä, jolta verovelvollinen on maksanut liikaa veroa, tai sanotun ajan kuluessa tehdyn hakemuksen perusteella myöhemminkin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Jos verovelvollinen on maksanut kalenterikuukaudelta liian vähän veroa, virheen saa korjata seuraavan maksuerän yhteydessä, jos veroa ei ole jo määrätty. Verovelvollisen on veron maksamisen yhteydessä maksettava veronlisäystä 8 §:n 2 momentissa säädetyllä tavalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading>Matkustajaveron määrääminen</heading>
+                    <section eId="chp_3__sec_8">
+                        <num>8 §</num>
+                        <heading>Veron määrääminen</heading>
+                        <subsection eId="chp_3__sec_8__subsec_1">
+                            <content>
+                                <p>Jos verovelvollinen ei maksa matkustajaveroa 6 §:ssä säädetyssä määräajassa, lääninverovirasto määrää maksamatta olevan veron verovelvollisen maksettavaksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_2">
+                            <content>
+                                <p>Maksamatta jääneelle verolle määrätään veronlisäystä yksi markka kultakin täydeltä sadalta markalta jokaiselta kalenterikuukaudelta sen kuukauden alusta, jolloin veronmaksuaika on päättynyt, verolle määrättävää eräpäivää edeltävän kuukauden loppuun. Jos kalenterikuukaudelta maksettava vero on maksettu määräajan jälkeen eikä verovelvollinen ole oma-aloitteisesti maksanut veronlisäystä, veronlisäystä määrätään sen kuukauden alusta, jolloin veron maksuaika on päättynyt, sen kuukauden loppuun, jona vero on maksettu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_3">
+                            <content>
+                                <p>Maksuunpannulle määrälle peritään viivästyskorkoa ja jäämämaksua siten kuin veron viivästyskorosta ja jäämämaksusta annetussa laissa (145/76) säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_8__subsec_4">
+                            <content>
+                                <p>Maksuunpano on toimitettava kolmen vuoden kuluessa sen kalenterivuoden päättymisestä, jona matkustajaveron maksuvelvollisuus on syntynyt.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <heading>Arviomaksuunpano</heading>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <content>
+                                <p>Jos verovelvollinen on laiminlyönyt matkustajaveron maksamisen tai maksanut sitä ilmeisesti liian vähän eikä ole kehotuksesta huolimatta antanut veron määräämistä varten tarvittavia tietoja, lääninveroviraston on määrättävä maksamatta oleva vero arvioimalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_2">
+                            <content>
+                                <p>Maksamatta olevan veron määrä on pyrittävä selvittämään myyntitulojen ja myynneistä saatujen palkkioiden perusteella laadittujen laskemien avulla taikka muiden samalla alalla ja vastaavanlaisissa olosuhteissa toimivien verovelvollisten liiketoimintaan vertaamalla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_3">
+                            <content>
+                                <p>Ennen veron määräämistä on verovelvolliselle varattava tilaisuus selvityksen antamiseen veron määräytymistä koskevasta laskelmasta sekä niistä seikoista, joiden vuoksi vero aiotaan määrätä arvion mukaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_9__subsec_4">
+                            <content>
+                                <p>Veron määräämistä koskevaan päätökseen on otettava veron määräytymistä koskeva laskelma sekä merkittävä ne syyt, joiden perusteella vero on määrätty arvion mukaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading>Veronkorotus</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <intro eId="chp_3__sec_10__subsec_1__intro">
+                                <p>Matkustajaveroa voidaan korottaa, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>verovelvollinen on jättänyt kalenterikuukaudelta maksettavan veron säädetyssä ajassa kokonaan maksamatta tai maksanut sitä ilmeisesti liian vähän, enintään 30 prosentilla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>verovelvollisen antamassa, verotukseen vaikuttavassa asiakirjassaon vähäinen puutteellisuus eikä verovelvollinen ole noudattanut saamaansa kehotusta sen korjaamiseen, enintään 10 prosentilla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>verovelvollinen on ilman pätevää syytä laiminlyönyt verotukseen vaikuttavan tiedon tai asiakirjan oikeassa ajassa antamisen taikka antanut sen olennaisesti vaillinaisena, enintään 20 prosentilla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_10__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>verovelvollinen on törkeästä huolimattomuudesta laiminlyönyt ilmoittamisvelvollisuutensa tai antanut olennaisesti väärän ilmoituksen tai muun verotukseen vaikuttavan tiedon tai asiakirjan, enintään kaksinkertaiseksi.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>Veronkorotus määrätään vain siitä verosta, jota 1 momentissa tarkoitettu puutteellisuus tai vaillinaisuus on koskenut.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading>Oikaisu ja muutoksenhaku</heading>
+                    <section eId="chp_4__sec_11">
+                        <num>11 §</num>
+                        <heading>Maksuunpanon oikaisu</heading>
+                        <subsection eId="chp_4__sec_11__subsec_1">
+                            <content>
+                                <p>Lääninveroviraston on oikaistava maksuunpanopäätöksessä verovelvollisen vahingoksi oleva virhe ja palautettava liikaa suoritettu vero, jollei asiaa ole valitukseen annetulla päätöksellä ratkaistu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_11__subsec_2">
+                            <content>
+                                <p>Oikaisu voidaan tehdä kolmen vuoden kuluessa sen kalenterivuoden päättymisestä, jota oikaistava päätös koskee tai, jos päätös koskee useita kalenterivuosia, niistä viimeisen päättymisestä tai verovelvollisen sanotun ajan kuluessa tekemän vaatimuksen perusteella myöhemminkin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_12">
+                        <num>12 §</num>
+                        <heading>Muutoksenhaku</heading>
+                        <subsection eId="chp_4__sec_12__subsec_1">
+                            <content>
+                                <p>Lääninveroviraston tämän lain nojalla tekemään päätökseen haetaan muutosta valittamalla lääninoikeuteen. Lääninoikeuden päätökseen tyytymätön saa valittaa korkeimpaan hallinto-oikeuteen. Muutoksenhaun osalta noudatetaan soveltuvin osin liikevaihtoverolain muutoksenhakua koskevia säännöksiä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <heading>Veron palauttaminen</heading>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Jos matkustajaveroa palautetaan maksuunpanon oikaisun tai muutoksenhaun johdosta, palautettavalle verolle maksetaan korkoa 9 prosentin vuotuisen koron mukaan veron maksupäivästä takaisinmaksupäivään. Palautus suoritetaan hakemuksetta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading>Erinäiset säännökset</heading>
+                    <section eId="chp_5__sec_14">
+                        <num>14 §</num>
+                        <heading>Verovelvollisten valvonta</heading>
+                        <subsection eId="chp_5__sec_14__subsec_1">
+                            <content>
+                                <p>Verovelvollisen on järjestettävä kirjanpitonsa sellaiseksi,että siitä saadaan veron määräämistä varten tarvittavat tiedot.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_14__subsec_2">
+                            <content>
+                                <p>Lääninverovirastolle on vaadittaessa esitettävä matkustajaveron valvontaa varten tarvittavat asiakirjat ja muu tarpeellinen selvitys.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_15">
+                        <num>15 §</num>
+                        <heading>Verotusmenettely</heading>
+                        <subsection eId="chp_5__sec_15__subsec_1">
+                            <content>
+                                <p>Matkustajaverotuksesta on muutoin soveltuvin osin voimassa, mitä liikevaihtoverolaissa säädetään. Matkustajaveron kantoon,perimiseen ja palauttamiseen sovelletaan kuitenkin veronkantolainsäännöksiä, ellei tässä laissa tai sen nojalla ole toisin säädetty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_16">
+                        <num>16 §</num>
+                        <heading>Rangaistussäännös</heading>
+                        <subsection eId="chp_5__sec_16__subsec_1">
+                            <content>
+                                <p>Matkustajaveron lainvastaisesta välttämisestä ja sen yrittämisestä säädetään rangaistus rikoslain 29 luvun 1-3 §:ssä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_17">
+                        <num>17 §</num>
+                        <heading>Tarkemmat säännökset</heading>
+                        <subsection eId="chp_5__sec_17__subsec_1">
+                            <content>
+                                <p>Tarkemmat säännökset tämän lain täytäntöönpanosta annetaan asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading>Voimaantulo</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 15 päivänä tammikuuta 1992. Tätä lakia ei sovelleta, jos tässä laissa tarkoitettu matka alkaa vuoden 1992 jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2">
+                        <content>
+                            <p>Matkustajaveroa on suoritettava matkustajasta, jolle verovelvollinen myy, luovuttaa, välittää tai tilaa ulkomailta matkalipun lain voimaantulopäivänä tai sen jälkeen. Matkustajaveroa on suoritettava myös niistä matkustajista, joille verovelvollinen on myynyt, luovuttanut, välittänyt tai tilannut ulkomailta matkalipun ennen lain voimaantuloa, jos matkalippu on lain voimaan tullessa osittain tai kokonaan maksamatta. Matkustajaveroa ei ole kuitenkaan suoritettava, jos matkasta on maksamatta vain se osuus, jonka perimiseen matkanjärjestäjällä on yleisten seuramatkaehtojen mukaan oikeus markan ulkoisen arvon alentamista koskevan valtioneuvoston päätöksen vuoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Hallituksen esitys 158/91</p>
+                        <p>Valtiovarainvaliok. miet. 62 js 62a/91</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

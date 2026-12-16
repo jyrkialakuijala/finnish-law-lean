@@ -1,0 +1,200 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1962/622/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1962/622"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1962/622/ajantasa"/>
+                    <FRBRdate date="1962-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="622"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1962/622/fin@20010893/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1962/622/fin@20010893"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1962/622/ajantasa/2001-10-26/fin"/>
+                    <FRBRdate date="1962-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="2001-10-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20010893"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1962/622/fin@20010893/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1962/622/fin@20010893.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1962/622/ajantasa/2001-10-26/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Osamaksukauppa" value="/akn/ontology/concept/statute-keyword.2940"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1962</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:noteEditorial>nimike muutettu L:lla 92/1966</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/893">893/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-01-01">1.1.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1964/702">702/1964</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1974/1084">1084/1974</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1966/92">92/1966</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1970/118">118/1970</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1965/224">224/1965</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>622/1962</docNumber>
+                <docTitle>Laki luottoehdoista osamaksukaupassa</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu L:lla 
+                <ref href="/akn/fi/act/statute/1966/92">92/1966</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1v19741084" finlex:originalVersion="@19741084" finlex:originalVersionLabel="31.12.1974/1084">
+                        <content>
+                            <p>
+                                Milloin osamaksukaupan laajuus saattaa muodostua rahan arvon tai maan ulkomaisen maksuvalmiuden turvaamisen kannalta liialliseksi, valtioneuvosto voi asetuskokoelmassa julkaistavalla päätöksellä määrätä, että myytäessä tiettyjä tai tietynlaisia tavaroita osamaksukaupasta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1966/91#sec_1">(91/66) 1 §:ssä</ref>
+                                 tarkoitetuilla ehdoilla myydyn esineen käteishinnasta on ennen esineen luovuttamista ostajalle suoritettava vähintään määräosa ja että kauppahinta kokonaisuudessaan on maksettava tietyn ajan kuluessa säännöllisin väliajoin ja pääasiassa yhtä suurina erinä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa mainitun päätöksen antamisesta, muuttamisesta ja harkintaan perustuvasta kumoamisesta on, jollei Suomen Pankin johtokunta ole tehnyt esitystä asiasta, hankittava sanotun johtokunnan lausunto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3v19660092" finlex:originalVersion="@19660092" finlex:originalVersionLabel="18.2.1966/92">
+                        <content>
+                            <p>Valtioneuvostolla ei kuitenkaan ole 1 momentissa säädettyä oikeutta määrätä luottoehdoista osamaksukaupassa tiettyjen tai tietynlaisten tavaroiden niiden myyjien osalta, jotka sitoutuvat määrätyn ajan noudattamaan kauppa- ja teollisuusministeriön Suomen pankin johtokuntaa kuultuaan valtioneuvoston suostumuksella mainituksi ajaksi hyväksymiä sanotussa momentissa tarkoitettuja luottoehtoja sinä aikana, jonka tuo sitoumus on voimassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Ennen 1 §:n 1 momentissa tarkoitetun valtioneuvoston päätöksen antamista tai sen muuttamista kauppa- ja teollisuusministeriön tulee neuvotella asiasta kysymyksessä olevien tavaroiden myyjiä edustavan yhteisön tai, mikäli sellaista yhteisöä ei ole, tavaroiden huomattavimpien myyjien kanssa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v19660092" finlex:originalVersion="@19660092" finlex:originalVersionLabel="18.2.1966/92">
+                    <num>3 §</num>
+                    <subsection eId="sec_3v19660092__subsec_1v19660092">
+                        <content>
+                            <p>Osamaksukaupassa, jossa ei ole noudatettu 1 §:n nojalla annetun päätöksen määräyksiä, on sopimukseen sisältyvä ehto myydyn esineen omistusoikeuden pidättämisestä myyjälle tai myyjän oikeuttamisesta ottamaan esine takaisin mitätön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v19660092" finlex:originalVersion="@19660092" finlex:originalVersionLabel="18.2.1966/92">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v19660092__subsec_1v19660092">
+                        <content>
+                            <p>Edellä 1 §:ssä tarkoitettujen tavaroiden myyjä on velvollinen vaadittaessa antamaan kauppa- ja teollisuusministeriölle tai sen määräämälle virkamiehelle tämän lain täytäntöönpanon valvontaa varten tarpeelliset tiedot harjoittamastaan osamaksukaupasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4av19700118" finlex:originalVersion="@19700118" finlex:originalVersionLabel="13.2.1970/118">
+                    <num>4 a §</num>
+                    <subsection eId="sec_4av19700118__subsec_1v19700118">
+                        <content>
+                            <p>Myyjä, joka ei ole noudattanut 1 §:n nojalla annetun päätöksen määräyksiä tai on laiminlyönyt toimittaa 4 §:n nojalla vaadittuja tietoja, tuomittakoon sakkoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4av19700118__subsec_2v20010893" finlex:originalVersion="@20010893" finlex:originalVersionLabel="26.10.2001/893">
+                        <content>
+                            <p>
+                                <i>
+                                    2 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20010893">26.10.2001/893</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tarkempia määräyksiä tämän lain täytäntöönpanosta ja soveltamisesta antaa tarvittaessa valtioneuvosto.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19660092" name="entryIntoForce">
+                    <heading>18.2.1966/92:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 1966.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19700118" name="entryIntoForce">
+                    <heading>13.2.1970/118:</heading>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19741084" name="entryIntoForce">
+                    <heading>31.12.1974/1084:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1975.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20010893" name="entryIntoForce">
+                    <heading>26.10.2001/893:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2000/80">HE 80/2000</ref>, LaVM 14/2001, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+94/2001">EV 94/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

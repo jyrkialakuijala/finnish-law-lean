@@ -1,0 +1,622 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/970/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/970"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/970/ajantasa"/>
+                    <FRBRdate date="1996-12-05" name="dateIssued"/>
+                    <FRBRdate date="1996-12-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="970"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/970/fin@20180488/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/970/fin@20180488"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/970/ajantasa/2018-06-20/fin"/>
+                    <FRBRdate date="1996-12-05" name="dateIssued"/>
+                    <FRBRdate date="2018-06-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20180488"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/970/fin@20180488/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/970/fin@20180488.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/970/ajantasa/2018-06-20/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1996-12-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kiinteistörekisteri" value="/akn/ontology/concept/statute-keyword.2018"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1996</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1997-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1985/481">481/1985</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/873">873/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2000-01-01">1.1.2000</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2014/62">62/2014</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-02-01">1.2.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2000/763">763/2000</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2001-05-01">1.5.2001</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/488">488/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2018-08-01">1.8.2018</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6,8 ja 10 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/1149">1149/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2000-01-01">1.1.2000</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/276">276/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2001-05-01">1.5.2001</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää ja 4 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1985/392">392/1985</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>970/1996</docNumber>
+                <docTitle>Kiinteistörekisteriasetus</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministerin esittelystä säädetään 16 päivänä joulukuuta 1985 annetun kiinteistörekisterilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1985/392">(392/1985)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20140062__headingv20140062">Kiinteistötunnus</heading>
+                    <subsection eId="sec_1v20140062__subsec_1v20140062">
+                        <content>
+                            <p>Kiinteistötunnus muodostuu neliosaisesta numerosarjasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>2 §</num>
+                    <content>
+                        <p>
+                            2 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20140062">30.1.2014/62</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_3v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>3 §</num>
+                    <content>
+                        <p>
+                            3 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20140062">30.1.2014/62</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_4v20010276" finlex:originalVersion="@20010276" finlex:originalVersionLabel="22.3.2001/276">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20010276__headingv20010276">Kiinteistötunnuksen muuttuminen</heading>
+                    <subsection eId="sec_4v20010276__subsec_1v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                        <content>
+                            <p>Kiinteistötoimituksessa tai yhdistämällä muodostetuille kiinteistöille ja muille rekisteriyksiköille annetaan uusi kiinteistötunnus, jollei tämän pykälän 2–5 momentista muuta johdu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20010276__subsec_2v20010276">
+                        <content>
+                            <p>Muussa kuin tontin tai yleisen alueen muodostamista tarkoittavassa lohkomisessa emäkiinteistön tunnus annetaan kantakiinteistölle. Kun määräala siirretään lohkomalla muuhun kiinteistöön kuin tilaan tai tonttiin, saajakiinteistön ja siihen siirretyn määräalan muodostamalle kiinteistölle annetaan saajakiinteistön tunnus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20010276__subsec_3v20010276">
+                        <content>
+                            <p>Tontin tai yleisen alueen muodostamista tarkoittavassa lohkomisessa jäljelle jäävän muodostajakiinteistön tunnus säilyy muuttumattomana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20010276__subsec_4v20010276">
+                        <content>
+                            <p>Kun kiinteistön osuus yhteiseen alueeseen tai osa sanotusta osuudesta muodostetaan tilaksi tai siirretään kiinteistöön, luovuttavan ja vastaanottavan kiinteistön tunnusta ei muuteta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20010276__subsec_5v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                        <content>
+                            <p>Kun yleiseen alueeseen, valtion metsämaahan, suojelualueeseen tai lunastusyksikköön yhdistetään kiinteistö, muodostettavalle kiinteistölle annetaan vastaanottavan kiinteistön tunnus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20140062__headingv20140062">Kuntajako</heading>
+                    <subsection eId="sec_5v20140062__subsec_1v20140062">
+                        <content>
+                            <p>Kiinteistöön tai muuhun rekisteriyksikköön saa kuulua vain yhden kunnan alueella sijaitsevia tiluksia. Yhteinen alue voi kuitenkin muodostua eri kuntiin kuuluvista rekisteriyksiköistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5v20140062__subsec_2v20140062">
+                        <content>
+                            <p>Kun tila on muodostettu osuuksista sellaiseen yhteiseen alueeseen, joka kuuluu eri kunnissa oleville kiinteistöille, muodostettu tila on merkittävä siihen kuntaan, jossa yhteinen alue tai pääosa siitä on.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5av20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>5 a §</num>
+                    <heading eId="sec_5av20140062__headingv20140062">Kiinteistörekisteristä huolehtiminen eräissä tapauksissa</heading>
+                    <subsection eId="sec_5av20140062__subsec_1v20140062">
+                        <content>
+                            <p>Maanmittauslaitos pitää kiinteistörekisteriä myös sellaisista rekisteriyksiköistä, joiden alueesta osa sijaitsee asemakaava-alueella, jolla kunta on kiinteistörekisterinpitäjänä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5av20140062__subsec_2v20140062">
+                        <content>
+                            <p>Jos rekisteriyksikön alueesta vain vähäinen osa sijaitsee asemakaava-alueen ulkopuolella, Maanmittauslaitos ja kunta voivat sopia, että kunta pitää kiinteistörekisteriä myös tästä rekisteriyksiköstä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20180488" finlex:originalVersion="@20180488" finlex:originalVersionLabel="20.6.2018/488">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20180488__headingv20180488">Kiinteistörekisteriin merkittävät tiedot</heading>
+                    <subsection eId="sec_6v20180488__subsec_1v20180488">
+                        <intro eId="sec_6v20180488__subsec_1v20180488__introv20180488">
+                            <p>
+                                Kiinteistörekisterilain 
+                                <ref href="/akn/fi/act/statute-consolidated/1985/392#sec_7">(392/1985) 7 §:ssä</ref>
+                                 tarkoitettujen tietojen lisäksi kiinteistörekisteriin merkitään kiinteistönmuodostamisviranomaisten ja kuntien tielautakuntien tuottamina kutakin rekisteriyksikköä koskevina tietoina:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_1v20180488">
+                            <num>1)</num>
+                            <content>
+                                <p>entinen kiinteistötunnus tai niiden rekisteriyksiköiden kiinteistötunnukset, joista kiinteistö on muodostettu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_2v20180488">
+                            <num>2)</num>
+                            <content>
+                                <p>niiden määräalojen tunnukset, joista rekisteriyksikkö on kokonaan tai osaksi muodostunut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_3v20180488">
+                            <num>3)</num>
+                            <content>
+                                <p>niiden yhteisalueosuuksien määräalatunnukset, joista tila on muodostunut tai jotka on kiinteistöön siirretty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_4v20180488">
+                            <num>4)</num>
+                            <content>
+                                <p>rekisteriyksiköstä luovutetut tai muulla saannolla saadut määräalat ja yhteisalue-osuudet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_5v20180488">
+                            <num>5)</num>
+                            <content>
+                                <p>rekisteriyksikön muodostamista tai muuttamista tarkoittava taikka muu vastaava yksikköä koskeva toimenpide;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_6v20180488">
+                            <num>6)</num>
+                            <content>
+                                <p>rekisteriyksikön toimitusmerkki, jos yksiköllä on kiinteistötoimituksessa ollut yksikkötunnuksesta poikkeava toimitusmerkki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_7v20180488">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    kiinteistönmuodostamislain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/554#sec_21">(554/1995) 21 §:n</ref>
+                                     2 momentissa tarkoitettu merkintä kantakiinteistöstä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_8v20180488">
+                            <num>8)</num>
+                            <content>
+                                <p>erityiset etuudet sekä osuudet yhteisiin erityisiin etuuksiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_9v20180488">
+                            <num>9)</num>
+                            <content>
+                                <p>niiden yhteisten alueiden kiinteistötunnukset, joihin kiinteistöllä on osuus, samoin kuin osuuden suuruus, jos osuus ja sen suuruus on kiinteistötoimituksessa lainvoimaisesti ratkaistu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_10v20180488">
+                            <num>10)</num>
+                            <content>
+                                <p>yhteisen alueen osakaskiinteistöt ja niiden osuuksien suuruudet, jos asia on kiinteistötoimituksessa lainvoimaisesti ratkaistu tai jos osuuksien rekisteröinti on tarpeen väliaikaisen osakasluettelon ylläpitämisen vuoksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_11v20180488">
+                            <num>11)</num>
+                            <content>
+                                <p>rekisteriyksikön kokonaispinta-ala lukuun ottamatta kolmiulotteista kiinteistöä, jonka osalta merkitään maanpintaan projisoitu pinta-ala, sekä tonttia, yleistä aluetta ja kolmiulotteista kiinteistöä lukuun ottamatta yksikön maa- ja vesipinta-alat erikseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_12v20180488">
+                            <num>12)</num>
+                            <content>
+                                <p>rasitteisiin rinnastettavat kiinteistötoimitukseen verrattavassa toimituksessa perustetut käyttöoikeudet ja -rajoitukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_13v20180488">
+                            <num>13)</num>
+                            <content>
+                                <p>rasitteiden sekä 12 kohdassa tarkoitettujen oikeuksien ja rajoitusten voimassaoloaika, jolleivät ne ole pysyviä, sekä tarpeen mukaan muita tietoja rasitteista, oikeuksista ja rajoituksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_14v20180488">
+                            <num>14)</num>
+                            <content>
+                                <p>
+                                    alueet, joiden rajat on kalastuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/379">(379/2015)</ref>
+                                     69 tai 126 §:n mukaisesti määrätty;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_15v20180488">
+                            <num>15)</num>
+                            <content>
+                                <p>kolmiulotteisen kiinteistön asema suhteessa kiinteistöön, josta se on muodostettu (peruskiinteistö), ylin ja alin korkeusasema valtakunnallisessa N2000-korkeusjärjestelmässä sekä välittömästi ylä- ja alapuolella olevat rekisteriyksiköt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6v20180488__subsec_1v20180488__para_16v20180488">
+                            <num>16)</num>
+                            <content>
+                                <p>muita kuin 1–15 kohdassa tarkoitettuja kiinteistönmuodostamisviranomaisen tuottamia tietoja sen mukaan kuin muualla lainsäädännössä säädetään.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6v20180488__subsec_2v20180488">
+                        <content>
+                            <p>Jos 1 momentin 9 kohdassa tarkoitetun osuuden suuruutta ei ole lainvoimaisesti ratkaistu, kiinteistörekisteriin merkitään, kuinka suuri osuus kiinteistöllä on sen emäkiinteistön tai muodostajakiinteistön osuuteen yhteisestä alueesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20180488__subsec_3v20180488">
+                        <content>
+                            <p>Yksityiset tiet, joiden asioiden hoitamista varten on perustettu tiekunta, merkitään kiinteistötietojärjestelmään käyttöoikeusyksikköinä. Muut rasitealueet ja 1 momentin 12 kohdassa tarkoitetut käyttöoikeuden alaiset alueet voidaan merkitä kiinteistörekisteriin käyttöoikeusyksikköinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v19990873" finlex:originalVersion="@19990873" finlex:originalVersionLabel="27.8.1999/873">
+                    <num>7 §</num>
+                    <heading eId="sec_7v19990873__headingv19990873">Muut kiinteistörekisteriin merkittävät tiedot</heading>
+                    <subsection eId="sec_7v19990873__subsec_1v19990873">
+                        <intro eId="sec_7v19990873__subsec_1v19990873__introv19990873">
+                            <p>Kiinteistörekisteriin merkitään 6 §:ssä mainittujen tietojen lisäksi rekisteriyksikköä koskevina tietoina:</p>
+                        </intro>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_1v19990873">
+                            <num>1)</num>
+                            <content>
+                                <p>yksikön tai sen osan sijaitseminen voimassa olevan oikeusvaikutteisen yleiskaavan alueella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_2v19990873">
+                            <num>2)</num>
+                            <content>
+                                <p>yksikön tai sen osan sijaitseminen voimassa olevan asemakaavan alueella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_3v19990873">
+                            <num>3)</num>
+                            <content>
+                                <p>tontin ja yleisen alueen osalta asemakaavan mukainen käyttötarkoitus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_4v19990873">
+                            <num>4)</num>
+                            <content>
+                                <p>asemakaavan mukaisen muun kuin 3 kohdassa mainitun kiinteistön osalta sen kaavassa määrätty käyttötarkoitus kiinteistön muodostamisajankohtana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_5v19990873">
+                            <num>5)</num>
+                            <content>
+                                <p>yksikön tai sen osan sijaitseminen alueella, jolla on maankäyttö- ja rakennuslain 53 §:n mukainen rakennuskielto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_6v19990873">
+                            <num>6)</num>
+                            <content>
+                                <p>tonttia koskeva erillinen tonttijako; sekä </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7v19990873__subsec_1v19990873__para_7v19990873">
+                            <num>7)</num>
+                            <content>
+                                <p>muita tietoja sen mukaan kuin muualla laissa tai sen nojalla merkittäväksi säädetään.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20180488" finlex:originalVersion="@20180488" finlex:originalVersionLabel="20.6.2018/488">
+                    <num>8 §</num>
+                    <heading eId="sec_8v20180488__headingv20180488">Määräalan, yhteisalueosuuden ja käyttöoikeusyksikön rekisteröinti</heading>
+                    <subsection eId="sec_8v20180488__subsec_1v20180488">
+                        <content>
+                            <p>Kiinteistörekisterin pitäjä antaa kullekin määräalalle tai kiinteistöstä luovutetulle yhteisalueosuudelle taikka luovutetulle yhteiselle alueelle määräalatunnuksen. Jos samalla saannolla on saatu määräaloja useasta rekisteriyksiköstä, annetaan kullekin oma tunnus. Milloin luovutettua määräalaa seuraa osuus yhteisiin alueisiin, vain määräalalle annetaan tunnus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20180488__subsec_2v20180488">
+                        <content>
+                            <p>Määräalatunnus muodostuu rekisteröintiajankohdan mukaan sen rekisteriyksikön kiinteistötunnuksesta, johon määräala tai yhteisalueosuus kuuluu, lisättynä tyyppikirjaimella M ja yksilöivällä numerolla. Jos sen rekisteriyksikön, johon määräala kuuluu tai josta yhteisalueosuus on luovutettu, kiinteistötunnus muuttuu, määräalatunnusta ei muuteta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20180488__subsec_3v20180488">
+                        <intro eId="sec_8v20180488__subsec_3v20180488__introv20180488">
+                            <p>Määräalaa koskevina tietoina kiinteistörekisteriin merkitään:</p>
+                        </intro>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_1v20180488">
+                            <num>1)</num>
+                            <content>
+                                <p>määräalatunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_2v20180488">
+                            <num>2)</num>
+                            <content>
+                                <p>määräalan rekisteröintipäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_3v20180488">
+                            <num>3)</num>
+                            <content>
+                                <p>sen rekisteriyksikön tai määräalan, josta määräala on ensimmäisen kerran luovutettu, luovutuksen aikaisen omistajan nimi ja henkilötunnus tai liike- ja yhteisötunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_4v20180488">
+                            <num>4)</num>
+                            <content>
+                                <p>määräalan ensimmäisen omistajan nimi ja henkilötunnus tai liike- ja yhteisötunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_5v20180488">
+                            <num>5)</num>
+                            <content>
+                                <p>saannon päivämäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_6v20180488">
+                            <num>6)</num>
+                            <content>
+                                <p>määräalan lakkaaminen ja sen peruste sekä lakkaamispäivämäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_7v20180488">
+                            <num>7)</num>
+                            <content>
+                                <p>määräalasta muodostettujen rekisteriyksiköiden ja edelleen luovutettujen määräalojen tunnukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_8v20180488">
+                            <num>8)</num>
+                            <content>
+                                <p>sen rekisteriyksikön tunnus, jolla määräala sijaitsee;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8v20180488__subsec_3v20180488__para_9v20180488">
+                            <num>9)</num>
+                            <content>
+                                <p>kolmiulotteisen määräalan asema suhteessa peruskiinteistöön.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8v20180488__subsec_4v20180488">
+                        <content>
+                            <p>Kiinteistöstä luovutettua yhteisalueosuutta koskevina tietoina kiinteistörekisteriin merkitään 3 momentissa tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8v20180488__subsec_5v20180488">
+                        <content>
+                            <p>Kiinteistörekisterin pitäjä antaa käyttöoikeusyksikölle neliosaisen käyttöoikeusyksikkötunnuksen. Tunnus muodostuu kolminumeroisesta Maanmittauslaitoksen antamasta ryhmänumerosta, nelinumeroisesta tunnuksen antamisen vuosiluvusta, tyyppikirjaimesta K ja enintään kuusinumeroisesta käyttöoikeusyksikön numerosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Lakanneen rekisteriyksikön tiedot</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Lakanneesta rekisteriyksiköstä on kiinteistörekisterissä säilytettävä sitä koskevat kiinteistörekisterilain 7 §:n 1 momentissa mainitut tiedot ja yksikön rekisteröimisajankohta, laatu, osuus yhteiseen alueeseen ja edellä 6 §:n 1 momentin 1–13 kohdassa sekä 7 §:n 7 kohdassa ja 8 §:ssä mainitut tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Lakanneen rekisteriyksikön kohdalle on tehtävä merkintä lakkaamisen perusteesta ja ajankohdasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20180488" finlex:originalVersion="@20180488" finlex:originalVersionLabel="20.6.2018/488">
+                    <num>10 §</num>
+                    <heading eId="sec_10v20180488__headingv20180488">Kiinteistörekisterikarttaan merkittävät tiedot</heading>
+                    <subsection eId="sec_10v20180488__subsec_1v20180488">
+                        <content>
+                            <p>Kiinteistörekisterilain 14 §:ssä tarkoitettuun kiinteistörekisterikarttaan on merkittävä voimassa olevien rekisteriyksiköiden rajat ja yksiköiden tunnistamiseksi tarvittavat tiedot. Karttaan merkitään myös kiinteistörekisteriin merkityn määräalan määräalatunnus ja sijainti saantokirjan mukaan. Lisäksi karttaan merkitään kiinteistörekisteriin merkityt rasitteet sekä käyttöoikeudet ja -rajoitukset samoin kuin tämän asetuksen 7 §:n 1, 2 ja 5 kohdassa tarkoitettujen alueiden rajat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20180488__subsec_2v20180488">
+                        <content>
+                            <p>Kolmiulotteisesta kiinteistöstä kiinteistörekisterikarttaan merkitään rekisteriyksikön tunnus ja maanpintaan projisoitu alue sekä lisätään kolmiulotteisen mallin kiinteistöstä sisältävä liitetiedosto. Kolmiulotteisten määräalojen osalta kiinteistörekisterikarttaan merkitään määräalan tunnus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>11 §</num>
+                    <content>
+                        <p>
+                            11 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20140062">30.1.2014/62</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_11av19990873" finlex:originalVersion="@19990873" finlex:originalVersionLabel="27.8.1999/873">
+                    <num>11 a §</num>
+                    <heading eId="sec_11av19990873__headingv19990873">Kiinteistörekisterin pitoon liittyvät ilmoitukset</heading>
+                    <subsection eId="sec_11av19990873__subsec_1v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                        <content>
+                            <p>Jos kunta tekee kiinteistörekisterin pitämistä koskevan päätöksen, kunnan on ilmoitettava siitä Maanmittauslaitokselle ja kunnan kiinteistörekisterin pitäjälle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11av19990873__subsec_2v19990873">
+                        <content>
+                            <p>Viranomaisen päätöksestä, joka saa aikaan muutoksen kiinteistörekisteriin merkittävään tietoon, viranomaisen on ilmoitettava asianomaiselle kiinteistörekisterin pitäjälle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12v20140062" finlex:originalVersion="@20140062" finlex:originalVersionLabel="30.1.2014/62">
+                    <num>12 §</num>
+                    <content>
+                        <p>
+                            12 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20140062">30.1.2014/62</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_13" finlex:entryIntoForce="true" finlex:vsId="970/1996">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Voimaantulosäännös</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 1997.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan 14 päivänä kesäkuuta 1985 annettu kiinteistörekisteriasetus 
+                                <ref href="/akn/fi/act/statute/1985/481">(481/1985)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="970/1996">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Siirtymäsäännökset</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämän asetuksen 10 §:n säännöstä rasitteista sovelletaan asetuksen voimaantulon jälkeen kiinteistörekisteriin merkittyihin rasitteisiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Kiinteistörekisterissä tulee säilyttää asetuksen voimaan tullessa olleet tiedot osaluvusta ja manttaalista. Lisäksi kiinteistörekisteriin merkitään asetuksen voimaantulon jälkeen rekisteröidyn tilan osaluku ja manttaali, jos ne on kiinteistötoimituksessa ennen asetuksen voimaantuloa määrätty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_3">
+                        <content>
+                            <p>Tietoa siitä, että tila on tämän asetuksen voimaan tullessa ollut kruunuluontoinen, ei saa poistaa kiinteistörekisteristä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_4">
+                        <content>
+                            <p>Muut kuin 2 ja 3 momentissa tarkoitetut aikaisemmin voimassa olleen lainsäädännön perusteella kiinteistörekisteriin merkityt tiedot, joita tämän asetuksen voimaantulon jälkeen ei merkitä kiinteistörekisteriin, voidaan poistaa kiinteistörekisteristä sen mukaan kuin maanmittauslaitoksen keskushallinto määrää. Lisäksi kiinteistörekisteristä voidaan poistaa tiedot, jotka koskevat ennen tämän asetuksen voimaantuloa lakanneita määräaloja sekä tällaisista määräaloista muodostettujen kiinteistöjen osalta tieto siitä, mistä määräalasta kiinteistö on muodostettu.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19990873" name="entryIntoForce">
+                    <heading>27.8.1999/873:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2000.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19991149" name="entryIntoForce">
+                    <heading>9.12.1999/1149:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2000.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20000763" name="entryIntoForce">
+                    <heading>24.8.2000/763:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2001.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa lopetettuihin toimituksiin sovelletaan tämän asetuksen voimaan tullessa voimassa olleita kiinteistötunnusta koskevia säännöksiä.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20010276" name="entryIntoForce">
+                    <heading>22.3.2001/276:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2001.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20140062" name="entryIntoForce">
+                    <heading>30.1.2014/62:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä helmikuuta 2014.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20180488" name="entryIntoForce">
+                    <heading>20.6.2018/488:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2018.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,537 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/618/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/618"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/618/ajantasa"/>
+                    <FRBRdate date="2004-07-01" name="dateIssued"/>
+                    <FRBRdate date="2004-07-07" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="618"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/618/fin@20101203/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/618/fin@20101203"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/618/ajantasa/2010-12-21/fin"/>
+                    <FRBRdate date="2004-07-01" name="dateIssued"/>
+                    <FRBRdate date="2010-12-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20101203"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2004/618/fin@20101203/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2004/618/fin@20101203.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2004/618/ajantasa/2010-12-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2004-07-07" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2004</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2004-08-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/658">658/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/750">750/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/566">566/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2010/1203">1203/2010</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2011-01-01">1.1.2011</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>618/2004</docNumber>
+                <docTitle>Valtioneuvoston asetus Valtion taidemuseosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty opetusministeriön esittelystä, säädetään Valtion taidemuseosta 16 päivänä kesäkuuta 2000 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2000/566#sec_1">(566/2000) 1, 2 ja 8 §:n</ref>
+                     sekä 19 päivänä elokuuta 1994 annetun valtion virkamieslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/750#sec_8">(750/1994) 8 §:n</ref>
+                     2 momentin nojalla, sellaisina kuin niistä ovat edellisen lain 2 § laissa 504/2004 ja jälkimmäisen lain 8 §:n 2 momentti laissa 281/2000:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Tehtävät ja organisaatio</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Sen lisäksi, mitä Valtion taidemuseosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/566#sec_1">(566/2000) 1 §:ssä</ref>
+                                 säädetään, taidemuseon tulee:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vastata kokoelmien ja tietovarantojen kartuttamisesta, dokumentoinnista, hoidosta ja konservoinnista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>järjestää koti- ja ulkomaisen taiteen näyttelyitä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>perehdyttää yleisöä kuvataiteeseen ja lisätä sen tuntemusta taidekasvatuksen avulla; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>järjestää taiteiden välistä ohjelmistoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>harjoittaa julkaisutoimintaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toimia maan taidemuseoalan kehittämiseksi yhteistyössä muiden taidemuseoiden kanssa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>harjoittaa kuvataiteen tutkimusta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>seurata alan kehitystä, tehdä aloitteita ja esityksiä Suomen kuvataiteen edistämiseksi sekä antaa lausuntoja kuvataiteeseen liittyvistä kysymyksistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>ylläpitää ja kehittää taidemuseoalan ja kuvataiteen kansainvälisiä suhteita;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>antaa muille viranomaisille sekä mahdollisuuksien mukaan yhteisöille ja yksityisille henkilöille asiantuntija-apua toimialaansa kuuluvissa asioissa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>huolehtia muista taidemuseolle säädetyistä tai määrätyistä tehtävistä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20101203" finlex:originalVersion="@20101203" finlex:originalVersionLabel="21.12.2010/1203">
+                        <content>
+                            <p>Valtion taidemuseo huolehtii sen yhteydessä olevan valtion taideteostoimikunnan hallinnosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L Valtion taidemuseosta 
+                            <ref href="/akn/fi/act/statute-consolidated/2000/566">566/2000</ref>
+                             on kumottu L:lla Kansallisgalleriasta 
+                            <ref href="/akn/fi/act/statute-consolidated/2013/889">889/2013</ref>, joka on voimassa 1.1.2014 alkaen.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Valtion taidemuseossa on viraston toimintaa tukeva neuvottelukunta, joka käsittelee taidemuseon toiminnan kehittämissuuntia ja toimintalinjoja, tekee niitä koskevia aloitteita ja edistää taidemuseon yhteistyötä eri sidosryhmien kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnan asettaa opetusministeriö Valtion taidemuseon esityksestä. Neuvottelukunnan jäsenistä ainakin yhden tulee edustaa taidemuseon henkilöstöä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Opetusministeriö vahvistaa neuvottelukunnan jäsenten palkkiot.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Valtion taidemuseolla on johtoryhmä, joka käsittelee työjärjestyksessä määrätyt asiat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Sen lisäksi, mitä Valtion taidemuseosta annetun lain 1 §:ssä säädetään, taidemuseossa on hallinto- ja palveluyksikkö. Muista toimintayksiköistä määrätään työjärjestyksessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Henkilöstö ja sen tehtävät</crossHeading>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Valtion taidemuseon päällikkönä on ylijohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Kunkin museon päällikkönä on museonjohtaja. Kuvataiteen keskusarkiston päällikkönä on keskusarkistonjohtaja. Hallinto- ja palveluyksikön päällikkönä on hallintojohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Lisäksi Valtion taidemuseossa on muuta virka- ja työsopimussuhteista henkilöstöä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ylijohtaja johtaa ja kehittää Valtion taidemuseon toimintaa sekä vastaa siitä, että taidemuseolle kuuluvat tehtävät hoidetaan tuloksellisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Museonjohtajan, keskusarkistonjohtajan ja hallintojohtajan tulee johtaa, kehittää ja valvoa toimintayksikkönsä toimintaa sekä huolehtia toimintayksikölle kuuluvien tehtävien jaosta ja niiden suorittamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Virkojen kelpoisuusvaatimukset</crossHeading>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Kelpoisuusvaatimuksena Valtion taidemuseon virkoihin on:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ylijohtajalla ylempi korkeakoulututkinto, perehtyneisyys taidemuseoalaan sekä käytännössä osoitettu johtamistaito ja johtamiskokemus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>museonjohtajalla ylempi korkeakoulututkinto, perehtyneisyys taidemuseoalaan ja käytännössä osoitettu johtamistaito;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>keskusarkistonjohtajalla ja hallintojohtajalla ylempi korkeakoulututkinto, perehtyneisyys viran tehtäväalaan ja käytännössä osoitettu johtamistaito;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>intendentillä ja erikoistutkijalla ylempi korkeakoulututkinto ja perehtyneisyys viran tehtäväalaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>muilla virkamiehillä viran edellyttämä koulutus.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Virkojen täyttäminen sekä virkavapaus ja sitä vastaava vapautus</crossHeading>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Ylijohtajan nimittää valtioneuvosto virkaa haettavaksi julistamatta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Museonjohtajan nimittää opetusministeriö. Keskusarkistonjohtajan ja hallintojohtajan nimittää ylijohtaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Muun virkamiehen tai työsopimussuhteessa olevan henkilön nimittää tai ottaa Valtion taidemuseo siten kuin tässä asetuksessa säädetään tai työjärjestyksessä määrätään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Ylijohtajan sijaisen määrää opetusministeriö Valtion taidemuseon esityksestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_5">
+                        <content>
+                            <p>Ylijohtajan, museonjohtajan ja keskusarkistonjohtajan virat voidaan täyttää toistaiseksi tai määräajaksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Virkavapauden ylijohtajalle myöntää opetusministeriö. Jos kysymys on enintään kuukauden kestävästä taikka lakiin tai virkaehtosopimukseen perustuvasta virkavapaudesta, sen myöntää kuitenkin ylijohtajalle hänen sijaisensa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Virkavapauden museonjohtajalle, keskusarkistonjohtajalle ja hallintojohtajalle myöntää ylijohtaja. Muissa tapauksissa virkavapauden myöntää työjärjestyksessä määrätty muu virkamies.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Nimittämisestä ylijohtajan määräaikaiseen virkasuhteeseen päättää opetusministeriö. Muissa tapauksissa nimittämisestä määräaikaiseen virkasuhteeseen päättää sama viranomainen, joka myöntää virkavapauden.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Asioiden käsittely ja ratkaiseminen</crossHeading>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Valtion taidemuseossa käsiteltävät asiat ratkaisee esittelystä ylijohtaja tai muu virkamies, jolle ratkaisuvalta on tässä asetuksessa tai työjärjestyksessä annettu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <intro eId="sec_12__subsec_1__intro">
+                            <p>Sen lisäksi, mitä Valtion taidemuseosta annetun lain 2 §:n 1 momentissa säädetään, ylijohtaja ratkaisee asiat, jotka koskevat:</p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Valtion taidemuseon yleisiä toimintalinjoja ja niihin rinnastettavia muita merkittäviä asioita sekä toiminta- ja taloussuunnitelmaa; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Valtion taidemuseon talousarvioehdotusta ja esitystä taidemuseon tulostavoitteiksi; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Valtion taidemuseon tilinpäätöksen hyväksymistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Valtion taidemuseon tulosjohtamista ja toimintayksiköiden tulostavoitteita sekä määrärahojen jakamista toimintayksiköille;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>Valtion taidemuseon virkamiesten nimittämistä ja irtisanomista sekä virkavapauden myöntämistä, jollei tässä asetuksessa tai työjärjestyksessä toisin säädetä tai määrätä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kulttuuriesineiden maastavientihakemuksia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>muita asioita, joita ei tällä asetuksella säädetä tai työjärjestyksellä määrätä museonjohtajan, keskusarkistonjohtajan, hallintojohtajan tai muun virkamiehen ratkaistaviksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Ylijohtaja voi, jos hän katsoo ratkaistavan asian periaatteellisen merkityksen tai muun erityisen syyn sitä edellyttävän, yksittäistapauksessa ottaa ratkaistavakseen sellaisenkin asian, joka muutoin olisi museonjohtajan, keskusarkistonjohtajan, hallintojohtajan tai muun virkamiehen ratkaistava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <subsection eId="sec_14__subsec_1">
+                        <intro eId="sec_14__subsec_1__intro">
+                            <p>Museonjohtaja, keskusarkistonjohtaja tai hallintojohtaja ratkaisee johtamassaan toimintayksikössä asiat, jotka koskevat:</p>
+                        </intro>
+                        <paragraph eId="sec_14__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimintayksikön toiminnan tulosjohtamista, esitystä toimintayksikön tulostavoitteiksi sekä toimintayksikölle kuuluvien määrärahojen käyttöä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toimintayksikköön kuuluvien virkamiesten nimittämistä ja irtisanomista sekä työsopimussuhteisen henkilöstön ottamista ja irtisanomista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toimintayksikköön kuuluvien 2 kohdassa tarkoitettujen virkamiesten ja työsopimussuhteisen henkilöstön virkavapauksia ja vastaavia vapautuksia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toimintayksikön toimialaan kuuluvia muita asioita, joita ei tässä asetuksessa tai työjärjestyksessä ole säädetty tai määrätty muun virkamiehen ratkaistaviksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <intro eId="sec_14__subsec_2__intro">
+                            <p>Lisäksi museonjohtaja ratkaisee Valtion taidemuseon yleisten toimintalinjojen mukaisesti asiat, jotka koskevat:</p>
+                        </intro>
+                        <paragraph eId="sec_14__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>museon kokoelmien kartuttamista, taideteosten lainaamista ja tallettamista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>museon näyttely- ja muuta ohjelmatoimintaa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_6">Erinäiset säännökset</crossHeading>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Valtion taidemuseo kantaa ja vastaa valtion puolesta sekä valvoo tuomioistuimessa ja muussa viranomaisessa valtion etua ja oikeutta kaikissa taidemuseon toimialaan kuuluvissa asioissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Hallintojohtajalla tai hänen määräämällään virkamiehellä on oikeus ilman eri valtuutusta joko itse tai valtuuttamansa asiamiehen välityksellä tuomioistuimissa ja muissa viranomaisissa sekä toimituksissa edustaa Valtion taidemuseota sekä valvoa sen etua ja oikeutta. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_3">
+                        <content>
+                            <p>Hallintojohtajalla on oikeus Valtion taidemuseon puolesta ottaa vastaan haasteen tiedoksianto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tarkemmat määräykset Valtion taidemuseon organisaatiosta, toimintayksiköiden ja henkilöstön tehtävistä, asioiden käsittelemisestä ja ratkaisemisesta sekä Valtion taidemuseon toiminnan muusta sisäisestä järjestelystä annetaan työjärjestyksessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Valtion taidemuseolla on turvasääntö, jonka hyväksyy ylijohtaja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_7" finlex:entryIntoForce="true" finlex:vsId="618/2004">Voimaantulo- ja siirtymäsäännökset</crossHeading>
+                <section eId="sec_17" finlex:entryIntoForce="true" finlex:vsId="618/2004">
+                    <num>17 §</num>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2004.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan Valtion taidemuseosta 29 päivänä kesäkuuta 2000 annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/658">(658/2000)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18" finlex:entryIntoForce="true" finlex:vsId="618/2004">
+                    <num>18 §</num>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa voimassa olleen asetuksen nojalla vahvistetun työjärjestyksen määräyksiä, jotka eivät ole vastoin tätä asetusta, sovelletaan siihen asti, kunnes tämän asetuksen mukainen työjärjestys tulee voimaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20101203" name="entryIntoForce">
+                    <heading>21.12.2010/1203:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

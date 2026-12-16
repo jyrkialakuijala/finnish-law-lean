@@ -1,0 +1,480 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/416/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/416"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/416/ajantasa"/>
+                    <FRBRdate date="2019-03-29" name="dateIssued"/>
+                    <FRBRdate date="2019-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="416"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/416/fin@20250483/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/416/fin@20250483"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/416/ajantasa/2025-06-27/fin"/>
+                    <FRBRdate date="2019-03-29" name="dateIssued"/>
+                    <FRBRdate date="2025-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250483"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/416/fin@20250483/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/416/fin@20250483.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/416/ajantasa/2025-06-27/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Energia" value="/akn/ontology/concept/statute-keyword.1345"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Energialähde" value="/akn/ontology/concept/statute-keyword.1349"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ilmansuojelu" value="/akn/ontology/concept/statute-keyword.1637"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kivihiili" value="/akn/ontology/concept/statute-keyword.5392"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Päästökauppa" value="/akn/ontology/concept/statute-keyword.5482"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2019-04-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/483">483/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 16 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>416/2019</docNumber>
+                <docTitle>Laki hiilen energiakäytön kieltämisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Lain soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tätä lakia sovelletaan voimalaitoksiin ja lämpölaitoksiin, joissa tuotetaan sähköä tai lämpöä kiinteillä, kaasumaisilla tai nestemäisillä polttoaineilla, ja mainituista toiminnoista aiheutuviin hiilidioksidipäästöihin sovelletaan päästökauppalakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/311">(311/2011)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Suhde muuhun lainsäädäntöön</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Tätä lakia ei sovelleta, kun valmiuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/1552#chp_2">(1552/2011) 2 luvun</ref>
+                                 nojalla viranomaisten poikkeusoloja koskevat toimivaltuudet ovat käytössä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Tätä lakia ei myöskään sovelleta voimalaitokseen, joka on hyväksytty sähköntuotannon ja -kulutuksen välistä tasapainoa varmistavasta tehoreservistä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2011/117">(117/2011)</ref>
+                                 tarkoitettuun tehoreservijärjestelmään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Euroopan parlamentin ja neuvoston direktiivissä 2003/87/EY tarkoitetusta kasvihuonekaasupäästöjen tarkkailusta ja raportoinnista annetussa komission asetuksessa (EU) N:o 601/2012 säädetään päästöselvityksestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Määritelmät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Tässä laissa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>kivihiilellä</i>
+                                     bitumista kivihiiltä, jonka tehollinen lämpöarvo on vähintään 24 megajoulea kilogrammalta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>antrasiitilla</i>
+                                     geologiselta iältään vanhinta ja pisimmälle kehittynyttä kivihiililaatua, jonka haihtuvien aineiden pitoisuus on alhainen ja tehollinen lämpöarvo noin 33 megajoulea kilogrammalta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>ruskohiilellä</i>
+                                     geologiselta iältään nuorta hiiltä, joka kivihiileen verrattuna on vähemmän hiiltynyttä, mutta sisältää enemmän vetyä, happea ja muita haihtuvia komponentteja, ja jonka tehollinen lämpöarvo on alle 24 megajoulea kilogrammalta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>hiilibriketillä</i>
+                                     kivihiilestä sidosainetta lisäämällä valmistettuja määrätyn kokoisia paloja;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>koksilla</i>
+                                     kivihiilestä kuivatislauksessa valmistettua polttoainetta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>puolikoksilla</i>
+                                     koksin valmistuksen välituotetta, jossa pääosa kivihiilen haihtuvista aineista on poistettu kuivatislauksessa, mutta koksautuvaa kivihiiltä ei ole muutettu lujaan kappalemuotoon;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>hiilellä</i>
+                                     kivihiiltä, antrasiittia, ruskohiiltä, hiilibrikettiä, koksia ja puolikoksia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>toiminnanharjoittajalla</i>
+                                     luonnollista henkilöä tai oikeushenkilöä, joka tosiasiallisesti määrää voimalaitoksen tai lämpölaitoksen toiminnasta.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Viranomaiset ja niiden tehtävät</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämän lain mukaisen toiminnan yleinen ohjaus, seuranta ja kehittäminen kuuluvat työ- ja elinkeinoministeriölle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Energiavirasto valvoo tämän lain noudattamista sekä hoitaa muut tässä laissa säädetyt tehtävät.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Hiilen energiakäytön kieltäminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Hiilen käyttäminen sähkön tai lämmön tuotannon polttoaineena on kielletty 1 päivästä toukokuuta 2029.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Sähkön ja lämmön tuotannon turvaaminen vakavassa häiriötilanteessa</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Jos valtioneuvosto toteaa maassa vallitsevan huoltovarmuuden turvaamisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1390#sec_1">(1390/1992) 1 §:ssä</ref>
+                                 tarkoitettu poikkeusoloihin verrattava vakava häiriö, joka vaarantaa sähkön tai lämmön tuotannon, voidaan valtioneuvoston asetuksella säätää oikeus poiketa hiilen energiakäyttöä koskevasta kiellosta (<i>käyttöönottoasetus</i>). Käyttöönottoasetus voidaan antaa määräajaksi, enintään kolmeksi kuukaudeksi.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Edellä 1 momentissa tarkoitetun vakavan häiriön jatkuessa valtioneuvoston asetuksella voidaan säätää hiilen energiakäyttöä koskevasta kiellosta poikkeamisen jatkamisesta (<i>jatkamisasetus</i>). Jatkamisasetus voidaan antaa määräajaksi, enintään kolmeksi kuukaudeksi kerrallaan.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun vakavan häiriön päättyessä voimassa oleva käyttöönottoasetus tai jatkamisasetus on kumottava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Lämmön toimitusvarmuuden turvaaminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Lämmön tuottaja voi hakea Energiavirastolta lupaa poiketa hiilen energiakäyttöä koskevasta kiellosta lämmön toimitusvarmuuden turvaamiseksi. Hakemuksessa tulee olla asian arvioimiseksi ja ratkaisemiseksi tarvittava selvitys.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Energiavirasto voi myöntää luvan, jos lämmön toimitusvarmuus uhkaa vaarantua epätavallisista ja ennalta-arvaamattomista olosuhteista johtuen, joihin lämmön tuottajan ei ole ollut mahdollista vaikuttaa ja joiden seurauksia lämmön tuottaja ei olisi voinut välttää kaikesta noudatetusta huolellisuudesta ja viipymättä vireille pannuista korjaavista toimenpiteistä huolimatta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Luvassa on oltava määräys enimmäismäärästä hiiltä, jonka polttoainekäyttö on hiilen energiakäyttöä koskevan kiellon estämättä sallittua. Kalenterivuoden aikana sallittu määrä saa vastata enintään 10:tä prosenttia lämmön tuottajan viiden edellisen kalenterivuoden perusteella lasketusta keskimääräisestä vuotuisesta polttoainekäytöstä. Luvassa on lisäksi annettava muut tarpeelliset määräykset muista, yleisen tai yksityisen edun kannalta välttämättömistä ja luvan edellytysten toteuttamiseen liittyvistä seikoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Tarkempia säännöksiä hakemuksen sisällöstä ja hakemukseen liitettävistä lupaharkinnan kannalta tarpeellisista selvityksistä voidaan antaa valtioneuvoston asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Lämmön toimitusvarmuuden turvaamiseen liittyvä koekäyttö</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Koneiden ja laitteiden toimivuuden varmistamiseksi 7 §:ssä tarkoitetuissa tilanteissa lämpölaitoksessa saa käyttää hiiltä polttoaineena enintään 100 tuntia kalenterivuoden aikana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tiedonsaantioikeus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Energiavirastolla on oikeus saada tämän lain säännösten noudattamisen valvontaa varten päästöselvitys ja muut tarpeelliset tiedot toiminnanharjoittajalta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Energiavirastolla on myös oikeus salassapitosäännösten estämättä saada toisilta viranomaisilta ja muilta julkista hallintotehtävää hoitavilta tämän lain säännösten noudattamisen valvontaa varten välttämättömiä tietoja toiminnanharjoittajaa koskevista seikoista, joilla on olennaista merkitystä toiminnanharjoittajan sähkön tai lämmön tuotannon polttoainekäytön arvioinnin kannalta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Salassa pidettävien tietojen luovuttaminen toiselle viranomaiselle</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Energiavirastolla on salassapitosäännösten estämättä oikeus luovuttaa tässä laissa tarkoitettuja tehtäviä hoidettaessa saatuja tietoja:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>syyttäjälle ja poliisille rikoksen ehkäisemiseksi ja selvittämiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Verohallinnolle verotuksen toimittamista ja valvontaa varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>työ- ja elinkeinoministeriölle energia- ja ilmastopoliittisten tavoitteiden valmistelua ja toimeenpanoa varten sekä toimitettavaksi edelleen toimivaltaiselle Euroopan unionin toimielimelle tai Euroopan unionin muulle elimelle, jos Euroopan unionin lainsäädännössä tai muussa Suomen jäsenyyteen Euroopan unionissa liittyvässä velvoitteessa sitä edellytetään.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Viranomaisen tarkastusoikeus</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>
+                                Energiavirastolla on oikeus päästä toiminnanharjoittajan hallinnassa oleviin tiloihin ja alueille, jos se on tässä laissa tarkoitetun valvonnan kannalta tarpeen, sekä tehdä siellä tarkastuksia ja ryhtyä muihin valvonnan edellyttämiin toimenpiteisiin. Tarkastuksessa on noudatettava, mitä hallintolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_39">(434/2003) 39 §:ssä</ref>
+                                 säädetään. Tarkastuksessa voi olla läsnä myös muun viranomaisen edustajia. Pysyväisluonteiseen asumiseen käytettyihin tiloihin tarkastuksia tai muita valvontatoimenpiteitä ei kuitenkaan saa ulottaa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Toiminnanharjoittajan tulee avustaa Energiavirastoa tarkastuksen suorittamisessa. Toiminnanharjoittajan on vaadittaessa esitettävä tarkastusta toimittavalle virkamiehelle ne asiakirjat ja tietojärjestelmässään olevat tallenteensa sekä järjestettävä pääsy laitteisiin ja laitteistoihin, joilla voi olla merkitystä tämän lain säännösten noudattamisen valvonnan kannalta. Tarkastusta toimittavalla virkamiehellä on oikeus ottaa maksutta jäljennöksiä tarkastettavista asiakirjoista ja tulosteita tietojärjestelmissä olevista tallenteista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Rikkomuksen tai laiminlyönnin oikaiseminen</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <intro eId="sec_12__subsec_1__intro">
+                            <p>Energiavirasto voi:</p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kieltää sitä, joka rikkoo tätä lakia taikka sen nojalla annettua säännöstä tai määräystä, jatkamasta tai toistamasta säännöksen tai määräyksen vastaista menettelyä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>määrätä sen, joka rikkoo tätä lakia taikka sen nojalla annettua säännöstä tai määräystä, täyttämään velvollisuutensa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Energiaviraston 1 momentin nojalla tekemää päätöstä on muutoksenhausta huolimatta noudatettava, jollei muutoksenhakutuomioistuin toisin määrää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>
+                                Energiavirasto voi tehostaa tämän lain nojalla antamaansa kieltoa tai määräystä uhkasakolla taikka teettämis- tai keskeyttämisuhalla. Uhkasakosta sekä teettämis- ja keskeyttämisuhasta säädetään uhkasakkolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1990/1113">(1113/1990)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Seuraamusmaksu</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Jos toiminnanharjoittaja käyttää hiiltä polttoaineena tämän lain vastaisesti, Energiaviraston on määrättävä toiminnanharjoittajalle seuraamusmaksu. Seuraamusmaksua määrätään toiminnanharjoittajan tämän lain vastaisesti käyttämän hiilen määrän perusteella. Seuraamusmaksun suuruus on 30 euroa gigajoulelta. Seuraamusmaksun määrääminen on toimitettava kolmen vuoden kuluessa siitä, kun Energiaviraston tietoon on tullut hiilen käyttö polttoaineena tämän lain vastaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Seuraamusmaksu määrätään 7 §:ssä tarkoitetusta lupahakemuksesta huolimatta. Jos Energiavirasto myöntää luvan poiketa hiilen energiakäyttöä koskevasta kiellosta lämmön toimitusvarmuuden turvaamiseksi, Energiavirasto voi samalla päättää, että osa 1 momentin mukaan määräytyvästä seuraamusmaksusta jätetään määräämättä, jos täysimääräinen seuraamusmaksu on kohtuuton olosuhteisiin nähden.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Muutoksenhaku</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>
+                                Energiaviraston tämän lain nojalla tekemään päätökseen saa hakea muutosta valittamalla markkinaoikeuteen siten kuin hallintolainkäyttölaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/586">(586/1996)</ref>
+                                 säädetään. Asian käsittelystä markkinaoikeudessa säädetään oikeudenkäynnistä markkinaoikeudessa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/100">(100/2013)</ref>. Markkinaoikeuden päätökseen haetaan muutosta valittamalla korkeimpaan hallinto-oikeuteen siten kuin hallintolainkäyttölaissa säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Markkinaoikeuden päätöstä on valituksesta huolimatta noudatettava, jollei korkein hallinto-oikeus toisin määrää. Energiavirastolla on oikeus hakea valittamalla muutosta markkinaoikeuden päätökseen, jolla se on kumonnut viraston antaman päätöksen tai muuttanut sitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Maksut</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>
+                                Tämän lain mukaisten Energiaviraston suoritteiden maksullisuuden ja suoritteista perittävien maksujen suuruuden yleisistä perusteista sekä maksujen muista perusteista säädetään valtion maksuperustelaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/150">(150/1992)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16v20250483" finlex:originalVersion="@20250483" finlex:originalVersionLabel="27.6.2025/483">
+                    <num>16 §</num>
+                    <heading eId="sec_16v20250483__headingv20250483">Seuraamusmaksun ja muiden maksujen periminen</heading>
+                    <subsection eId="sec_16v20250483__subsec_1v20250483">
+                        <content>
+                            <p>
+                                Tämän lain nojalla maksettavaksi määrätyn seuraamusmaksun täytäntöönpanosta säädetään sakon täytäntöönpanosta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2002/672">(672/2002)</ref>. Tämän lain mukaiset muut maksut ja kustannukset ovat suoraan ulosottokelpoisia. Niiden perimisestä säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/706">(706/2007)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17" finlex:entryIntoForce="true" finlex:vsId="416/2019">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Voimaantulo</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2019.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/200">HE 200/2018</ref>
+                        </p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/YmVL+41/2018">YmVL 41/2018</a>
+                        </p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PeVL+55/2018">PeVL 55/2018</a>
+                        </p>
+                        <p>TaVM 33/2018</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+275/2018">EV 275/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20250483" name="entryIntoForce">
+                    <heading>27.6.2025/483:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/5">HE 5/2025</ref>, LaVM 6/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+52/2025">EV 52/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,177 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1060/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1060"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1060/ajantasa"/>
+                    <FRBRdate date="1993-12-03" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1060"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1060/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1060/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1060/ajantasa/1993-12-03/fin"/>
+                    <FRBRdate date="1993-12-03" name="dateIssued"/>
+                    <FRBRdate date="1993-12-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19931060"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1060/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1060/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1060/ajantasa/1993-12-03/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Oikeusturvavakuutus" value="/akn/ontology/concept/statute-keyword.2881"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-01"/>
+                    <finlex:noteEditorial>ks. A 1487/93</finlex:noteEditorial>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1060/1993</docNumber>
+                <docTitle>Laki oikeusturvavakuutuksen sopimusehdoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tätä lakia sovelletaan asianajo- ja oikeudenkäyntikulujen korvaamiseksi otettavaan vakuutukseen (<i>oikeusturvavakuutus</i>).
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tämä laki ei koske merenkulkuun käytettävien alusten käytöstä johtuvia tai niiden käyttöön liittyviä riitoja tai riskejä koskevaa oikeusturvavakuutusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Tätä lakia ei sovelleta toimenpiteisiin, joihin vakuutuksenantaja on myöntämänsä vastuuvakuutuksen perusteella ryhtynyt vakuutetun ja vakuutuksenantajan yhteisen edun turvaamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Vakuutuskirja</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Jos oikeusturvavakuutus on muuta vakuutusta koskevan vakuutussopimuksen osana, oikeusturvavakuutuksen keskeinen sisältö on erikseen määriteltävä vakuutuskirjassa tai muussa vastaavassa asiakirjassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Vakuutetun oikeus valita asiamies tai avustaja</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Toimiluvan Suomessa saaneen vakuutuksenantajan myöntämän oikeusturvavakuutuksen vakuutetulla on vakuutustapahtuman satuttua oikeus antaa toimeksianto valitsemalleen asianajajalle tai muulle lakimiehelle. Vakuutusehdoissa on mainittava vakuutetulle tämän momentin mukaan kuuluvasta oikeudesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Sopimusehto, jolla rajoitetaan vakuutetulle 1 momentin mukaan kuuluvaa oikeutta, on mitätön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Erimielisyyksien käsittely</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Vakuutusehdoissa on mainittava, että vakuutetulla on oikeus saattaa vakuutetun ja vakuutuksenantajan väliset erimielisyydet vakuutusehdoissa yksilöidyn puolueettoman elimen käsiteltäviksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Erimielisyyden ilmetessä vakuutuksenantajan on ilmoitettava vakuutetulle hänelle 3 §:n 1 momentin ja tämän pykälän 1 momentin mukaan kuuluvasta oikeudesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Sopimusehto, jolla rajoitetaan vakuutetun oikeutta saattaa erimielisyys tuomioistuimen tutkittavaksi, on mitätön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="1060/1993">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Tätä lakia sovelletaan oikeusturvavakuutukseen, jota koskeva sopimus on tehty tai vakuutuksenantajan vastuu on alkanut lain voimaantulon jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Oikeusturvavakuutukseen, jonka ehdoissa on määrätty, että vakuutuksenantajan vastuu jatkuu vakuutuskauden kerrallaan, jollei jompikumpi sopimuspuoli irtisano sopimusta ja jota koskeva sopimus on tehty tai vakuutuksenantajan vastuu on alkanut ennen lain voimaantuloa, tätä lakia sovelletaan lain voimaantuloa lähinnä seuraavan vakuutuskauden alusta lukien.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L 
+                            <ref href="/akn/fi/act/statute-consolidated/1993/1060">1060/93</ref>
+                             tuli A:n 
+                            <ref href="/akn/fi/act/statute/1993/1487">1487/93</ref>
+                             mukaisesti voimaan 1.1.1994.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1993/137">HE 137/93</ref>
+                        </p>
+                        <p>TaVM 32/93</p>
+                        <p>ETA-sopimuksen liite IX: neuvoston direktiivi (87/344/ETY)</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

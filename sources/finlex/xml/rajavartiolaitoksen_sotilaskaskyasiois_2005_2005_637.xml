@@ -1,0 +1,540 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/637/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/637"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/637/ajantasa"/>
+                    <FRBRdate date="2005-08-19" name="dateIssued"/>
+                    <FRBRdate date="2005-08-24" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="637"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/637/fin@20150761/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/637/fin@20150761"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/637/ajantasa/2015-06-12/fin"/>
+                    <FRBRdate date="2005-08-19" name="dateIssued"/>
+                    <FRBRdate date="2015-06-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150761"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/637/fin@20150761/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/637/fin@20150761.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/637/ajantasa/2015-06-12/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-08-24" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-09-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1348">1348/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 9 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/761">761/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2015-07-01">1.7.2015</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3, 5, 7 ja 9 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/577">577/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2005/637/fin@">
+                        <finlex:ref href="corrigenda/sk20050637_1.pdf">637/2005</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>637/2005</docNumber>
+                <docTitle>Tasavallan presidentin asetus rajavartiolaitoksen sotilaskäskyasioista, sotilas- ja palvelusarvoista sekä tunnuskuvasta, ansiorististä ja ansiomitalista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Tasavallan presidentin päätöksen mukaisesti, joka on tehty sisäasiainministerin esittelystä, säädetään rajavartiolaitoksen hallinnosta 15 päivänä heinäkuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/577#sec_8">(577/2005) 8 §:n</ref>
+                     2 momentin, 34 §:n 1 momentin ja 36 §:n 1 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Sotilaskäskyasiat</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Rajavartiolaitoksen päällikön päätettävät sotilaskäskyasiat</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Sen lisäksi, mitä laissa säädetään rajavartiolaitoksen päällikön tehtävistä rajavartiolaitoksen sotilaskäskyasioissa, rajavartiolaitoksen päällikkö huolehtii rajavartiolaitoksen sotilaallisen maanpuolustuksen tehtävien edellyttämästä yhteistoiminnasta puolustusvoimien kanssa ja määrää sotilaskäskyllä rajavartioviranomaisten tehtävistä tässä yhteistoiminnassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <intro eId="chp_1__sec_1__subsec_2__intro">
+                                <p>Lisäksi rajavartiolaitoksen päällikkö päättää sotilaskäskyasiana:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>rajajoukkojen tai niiden osien puolustusvalmiuden muusta kuin merkittävistä muutoksista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>rajajoukkojen kokoonpanoista ja määrävahvuuksista, rajavartiolaitoksen henkilöstön sijoittamisen perusteista rajajoukkoihin sekä rajajoukkojen käytön strategisen, operatiivisen ja taktisen suunnittelun perusteista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>rajavartiolaitoksen sotilaallisten toimenpiteiden valmistelua ja toteuttamista, sotilaskoulutusta sekä sotilaallista järjestystä, varuskuntapalvelusta ja sotilaallisia tunnuksia koskevien ohjesääntöjen vahvistamisesta rajavartiolaitoksessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>rajavartiolaitoksessa palvelevien asevelvollisten ja vapaaehtoisessa asepalveluksessa olevien aselajikoulutukseen sisältyvästä rajavartiokoulutuksesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>rajavartiolaitoksen hallintoyksiköissä päätettävien sotilaskäskyasioiden käsittelystä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_1__subsec_2__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>rajavartiolaitoksen ja sen hallintoyksikköjen kunniamarsseista ja lipuista sekä rajavartiolaitoksen aluksissa ja moottoriajoneuvoissa päällikkyysmerkkeinä käytettävistä pienoislipuista ja viireistä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Sotilaskäskyasian päätöksentekomenettely</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Sotilasvirassa palveleva virkamies esittelee rajavartiolaitoksen päällikön tai muun sotilasesimiehen ratkaistavaksi osoitetun sotilaskäskyasian ja varmentaa sotilasesimiehen siitä tekemän päätöksen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>
+                                    Asevelvollisuuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1950/452">(452/1950)</ref>
+                                     tai naisten vapaaehtoisesta asepalveluksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/194">(194/1995)</ref>
+                                     nojalla palvelevan henkilön tehtävistä rajavartiolaitoksen sotilaskäskyasian käsittelyssä määrätään sotilaskäskyllä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_3">
+                            <content>
+                                <p>Sotilasesimiehen oikeudesta ottaa päätettäväkseen alaisensa ratkaistavaksi osoitettu sotilaskäskyasia säädetään lailla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Sotilas- ja palvelusarvot</heading>
+                    <section eId="chp_2__sec_3v20150761" finlex:originalVersion="@20150761" finlex:originalVersionLabel="12.6.2015/761">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3v20150761__headingv20150761">Sotilasarvot</heading>
+                        <subsection eId="chp_2__sec_3v20150761__subsec_1v20150761">
+                            <intro eId="chp_2__sec_3v20150761__subsec_1v20150761__introv20150761">
+                                <p>Rajavartiolaitoksessa palvelevan sotilasarvona voi olla:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_1v20150761">
+                                <num>1)</num>
+                                <content>
+                                    <p>sotamies;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_2v20150761">
+                                <num>2)</num>
+                                <content>
+                                    <p>korpraali, ylimatruusi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_3v20150761">
+                                <num>3)</num>
+                                <content>
+                                    <p>alikersantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_4v20150761">
+                                <num>4)</num>
+                                <content>
+                                    <p>kersantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_5v20150761">
+                                <num>5)</num>
+                                <content>
+                                    <p>ylikersantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_6v20150761">
+                                <num>6)</num>
+                                <content>
+                                    <p>vääpeli, pursimies;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_7v20150761">
+                                <num>7)</num>
+                                <content>
+                                    <p>ylivääpeli, ylipursimies;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_8v20150761">
+                                <num>8)</num>
+                                <content>
+                                    <p>sotilasmestari;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_9v20150761">
+                                <num>9)</num>
+                                <content>
+                                    <p>vänrikki, aliluutnantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_10v20150761">
+                                <num>10)</num>
+                                <content>
+                                    <p>luutnantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_11v20150761">
+                                <num>11)</num>
+                                <content>
+                                    <p>yliluutnantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_12v20150761">
+                                <num>12)</num>
+                                <content>
+                                    <p>kapteeni, kapteeniluutnantti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_13v20150761">
+                                <num>13)</num>
+                                <content>
+                                    <p>majuri, komentajakapteeni;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_14v20150761">
+                                <num>14)</num>
+                                <content>
+                                    <p>everstiluutnantti, komentaja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_15v20150761">
+                                <num>15)</num>
+                                <content>
+                                    <p>eversti, kommodori;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_16v20150761">
+                                <num>16)</num>
+                                <content>
+                                    <p>prikaatikenraali, lippueamiraali;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_17v20150761">
+                                <num>17)</num>
+                                <content>
+                                    <p>kenraalimajuri, kontra-amiraali;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_18v20150761">
+                                <num>18)</num>
+                                <content>
+                                    <p>kenraaliluutnantti, vara-amiraali;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3v20150761__subsec_1v20150761__para_19v20150761">
+                                <num>19)</num>
+                                <content>
+                                    <p>kenraali, amiraali.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20150761__subsec_2v20150761">
+                            <content>
+                                <p>Rajavartiolaitoksen upseerin virassa palvelevan sotilasarvona on 1 momentin 10–19 kohdassa mainittu sotilasarvo. Upseerin tutkinnon tai upseerin ylemmän korkeakoulututkinnon suorittaneen sotilasarvona on kuitenkin 11–19 kohdassa mainittu sotilasarvo sekä upseerin alemman korkeakoulututkinnon suorittaneen ja opistoupseerin sotilasarvona on 10–12 kohdassa mainittu sotilasarvo.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20150761__subsec_3v20150761">
+                            <content>
+                                <p>Rajavartiolaitoksen erikoisupseerin sotilasvirassa palvelevan sotilasarvo on 1 momentin 10–13 kohdassa mainittu sotilasarvo. Rajavartiolaitoksen päällikkö määrää erikoisupseerin sotilasarvon yhteydessä käytettävästä toimialaa osoittavasta etuliitteestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20150761__subsec_4v20150761">
+                            <content>
+                                <p>Rajavartiolaitoksen päällikkö määrää, mitä sotilaallista esimiesasemaa upseerin, opistoupseerin ja erikoisupseerin sotilasarvo vastaa. Rajavartiolaitoksen päällikkö voi lisäksi antaa määräyksiä sotilasarvon sijasta käytettävistä palvelusarvoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Rajavartijan, merivartijan ja muussa kuin sotilasvirassa palvelevan virkamiehen sotilasarvot</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Rajavartijan ja merivartijan sotilasvirassa sekä rajavartiolaitoksen muussa kuin sotilasvirassa palvelevan henkilön sotilasarvot ovat samat kuin reserviin kuuluvilla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Jos rajavartijan tai merivartijan virkaan nimitettävää ei ole aikaisemmin ylennetty alikersantiksi tai tätä ylempään sotilasarvoon, hänet ylennetään peruskurssin hyväksytyn suorittamisen jälkeen virkaan nimittämisen yhteydessä alikersantiksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5v20150761" finlex:originalVersion="@20150761" finlex:originalVersionLabel="12.6.2015/761">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5v20150761__headingv20150761">Upseerin ja erikoisupseerin ylentäminen</heading>
+                        <subsection eId="chp_2__sec_5v20150761__subsec_1v20150761">
+                            <content>
+                                <p>Upseerin alemman korkeakoulututkinnon suorittanut upseeri ylennetään luutnantin sotilasarvoon. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5v20150761__subsec_2v20150761">
+                            <content>
+                                <p>Erikoisupseerin virkaan nimitetty ylennetään luutnantin tai yliluutnantin sotilasarvoon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Ylentämisen erityiset edellytykset</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Upseerin, erikoisupseerin ja opistoupseerin ylentämisen edellytyksenä 5 §:ssä mainittua ylempään sotilasarvoon on, että asianomainen on ollut lähinnä alemmassa sotilasarvossa vähintään kaksi vuotta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Rajavartijan ja merivartijan sotilasvirassa sekä rajavartiolaitoksen muussa kuin sotilasvirassa palvelevan ylentämisen edellytyksenä ylempään sotilasarvoon on, että asianomainen on ollut lähinnä alemmassa sotilasarvossa vähintään viisi vuotta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_3">
+                            <content>
+                                <p>Edellä 1 ja 2 momentissa säädetystä määräajasta voidaan erityisestä syystä poiketa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7v20150761" finlex:originalVersion="@20150761" finlex:originalVersionLabel="12.6.2015/761">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7v20150761__headingv20150761">Ylentämismenettely</heading>
+                        <subsection eId="chp_2__sec_7v20150761__subsec_1v20150761">
+                            <content>
+                                <p>Tasavallan presidentti ylentää rajavartiolaitoksessa palvelevan henkilön vänrikin ja aliluutnantin sotilasarvoon sekä 3 §:n 1 momentin 10–19 kohdassa mainittuun ja 3 §:n 3 momentissa tarkoitettuun sotilasarvoon. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7v20150761__subsec_2v20150761">
+                            <content>
+                                <p>Muuhun kuin 1 momentissa tarkoitettuun sotilasarvoon ylentää rajavartiolaitoksessa palvelevan sen rajavartiolaitoksen hallintoyksikön päällikkö, jossa ylennettävä palvelee.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Asevelvollisten ja naisten vapaaehtoisessa asepalveluksessa olevien sotilasarvot</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksessa asevelvollisuuttaan suorittavan ja naisten vapaaehtoisessa asepalveluksessa olevan sotilasarvoista ja niihin ylentämisestä on voimassa, mitä puolustusvoimissa palvelevan sotilasarvoista ja niihin ylentämisestä puolustusvoimien osalta säädetään tai sotilaskäskyllä määrätään. Sotamiehen sotilasarvona rajavartiolaitoksessa on kuitenkin rajajääkäri ja korpraalin sotilasarvona ylirajajääkäri.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9v20150761" finlex:originalVersion="@20150761" finlex:originalVersionLabel="12.6.2015/761">
+                        <num>9 § </num>
+                        <heading eId="chp_2__sec_9v20150761__headingv20150761">Rajavartijan ja merivartijan palvelusarvot ja niiden antamisen perusteet</heading>
+                        <subsection eId="chp_2__sec_9v20150761__subsec_1v20150761">
+                            <intro eId="chp_2__sec_9v20150761__subsec_1v20150761__introv20150761">
+                                <p>Rajavartijan tai merivartijan virassa palvelevan palvelusarvona voi olla:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_9v20150761__subsec_1v20150761__para_1v20150761">
+                                <num>1)</num>
+                                <content>
+                                    <p>nuorempi rajavartija tai nuorempi merivartija; edellytyksenä on rajavartijan peruskurssin suorittaminen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9v20150761__subsec_1v20150761__para_2v20150761">
+                                <num>2)</num>
+                                <content>
+                                    <p>vanhempi rajavartija tai vanhempi merivartija; edellytyksenä on vähintään viisi vuotta palvelusta peruskurssilta valmistumisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9v20150761__subsec_1v20150761__para_3v20150761">
+                                <num>3)</num>
+                                <content>
+                                    <p>ylirajavartija tai ylimerivartija; edellytyksenä on rajavartijan jatkokurssi ja vähintään kahdeksan vuotta palvelusta peruskurssilta valmistumisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9v20150761__subsec_1v20150761__para_4v20150761">
+                                <num>4)</num>
+                                <content>
+                                    <p>rajavartiomestari tai merivartiomestari; edellytyksenä on mestarikurssi ja vähintään viisitoista vuotta palvelusta peruskurssilta valmistumisesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9v20150761__subsec_2v20150761">
+                            <content>
+                                <p>Rajavartijan virkaan Raja- ja merivartiokoulussa opiskelevan palvelusarvona on rajavartija-oppilas. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9v20150761__subsec_3v20150761">
+                            <content>
+                                <p>Rajavartijan virkaan määräajaksi otetun, rajavartiolaitoksessa järjestettävän varusmieskoulutuksen apukouluttajan palvelusarvona on kersantti, vänrikki, aliluutnantti tai kadetti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9v20150761__subsec_4v20150761">
+                            <content>
+                                <p>Palvelusarvon antamisen erityisinä edellytyksinä otetaan lisäksi huomioon palveluskokemuksen määrä ja laatu, menestyminen palvelustehtävissä ja muu sopivuus. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Tunnuskuva, ansioristi ja ansiomitali</heading>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Rajavartiolaitoksen tunnuskuva</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksen tunnuskuvana on karhunpää, saatteena sitä vasten painautuneina kuusen havu ja miekka.</p>
+                                <block name="image">
+                                    <img alt="" height="141" src="media/5098.gif" width="174"/>
+                                </block>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Ansioristi ja ansiomitali</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksen henkilöstöön kuuluvalle voidaan tunnustukseksi antaa rajavartiolaitoksen ansioristi tai ansiomitali. Ansioristi tai ansiomitali voidaan antaa myös muulle henkilölle rajavartiolaitoksen hyväksi tehdystä ansiokkaasta työstä. Tunnustuksena erityisistä ansioista ansioristi voidaan antaa erikoistunnuksella varustettuna.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>Rajavartiolaitoksen tehtävässä surmansa saaneen lähiomaiselle voidaan luovuttaa ansioristi tai ansiomitali muistona säilytettäväksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_3">
+                            <content>
+                                <p>Rajavartiolaitoksen ansioristin ja ansiomitalin antaa sisäasiainministeri rajavartiolaitoksen päällikön esityksestä. Ansioristin ja ansiomitalin ohella annetaan omistuskirja.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Ansioristin ja ansiomitalin muoto</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksen ansioristi valmistetaan vihreästä emalista ja kullatusta metallista. Risti on läpimitaltaan 40 millimetriä. Etupuolella on ristikuvion keskellä rajavartiolaitoksen tunnuskuva. Ansioristiin kuuluu 32 millimetrin levyinen nauha, jossa on oranssin värisellä pohjalla kaksi tummanvihreätä raitaa kapeiden valkoisten juovien välissä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>Ansiomitali valmistetaan hopeoidusta metallista. Etupuolella on kohokuvana rajavartiolaitoksen ansioristin kuva ja takasivulla kohokirjoitus "Rajavartiolaitos". Pyöreän ansiomitalin halkaisija on 30 millimetriä. Ansiomitaliin kuuluu samanlainen nauha kuin 1 momentissa tarkoitettuun ansioristiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_3">
+                            <content>
+                                <p>Erityistunnustuksena annetun ansioristin nauhassa on 12 millimetrin korkuinen kullatusta metallista valmistettu rajavartiolaitoksen tunnuskuva. Ansioristin sijasta kannettavassa nauhalaatassa rajavartiolaitoksen tunnuskuvan korkeus on 9 millimetriä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Ansioristin ja ansiomitalin kantaminen</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksen ansioristiä ja ansiomitalia kannetaan nauhassa kunniamerkin tapaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14__heading">Tarkemmat määräykset</heading>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <content>
+                                <p>Rajavartiolaitoksen päällikkö antaa tarvittaessa tarkempia määräyksiä rajavartiolaitoksen sotilaskäskyasioiden käsittelystä ja ratkaisemisesta sekä ansioristin ja ansiomitalin antamisen perusteista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15" finlex:entryIntoForce="true" finlex:vsId="637/2005">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15__heading">Voimaantulo</heading>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2005.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20091348" name="entryIntoForce">
+                    <heading>22.12.2009/1348:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150761" name="entryIntoForce">
+                    <heading>12.6.2015/761:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2015.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

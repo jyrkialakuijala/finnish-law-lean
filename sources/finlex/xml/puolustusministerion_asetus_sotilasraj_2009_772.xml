@@ -1,0 +1,586 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/772/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/772"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/772/ajantasa"/>
+                    <FRBRdate date="2009-10-15" name="dateIssued"/>
+                    <FRBRdate date="2009-10-22" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="772"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/772/fin@20201089/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/772/fin@20201089"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/772/ajantasa/2020-12-18/fin"/>
+                    <FRBRdate date="2009-10-15" name="dateIssued"/>
+                    <FRBRdate date="2020-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201089"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/772/fin@20201089/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/772/fin@20201089.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/772/ajantasa/2020-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-10-22" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-defence" href="/akn/ontology/organization/fi.ministry-of-defence" showAs="Puolustusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-defence"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2009-11-01"/>
+                </finlex:inForce>
+                <finlex:commonName>Sotilasräjähdeasetus</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2014/956">956/2014</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2015-01-01">1.1.2015</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1–5, 7–11, 14–17, 20, 22 ja 23 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/1089">1089/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-01-01">1.1.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/390">390/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/930">930/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>772/2009</docNumber>
+                <docTitle>Puolustusministeriön asetus sotilasräjähteistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Puolustusministeriön päätöksen mukaisesti säädetään vaarallisten kemikaalien ja räjähteiden käsittelyn turvallisuudesta 3 päivänä kesäkuuta 2005 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2005/390#sec_3">(390/2005) 3 §:n</ref>
+                     3 ja 4 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20140956__headingv20140956">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1v20140956__subsec_1v20140956">
+                            <content>
+                                <p>
+                                    Tässä asetuksessa säädetään vaarallisten kemikaalien ja räjähteiden käsittelyn turvallisuudesta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2005/390">(390/2005)</ref>, jäljempänä 
+                                    <i>kemikaaliturvallisuuslaki</i>, tarkoitetuista puolustusvoimien sotilaalliseen toimintaan tarkoitetuista räjähteistä (<i>sotilasräjähde</i>) ja kemikaaliturvallisuuslaissa säädettyjen räjähteitä koskevien tehtävien hoitamisesta puolustushallinnossa.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Viranomaiset ja päätösvalta</heading>
+                    <section eId="chp_2__sec_2v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>2 §</num>
+                        <heading eId="chp_2__sec_2v20140956__headingv20140956">Puolustushallinnon viranomaiset</heading>
+                        <subsection eId="chp_2__sec_2v20140956__subsec_1v20201089" finlex:originalVersion="@20201089" finlex:originalVersionLabel="18.12.2020/1089">
+                            <content>
+                                <p>Puolustusministeriölle kuuluu sotilasräjähteitä koskevien asioiden ylin johto ja ylin ohjaus. Pääesikunta johtaa ja valvoo sotilasräjähteitä koskevia asioita puolustusvoimissa, Puolustuskiinteistöissä ja kriisinhallintajoukoissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_2v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Pääesikunnan teknillinen tarkastusosasto huolehtii kemikaaliturvallisuuslaissa Turvallisuus- ja kemikaalivirastolle säädetyistä räjähteitä koskevista tehtävistä, jollei jäljempänä toisin säädetä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_2v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Pääesikunnassa toimii sotilasräjähteiden vaatimustenmukaisuuden arvioinnista vastaava kansallinen vastuutaho (National Authority). Kansallinen vastuutaho huolehtii kemikaaliturvallisuuslain 102 §:ssä tarkoitetuista tarkastuslaitokselle kuuluvista vaatimustenmukaisuuden osoittamiseen liittyvistä tehtävistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_2v20140956__subsec_4v20140956">
+                            <content>
+                                <p>
+                                    Puolustushaaraesikunnat, Puolustusvoimien logistiikkalaitos ja Puolustusvoimien tutkimuslaitos (<i>toiminnanharjoittajat</i>) hoitavat kemikaaliturvallisuuslaissa toiminnanharjoittajalle säädettyjä tehtäviä. Joukko-osastot hoitavat omaan varastointiinsa liittyviä tehtäviä.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_3v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3v20140956__headingv20140956">Yleinen päätösvalta</heading>
+                        <subsection eId="chp_2__sec_3v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunta ratkaisee ne sotilasräjähteisiin kuuluvat asiat, joita ei ole tässä asetuksessa säädetty pääesikunnan teknillisen tarkastusosaston, toiminnanharjoittajan, joukko-osaston tai muun hallintoyksikön ratkaistaviksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Pääesikunnan teknillinen tarkastusosasto ratkaisee puolustushallinnon alaan kuuluvat kemikaaliturvallisuuslaissa Turvallisuus- ja kemikaalivirastolle säädetyt räjähteitä koskevat asiat, jollei tässä asetuksessa myöhemmin toisin säädetä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Turvallisuus</heading>
+                    <section eId="chp_3__sec_4v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>4 §</num>
+                        <heading eId="chp_3__sec_4v20140956__headingv20140956">Turvallisuusvaatimukset</heading>
+                        <subsection eId="chp_3__sec_4v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunta asettaa sotilasräjähteen testauksesta, kokeilusta, hankinnasta, valmistuksesta, käytöstä, varastoinnista, hyväksymisestä ja hävittämisestä turvallisuusvaatimukset, joissa on otettu huomioon räjähteitä koskevat kansalliset menettelyt ja sotilasräjähteitä koskevat kansainväliset standardit.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_4v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on varmistettava, että 1 momentissa tarkoitetut turvallisuusvaatimukset täyttyvät.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_5v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>5 §</num>
+                        <heading eId="chp_3__sec_5v20140956__headingv20140956">Ilmoitus turvallisuusriskistä</heading>
+                        <subsection eId="chp_3__sec_5v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Sotilasräjähteitä käsittelevien tai hallinnoivien on tehtävä ilmoitus toiminnasta vastaavalle toiminnanharjoittajalle, jos he ovat havainneet, että toiminnassa on puutteita, jotka voivat aiheuttaa onnettomuuksia tai vaaraa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_5v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on ryhdyttävä viipymättä toimenpiteisiin toiminnan saattamiseksi kemikaaliturvallisuuslain mukaiseksi tai muiden puutteiden korjaamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Sotilasräjähteen valmistus ja hankinta</heading>
+                    <section eId="chp_4__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_4__sec_6__heading">Tuotantolaitoksen tai laitoksen perustamisesta päättäminen</heading>
+                        <subsection eId="chp_4__sec_6__subsec_1">
+                            <content>
+                                <p>Pääesikunta päättää uuden tuotantolaitoksen tai uuden laitoksen rakentamisesta ja sijoittamisesta. Ennen päätöksen tekemistä on hankittava pääesikunnan teknillisen tarkastusosaston turvatekninen lausunto 4 §:n 1 momentissa tarkoitettujen vaatimusten täyttymisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_7v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>7 §</num>
+                        <heading eId="chp_4__sec_7v20140956__headingv20140956">Valmistus</heading>
+                        <subsection eId="chp_4__sec_7v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunta päättää puolustusvoimissa tapahtuvasta sotilasräjähteen valmistuksesta. Ennen päätöksen tekemistä on hankittava pääesikunnan teknillisen tarkastusosaston turvatekninen lausunto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_7v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittaja voi päättää sarjatuotannon aloittamisesta, kun sotilasräjähde on 16 §:ssä säädetyin tavoin hyväksytty ja pääesikunnan teknillinen tarkastusosasto ei näe estettä sarjatuotannon aloittamiselle. Toiminnanharjoittaja voi myös päättää koe-erien valmistamisesta pääesikunnan teknillisen tarkastusosaston turvateknisen lausunnon perusteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_8v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>8 §</num>
+                        <heading eId="chp_4__sec_8v20140956__headingv20140956">Hankinta</heading>
+                        <subsection eId="chp_4__sec_8v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Sotilasräjähteen hankintapäätöksen tekijän on varmistettava, että sotilasräjähde täyttää kemikaaliturvallisuuslain 67 §:ssä tarkoitetut yleiset vaatimukset ja tämän asetuksen 4 §:n 1 momentissa tarkoitetut erityiset vaatimukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_8v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on varmistettava, että hankittu sotilasräjähde täyttää 1 momentissa tarkoitetut yleiset vaatimukset ja erityiset vaatimukset ennen kuin sotilasräjähde otetaan puolustusvoimien hallintaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_8v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Hankintapäätöksen tekijän on 1 momentissa ja toiminnanharjoittajan 2 momentissa tarkoitetuissa tapauksissa hankittava pääesikunnan teknillisen tarkastusosaston lausunto ja kansallisen vastuutahon lausunto vaatimusten täyttymisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_9v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>9 §</num>
+                        <heading eId="chp_4__sec_9v20140956__headingv20140956">Testaus- ja koetoiminta</heading>
+                        <subsection eId="chp_4__sec_9v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Toiminnanharjoittaja päättää puolustusvoimien tuotantolaitoksessa tapahtuvasta testaus- ja koetoiminnasta. Ennen päätöksen tekemistä on hankittava pääesikunnan teknillisen tarkastusosaston turvatekninen lausunto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_9v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Testien ja kokeiden suorittajalla on oltava käytössään riittävä tieto räjähteestä ja sen ominaisuuksista testauksen ja kokeiden tekemiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Sotilasräjähteiden varastointi</heading>
+                    <section eId="chp_5__sec_10v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>10 §</num>
+                        <heading eId="chp_5__sec_10v20140956__headingv20140956">Yleiset varastointivaatimukset</heading>
+                        <subsection eId="chp_5__sec_10v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Varastoinnin turvallisuusperusteiden arvioinnissa tulee ottaa huomioon varastoitavien sotilasräjähteiden vaarallisuusluokka, rakenteelliset ominaisuudet, määrä sekä varaston rakenteelliset tekijät ja niiden suojarakenteet kuten vallitukset ja sisäiset sekä ulkoiset suojaetäisyydet. Lisäksi on otettava huomioon mahdollisen räjähdysonnettomuuden vaikutukset ja ne kohteet, joihin nämä vaikutukset voivat ulottua.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_10v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Sotilasräjähteet varastoidaan 1 momentissa tarkoitettujen turvallisuusperusteiden arvioinnin nojalla kallioluoliin tai maapeitteisiin varastosuojiin taikka muun tyyppisiin varastosuojiin, jos voidaan varmistua, että perusteet riittävän turvalliseen varastointiin ovat olemassa. Toiminnanharjoittajan ja joukko-osaston on huolehdittava päätösvaltansa piiriin kuuluvilta osilta siitä, että suoja täyttää räjähteille määritetyt olosuhdevaatimukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_10v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Sotilasräjähteet on varastoitava siten, että niiden joutuminen asiattomille ja niiden vahingoittaminen on estetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_10v20140956__subsec_4v20140956">
+                            <content>
+                                <p>Hylättyjen sotilasräjähteiden varastoinnissa on huolehdittava, että 4 §:n 1 momentissa tarkoitetut vaatimukset täyttyvät.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_11v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>11 §</num>
+                        <heading eId="chp_5__sec_11v20140956__headingv20140956">Varastointi</heading>
+                        <subsection eId="chp_5__sec_11v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunta päättää sotilasräjähteiden varastoinnista, jos varastoon sijoitetaan sotilasräjähteitä vähintään 4 000 nettokilogrammaa. Ennen päätöksen tekemistä on hankittava pääesikunnan teknillisen tarkastusosaston turvatekninen lausunto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_11v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Joukko-osasto päättää sotilasräjähteiden varastoinnista, jos varastoon sijoitetaan alle 4 000 nettokilogrammaa sotilasräjähteitä. Ennen päätöksen tekemistä on hankittava toiminnasta vastaavan toiminnanharjoittajan turvatekninen lausunto.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_5__sec_12__heading">Tilapäinen varastointi</heading>
+                        <subsection eId="chp_5__sec_12__subsec_1">
+                            <content>
+                                <p>Sotilaallisen koulutuksen tai sotilaallisen harjoituksen yhteydessä toteutetun tilapäisen varastoinnin tulee täyttää edellä 4 §:n 1 momentissa tarkoitetut vähimmäisvaatimukset siten, että varastoinneista ei aiheudu vaaraa henkilölle, omaisuudelle eikä ympäristölle. Tilapäinen varastointi tulee toteuttaa niin, että pääsy niihin on asiattomilta estetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_12__subsec_2">
+                            <content>
+                                <p>Pääesikunta antaa tarvittaessa 4 §:n 1 momenttia täydentävän tapauskohtaisen ohjeen varastoinnista puolustusvoimien valmiutta kohotettaessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_5__sec_13__heading">Varastointi kansainvälisissä sotilaallisissa kriisinhallintatehtävissä</heading>
+                        <subsection eId="chp_5__sec_13__subsec_1">
+                            <content>
+                                <p>
+                                    Puolustusvoimista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/551#sec_2">(551/2007) 2 §:n</ref>
+                                     1 momentin 3 kohdassa tarkoitetuissa kansainvälisissä sotilaallisissa kriisinhallintatehtävissä sotilasräjähteet varastoidaan kriisinhallintajoukon omiin toimialueella sijaitseviin varastoihin tai kansainvälisen kriisinhallintaoperaation yhteisvarastoihin.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_13__subsec_2">
+                            <content>
+                                <p>Kriisinhallintajoukon on hankittava pääesikunnan teknillisen tarkastusosaston turvatekninen lausunto ennen kuin se päättää sotilasräjähteiden varastoinnista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_14v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>14 §</num>
+                        <heading eId="chp_5__sec_14v20140956__headingv20140956">Sotilasräjähteiden kunnonvalvonta</heading>
+                        <subsection eId="chp_5__sec_14v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on varmistettava, että sotilasräjähteen kunnonvalvontaa varten laaditaan teknillisesti perusteltu suunnitelma, joka sisältää räjähdekohtaisen valvontaohjeistuksen ja -välin määrittämisen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Sotilasräjähteen vaatimustenmukaisuuden arviointi ja sotilasräjähteen hyväksyminen</heading>
+                    <section eId="chp_6__sec_15v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>15 §</num>
+                        <heading eId="chp_6__sec_15v20140956__headingv20140956">Vaatimustenmukaisuuden arviointi</heading>
+                        <subsection eId="chp_6__sec_15v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Sotilasräjähteen on täytettävä 4 §:n 1 momentissa tarkoitetut räjähdettä koskevat turvallisuusvaatimukset. Turvallisuusvaatimuksiin liittyvien testausten ja vaatimustenmukaisuuden arvioinnin tulee perustua kansallisiin ja kansainvälisiin menettelyihin. Vaatimustenmukaisuuden arviointi tehdään sotilasräjähteen suunnitellun elinkaaren mukaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_15v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on varmistettava, että sotilasräjähde täyttää kemikaaliturvallisuuslain 69 §:ssä tarkoitetut räjähdettä koskevat vaatimukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_15v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Kansallinen vastuutaho huolehtii kemikaaliturvallisuuslain 69 §:ssä tarkoitetuista vaatimustenmukaisuuden arvioinneista ja antaa niistä lausunnot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_16v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>16 §</num>
+                        <heading eId="chp_6__sec_16v20140956__headingv20140956">Hyväksyminen</heading>
+                        <subsection eId="chp_6__sec_16v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Toiminnanharjoittaja hyväksyy sotilasräjähteen käyttöönotettavaksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Hyväksymispäätöksessä on otettava huomioon 15 §:n 3 momentissa tarkoitettu kansallisen vastuutahon lausunto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Jos sotilasräjähdettä tai sen käyttötapaa muutetaan, räjähde on uudelleen hyväksyttävä käyttöön otettavaksi. Samoin tulee menetellä, jos sotilasräjähteen käyttöolosuhteet muuttuvat.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Sotilasräjähteiden hävittäminen</heading>
+                    <section eId="chp_7__sec_17v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>17 §</num>
+                        <heading eId="chp_7__sec_17v20140956__headingv20140956">Hävittäminen</heading>
+                        <subsection eId="chp_7__sec_17v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunta laatii puolustusvoimien suunnitelmat sotilasräjähteistä luopumisesta sekä vahvistaa turvalliset ja ympäristösuojelulliset näkökohdat huomioon ottavat hävittämismenetelmät.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_17v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittaja laatii 1 momentissa tarkoitettujen periaatteiden mukaisesti hävittämissuunnitelman ja huolehtii räjähteiden hävittämisestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_17v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Käyttö- tai varastointiturvallisuutensa menettäneet räjähteet on hävitettävä viipymättä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_8">
+                    <num>8 luku</num>
+                    <heading eId="chp_8__heading">Suuronnettomuuden vaaran torjunta ja sotilasräjähteisiin liittyvä valvonta</heading>
+                    <section eId="chp_8__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_8__sec_18__heading">Pelastussuunnitelmat</heading>
+                        <subsection eId="chp_8__sec_18__subsec_1">
+                            <content>
+                                <p>Tuotantolaitoksesta on laadittava sisäinen pelastussuunnitelma, joka sisältää onnettomuuksien vaikutusten rajoittamisen, tarvittavien toimenpiteiden toteuttamistavat sekä onnettomuuden jälkeisen ympäristön puhdistamisen ja jälkien korjaamisen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_18__subsec_2">
+                            <content>
+                                <p>Suunnitelmien ajantasaisuus on tarkistettava pääesikunnan teknillisen tarkastusosaston määräämin säännöllisin väliajoin. Tarkastus on tehtävä kuitenkin vähintään joka kolmas vuosi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_18__subsec_3">
+                            <content>
+                                <p>Pelastussuunnitelmien mukaisia toimenpiteitä on harjoiteltava yhteistoiminnassa paikallisten pelastusviranomaisten ja tarvittaessa poliisin kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_8__sec_19__heading">Turvallisuusselvitys</heading>
+                        <subsection eId="chp_8__sec_19__subsec_1">
+                            <content>
+                                <p>Tuotantolaitoksesta on laadittava turvallisuusselvitys, jos tuotantolaitoksen alueella on tai voi olla räjähteitä vähintään 50 000 nettokilogrammaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_19__subsec_2">
+                            <content>
+                                <p>Turvallisuusselvitys tulee toimittaa pääesikunnan teknilliselle tarkastusosastolle riittävän ajoissa ennen toiminnan aloittamista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_19__subsec_3">
+                            <content>
+                                <p>Turvallisuusselvitys tulee tarkastaa ja saattaa ajan tasalle pääesikunnan teknillisen tarkastusosaston määräämin säännöllisin väliajoin, kuitenkin vähintään joka viides vuosi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_20v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>20 §</num>
+                        <heading eId="chp_8__sec_20v20140956__headingv20140956">Yleinen ilmoitusvelvollisuus</heading>
+                        <subsection eId="chp_8__sec_20v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on huolehdittava, että alueelliselle pelastuslaitokselle toimitetaan tuotantolaitoksesta tarvittavat tiedot ulkoisen pelastussuunnitelman laatimista ja tuotantolaitoksen pelastustoimen järjestelyä varten.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_20v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Tuotantolaitoksessa sattuneesta onnettomuudesta taikka onnettomuuden vaaratilanteesta tulee tehdä ilmoitus pääesikunnalle, pääesikunnan teknilliselle tarkastusosastolle sekä toiminnasta vastaavalle toiminnanharjoittajalle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_8__sec_21__heading">Toiminnan valvonta</heading>
+                        <subsection eId="chp_8__sec_21__subsec_1">
+                            <content>
+                                <p>Pääesikunnan teknillisen tarkastusosaston on valvottava sotilasräjähteiden testaukseen, kokeiluun, valmistukseen, varastointiin, hankintaan, hyväksymiseen ja hävittämiseen liittyvien menettelyjen vaatimustenmukaisuutta ja toimivuutta kemikaaliturvallisuuslain tarkoituksen toteuttamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_22v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>22 §</num>
+                        <heading eId="chp_8__sec_22v20140956__headingv20140956">Puolustusvoimien tuotantolaitosten tarkastus</heading>
+                        <subsection eId="chp_8__sec_22v20140956__subsec_1v20140956">
+                            <intro eId="chp_8__sec_22v20140956__subsec_1v20140956__introv20140956">
+                                <p>Pääesikunnan teknillisen tarkastusosaston on tarkastettava toiminnan edellyttämässä laajuudessa vähintään kerran kolmessa vuodessa tuotantolaitos, jossa sotilasräjähteitä:</p>
+                            </intro>
+                            <paragraph eId="chp_8__sec_22v20140956__subsec_1v20140956__para_1v20140956">
+                                <num>1)</num>
+                                <content>
+                                    <p>valmistetaan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_8__sec_22v20140956__subsec_1v20140956__para_2v20140956">
+                                <num>2)</num>
+                                <content>
+                                    <p>varastoidaan vähintään 4 000 nettokilogrammaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_8__sec_22v20140956__subsec_1v20140956__para_3v20140956">
+                                <num>3)</num>
+                                <content>
+                                    <p>testataan ja kokeillaan;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_8__sec_22v20140956__subsec_1v20140956__para_4v20140956">
+                                <num>4)</num>
+                                <content>
+                                    <p>huolletaan ja tarkastetaan; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_8__sec_22v20140956__subsec_1v20140956__para_5v20140956">
+                                <num>5)</num>
+                                <content>
+                                    <p>hävitetään.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_8__sec_22v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittajan on tarkastettava tuotantolaitokset, joissa varastoidaan alle 4 000 nettokilogrammaa sotilasräjähteitä vähintään kerran vuodessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_22v20140956__subsec_3v20140956">
+                            <content>
+                                <p> Edellä 1 momentissa säädettyä määräaikaa voidaan pidentää, jos toiminnanharjoittajalla on käytössään järjestelmällinen menettely, jonka perusteella pääesikunnan teknillinen tarkastusosasto voi varmistua laitoksen teknisestä turvallisuudesta, toimintaperiaatteista ja johtamisjärjestelmien toimivuudesta taikka laitoksen suuronnettomuus- ja muiden onnettomuusvaarojen järjestelmällisen arvion perusteella on laadittu muu ohjelma. Määräaikaa on lyhennettävä, jos se on turvallisuuden varmistamiseksi tarpeellista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_23v20140956" finlex:originalVersion="@20140956" finlex:originalVersionLabel="24.11.2014/956">
+                        <num>23 §</num>
+                        <heading eId="chp_8__sec_23v20140956__headingv20140956">Tarkastuskertomus</heading>
+                        <subsection eId="chp_8__sec_23v20140956__subsec_1v20140956">
+                            <content>
+                                <p>Pääesikunnan teknillisen tarkastusosaston on laadittava tarvittavilta osin 21 §:ssä tarkoitetusta valvonnasta ja 22 §:n 1 momentissa tarkoitetuista tarkastuksista tarkastuskertomus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_23v20140956__subsec_2v20140956">
+                            <content>
+                                <p>Toiminnanharjoittaja päättää tarkastuskertomuksessa edellytetyistä ja tarvittavista toimenpiteistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_23v20140956__subsec_3v20140956">
+                            <content>
+                                <p>Pääesikunnan teknillisen tarkastusosaston on raportoitava vuosittain pääesikunnalle ja puolustusministeriölle suoritetuista tarkastuksista, todetuista puutteista ja korjaavista toimenpiteistä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_9" finlex:entryIntoForce="true" finlex:vsId="772/2009">
+                    <num>9 luku</num>
+                    <heading eId="chp_9__heading">Voimaantulo</heading>
+                    <section eId="chp_9__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_9__sec_24__heading">Voimaantulo</heading>
+                        <subsection eId="chp_9__sec_24__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2009.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_9__sec_24__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan 28 päivänä marraskuuta 1996 annettu puolustusministeriön räjähdepäätös 
+                                    <ref href="/akn/fi/act/statute/1996/930">(930/1996)</ref>. Päätöstä ja sen nojalla annettuja päätöksiä sovelletaan kuitenkin vuoden 2009 loppuun saakka.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_9__sec_25__heading">Siirtymäsäännökset</heading>
+                        <subsection eId="chp_9__sec_25__subsec_1">
+                            <content>
+                                <p>Puolustusministeriön räjähdepäätöksen mukaiset ennen tämän asetuksen voimaantuloa myönnetyt luvat sekä annetut määräykset ja ohjeet ovat voimassa siihen saakka, kunnes 8 luvussa tarkoitetut valvonta- ja tarkastustoimet on suoritettu ja 4 §:n 1 momentin tarkoittamat turvallisuusvaatimukset on asetettu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_9__sec_25__subsec_2">
+                            <content>
+                                <p>Ennen tämän asetuksen voimaantuloa puolustusministeriön räjähdepäätöksen nojalla vireille pantu asia käsitellään ja ratkaistaan puolustusministeriön räjähdepäätöksen nojalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20140956" name="entryIntoForce">
+                    <heading>24.11.2014/956:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2015.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20201089" name="entryIntoForce">
+                    <heading>18.12.2020/1089:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,417 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/852/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/852"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/852/ajantasa"/>
+                    <FRBRdate date="1996-11-15" name="dateIssued"/>
+                    <FRBRdate date="1996-11-21" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="852"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/852/fin@20181213/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/852/fin@20181213"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/852/ajantasa/2018-12-19/fin"/>
+                    <FRBRdate date="1996-11-15" name="dateIssued"/>
+                    <FRBRdate date="2018-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20181213"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/852/fin@20181213/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/852/fin@20181213.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/852/ajantasa/2018-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1996-11-21" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Öljyvahinko" value="/akn/ontology/concept/statute-keyword.1016"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1996</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1996-11-24"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sisältää liitteet 1-4</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1980/1031">1031/1980</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/316">316/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1999-04-01">1.4.1999</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3, 10 ja 16 §:iä</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1213">1213/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1-3, 7-12 ja 14-16 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/674">674/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>852/1996</docNumber>
+                <docTitle>Öljyvahinkovastuuasetus</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenneministerin esittelystä säädetään 15 päivänä heinäkuuta 1994 annetun merilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/674#chp_10">(674/1994) 10 luvun</ref>
+                     10 ja 11 §:n nojalla, sellaisina kuin ne ovat 13 päivänä lokakuuta 1995 annetussa laissa 
+                    <ref href="/akn/fi/act/statute/1996/421">(421/1996)</ref>
+                    :
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Suomalaista alusta koskeva vakuutus tai muu rahavakuus</heading>
+                    <section eId="chp_1__sec_1v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>1 §</num>
+                        <subsection eId="chp_1__sec_1v20181213__subsec_1v20181213">
+                            <content>
+                                <p>
+                                    Merilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/674#chp_10__sec_10">(674/1994) 10 luvun 10 §:ssä</ref>
+                                     tarkoitetun vakuutuksen tai muun vakuuden hyväksyy ja saman pykälän 3 momentissa tarkoitetun todistuksen antaa Liikenne- ja viestintävirasto. Todistusta haetaan Liikenne- ja viestintävirastolta sen vahvistaman kaavan mukaisella lomakkeella.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>2 §</num>
+                        <subsection eId="chp_1__sec_2v20181213__subsec_1v20181213">
+                            <intro eId="chp_1__sec_2v20181213__subsec_1v20181213__introv20181213">
+                                <p>Jos vastuu muusta kuin valtion omistamasta aluksesta halutaan kattaa vakuutuksella, on todistusta koskevaan hakemukseen liitettävä vakuutuksen antajan antama selvitys, josta on ilmettävä:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2v20181213__subsec_1v20181213__para_1v20181213">
+                                <num>1) </num>
+                                <content>
+                                    <p>että vakuutus kattaa merilain 10 luvun 10 §:n 1 momentissa tarkoitetun vastuun; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2v20181213__subsec_1v20181213__para_2v20181213">
+                                <num>2) </num>
+                                <content>
+                                    <p>että vakuutus voi todistuksen voimassaoloaikana lakata olemasta voimassa aikaisintaan kolmen kuukauden kuluttua siitä päivästä, jona kirjallinen ilmoitus voimassaolon lakkaamisesta on tullut Liikenne- ja viestintävirastolle, paitsi jos todistus on toimitettu Liikenne- ja viestintävirastolle tai alukselle on annettu uusi todistus.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Jos omistaja on kattanut vastuunsa muulla rahavakuudella kuin vakuutuksella, on hakemukseen liitettävä luotettava selvitys siitä, että vakuus vastaavasti täyttää 1 momentin 2 kohdassa mainitut ehdot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>3 §</num>
+                        <subsection eId="chp_1__sec_3v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintäviraston on ennen 1 §:ssä tarkoitetun vakuutuksen hyväksymistä hankittava siitä Finanssivalvonnan lausunto. Lausuntoa ei kuitenkaan tarvitse pyytää, jos on ilmeistä, että vakuutuksenantaja on luotettava ja vastuukykyinen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Jos on syytä epäillä, ettei vakuutuksen antaja kykene vastaamaan velvoitteistaan, voidaan se ottaa huomioon vakuutuksen riittävyyttä tai hyväksyttävyyttä harkittaessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Todistus laaditaan tämän asetuksen liitteenä olevan kaavan mukaiselle lomakkeelle. Valtion omistaman aluksen osalta käytetään liitteen 1 mukaista lomaketta ja muusta suomalaisesta aluksesta liitteen 2 mukaista lomaketta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Ulkomaista alusta koskeva vakuutus tai muu rahavakuus</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>Tässä asetuksessa tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>vuoden 1992 vastuuyleissopimuksella</i>
+                                         öljyn aiheuttamasta pilaantumisvahingosta johtuvasta siviilioikeudellisesta vastuusta vuonna 1969 tehdyn kansainvälisen yleissopimuksen muuttamisesta tehtyä vuoden 1992 pöytäkirjaa (SopS 43/1996); sekä
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>sopimusvaltiolla</i>
+                                         valtiota, joka on liittynyt vuoden 1992 vastuuyleissopimukseen.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Jos ulkomainen alus on rekisteröity sopimusvaltiossa eikä se ole vieraan valtion omistuksessa, tulee merilain 10 luvun 11 §:n 2 momentissa tarkoitetun todistuksen olla rekisteröintivaltion asianomaisen viranomaisen antama tai vahvistama. Todistuksen, jonka on oltava englanniksi tai ranskaksi laadittu tai käännetty, tulee olla vuoden 1992 vastuuyleissopimuksen liitteen mallin mukainen ja sisältää yleissopimuksen 7 artiklan 2 kappaleessa mainitut tiedot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>7 §</num>
+                        <subsection eId="chp_2__sec_7v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Jos ulkomaista alusta ei ole rekisteröity sopimusvaltiossa eikä se ole vieraan valtion omistama, merilain 10 luvun 11 §:n 2 momentissa tarkoitetun todistuksen antaa Liikenne- ja viestintävirasto hyväksyttyään mainitun pykälän 1 momentissa tarkoitetun vakuutuksen tai vakuuden.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>8 §</num>
+                        <subsection eId="chp_2__sec_8v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Edellä 7 §:ssä tarkoitettua todistusta on haettava Liikenne- ja viestintävirastolta viimeistään 30 päivää ennen kuin aluksen odotetaan saapuvan suomalaiseen satamaan tai muuhun Suomen vesialueella sijaitsevaan maihintulopaikkaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8v20181213__subsec_2v20181213">
+                            <intro eId="chp_2__sec_8v20181213__subsec_2v20181213__introv20181213">
+                                <p>Hakemus on laadittava suomeksi, ruotsiksi tai englanniksi ja siinä on mainittava:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_8v20181213__subsec_2v20181213__para_1v20181213">
+                                <num>1) </num>
+                                <content>
+                                    <p>aluksen nimi, tunnuskirjaimet, kansallisuus ja kotipaikka;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8v20181213__subsec_2v20181213__para_2v20181213">
+                                <num>2) </num>
+                                <content>
+                                    <p>aluksen omistajan nimi sekä paikka, jossa hän harjoittaa pääasiallista toimintaansa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8v20181213__subsec_2v20181213__para_3v20181213">
+                                <num>3) </num>
+                                <content>
+                                    <p>aluksen vastuuta koskevan vakuuden laatu, jos vastuuta ei ole katettu vakuutuksella; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8v20181213__subsec_2v20181213__para_4v20181213">
+                                <num>4) </num>
+                                <content>
+                                    <p>vakuutuksen myöntäjän tai muun vakuuden antajan nimi ja paikka, jossa hän harjoittaa pääasiallista toimintaansa, sekä paikka, jossa vakuutus on myönnetty tai rahavakuus asetettu.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8v20181213__subsec_3v20181213">
+                            <content>
+                                <p>Jos hakemus on laadittu englanniksi, voidaan tarvittaessa pyytää tai laatia hakijan kustannuksella suomen- tai ruotsinkielinen käännös.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>9 §</num>
+                        <subsection eId="chp_2__sec_9v20181213__subsec_1v20181213">
+                            <intro eId="chp_2__sec_9v20181213__subsec_1v20181213__introv20181213">
+                                <p>Jos omistajan vastuu on katettu vakuutuksella, 8 §:ssä tarkoitettuun hakemukseen on liitettävä vakuutuksen antajan antama selvitys, josta ilmenee:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_9v20181213__subsec_1v20181213__para_1v20181213">
+                                <num>1) </num>
+                                <content>
+                                    <p>että vakuutus kattaa merilain 10 luvun 11 §:n 1 momentissa tarkoitetun vastuun; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9v20181213__subsec_1v20181213__para_2v20181213">
+                                <num>2) </num>
+                                <content>
+                                    <p>että vakuutus voi lakata olemasta voimassa todistuksen voimassaoloaikana aikaisintaan kolmen kuukauden kuluttua siitä päivästä, jona kirjallinen ilmoitus voimassaolon lakkaamisesta on tullut Liikenne- ja viestintävirastolle, paitsi jos todistus on toimitettu Liikenne- ja viestintävirastolle tai annettu uusi todistus.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Jos omistaja on kattanut vastuunsa muulla rahavakuudella kuin vakuutuksella, on hakemukseen liitettävä selvitys siitä, että vakuus vastaavasti täyttää 1 momentissa mainitut ehdot.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9v20181213__subsec_3v20181213">
+                            <content>
+                                <p>Edellä 1 ja 2 momentissa tarkoitettu selvitys on laadittava suomeksi, ruotsiksi tai englanniksi. Jos selvitys on laadittu englanniksi, voidaan tarvittaessa pyytää tai laatia hakijan kustannuksella suomen- tai ruotsinkielinen käännös.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>10 §</num>
+                        <subsection eId="chp_2__sec_10v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintäviraston on hankittava 7–9 §:ssä tarkoitetusta vakuutuksesta Finanssivalvonnan lausunto. Lausuntoa ei kuitenkaan tarvitse pyytää, jos on ilmeistä, että vakuutuksenantaja on luotettava ja vastuukykyinen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Jos on syytä epäillä, ettei vakuutuksen antaja kykene vastaamaan velvoitteistaan, voidaan se ottaa huomioon vakuutuksen riittävyyttä tai hyväksyttävyyttä harkittaessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>11 §</num>
+                        <subsection eId="chp_2__sec_11v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Edellä 7 §:ssä tarkoitettu todistus laaditaan Liikenne- ja viestintäviraston vahvistaman kaavan mukaiselle lomakkeelle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintävirasto lähettää annetun todistuksen aluksen omistajalle tai hänen asiamiehelleen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>12 §</num>
+                        <subsection eId="chp_2__sec_12v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintävirasto voi määrätä, että 7 §:ssä tarkoitetulle alukselle toisessa sopimusvaltiossa annettu todistus voidaan rinnastaa Liikenne- ja viestintäviraston saman pykälän nojalla antamaan todistukseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13">
+                        <num>13 §</num>
+                        <subsection eId="chp_2__sec_13__subsec_1">
+                            <content>
+                                <p>Vieraan valtion omistamalle alukselle merilain 10 luvun 11 §:n 2 momentin nojalla annetun todistuksen on oltava omistajavaltion asianomaisen viranomaisen antama.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Erinäisiä säännöksiä</heading>
+                    <section eId="chp_3__sec_14v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>14 §</num>
+                        <subsection eId="chp_3__sec_14v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintäviraston on säilytettävä kappale suomalaisille aluksille ja 7 §:n nojalla ulkomaisille aluksille annetuista todistuksista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>15 §</num>
+                        <subsection eId="chp_3__sec_15v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Liikenne- ja viestintävirasto valvoo, että velvollisuus ottaa lainmukainen vakuutus ja ylläpitää sitä tai asettaa vakuus tulee täytetyksi ja että merilain 10 luvun 10 tai 11 §:ssä tarkoitettu todistus pidetään mukana aluksessa. Liikenne- ja viestintävirastolla on oikeus tarvittaessa saada virka-apua Tullilta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16v20181213" finlex:originalVersion="@20181213" finlex:originalVersionLabel="19.12.2018/1213">
+                        <num>16 §</num>
+                        <subsection eId="chp_3__sec_16v20181213__subsec_1v20181213">
+                            <content>
+                                <p>Tarkempia määräyksiä tämän asetuksen täytäntöönpanosta ja soveltamisesta antaa tarvittaessa asianomainen ministeriö.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16v20181213__subsec_2v20181213">
+                            <content>
+                                <p>Tarkemmat määräykset ulkomaista alusta koskevasta vakuutuksesta tai vakuudesta sekä 15 §:ssä tarkoitetusta valvonnasta antaa kuitenkin Liikenne- ja viestintävirasto. Liikenne- ja viestintäviraston on ennen vakuutusta koskevien määräysten antamista hankittava Finanssivalvonnan lausunto.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17" finlex:entryIntoForce="true" finlex:vsId="852/1996">
+                        <num>17 §</num>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 24 päivänä marraskuuta 1996.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan 30 päivänä joulukuuta 1980 annettu öljyvahinkovastuuasetus 
+                                    <ref href="/akn/fi/act/statute/1980/1031">(1031/1980)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_3">
+                            <content>
+                                <p>
+                                    Niin kauan kuin aluksista aiheutuvista öljyvahingoista johtuvasta vastuusta annettua lakia 
+                                    <ref href="/akn/fi/act/statute/1980/401">(401/1980)</ref>
+                                     sovelletaan aluksista aiheutuvista öljyvahingoista johtuvasta vastuusta annetun lain kumoamisesta annetun lain 
+                                    <ref href="/akn/fi/act/statute/1996/422">(422/1996)</ref>
+                                     mukaan, sovelletaan edelleen myös 2 momentissa mainittua asetusta.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_4">
+                            <content>
+                                <p>Niin kauan kuin öljyn aiheuttamasta pilaantumisvahingosta johtuvasta siviilioikeudellisesta vastuusta vuonna 1969 tehty kansainvälinen yleissopimus (SopS 80/1980) on Suomen osalta voimassa, käytetään 4 §:ssä tarkoitettujen lomakkeiden asemesta valtion omistaman aluksen osalta liitteen 3 ja muusta suomalaisesta aluksesta liitteen 4 mukaista lomaketta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>Liitteet 1–4: Todistuskirja vakutuksesta tai muusta rahavakuudesta, joka koskee öljyn aiheuttamasta pilaantumisvahingosta johtuvaa siviilioikeudellista vastuuta</p>
+                        <p>Ks. Säädöskokoelma 852/1996.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19990316" name="entryIntoForce">
+                    <heading>12.3.1999/316:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 1999.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20181213" name="entryIntoForce">
+                    <heading>19.12.2018/1213:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

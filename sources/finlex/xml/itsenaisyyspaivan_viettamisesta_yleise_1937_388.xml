@@ -1,0 +1,155 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1937/388/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1937/388"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1937/388/ajantasa"/>
+                    <FRBRdate date="1937-11-26" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="388"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1937/388/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1937/388/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1937/388/ajantasa/1937-11-26/fin"/>
+                    <FRBRdate date="1937-11-26" name="dateConsolidated"/>
+                    <FRBRdate date="1937-11-26" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19370388"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1937/388/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1937/388/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1937/388/ajantasa/1937-11-26/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Itsenäisyyspäivä" value="/akn/ontology/concept/statute-keyword.5367"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1937</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1929/350">350/1929</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>388/1937</docNumber>
+                <docTitle>Laki itsenäisyyspäivän viettämisestä yleisenä juhla- ja vapaapäivänä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suomen itsenäiseksi tasavallaksi julistautumisen muistoksi on joulukuun kuudetta päivää, jota tässä laissa sanotaan itsenäisyyspäiväksi, vuosittain vietettävä yleisenä juhla- ja vapaapäivänä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Itsenäisyyspäiväksi lasketaan vuorokausi, joka alkaa kello kahdestakymmenestäneljästä sanotun päivän vastaisena yönä. Säännöllisessä kaksi- ja kolmivuorotyössä tämä vuorokausi voidaan kuitenkin laskea alkavaksi kuusi tuntia myöhemmin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Itsenäisyyspäivän sattuessa arkipäiväksi on työt virastoissa, tuomioistuimissa ja kouluissa sekä valtion, kuntien ja yksityisten laitoksissa, yrityksissä ja työmailla sinä päivänä keskeytettävä kuten sunnuntaina.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Työntekijän oikeudesta kieltäytyä tekemästä työtä itsenäisyyspäivänä olkoon vastaavasti voimassa, mitä työstä sunnuntaina on säädetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Töiden keskeyttämisestä huolimatta on työntekijälle maksettava itsenäisyyspäivältä, jos se muuten olisi ollut työpäivä, täyttä työpäivää vastaava palkka. Jos työtä tehdään päivä-, tunti- tai urakkapalkalla, on palkan saamisen edellytyksenä kuitenkin, että työntekijä on ollut työnantajan työssä yhdenjaksoisesti vähintään kuusi työpäivää lähinnä ennen itsenäisyyspäivää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Urakkatyön tekijäksi katsotaan, kun kysymyksessä on ruumiillinen työ, se, joka suoritetun työmäärän perusteella maksettavaa palkkaa vastaan on sitoutunut tekemään toiselle työtä tämän johdon ja valvonnan alaisena ja jota ei siinä ole pidettävä itsenäisenä yrittäjänä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Urakkatyöstä lasketaan itsenäisyyspäivän päiväpalkka sen keskimääräisen päiväansion perusteella, mikä työntekijällä on ollut kuuden työpäivän aikana lähinnä ennen itsenäisyyspäivää, tai, jollei tätä perustetta voida käyttää, sen mukaan, mitä samanlainen työntekijä paikkakunnalla samaan aikaan yleensä saa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Työntekijälle, joka tekee työtä itsenäisyyspäivänä, on, vaikka itsenäisyyspäivä sattuukin arkipäiväksi, maksettava korotettu palkka niissä tapauksissa ja niiden perusteiden mukaan, kuin sunnuntaina suoritetusta työstä on säädetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Itsenäisyyspäivänä ei ole lupa pitää markkinoita, toripäiviä eikä huutokauppoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Työnantaja, joka jättää noudattamatta tämän lain määräyksiä töiden keskeyttämisestä itsenäisyyspäivänä, rangaistakoon enintään sadalla päiväsakolla, jollei ankarampaa rangaistusta ole muussa laissa säädetty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos on ilmeistä, että työnantaja, vapautuakseen maksamasta palkkaa itsenäisyyspäivältä, on irtisanonut työntekijän, rangaistakoon häntä, niinkuin 1 momentissa on säädetty, ja velvoitettakoon työnantaja samalla, jos työntekijä sitä vaatii, maksamaan työntekijälle palkka itsenäisyyspäivältä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä laki kumoaa 8 päivänä marraskuuta 1929 annetun lain joulukuun kuudennen päivän viettämisestä yleisenä juhla- ja vapaapäivänä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

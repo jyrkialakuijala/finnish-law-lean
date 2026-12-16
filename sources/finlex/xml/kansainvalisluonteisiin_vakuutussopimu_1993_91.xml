@@ -1,0 +1,381 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/91/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/91"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/91/ajantasa"/>
+                    <FRBRdate date="1993-01-08" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="91"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/91/fin@19990410/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/91/fin@19990410"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/91/ajantasa/1998-12-18/fin"/>
+                    <FRBRdate date="1993-01-08" name="dateIssued"/>
+                    <FRBRdate date="1998-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19990410"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/91/fin@19990410/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/91/fin@19990410.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/91/ajantasa/1998-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kansainvälinen sopimus" value="/akn/ontology/concept/statute-keyword.1848"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Vakuutussopimus" value="/akn/ontology/concept/statute-keyword.4189"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-01"/>
+                    <finlex:noteEditorial>ks. A 1487/1993</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/410">410/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1999-04-01">1.4.1999</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää ja 13 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>91/1993</docNumber>
+                <docTitle>Laki eräisiin kansainvälisluonteisiin vakuutussopimuksiin sovellettavasta laista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleiset säännökset</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1v19990410" finlex:originalVersion="@19990410" finlex:originalVersionLabel="18.12.1998/410 v. 1999">
+                        <content>
+                            <p>
+                                Tässä laissa säädetään, minkä valtion lakia sovelletaan vakuutussopimukseen, kun vahinkovakuutuksen kattama riski sijaitsee jossakin Euroopan talousalueeseen kuuluvassa valtiossa (<i>ETA-valtiossa</i>) tai kun henkivakuutuksen ottajan vakinainen asuinpaikka tai, jos vakuutuksenottaja on oikeushenkilö, sen toimipaikka, johon sopimus liittyy, on ETA-valtiossa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Laki ei koske jälleenvakuutusta eikä lakisääteistä potilas-, tapaturma- tai eläkevakuutusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                <i>Henkivakuutuksella</i>
+                                 tarkoitetaan tässä laissa myös tapaturmavakuutusta ja sairausvakuutusta, jos ne on myönnetty henkivakuutuksen lisävakuutuksena.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                <i>Vahinkovakuutuksella</i>
+                                 tarkoitetaan tässä laissa muuta vakuutusta kuin henkivakuutusta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>
+                                <i>Lakiviittauksella</i>
+                                 tarkoitetaan sopimusehtoa sopimukseen sovellettavasta laista.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Vahinkovakuutus</crossHeading>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Riskin sijaintipaikka</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Vakuutetun riskin katsotaan sijaitsevan:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>siinä valtiossa, missä omaisuus sijaitsee, kun vakuutuksen kohteena on kiinteistö tai rakennus taikka rakennus irtaimistoineen, mikäli irtaimisto on vakuutettu samalla vakuutuksella kuin rakennus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>siinä valtiossa, missä kulkuneuvo on rekisteröity, kun vakuutuksen kohteena on kulkuneuvo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>siinä valtiossa, missä vakuutuksenottaja on tehnyt vakuutussopimuksen, kun kysymyksessä on enintään neljäksi kuukaudeksi otettu matkaan tai lomaan liittyviä riskejä koskeva vakuutus; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>muissa kuin edellä mainituissa tapauksissa siinä valtiossa, missä vakuutuksenottajalla on vakinainen asuinpaikka tai, jos vakuutuksenottaja on oikeushenkilö, missä sillä on toimipaikka, johon sopimus liittyy.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Suurta riskiä koskeva vakuutus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Suurta riskiä koskevalla vakuutuksella tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    vakuutusta, joka koskee 
+                                    <i/>
+                                    rautateiden liikkuvaa kalustoa, ilma-alusta, alusta tai kuljetettavaa tavaraa, ilma-aluksen tai aluksen rahdinkuljettajan vastuuta taikka muuta ilma-aluksen tai aluksen käytöstä aiheutuvaa vastuuta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>luotto- tai takausvakuutusta, joka liittyy vakuutuksenottajan ammatin tai elinkeinon harjoittamiseen; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>muuta omaisuusvahingon, varallisuusvahingon tai vahingonkorvausvastuun varalle otettua vakuutusta, oikeusturvavakuutusta ja matkailijalle annettavaa apua koskevaa vakuutusta lukuun ottamatta, jos vakuutuksenottaja täyttää ainakin kaksi seuraavasta kolmesta tunnusmerkistä:</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_a">
+                            <num>a)</num>
+                            <content>
+                                <p>vakuutuksenottajan taseen loppusumma on yli 37,2 miljoonaa markkaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_b">
+                            <num>b)</num>
+                            <content>
+                                <p>vakuutuksenottajan liikevaihto on yli 76,8 miljoonaa markkaa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_c">
+                            <num>c)</num>
+                            <content>
+                                <p>vakuutuksenottajan palveluksessa olevien työntekijöiden keskimääräinen lukumäärä tilikauden aikana on yli 250.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Jos vakuutuksenottaja kuuluu konserniin, jonka on laadittava konsernitilinpäätös, käytetään 1 momentin 3 kohtaa sovellettaessa konsernitilinpäätöksen mukaisia lukuja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Lakiviittaus vahinkovakuutussopimuksessa</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Sopijapuolet voivat sopia lakiviittauksesta rajoituksitta 4 §:ssä tarkoitetuissa vakuutussopimuksissa. Niin ikään voidaan aina sopia lakiviittauksesta vakuutuksenottajan vakinaisen asuinpaikan lakiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Jos riski ei sijaitse siinä valtiossa, missä vakuutuksenottajalla on vakinainen asuinpaikka, voidaan sopia lakiviittauksesta sen valtion lakiin, missä riski sijaitsee.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Jos vakuutuksenottaja harjoittaa kaupallista tai teollista toimintaa taikka vapaata ammattia ja jos sopimus kattaa useita näitä toimintoja koskevia eri valtioissa sijaitsevia riskejä, voidaan sopia lakiviittauksesta näistä valtioista jonkin lakiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Kun vakuutuksenottajana on oikeushenkilö, pidetään 1 ja 2 momentissa tarkoitetuissa tapauksissa vakuutuksenottajan vakinaisen asuinpaikan sijasta liittymänä vakuutuksenottajan päähallinnon sijaintipaikkaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Lakiviittausmahdollisuuden täsmennys</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Sopijapuolet voivat rajoituksitta sopia lakiviittauksesta silloin, kun se jonkin 5 §:ssä tarkoitetun valtion lain mukaan on sallittua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos vakuutuksesta korvataan vain sellaisia vakuutustapahtumia, jotka sattuvat muussa valtiossa kuin siinä, missä riski sijaitsee, sopijapuolet voivat aina sopia lakiviittauksesta ensiksi mainitun valtion lakiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Sovellettava laki lakiviittauksen puuttuessa</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos lakiviittauksesta ei ole sovittu 5 tai 6 §:n mukaisesti, sovelletaan sen valtion lakia, missä vakuutuksenottajalla on vakinainen asuinpaikka tai 5 §:n 4 momentissa tarkoitettu päähallinnon sijaintipaikka, jos myös riski sijaitsee tässä valtiossa. Muussa tapauksessa sovelletaan sen valtion lakia, johon sopimus läheisimmin liittyy.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Sopimuksen katsotaan liittyvän läheisimmin siihen valtioon, jossa riski sijaitsee, jollei muuta näytetä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Pakollinen vakuutus</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Sen estämättä, mitä edellä säädetään, pakolliseen vakuutukseen sovelletaan sen valtion lakia, missä vakuutuksen ottaminen on säädetty pakolliseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Henkivakuutus</crossHeading>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Henkivakuutussopimusta koskeva yleinen lainvalintasäännös</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Henkivakuutussopimukseen sovelletaan sen valtion lakia, missä vakuutuksenottajalla on vakinainen asuinpaikka. Jos vakuutuksenottaja on oikeushenkilö, sovelletaan sen valtion lakia, missä vakuutuksenottajalla on toimipaikka, johon sopimus liittyy.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Lakiviittaus henkivakuutussopimuksessa</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Henkivakuutussopimuksen osapuolet voivat sopia lakiviittauksesta, jos se on 9 §:ssä mainitun valtion lain mukaan sallittua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Jos vakuutuksenottaja on luonnollinen henkilö ja hänellä on vakinainen asuinpaikka muussa kuin siinä valtiossa, jonka kansalainen hän on, sopijapuolet voivat sopia lakiviittauksesta jälkimmäisen valtion lakiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Erityiset säännökset</crossHeading>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Suomen lain pakottavien säännösten soveltaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Sen estämättä, että vakuutussopimusta on arvosteltava vieraan valtion lain mukaan, siihen voidaan soveltaa sellaisia Suomen lain säännöksiä, jotka ovat pakottavia sopimukseen muuten sovellettavasta laista riippumatta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Suomen kuluttajansuojasäännösten soveltaminen</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Jos vakuutussopimuksen osapuolena on kuluttaja, jolla on vakinainen asuinpaikka Suomessa, ja sopimus on syntynyt sen tuloksena, että vakuutuksenantaja tai sen edustaja on markkinoinut vakuutusta Suomessa, sovelletaan Suomen lain kuluttajaa suojaavia pakottavia säännöksiä. Lakiviittauksella ei saa vähentää näiden säännösten mukaan kuluttajalle kuuluvia oikeuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13v19990410" finlex:originalVersion="@19990410" finlex:originalVersionLabel="18.12.1998/410 v. 1999">
+                    <num>13 §</num>
+                    <heading eId="sec_13v19990410__headingv19990410">Sopimuksiin sovellettavaa lakia yleisesti koskevat säännökset</heading>
+                    <subsection eId="sec_13v19990410__subsec_1v19990410">
+                        <content>
+                            <p>Muutoin tässä laissa tarkoitettuihin vakuutussopimuksiin sovelletaan Roomassa 19 päivänä kesäkuuta 1980 tehdyn sopimusvelvoitteisiin sovellettavaa lakia koskevan yleissopimuksen määräyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5" finlex:entryIntoForce="true" finlex:vsId="91/1993">Voimaantulo</crossHeading>
+                <section eId="sec_14" finlex:entryIntoForce="true" finlex:vsId="91/1993">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Voimaantulosäännös</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Lakia sovelletaan sopimuksiin, jotka on tehty lain voimaantulon jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L 
+                            <ref href="/akn/fi/act/statute-consolidated/1993/91">91/1993</ref>
+                             tuli A:n 
+                            <ref href="/akn/fi/act/statute/1993/1487">1487/1993</ref>
+                             mukaisesti voimaan 1.1.1994.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1992/235">HE 235/92</ref>
+                        </p>
+                        <p>TaVM 44/92</p>
+                        <p>ETA-sopimuksen liite IX: neuvoston direktiivit (73/239/ETY, 79/267/ETY, 88/357/ETY ja 90/619/ETY)</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19990410" name="entryIntoForce">
+                    <heading>18.12.1998/410 v. 1999:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana. (L 410/1999 tuli A:n 411/1999 mukaisesti voimaan 1.4.1999.)</p>
+                        <p>Ennen tämän lain voimaantuloa tehtyihin vakuutussopimuksiin sovelletaan aikaisempaa lakia.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1998/103">HE 103/1998</ref>, LaVM 14/1998, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+174/1998">EV 174/1998</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

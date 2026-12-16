@@ -1,0 +1,866 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/199/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/199"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/199/ajantasa"/>
+                    <FRBRdate date="2014-03-06" name="dateIssued"/>
+                    <FRBRdate date="2014-03-11" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="199"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/199/fin@20181152/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/199/fin@20181152"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/199/ajantasa/2018-12-19/fin"/>
+                    <FRBRdate date="2014-03-06" name="dateIssued"/>
+                    <FRBRdate date="2018-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20181152"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/199/fin@20181152/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/199/fin@20181152.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/199/ajantasa/2018-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-03-11" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-07-01"/>
+                    <finlex:noteEditorial>13 §:n 3 mom. 1.1.2015</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1152">1152/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6, 10, 12-14 ja 16-18 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/957">957/2013</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/201">201/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>199/2014</docNumber>
+                <docTitle>Liikenne- ja viestintäministeriön asetus ajoneuvojen katsastushenkilöstön jatkokoulutuksesta ja muusta ammattitaidosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenne- ja viestintäministeriön päätöksen mukaisesti säädetään ajoneuvojen katsastustoiminnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2013/957#sec_19">(957/2013) 19 §:n</ref>
+                     4 momentin ja 21 §:n 2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään ajoneuvojen katsastustoiminnasta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/957">(957/2013)</ref>
+                                 tarkoitetun katsastustoiminnasta vastaavan jatkokoulutus- ja ammattitaitovaatimuksista, katsastajalta edellytetystä jatkokoulutuksesta ja jatkokoulutuksen antajasta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>
+                                    <i>katsastustoimintalailla </i>
+                                    ajoneuvojen katsastustoiminnasta annettua lakia;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>
+                                    <i>lähiopetuksella</i>
+                                     opetusta, joka annetaan yhdessä luokassa opettajan ja oppilaan ollessa paikalla;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>
+                                    <i>etäopetuksella</i>
+                                     ohjattua tai ohjeistettua opetusta, joka järjestetään koulutusjakson aikana vuorovaikutteisesti ja todennetusti muuten kuin yhdessä luokassa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>
+                                    <i>oppitunnilla</i>
+                                     opetusjaksoa, jonka pituus on 45 minuuttia.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Koulutuksen tarkoitus ja rakenne</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Katsastustoimintalain 19 §:ssä tarkoitetun määräaikaiskatsastuskoulutuksen tarkoituksena on antaa mainitun lain 18 §:ssä tarkoitetun peruskoulutuksen tai 20 §:ssä tarkoitetun osan peruskoulutuksesta suorittaneelle, katsastusalalle aikovalle valmiudet suorittaa ajoneuvojen määräaikais- ja valvontakatsastuksia säännöksissä, määräyksissä ja ohjeissa edellytetyllä tavalla. Määräaikaiskatsastuskoulutus muodostuu:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>yleisjaksosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>
+                                    yleisjakson jälkeen suoritettavasta kevyiden ajoneuvojen koulutusjaksosta 
+                                    <i>(määräaikaiskatsastuskoulutus ja loppukoe kevyiden ajoneuvojen määräaikais- ja valvontakatsastuksiin</i>);
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>
+                                    raskaiden ajoneuvojen koulutusjaksosta 
+                                    <i>(määräaikaiskatsastuskoulutus ja loppukoe raskaiden ajoneuvojen määräaikais- ja valvontakatsastuksiin)</i>.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Määräaikaiskatsastuskoulutuksen loppukokeet oikeuttavat 1 momentissa tarkoitetulla tavalla joko kevyiden taikka kevyiden ja raskaiden ajoneuvojen määräaikaiskatsastuksiin, jollei 3 momentista muuta johdu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <intro eId="sec_3__subsec_3__intro">
+                            <p>Katsastustoimintalain 19 §:ssä tarkoitetun erikoiskoulutuksen tarkoituksena on antaa valmiudet erityisosaamista vaativien katsastustoimenpiteiden suorittamiseen. Koulutus jakaantuu seuraaviin jaksoihin:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_3__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastusten jakso;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastusten jakso;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_3__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen jarrujen laajan tarkastuksen jakso.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Erikoiskoulutus oikeuttaa koulutusjakson erityisalan mukaisten katsastustoimenpiteiden suorittamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>
+                                Ammattitaidon ylläpitäminen varmistetaan 
+                                <i>täydennyskoulutuksessa</i>
+                                 sekä 
+                                <i>erikoiskoulutuksen täydennyskoulutuksessa</i>
+                                 ja 
+                                <i>kokeessa</i>. Täydennyskoulutuksen tarkoituksena on antaa katsastustoiminnasta vastaavalle ja katsastajalle tiedot katsastusta koskevista uusista säännöksistä, ohjeista ja työmenetelmistä. Erikoiskoulutuksen kokeessa tarkastetaan, että katsastaja hallitsee edelleen asianomaista erityisosaamista vaativat katsastustoimenpiteet.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Pääsyvaatimukset määräaikaiskatsastuskoulutukseen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Määräaikaiskatsastuskoulutukseen kuuluvalle kevyiden ajoneuvojen koulutusjaksolle pääsyn edellytyksenä on katsastustoimintalain 18 §:ssä tarkoitettu peruskoulutus tai mainitun lain 20 §:ssä tarkoitettu osa peruskoulutuksesta. Koulutusjaksolle pääsyn edellytyksenä olevasta kokemuksesta säädetään katsastustoimintalain 19 §:n 2 momentissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Raskaiden ajoneuvojen koulutusjaksolle pääsyn edellytyksenä olevasta kokemuksesta säädetään katsastustoimintalain 19 §:n 3 momentissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Määräaikaiskatsastuskoulutuksen kesto ja sisältö</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Yleisjaksolla on vähintään 35 oppituntia lähi- ja etäopetusta, josta enintään puolet saa olla etäopetusta. Jaksolla annetaan perustiedot katsastukseen liittyvistä säännöksistä, katsastusjärjestelmästä sekä katsastajan työhön liittyvistä oikeuksista ja velvollisuuksista. Yleisjakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>yleiset ajoneuvojen varusteita ja käyttöä koskevat säännökset ja määräykset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>ajoneuvojen katsastusta koskevat säännökset ja määräykset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>ajoneuvojen rakenne, varusteet ja kuormaaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>ajoneuvoihin liittyvät hyväksyntämenettelyt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>ajoneuvojen rekisteröinti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6) </num>
+                            <content>
+                                <p>ajoneuvojen verotus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_7">
+                            <num>7) </num>
+                            <content>
+                                <p>liikennevakuutus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_8">
+                            <num>8) </num>
+                            <content>
+                                <p>työturvallisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_9">
+                            <num>9) </num>
+                            <content>
+                                <p>liikenneturvallisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_10">
+                            <num>10) </num>
+                            <content>
+                                <p>yleiset vastuukysymykset ja esteellisyys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_11">
+                            <num>11) </num>
+                            <content>
+                                <p>katsastustoiminnan kehitys, tavoitteet ja valvonta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_12">
+                            <num>12) </num>
+                            <content>
+                                <p>laatu katsastustoiminnassa mukaan lukien laatu- ja ympäristöjärjestelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_13">
+                            <num>13) </num>
+                            <content>
+                                <p>katsastustoimintaan sovellettavat säännökset ja määräykset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_14">
+                            <num>14) </num>
+                            <content>
+                                <p>ajoneuvoliikennerekisteri ja sen käyttö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <intro eId="sec_5__subsec_2__intro">
+                            <p>Kevyiden ajoneuvojen koulutusjaksolla on vähintään 35 oppituntia lähi- ja etäopetusta, josta enintään puolet saa olla etäopetusta. Lisäksi kevyiden ajoneuvojen koulutusjaksoon liittyy vähintään kaksi viikkoa käytännön työharjoittelua, jollei jäljempänä toisin säädetä. Kevyen kaluston koulutusjakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen määräaikais- ja valvontakatsastusta koskevat säännökset, määräykset ja ohjeet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>tarkastuskohteet määräaikaiskatsastuksessa ja vikojen arviointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>työmenetelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen teknisten varusteiden tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>pakokaasu- ja jarrumittaukset sekä heilahduksenvaimentimien testaus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_6">
+                            <num>6) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen rakennemuutokset ja verotus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_7">
+                            <num>7) </num>
+                            <content>
+                                <p>aktiivisten ja passiivisten turvajärjestelmien tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_8">
+                            <num>8) </num>
+                            <content>
+                                <p>ajoneuvoliikennerekisteri ja sen käyttö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <intro eId="sec_5__subsec_3__intro">
+                            <p>Raskaiden ajoneuvojen koulutusjaksolla on vähintään 35 oppituntia lähi- ja etäopetusta, josta enintään puolet saa olla etäopetusta. Lisäksi raskaiden ajoneuvojen koulutusjaksoon liittyy vähintään kaksi viikkoa käytännön työharjoittelua, jollei jäljempänä toisin säädetä. Raskaiden ajoneuvojen koulutusjakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_3__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen määräaikaiskatsastusta koskevat säännökset, määräykset ja ohjeet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>tarkastuskohteet määräaikaiskatsastuksessa ja vikojen arviointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>työmenetelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen teknisten varusteiden tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>pakokaasu-, nopeudenrajoitin- ja jarrumittaukset sekä niihin liittyvät asiakirjat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_6">
+                            <num>6) </num>
+                            <content>
+                                <p>aktiivisten ja passiivisten turvajärjestelmien tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_7">
+                            <num>7) </num>
+                            <content>
+                                <p>ajoneuvojen ja ajoneuvoyhdistelmien mitat ja massat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_8">
+                            <num>8) </num>
+                            <content>
+                                <p>ajoneuvojen päällirakenteet ja niiden kiinnitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_9">
+                            <num>9) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen rakennemuutokset ja verotus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_3__para_10">
+                            <num>10) </num>
+                            <content>
+                                <p>ajoneuvoliikennerekisteri ja sen käyttö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <content>
+                            <p>Käytännön työharjoittelu on suoritettava ohjattuna katsastustoimipaikalla. Myös lähi- ja etäopetukseen tulee sisältyä käytännön harjoittelua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20181152__headingv20181152">Määräaikaiskatsastuskoulutuksen kokeet</heading>
+                    <subsection eId="sec_6v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Yleisjakson suorittamiseksi on läpäistä jatkokoulutuksen antajan järjestämä kirjallinen koe.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Liikenne- ja viestintävirasto laatii luettelon 1 momentissa tarkoitetuissa kokeissa esitettävien kysymysten aiheista. Liikenne- ja viestintäviraston edustajalla on oikeus olla valvomassa koetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20181152__subsec_3v20181152">
+                        <content>
+                            <p>Kevyiden ajoneuvojen ja raskaiden ajoneuvojen määräaikaiskatsastuskoulutuksen suorittamiseksi on läpäistävä Liikenne- ja viestintäviraston järjestämät loppukokeet, jotka sisältävät kirjallisen osuuden ja käytännön osuudet. Kokeisiin käytettävät ajat eivät sisälly 5 §:n 2 ja 3 momentissa säädettyihin vähimmäistuntimääriin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Pääsyvaatimukset määräaikaiskatsastuskoulutuksen kokeisiin</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Yleisjakson kokeeseen pääsyn edellytyksenä on, että 3 §:n 1 momentin 1 kohdassa tarkoitettu koulutus on suoritettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Kevyiden ajoneuvojen määräaikaiskatsastuksen loppukokeeseen pääsyn edellytyksenä on, että 3 §:n 1 momentin 1 ja 2 kohdassa tarkoitettu koulutus sekä käytännön työharjoittelu on suoritettu. Henkilö, jolla on ajoneuvoalan korjaamokokemusta tai vastaavaa kokemusta vähintään kolme vuotta, voi kuitenkin osallistua loppukokeeseen suoritettuaan hyväksytysti mainitun momentin 1 kohdassa tarkoitetun yleisjakson ja osallistuttuaan 5 §:n 2 momentissa tarkoitettuun opetukseen sekä suoritettuaan vähintään yhden viikon pituisen käytännön työharjoittelun.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Raskaiden ajoneuvojen määräaikaiskatsastuksen loppukokeeseen pääsyn edellytyksenä on, että 3 §:n 1 momentin 3 kohdassa tarkoitettu koulutus sekä käytännön työharjoittelu on suoritettu. Henkilö, jolla on ajoneuvoalan korjaamokokemusta tai vastaavaa kokemusta vähintään kolme vuotta, voi kuitenkin osallistua loppukokeeseen osallistuttuaan 5 §:n 3 momentissa tarkoitettuun opetukseen sekä suoritettuaan vähintään yhden viikon käytännön työharjoittelua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Pääsyvaatimukset erikoiskoulutukseen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Kevyiden ja raskaiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastusten koulutusjaksolle pääsyn edellytyksenä olevasta kokemuksesta säädetään katsastustoimintalain 19 §:n 3 momentissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Raskaiden ajoneuvojen jarrujen laajan tarkastuksen koulutusjaksolle pääsyn edellytyksenä olevasta kokemuksesta säädetään katsastustoimintalain 19 §:n 3 momentissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Erikoiskoulutuksen kesto ja sisältö</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Kevyiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastusten koulutusjakso sisältää vähintään 35 oppituntia lähiopetusta. Jakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen katsastusta ja rekisteröintiä koskevat säännökset, määräykset ja ohjeet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>katsastuksen suorittaminen ja vaatimustenmukaisuuden osoittaminen sekä katsastuksessa tarvittavat asiakirjat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>ajoneuvon muutosten vaikutus ajoneuvojen verotukseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>ajoneuvon ja sen osien hyväksyntämenettely;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen teknisten varusteiden tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_6">
+                            <num>6) </num>
+                            <content>
+                                <p>kevyiden ajoneuvojen rakennemuutokset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_7">
+                            <num>7) </num>
+                            <content>
+                                <p>vaurioituneen ajoneuvon rekisteröintikatsastus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_8">
+                            <num>8) </num>
+                            <content>
+                                <p>ajoneuvoliikennerekisteri ja sen käyttö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <intro eId="sec_9__subsec_2__intro">
+                            <p>Raskaiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastusten koulutusjakso sisältää vähintään 35 oppituntia lähiopetusta. Jakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_2__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen katsastusta ja rekisteröintiä koskevat säännökset, määräykset ja ohjeet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>katsastuksen suorittaminen ja vaatimustenmukaisuuden osoittaminen sekä katsastuksessa tarvittavat asiakirjat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>ajoneuvon muutosten vaikutus ajoneuvojen verotukseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>ajoneuvon ja sen osien hyväksyntämenettely;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen teknisten varusteiden tarkoitus ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_6">
+                            <num>6) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen rakennemuutokset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_7">
+                            <num>7) </num>
+                            <content>
+                                <p>ajoneuvojen ja ajoneuvoyhdistelmien mitat ja massat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_8">
+                            <num>8) </num>
+                            <content>
+                                <p>ajoneuvon päällirakenteet ja niiden kiinnitys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_9">
+                            <num>9) </num>
+                            <content>
+                                <p>ajoneuvoliikennerekisteri ja sen käyttö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <intro eId="sec_9__subsec_3__intro">
+                            <p>Raskaiden ajoneuvojen jarrujen laajan tarkastuksen koulutusjakso sisältää 21 oppituntia lähiopetusta. Jakson opetusaiheita ovat ainakin:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_3__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen jarruja koskevat säännökset, määräykset ja ohjeet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_3__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>raskaiden ajoneuvojen jarrujärjestelmän rakenne ja toiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_3__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>teoreettinen jarrusovitus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_3__para_4">
+                            <num>4) </num>
+                            <content>
+                                <p>jarrutarkastelu dynamometrillä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_3__para_5">
+                            <num>5) </num>
+                            <content>
+                                <p>jarrutarkastelu hidastuvuuskokein.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Kaikki tässä pykälässä tarkoitetut koulutusjaksot sisältävät käytännön harjoittelua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>10 §</num>
+                    <heading eId="sec_10v20181152__headingv20181152">Erikoiskoulutuksen kokeet</heading>
+                    <subsection eId="sec_10v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Erikoiskoulutuksen suorittamiseksi on läpäistävä jatkokoulutuksen antajan järjestämä kyseisen koulutuksen kirjallinen koe.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Liikenne- ja viestintävirasto laatii luettelot kokeissa esitettävien kysymysten aiheista. Liikenne- ja viestintäviraston edustajalla on oikeus olla valvomassa koetta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Pääsyvaatimukset erikoiskoulutuksen kokeisiin</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Erikoiskatsastuskoulutuksen kokeeseen pääsyn edellytyksenä on, että 3 §:n 3 momentin 1–3 kohdassa tarkoitettu kyseistä aihetta koskeva koulutus on suoritettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Erikoiskoulutusoikeuden ylläpitämiseksi suoritettavaan kokeeseen pääsyn edellytyksenä on, että erikoiskoulutuksen täydennyskoulutus on suoritettu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>12 §</num>
+                    <heading eId="sec_12v20181152__headingv20181152">Määräaikaiskatsastuskoulutuksen täydennyskoulutus</heading>
+                    <subsection eId="sec_12v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Ammattitaidon ylläpitämiseksi ja säilyttääkseen oikeuden määräaikais- ja valvontakatsastusten suorittamiseen katsastustoiminnasta vastaavan ja katsastajan on osallistuttava täydennyskoulutukseen vähintään kerran kalenterivuodessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Täydennyskoulutuksessa käsitellään uusia säännöksiä, määräyksiä ja ohjeita, uutta tekniikkaa ja työmenetelmiä sekä muita katsastukseen liittyviä ajankohtaisia aiheita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v20181152__subsec_3v20181152">
+                        <content>
+                            <p>Jokaisen täydennyskoulutuksen on käsitettävä vähintään yhteensä seitsemän oppituntia lähi- ja etäopetusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v20181152__subsec_4v20181152">
+                        <content>
+                            <p>Katsastustoiminnasta vastaava ja katsastaja voivat Liikenne- ja viestintävirastolle ennakkoon ilmoitetusta, erityisestä syystä lykätä täydennyskoulutukseen osallistumista kalenterivuoden päättymistä seuraavan vuoden maaliskuun loppuun asti menettämättä oikeuttaan määräaikais- ja valvontakatsastusten suorittamiseen. Seuraavalle vuodelle lykätty täydennyskoulutus ei korvaa kyseisen vuoden täydennyskoulutusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>13 §</num>
+                    <heading eId="sec_13v20181152__headingv20181152">Erikoiskoulutuksen täydennyskoulutus ja koe</heading>
+                    <subsection eId="sec_13v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Ammattitaidon ylläpitämiseksi ja säilyttääkseen oikeuden erityisosaamista vaativien katsastusten suorittamiseen katsastustoiminnasta vastaavan ja erikoiskatsastuksia suorittavan katsastajan on osallistuttava kyseisen erityisosaamista vaativan erikoiskoulutuksen täydennyskoulutukseen ja läpäistävä koe sen vuoden loppuun mennessä, jona on kulunut kolme vuotta siitä, kun hän on viimeksi suorittanut hyväksytysti kyseisen kokeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Täydennyskoulutuksessa käsitellään uusia säännöksiä, määräyksiä ja ohjeita, uutta tekniikkaa ja työmenetelmiä sekä muita katsastukseen liittyviä ajankohtaisia aiheita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20181152__subsec_3v20181152">
+                        <content>
+                            <p>Jokaisen täydennyskoulutuksen on käsitettävä yhteensä vähintään neljä oppituntia lähi- ja etäopetusta sekä kokeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20181152__subsec_4v20181152">
+                        <content>
+                            <p>Katsastustoiminnasta vastaava ja katsastaja voivat Liikenne- ja viestintävirastolle ennakkoon ilmoitetusta, erityisestä syystä lykätä erikoiskoulutuksen täydennyskoulutukseen osallistumista ja kokeen suorittamista katsastusoikeuden päättymistä seuraavan kalenterivuoden maaliskuun loppuun asti menettämättä oikeutta erityisosaamista vaativien katsastustoimenpiteiden suorittamiseen. Seuraavalle vuodelle lykätty täydennyskoulutus ja kokeen suorittaminen vastaavat edellisen vuoden täydennyskoulutusta ja koetta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>14 §</num>
+                    <heading eId="sec_14v20181152__headingv20181152">Poikkeukset täydennyskoulutuksesta ja kokeista</heading>
+                    <subsection eId="sec_14v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Liikenne- ja viestintävirasto voi erityisestä syystä lykätä täydennyskoulutuksen ja kokeen suorittamisvelvollisuutta määräajaksi. Seuraavalle vuodelle lykätty täydennyskoulutus tai kokeen suorittaminen vastaavat edellisen vuoden täydennyskoulutusta ja koetta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Katsastustoiminnasta vastaavan käytännön kokemus</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Katsastustoiminnasta vastaavalla tulee olla monipuolista käytännön kokemusta katsastuksista ja niihin liittyvistä tarkastuksista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Katsastustoimintalain 6 §:n 1 momentin 1 kohdan mukaisia kevyiden ajoneuvojen määräaikais- ja valvontakatsastuksia suorittavan katsastustoimipaikan katsastustoiminnasta vastaavalla tulee olla työkokemusta kevyiden ajoneuvojen määräaikais- ja valvontakatsastuksista vähintään kuuden kuukauden päätoimista työskentelyä vastaava aika.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_3">
+                        <content>
+                            <p>Katsastustoimintalain 6 §:n 1 momentin 2 kohdan mukaisia raskaiden ajoneuvojen määräaikais- ja valvontakatsastuksia suorittavan katsastustoimipaikan katsastustoiminnasta vastaavalla tulee olla 2 momentissa tarkoitettu kokemus. Lisäksi hänellä tulee olla työkokemusta raskaiden ajoneuvojen määräaikais- ja valvontakatsastuksista sekä jarrujen perus- ja laajoista tarkastuksista vähintään yhden kuukauden päätoimista työskentelyä vastaava aika.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_4">
+                        <content>
+                            <p>Katsastustoimintalain 6 §:n 1 momentin 3 kohdan mukaisia kevyiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastuksia suorittavan katsastustoimipaikan katsastustoiminnasta vastaavalla tulee olla 2 momentissa tarkoitettu kokemus. Lisäksi hänellä tulee olla työkokemusta kevyiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastuksista kustakin yhteensä vähintään yhden kuukauden päätoimista työskentelyä vastaava aika.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_5">
+                        <content>
+                            <p>Katsastustoimintalain 6 §:n 1 momentin 4 kohdan mukaisia raskaiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastuksia suorittavan katsastustoimipaikan katsastustoiminnasta vastaavalla tulee olla 3 ja 4 momentissa tarkoitettu kokemus. Lisäksi hänellä tulee olla työkokemusta raskaiden ajoneuvojen rekisteröinti-, muutos- ja kytkentäkatsastuksista kustakin yhteensä vähintään yhden kuukauden päätoimista työskentelyä vastaava aika.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>16 §</num>
+                    <heading eId="sec_16v20181152__headingv20181152">Koulutuksen järjestäminen</heading>
+                    <subsection eId="sec_16v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Koulutusta saa antaa enintään kahdeksan oppituntia koulutuspäivän aikana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Liikenne- ja viestintäviraston edustajalla on oikeus olla läsnä seuraamassa koulutusta. Koulutuksen antajan on ilmoitettava jokaisen koulutusjakson ajasta ja paikasta Liikenne- ja viestintävirastolle viimeistään kaksi viikkoa ennen jakson alkua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>17 §</num>
+                    <heading eId="sec_17v20181152__headingv20181152">Kokeiden järjestäminen ja hyväksyminen</heading>
+                    <subsection eId="sec_17v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Koulutuksen antaja voi järjestää koulutukseen liittyvät kokeet yksin tai yhdessä toisen koulutuksen antajan kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Kokeet on järjestettävä siten, että niissä voidaan selvittää, hallitsevatko kokeeseen osallistujat koulutuksen opetusaiheet. Koulutuksen antajan on ilmoitettava jokaisen kokeen ajasta ja paikasta Liikenne- ja viestintävirastolle viimeistään kaksi viikkoa ennen koetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17v20181152__subsec_3v20181152">
+                        <content>
+                            <p>Erikoiskoulutuksen kokeeseen voivat osallistua myös ne, jotka suorittavat kokeen täydennyskoulutukseen liittyvänä kokeena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18v20181152" finlex:originalVersion="@20181152" finlex:originalVersionLabel="19.12.2018/1152">
+                    <num>18 §</num>
+                    <heading eId="sec_18v20181152__headingv20181152">Kokeista annettavat todistukset</heading>
+                    <subsection eId="sec_18v20181152__subsec_1v20181152">
+                        <content>
+                            <p>Jatkokoulutukseen liittyvän kokeen järjestäjän on pyydettäessä annettava kokeeseen osallistuneelle todistus hyväksytysti suoritetusta kokeesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18v20181152__subsec_2v20181152">
+                        <content>
+                            <p>Liikenne- ja viestintävirasto antaa määräaikaiskatsastuskoulutuksen loppukokeeseen osallistuneelle todistuksen hyväksytysti suoritetusta kokeesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18v20181152__subsec_3v20181152">
+                        <content>
+                            <p>Jatkokoulutuksen antajan on pyydettäessä annettava täydennyskoulutukseen osallistuneelle todistus koulutukseen osallistumisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19" finlex:entryIntoForce="true" finlex:vsId="199/2014">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Voimaantulo</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2014. Asetuksen 13 §:n 3 momentti tulee kuitenkin voimaan 1 päivän tammikuuta 2015.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan ajoneuvojen katsastushenkilöstön lisäkoulutuksesta annettu liikenneministeriön päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/201">(201/1999)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_3">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa voimassa olevat katsastustoimintalain 58 §:n 10 momentin mukaiset koulutusoikeudet oikeuttavat 13 §:n mukaisen asianomaisen erikoiskoulutuksen täydennyskoulutuksen antamiseen luvan voimassaolon ajan.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20181152" name="entryIntoForce">
+                    <heading>19.12.2018/1152:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

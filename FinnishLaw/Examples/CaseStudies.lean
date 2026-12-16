@@ -139,6 +139,18 @@ import FinnishLaw.Property.RuokavirastoElainkuljetusJaElintarvikemarkkina
 import FinnishLaw.Public.PuhtaatAjoneuvotLaivavakiJaSaaristo
 import FinnishLaw.Public.LVVElinvoimakeskusTuoteturvaJaPalveluseteli
 import FinnishLaw.Public.TehoreserviCCSUusiutuvaLupaJaKaasulaite
+import FinnishLaw.Ministries.Oikeusministerio
+import FinnishLaw.Ministries.TyoJaElinkeinoministerio
+import FinnishLaw.Ministries.MaaJaMetsatalousministerio
+import FinnishLaw.Ministries.SosiaaliJaTerveysministerio
+import FinnishLaw.Ministries.Valtiovarainministerio
+import FinnishLaw.Ministries.Ymparistoministerio
+import FinnishLaw.Ministries.LiikenneJaViestintaministerio
+import FinnishLaw.Ministries.Ulkoministerio
+import FinnishLaw.Ministries.Sisaministerio
+import FinnishLaw.Ministries.OpetusJaKulttuuriministerio
+import FinnishLaw.Ministries.Puolustusministerio
+import FinnishLaw.Ministries.ValtioneuvostoJaEduskunta
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -198,6 +210,18 @@ open FinnishLaw.Property.RuokavirastoElainkuljetusJaElintarvikemarkkina
 open FinnishLaw.Public.PuhtaatAjoneuvotLaivavakiJaSaaristo
 open FinnishLaw.Public.LVVElinvoimakeskusTuoteturvaJaPalveluseteli
 open FinnishLaw.Public.TehoreserviCCSUusiutuvaLupaJaKaasulaite
+open FinnishLaw.Ministries.Oikeusministerio
+open FinnishLaw.Ministries.TyoJaElinkeinoministerio
+open FinnishLaw.Ministries.MaaJaMetsatalousministerio
+open FinnishLaw.Ministries.SosiaaliJaTerveysministerio
+open FinnishLaw.Ministries.Valtiovarainministerio
+open FinnishLaw.Ministries.Ymparistoministerio
+open FinnishLaw.Ministries.LiikenneJaViestintaministerio
+open FinnishLaw.Ministries.Ulkoministerio
+open FinnishLaw.Ministries.Sisaministerio
+open FinnishLaw.Ministries.OpetusJaKulttuuriministerio
+open FinnishLaw.Ministries.Puolustusministerio
+open FinnishLaw.Ministries.ValtioneuvostoJaEduskunta
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -1718,5 +1742,110 @@ theorem case123_ccs_power_reserve_and_wind_compensation :
     powerReserveAssessmentCadenceCompliant 2 = true ∧
     separateDefenceRadarClearanceRequired true = false := by
   decide
+
+/-! ## Cases 124–136: 1,000-Statute All-Ministries Expansion (1,780 Finlex Statutes Total!) -/
+
+theorem case124_ministry_of_justice_2026 :
+    combinationSentenceCurfewLawful 9 = true ∧
+    groupBuildingActApplies 4 = true ∧
+    creditIntermediaryTrustworthy2026 false false = true := by
+  decide
+
+theorem case125_ministry_of_economic_affairs_2026 :
+    supplyCouncilTermLawful2026 3 = true ∧
+    temFlagshipStatute .aiActSupervision = Statutes.tekoalyjarjestelmien_valvonnasta ∧
+    temFlagshipStatute .nuclearEnergy2026 = Statutes.ydinenergialaki_2026 := by
+  decide
+
+theorem case126_ministry_of_agriculture_and_forestry :
+    landConsolidationStateShareCents (euros 10000) = euros 7500 ∧
+    maxReindeerDisasterPayoutCents (euros 10000) = euros 8000 ∧
+    energyWoodGrantLotEligible 40 = true := by
+  decide
+
+theorem case127_ministry_of_social_affairs_and_health :
+    blasterCertificateEligible 20 3 true true = true ∧
+    pensionSinglePropertyConcentrationOk 500 = true ∧
+    roadSafetyLevyCents (euros 10000) = euros 130 ∧
+    emergencyInsuranceStateGuaranteeCapEuros = 10_000_000_000 := by
+  decide
+
+theorem case128_ministry_of_finance_2025_2026 :
+    greenTransitionTaxCreditEligible (euros 50000000) false = true ∧
+    electricityWindfallTaxCents (euros 20000) (euros 100000) = euros 3000 ∧
+    sitraSupervisoryBoardSizeValid 15 = true ∧
+    charterFlightTaxAircraftApplies 11 = true := by
+  decide
+
+theorem case129_ministry_of_environment_2025 :
+    homeSavings2025DepositsMet 20 = true ∧
+    mortgageGuarantee2025MaxPrincipalCents (euros 200000) (euros 250000) = euros 40000 ∧
+    housingCoRenovationGuaranteeCapCents (euros 100000) = euros 70000 ∧
+    partOwnershipInitialShareValid 2000 = true := by
+  decide
+
+theorem case130_ministry_of_transport_and_comms_2026 :
+    vehicleInspectionSupervisionFeeCents 100 = euros 260 ∧
+    lvmFlagshipStatute .cyberResilience2026 = Statutes.tuotteiden_kyberkestavyydesta_kybertur ∧
+    lvmFlagshipStatute .dataActSupervision2025 = Statutes.datan_hallinnan_jakamisen := by
+  decide
+
+theorem case131_ministry_for_foreign_affairs :
+    crossBorderPowerLineExpropriationActApplies 400 20 = true ∧
+    finnfundStateOwnershipFloorMet 5100 = true ∧
+    gulfOfFinlandTerritorialSeaBufferNm = 3 := by
+  decide
+
+theorem case132_ministry_of_interior_2025_2026 :
+    isShootingSportsCentre 300001 true = true ∧
+    municipalEnclaveTransferEligible 50 false = true ∧
+    ammoComponentsExportLawful true true = true ∧
+    ammoComponentsExportLawful true false = false := by
+  decide
+
+theorem case133_ministry_of_education_and_culture_2026 :
+    maxPrivateArchiveSubsidyCents (euros 10000) = euros 8000 ∧
+    vocationalSteeringTrialCapMet 40 = true ∧
+    studentLegalProtectionBoardSize = 12 ∧
+    folktingetAdditionalMembersValid 10 = true := by
+  decide
+
+theorem case134_ministry_of_defence_2025_2026 :
+    securityExpropriationTempBanValid 12 = true ∧
+    stateEmployeeReservistPayDifferentialCents (euros 3000) (euros 500) = euros 2500 := by
+  decide
+
+theorem case135_pmo_government_and_parliament_2026 :
+    ministerialCoolingOffActApplies2026 12 = true ∧
+    ministerialCoolingOffActApplies2026 13 = false ∧
+    tempParliamentOrGovSecurityZoneValid 14 = true ∧
+    presidentialOfficeProbationValid 6 = true := by
+  decide
+
+theorem case136_ministry_expansion_total_is_1000 :
+    oikeusministerioStatutes.length +
+    tyoJaElinkeinoministerioStatutes.length +
+    maaJaMetsatalousministerioStatutes.length +
+    sosiaaliJaTerveysministerioStatutes.length +
+    valtiovarainministerioStatutes.length +
+    ymparistoministerioStatutes.length +
+    liikenneJaViestintaministerioStatutes.length +
+    ulkoministerioStatutes.length +
+    sisaministerioStatutes.length +
+    opetusJaKulttuuriministerioStatutes.length +
+    puolustusministerioStatutes.length +
+    valtioneuvostoJaEduskuntaStatutes.length = 1000 := by
+  rw [oikeusministerio_rules_and_registry.1,
+      tem_rules_and_registry.1,
+      (mmm_rules_and_registry 0 0).1,
+      stm_rules_and_registry.1,
+      (vm_rules_and_registry 0 0).1,
+      ym_rules_and_registry.1,
+      lvm_rules_and_registry.1,
+      um_rules_and_registry.1,
+      sm_rules_and_registry.1,
+      (okm_rules_and_registry 0).1,
+      (plm_rules_and_registry 0 0).1,
+      vnk_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

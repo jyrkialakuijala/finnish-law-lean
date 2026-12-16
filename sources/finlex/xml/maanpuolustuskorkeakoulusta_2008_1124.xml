@@ -1,0 +1,556 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/1124/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/1124"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/1124/ajantasa"/>
+                    <FRBRdate date="2008-12-30" name="dateIssued"/>
+                    <FRBRdate date="2008-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1124"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/1124/fin@20250926/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/1124/fin@20250926"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/1124/ajantasa/2025-10-16/fin"/>
+                    <FRBRdate date="2008-12-30" name="dateIssued"/>
+                    <FRBRdate date="2025-10-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250926"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/1124/fin@20250926/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/1124/fin@20250926.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/1124/ajantasa/2025-10-16/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2008-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-defence" href="/akn/ontology/organization/fi.ministry-of-defence" showAs="Puolustusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-defence"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2009-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/1121">1121/2008</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2007/551">551/2007</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/926">926/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-11-01">1.11.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 13 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/877">877/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-01-01">1.1.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1124/2008</docNumber>
+                <docTitle>Valtioneuvoston asetus Maanpuolustuskorkeakoulusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty puolustusministeriön esittelystä, säädetään Maanpuolustuskorkeakoulusta 30 päivänä joulukuuta 2008 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2008/1121#sec_6">(1121/2008) 6 §:n</ref>
+                     2 momentin ja puolustusvoimista 11 päivänä toukokuuta 2007 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2007/551#sec_36">(551/2007) 36 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleisiä säännöksiä</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Opintojen järjestäminen</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Sotatieteiden kandidaatin ja sotatieteiden maisterin tutkintoon sekä jatkotutkintoihin johtava opetus voidaan järjestää oppiainepohjaisesti tai koulutusohjelmina.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Opintojen mitoitus</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Opintojen mitoituksen peruste on opintopiste. Opintojaksot pisteytetään niiden edellyttämän työmäärän mukaan. Yhden lukuvuoden opintojen suorittamiseen keskimäärin vaadittava 1 600 tunnin työpanos vastaa 60 opintopistettä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Kielitaito</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <intro eId="chp_1__sec_3__subsec_1__intro">
+                                <p>Opiskelijan tulee sotatieteiden kandidaatin tai sotatieteiden maisterin tutkintoon sisältyvissä opinnoissa tai muulla tavalla osoittaa saavuttaneensa:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        suomen ja ruotsin kielen taidon, joka julkisyhteisöjen henkilöstöltä vaadittavasta kielitaidosta annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2003/424#sec_6">(424/2003) 6 §:n</ref>
+                                         1 momentin mukaan vaaditaan valtion henkilöstöltä kaksikielisessä viranomaisessa ja joka on tarpeen oman alan kannalta; sekä
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>vähintään yhden vieraan kielen sellaisen taidon, joka mahdollistaa oman alan kehityksen seuraamisen ja kansainvälisessä ympäristössä toimimisen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>
+                                    Opiskelijan tulee lisäksi upseerin virkaan vaadittavan sotatieteiden kandidaatin tai sotatieteiden maisterin tutkintoon sisältyvissä opinnoissa tai muulla tavalla osoittaa saavuttaneensa upseerien suomen ja ruotsin kielen taitoa koskevista kelpoisuusvaatimuksista annetussa valtioneuvoston asetuksessa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2004/9">(9/2004)</ref>
+                                     säädetyn kielitaidon.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Sotatieteiden kandidaatin ja sotatieteiden maisterin tutkinto</heading>
+                    <crossHeading eId="chp_2__crossHeading">Sotatieteiden kandidaatin tutkinto</crossHeading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4__heading">Sotatieteiden kandidaatin tutkinnon tavoitteet</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <intro eId="chp_2__sec_4__subsec_1__intro">
+                                <p>Sotatieteiden kandidaatin tutkintoon johtavan opetuksen tulee antaa opiskelijoille:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tutkintoon kuuluvien pää- ja sivuaineiden tai niihin rinnastettavien kokonaisuuksien perusteiden tuntemus sekä edellytykset alan kehityksen seuraamiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>valmiudet tieteelliseen ajatteluun ja tieteellisiin työskentelytapoihin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>edellytykset ylempään korkeakoulututkintoon johtavaan koulutukseen ja jatkuvaan oppimiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>edellytykset soveltaa hankkimaansa tietoa työelämässä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>riittävä viestintä- ja kielitaito.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Sotatieteiden kandidaatin tutkinnon sisältö</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>Sotatieteiden kandidaatin tutkintoon johtaviin opintoihin voi kuulua:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>perus- ja aineopintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>monitieteellisiä opintokokonaisuuksia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kieli- ja viestintäopintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>muita opintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>asiantuntijuutta kehittävää harjoittelua.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Oppiaineen tai siihen rinnastettavan kokonaisuuden perusopintojen laajuus on vähintään 25 opintopistettä. Oppiaineen tai siihen rinnastettavan kokonaisuuden aineopintojen laajuus yhdessä perusopintojen kanssa on vähintään 60 opintopistettä. Tutkinnon pääaineen tai siihen rinnastettavan kokonaisuuden aineopintoihin sisältyy vähintään 10 opintopisteen laajuinen opinnäyte.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Sotatieteiden kandidaatin tutkinnon suorittaminen</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Sotatieteiden kandidaatin tutkintoa varten opiskelijan on suoritettava vähintään pääaineen tai siihen rinnastettavan kokonaisuuden perus- ja aineopinnot sekä kieli- ja viestintäopinnot.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <content>
+                                <p>Opiskelijan on osoitettava saavuttaneensa tutkinnolle, opinnoille ja opinnäytteelle asetetut tavoitteet sekä 3 §:ssä tarkoitetun kielitaidon. Opiskelijan on kirjoitettava kypsyysnäyte, joka osoittaa perehtyneisyyttä opinnäytteen alaan sekä suomen tai ruotsin kielen taitoa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Sotatieteiden kandidaatin tutkinnon laajuus</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Sotatieteiden kandidaatin tutkintoon vaadittavien opintojen laajuus on 180 opintopistettä. Maanpuolustuskorkeakoulu järjestää koulutuksen siten, että tutkinto voidaan suorittaa päätoimisesti opiskellen kolmessa lukuvuodessa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <crossHeading eId="chp_2__crossHeading_2">Sotatieteiden maisterin tutkinto</crossHeading>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Sotatieteiden maisterin tutkinnon tavoitteet</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <intro eId="chp_2__sec_8__subsec_1__intro">
+                                <p>Sotatieteiden maisterin tutkintoon johtavan opetuksen tulee antaa opiskelijoille:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>pääaineen tai siihen rinnastettavan kokonaisuuden hyvä tuntemus sekä sivuaineiden perusteiden tuntemus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>valmiudet tieteellisen tiedon ja tieteellisten menetelmien soveltamiseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>valmiudet toimia työelämässä oman alansa asiantuntijana ja kehittäjänä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>valmiudet tieteelliseen jatkokoulutukseen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>hyvä viestintä- ja kielitaito.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Sotatieteiden maisterin tutkinnon sisältö</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <intro eId="chp_2__sec_9__subsec_1__intro">
+                                <p>Sotatieteiden maisterin tutkintoon johtaviin opintoihin voi kuulua:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>perus- ja aineopintoja sekä syventäviä opintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kieli- ja viestintäopintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>monitieteisiä opintokokonaisuuksia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>muita opintoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_9__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>asiantuntijuutta syventävää harjoittelua.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Sotatieteiden maisterin tutkinnon suorittaminen</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Sotatieteiden maisterin tutkintoa varten opiskelijan on suoritettava vähintään pääaineen tai siihen rinnastettavan kokonaisuuden syventävät opinnot sekä tutkintoon kuuluva valvottu harjoittelu. Opiskelijan on suoritettava myös riittävät sivuaineopinnot, jollei niitä ole suoritettu alempaan korkeakoulututkintoon johtavassa koulutuksessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Opiskelijan on osoitettava saavuttaneensa tutkinnolle, opinnoille ja opinnäytteelle asetetut tavoitteet sekä 3 §:ssä tarkoitetun kielitaidon. Opiskelijan on kirjoitettava kypsyysnäyte, joka osoittaa perehtyneisyyttä opinnäytteen alaan sekä suomen tai ruotsin kielen taitoa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_3">
+                            <content>
+                                <p>Opiskelijan ei tarvitse osoittaa suomen tai ruotsin kielen taitoa samalla kielellä suoritettavaa ylempää korkeakoulututkintoa varten annettavassa kypsyysnäytteessä, jos hän on osoittanut kielitaitonsa alempaa korkeakoulututkintoa varten antamassaan kypsyysnäytteessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Sotatieteiden maisterin tutkinnon laajuus</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Sotatieteiden maisterin tutkintoon vaadittavien opintojen laajuus on 120 opintopistettä. Maanpuolustuskorkeakoulu järjestää koulutuksen siten, että tutkinto voidaan suorittaa päätoimisesti opiskellen kahdessa lukuvuodessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_2">
+                            <content>
+                                <p>Perus- ja aineopinnoilla on 5 §:n 2 momentissa tarkoitetut vähimmäislaajuudet. Syventävien opintojen laajuus on vähintään 60 opintopistettä. Tutkinnon pääaineen tai siihen rinnastettavan kokonaisuuden syventäviin opintoihin sisältyy vähintään 30 opintopisteen laajuinen opinnäyte.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Sotatieteellinen jatkokoulutus</heading>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Sotatieteellisen jatkokoulutuksen tavoitteet</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <intro eId="chp_3__sec_12__subsec_1__intro">
+                                <p>Sotatieteellisen jatkokoulutuksen tavoitteena on, että opiskelija:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_12__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>perehtyy syvällisesti omaan tutkimusalaansa ja sen yhteiskunnalliseen merkitykseen sekä saavuttaa valmiudet tutkimusalansa piirissä itsenäisesti ja kriittisesti soveltaa tieteellisen tutkimuksen menetelmiä ja luoda uutta tieteellistä tietoa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>perehtyy hyvin oman alansa kehitykseen, perusongelmiin ja tutkimusmenetelmiin;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_12__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>saavuttaa sellaisen yleisen tieteenteorian ja tutkimusalaansa liittyvien muiden tieteenalojen tuntemuksen, joka mahdollistaa niiden kehityksen seuraamisen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13v20250926" finlex:originalVersion="@20250926" finlex:originalVersionLabel="16.10.2025/926">
+                        <num>13 §</num>
+                        <content>
+                            <p>
+                                13 § on kumottu A:lla 
+                                <ref href="#entryIntoForce_20250926">16.10.2025/926</ref>.
+                            </p>
+                        </content>
+                    </section>
+                    <section eId="chp_3__sec_14v20240877" finlex:originalVersion="@20240877" finlex:originalVersionLabel="19.12.2024/877">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14v20240877__headingv20240877">Yleisesikuntaupseerin arvo</heading>
+                        <subsection eId="chp_3__sec_14v20240877__subsec_1v20240877">
+                            <content>
+                                <p>Yleisesikuntaupseerikurssin suorittaneella upseerilla on yleisesikuntaupseerin arvo.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Sotatieteiden tohtorin tutkinnon sisältö</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <intro eId="chp_3__sec_15__subsec_1__intro">
+                                <p>Sotatieteiden tohtorin tutkinnon suorittamiseksi jatkokoulutukseen otetun opiskelijan tulee:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>suorittaa jatkokoulutuksen opinnot;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>osoittaa tutkimusalallaan itsenäistä ja kriittistä ajattelua; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_15__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>laatia väitöskirja ja puolustaa sitä julkisesti.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_15__subsec_2">
+                            <content>
+                                <p>Väitöskirjaksi voidaan hyväksyä myös useita tieteellisiä julkaisuja tai julkaistavaksi hyväksyttyjä käsikirjoituksia ja niistä laadittu yhteenveto, jossa esitetään tutkimuksen tavoitteet, menetelmät ja tulokset, tai muu vastaava tieteelliset kriteerit täyttävä työ. Julkaisuihin voi kuulua yhteisjulkaisuja, jos väittelijän itsenäinen osuus on niissä osoitettavissa. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäisiä säännöksiä</heading>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Maanpuolustuskorkeakoulun henkilöstö</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>Maanpuolustuskorkeakoulussa on professoreita, dosentteja ja muuta opetus- ja tutkimushenkilöstöä sekä henkilöstöä muiden tehtävien hoitamista varten.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Tutkintotodistus ja todistus sotilasammatillisista opinnoista</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <intro eId="chp_4__sec_17__subsec_1__intro">
+                                <p>Maanpuolustuskorkeakoulu antaa opiskelijalle hänen suorittamastaan tutkinnosta tutkintotodistuksen, josta tulee käydä ilmi:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>tutkintonimike ja koulutusala;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tutkinnon pääaine tai siihen rinnastettava kokonaisuus taikka koulutusohjelma;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>tutkinnon keskeinen sisältö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_17__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>opiskelijan osoittama kielitaito.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_2">
+                            <content>
+                                <p>Maanpuolustuskorkeakoulun jatkokoulutuksena suoritetusta tutkinnosta antamaan todistukseen sovelletaan, mitä 1 momentin 1–4 kohdassa säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_3">
+                            <content>
+                                <p>Maanpuolustuskorkeakoulu antaa pyynnöstä opiskelijalle todistuksen hänen suorittamistaan opinnoista myös opiskelun aikana.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_4">
+                            <content>
+                                <p>Maanpuolustuskorkeakoulu antaa henkilölle, joka on suorittanut Maanpuolustuskorkeakoulussa tutkinnon tai opintoja, tutkintotodistuksen tai todistukseen erityisesti kansainväliseen käyttöön tarkoitetun liitteen, jossa annetaan riittävät tiedot Maanpuolustuskorkeakoulusta samoin kuin tutkintotodistuksessa tai todistuksessa tarkoitetuista opinnoista tai opintosuorituksista sekä niiden tasosta ja asemasta Suomen koulutusjärjestelmässä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_5">
+                            <content>
+                                <p>Puolustushaarakoulu antaa erillisen todistuksen sotilasammatillisista opinnoista tai opintosuorituksista sekä niiden tasosta ja asemasta Suomen koulutusjärjestelmässä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <section eId="sec_18" finlex:entryIntoForce="true" finlex:vsId="1124/2008">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Voimaantulo</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2009.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240877" name="entryIntoForce">
+                    <heading>19.12.2024/877:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250926" name="entryIntoForce">
+                    <heading>16.10.2025/926:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2025.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

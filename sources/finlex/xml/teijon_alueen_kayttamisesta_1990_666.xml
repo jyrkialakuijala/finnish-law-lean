@@ -1,0 +1,126 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/666/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/666"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/666/ajantasa"/>
+                    <FRBRdate date="1990-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="666"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/666/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/666/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/666/ajantasa//fin"/>
+                    <FRBRdate date="1990-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="1990-06-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19900666"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/666/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/666/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/666/ajantasa//fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1990</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1990-08-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kartta liitteenä</finlex:noteEditorial>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1991/47">47/1991</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>666/1990</docNumber>
+                <docTitle>Laki Teijon alueen käyttämisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Maatilatalouden kehittämisrahaston varoilla hankittu, Perniön kunnassa oleva Teijon alue käytetään valtion retkeilyalueen perustamista varten muihin kuin maatilalain (188/77) tarkoituksiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun alueen pinta-ala on noin 2 336 hehtaaria ja sen rajat on merkitty tämän lain liitteenä olevaan karttaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Alue siirretään maatilahallitukselta metsähallituksen hallintaan samalla, kun valtioneuvosto päättää alueen käyttötarkoituksen muuttamisesta. Maatilatalouden kehittämisrahastoon suoritetaan 30 miljoonan markan korvaus valtion vuoden 1991 tulo- ja menoarviosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä elokuuta 1990.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Hallituksen esitys 234/89</p>
+                        <p>Lakialoite 34/89</p>
+                        <p>Maa- ja metsätalousvaliok. miet. 5/90</p>
+                        <p>Suuren valiok. miet. 52/90</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer name="attachment">
+                    <content>
+                        <p>Retkeilyalueeksi perustettava Teijon alue</p>
+                        <p>Karttalehdet 2012 1, 2 ja 2021 1, 2</p>
+                        <p>Alueet A ja B eivät kuulu retkeilyalueeseen</p>
+                        <block name="image">
+                            <img alt="" height="554" src="media/0252.gif" width="600"/>
+                        </block>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

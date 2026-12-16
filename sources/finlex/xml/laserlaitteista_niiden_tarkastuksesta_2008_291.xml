@@ -1,0 +1,557 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/291/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/291"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/291/ajantasa"/>
+                    <FRBRdate date="2008-04-24" name="dateIssued"/>
+                    <FRBRdate date="2008-05-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="291"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/291/fin@20130645/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/291/fin@20130645"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/291/ajantasa/2013-08-29/fin"/>
+                    <FRBRdate date="2008-04-24" name="dateIssued"/>
+                    <FRBRdate date="2013-08-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20130645"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/291/fin@20130645/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/291/fin@20130645.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/291/ajantasa/2013-08-29/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2008-05-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-06-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/645">645/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-09-01">1.9.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/738">738/2002</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/1016">1016/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1985/472">472/1985</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>291/2008</docNumber>
+                <docTitle>Valtioneuvoston asetus laserlaitteista ja niiden tarkastuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään eräiden teknisten laitteiden vaatimustenmukaisuudesta 26 päivänä marraskuuta 2004 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2004/1016#sec_4">(1016/2004) 4 §:n</ref>
+                     2 momentin ja 5 §:n 2 momentin sekä 23 päivänä elokuuta 2002 annetun työturvallisuuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2002/738#sec_41">(738/2002) 41 §:n</ref>
+                     3 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleiset säännökset</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>lasersäteilyllä</i>
+                                     sähkömagneettista säteilyä, joka synnytetään stimuloidun emission avulla ja jonka aallonpituus on suurempi kuin 180 nanometriä (<i>nm</i>) mutta pienempi kuin 1 millimetri (<i>mm</i>);
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>laserilla</i>
+                                     laitetta, joka lähettää lasersäteilyä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>laserlaitteella</i>
+                                     laseria tai laitetta, johon laser kuuluu osana.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20130645" finlex:originalVersion="@20130645" finlex:originalVersionLabel="29.8.2013/645">
+                    <num>2 §</num>
+                    <subsection eId="sec_2v20130645__subsec_1v20130645">
+                        <content>
+                            <p>Tätä asetusta sovelletaan laserlaitteisiin ja niiden tarkastukseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20130645__subsec_2v20130645">
+                        <content>
+                            <p>Tätä asetusta ei sovelleta poliisin, puolustusvoimien tai rajavartiolaitoksen käytössä oleviin tai niiden käyttöön hankittaviin tähtäin-, valaisu-, maalinosoitus- ja etäisyydenmittauslaitteisiin eikä muihin käyttötarkoitukseltaan niihin verrattaviin laserlaitteisiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20130645__subsec_3v20130645">
+                        <intro eId="sec_2v20130645__subsec_3v20130645__introv20130645">
+                            <p>Tämän asetuksen 4–11 §:ää ei sovelleta laserlaitteisiin, joihin sovelletaan:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20130645__subsec_3v20130645__para_1v20130645">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    koneiden turvallisuudesta annettua valtioneuvoston asetusta 
+                                    <ref href="/akn/fi/act/statute-consolidated/2008/400">(400/2008)</ref>, kun laserlaite on osa konetta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130645__subsec_3v20130645__para_2v20130645">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    sähkölaitteiden turvallisuudesta annettua kauppa- ja teollisuusministeriön päätöstä 
+                                    <ref href="/akn/fi/act/statute/1993/1694">(1694/1993)</ref>;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130645__subsec_3v20130645__para_3v20130645">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    terveydenhuollon laitteista ja tarvikkeista annettua lakia 
+                                    <ref href="/akn/fi/act/statute-consolidated/2010/629">(629/2010)</ref>; tai
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20130645__subsec_3v20130645__para_4v20130645">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    radiotaajuuksista ja telelaitteista annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/1015">(1015/2001)</ref>
+                                     20, 21 ja 21 a–21 e §:ää tai mainitun lain 24 §:n 2 momentin nojalla annettua Viestintäviraston määräystä laitteiden vaatimustenmukaisuuden varmistamismenettelystä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2v20130645__subsec_4v20130645">
+                        <content>
+                            <p>Kuluttajien käyttöön tarkoitetuista laitteista ja lelujen turvallisuudesta säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Laserlaitteet jaetaan seuraavan taulukon mukaisiin turvallisuusluokkiin:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>1</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Laserlaitteen säteily ei aiheuta vaaraa kohtuullisesti ennakoitavissa käyttöolosuhteissa.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>1M</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Laserlaitteen säteily ei aiheuta vaaraa kohtuullisesti ennakoitavissa olosuhteissa, mutta voi olla vaarallinen, jos sädettä katsotaan säteilyä keräävän optisen apuvälineen kautta. Laserlaite toimii aallonpituusalueella 302,5 – 4000 nm.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>2 </p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Laserlaitteen säteily ei aiheuta vaaraa kohtuullisesti ennakoitavissa olosuhteissa. Silmän sulkeutumisrefleksi suojaa silmän vaurioitumiselta. Säteily voi aiheuttaa silmävaurion vain, jos säteeseen katsomista pitkitetään tietoisesti. Laserlaite toimii näkyvän valon aallonpituusalueella 400 – 700 nm.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>2M</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Laserlaitteen säteily voi aiheuttaa silmävaurion vain, jos säteeseen katsomista pitkitetään tietoisesti tai jos sädettä katsotaan säteilyä keräävän optisen apuvälineen kautta. Laserlaite toimii näkyvän valon aallonpituusalueella 400 – 700 nm.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>3R</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>
+                                            Laserlaitteen säteen osuminen suoraan silmään aiheuttaa vaaratilanteen, mutta riski on pienempi kuin 3B luokkaan kuuluvilla laitteilla. Suora säteeseen katsominen tai säteen heijastuminen silmään peilimäisestä pinnasta voi olla vaarallista. Laserlaite toimii aallonpituusalueella 302,5 – 10
+                                            <sup>6 </sup>
+                                            nm.
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>3B</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Suora altistuminen laserlaitteen säteelle on vaarallista. Säteilyn hajaheijastuminen ei aiheuta yleensä vaaratilannetta.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-14">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="align-left valign-top width-86">
+                                        <p>Laserlaitteen säteily voi aiheuttaa silmävaurion kohdistuessaan silmiin myös hajaheijastuksen kautta. Säteen osuessa suoraan tai peilipinnasta heijastumalla iholle voi tästä seurata ihovaurio. Säde voi aiheuttaa palovaaran. Laserlaitteiden käsittelyssä edellytetään erityistä varovaisuutta.</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Luokka määritellään ottaen huomioon laitteen normaali ja viallinen toiminta. Tarkemmat määräykset 1 momentin mukaisista luokitusperusteista ovat Euroopan standardisoimiskomitean vahvistamassa standardissa EN 60825–1.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Laitteisiin liittyvät vaatimukset</crossHeading>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Ennen kuin turvallisuusluokkaan 2, 2M, 3R, 3B tai 4 kuuluva tai sellaisen osanaan sisältävä laserlaite saadaan asettaa myytäväksi, luovuttaa toiselle tai ottaa käyttöön, sille on tehtävä tyyppitarkastus. Tarkastuksen suorittaa tehtävään akkreditoitu tai muu sosiaali- ja terveysministeriön hyväksymä asiantuntijalaitos.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Tarkastuksessa määrätään laserlaitteen turvallisuusluokka ja tarkastetaan, että laite täyttää tässä asetuksessa määrätyt vaatimukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Laserlaite on tarkastettava uudestaan, jos siihen tehty muutos vaikuttaa merkittävästi luokitusperusteisiin tai turvallisuusjärjestelyihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Edellä 4 §:ssä tarkoitetun laserlaitteen tyyppitarkastuksen voi tehdä myös kolmantena osapuolena oleva, toisen Euroopan unionin jäsenvaltion, Turkin tai ETA-sopimuksen osapuolena olevan EFTA-valtion tarkastuselin tai sertifiointielin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Edellä 4 §:ssä säädettyjä vaatimuksia ei sovelleta laserlaitteeseen, joka on peräisin toisesta Euroopan unionin jäsenvaltiosta, Turkista tai ETA-sopimuksen osapuolena olevasta EFTA-valtiosta ja jolle on tehty vastaava tyyppitarkastus. Lisäksi edellytyksenä on, että laitteen tyyppitarkastuksen turvallisuustaso vastaa suomalaisten vaatimusten mukaista tasoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Laserlaitteen mukana tulee olla todistus tyyppitarkastuksesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Laserosoittimeksi voidaan hyväksyä vain turvallisuusluokan 2 tai alemman luokan laite, paitsi jos kokonaisuutena asennettavan av-laitteiston varustukseen kuuluu laserosoittimeksi tarkoitettu 3R luokan laite, jonka ominaisuuksiin ja käyttöön nähden poikkeaminen on perusteltua ja laitetta voidaan käyttää turvallisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Laserpelissä ja muussa siihen verrattavassa harrastetuotteessa, joka ei ole lelujen turvallisuutta koskevan jäsenvaltioiden lainsäädännön lähentämisestä annetussa neuvoston direktiivissä 88/378/ETY tarkoitettu lelu, saa olla enintään turvallisuusluokkaan 2 kuuluva laserlaite.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Laserlaitteen valmistajan, maahantuojan, myyjän tai muun luovuttajan on huolehdittava, että laitteen mukana toimitetaan laitteen turvallisen käytön kannalta tarpeelliset ohjeet. Ohjeiden tulee sisältää:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tarpeelliset tiedot laserlaitteen asennuksesta, huollosta, teknisistä suojalaitteista ja käyttöön liittyvistä varotoimenpiteistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiedot laserlaitteen säteilyominaisuuksista, jotka tarvitaan laitteen turvallisuuden arvioimiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Laserlaite on varustettava merkinnöillä, joista ilmenee laserlaitteen turvallisuusluokka ja tyyppitarkastus. Muut kuin turvallisuusluokkaan 1 kuuluvat laserlaitteet on lisäksi varustettava liitteessä esitettyjen kuva- ja tekstimerkintöjen mukaisesti säteilystä varoittavilla kilvillä. Myös säteen lähtöaukko on merkittävä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Varoituskilvet on kiinnitettävä laserlaitteeseen kiinteästi ja mahdollisimman kestävästi. Erityisestä syystä kilvet voidaan toimittaa erillisinä käyttöönoton yhteydessä kiinnitettäväksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>Jos laserlaitteen suojakotelo vaikuttaa laserlaitteen luokitukseen, kotelon poistamisesta aiheutuvasta säteilyn lisääntymisestä on varoitettava erillisellä varoituskilvellä, joka voi olla myös kotelon sisäpuolella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Laserlaitteen ohjaus-, suuntaus- ja muiden säätölaitteiden sijoituksen on oltava sellainen, että säätö- ja käyttötoimenpiteet voidaan suorittaa turvallisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Havaintojen tekoon tarkoitettujen aukkojen ja kuvapintojen kohdalla ei saa esiintyä säteilyä, joka vaarantaa käyttäjän terveyttä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Laserlaitteen liikutuskoneiston vika, häiriö tai siihen kohdistuva säätö ei saa lisätä säteilyä siten, että laite sen vuoksi olisi luokiteltava ylempään turvallisuusluokkaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Suojakoteloineen luokitellun laserlaitteen suojakotelo ei saa olla avattavissa ilman erityistä työkalua. Jos avaaminen ilman työkalua on mahdollista, luokitus on tehtävä kotelo avattuna.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Jos suojakotelon tai sen osan avaaminen aiheuttaisi säteilyn lisääntymisen siten, että laite kotelo avattuna olisi luokiteltava vähintään luokkaan 3B, kotelo on varustettava kytkinmekanismilla. Kytkinmekanismin tulee toimia siten, että laite kotelo avattuna voidaan luokitella samaan luokkaan kuin kotelo suljettuna. Jos tällaista kytkinmekanismia ei ole, laite on luokiteltava kotelo avattuna.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Jos 2 momentissa tarkoitetun laserlaitteen käyttäminen kotelo avattuna on mahdollista siten, että sanotussa momentissa tarkoitetun kytkinmekanismin toiminta on estetty, laserlaite tulee varustaa hälytyslaitteella. Hälytyslaitteen tulee varoittaa valo- tai äänimerkillä laserin toimintavalmiudesta riippumatta siitä, onko kotelo paikallaan. Valomerkki tulee voida havaita myös suojalaseja käytettäessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <intro eId="sec_11__subsec_1__intro">
+                            <p>Laserlaitteessa, joka kuuluu luokkaan 3B tai 4, tulee olla:</p>
+                        </intro>
+                        <paragraph eId="sec_11__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kauko-ohjain tai kaapeliliitäntä kauko-ohjausta varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>varoitusjärjestelmä, jonka tulee antaa suojalaseilla nähtävä valomerkki tai selvästi kuuluva varoitusääni silloin, kun laserlaite on käyttövalmiina;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>suljin tai vaimennin, jolla säteily vaimennetaan korkeintaan luokan 1M tai 2M sallimalle tasolle ilman, että säteilyn synnyttämiseen tarvittavaa sähkötehoa tarvitsee katkaista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_11__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>lukollinen kytkin, joka estää laserin käytön ilman avainta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Tarkemmat määräykset laserlaitteiden rakenteesta ja varustelusta ovat Euroopan standardisoimiskomitean vahvistamassa standardissa EN 60825–1.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Käyttöön liittyvät vaatimukset</crossHeading>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Työnantajan tulee huolehtia siitä, että laserlaitteiden käyttäjät sekä käyttöalueella työskentelevät saavat turvallisuuden kannalta tarpeelliset tiedot laitteiston ominaisuuksista, käytöstä, varoitusmerkeistä, henkilökohtaisen suojautumisen tarpeesta sekä muista vaadittavista varotoimenpiteistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Luokkaan 4 kuuluvaa laserlaitetta saa käyttää vain laserin käyttöön koulutettu ja nimetty työntekijä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3">
+                        <content>
+                            <p>Käytettäessä luokkaan 4 kuuluvaa laserlaitetta, on huolehdittava siitä, että vaara-alueella suojataan silmien lisäksi myös iho.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Laserlaitteen käytössä on noudatettava tarpeellista varovaisuutta. Tarvittaessa iho ja silmät on suojattava riittävästi. Erityisesti on huolehdittava siitä, ettei 2-4 luokkaan kuuluvan laserin säde osu silmään ja ettei 4 luokkaan kuuluvan laserlaitteen säde osu iholle. Käytettäessä 1M, 2M tai niitä ylempään luokkaan kuuluvaa laserlaitetta on huolehdittava siitä, että optisten apuvälineiden käyttö ei lisää käytöstä aiheutuvaa vaaraa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>Lasersädettä ei saa suunnata ihmistä kohti. Säteen asettamista silmien tasolle on vältettävä ja se on pyrittävä pysäyttämään säteilyä hyvin vaimentavalla, tarpeen vaatiessa paloturvallisella materiaalilla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_3">
+                        <content>
+                            <p>
+                                Mainoksessa, näytöksessä tai muussa siihen verrattavassa toiminnassa, jossa työntekijät tai tapahtumapaikalla olevat muut henkilöt voivat altistua lasersäteilylle, saadaan käyttää laserlaitetta, jonka ulostuloteho on enintään 5 milliwattia (<i>mW</i>), jollei Säteilyturvakeskus ole tekemänsä tarkastuksen perusteella antanut lupaa suurempaan ulostulotehoon. Laserlaitteista, joiden ulostuloteho on yli 5 mW, säädetään erikseen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <subsection eId="sec_14__subsec_1">
+                        <intro eId="sec_14__subsec_1__intro">
+                            <p>Luokkaan 3B tai 4 kuuluvaa laserlaitetta käytettäessä on:</p>
+                        </intro>
+                        <paragraph eId="sec_14__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valvottava laserlaitteiden käyttötilaa ja vaara-aluetta sekä estettävä tarpeeton oleskelu näillä alueilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>pyrittävä estämään tarpeettomat heijastukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>käytettävä silmiensuojaimia vaara-alueella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>pyrittävä mahdollisuuksien mukaan sulkemaan säde suojan sisälle.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Käytettäessä sisätiloissa 3B tai 4 luokkaan kuuluvia laserlaitteita käyttöpaikalle johtaville kulkureiteille on asetettava liitteen mukainen yleinen varoituskilpi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Liian suureksi epäillyn altistumisen jälkeen säteilyn kohteeksi joutuneelle on tehtävä välittömästi terveystarkastus mahdollisten silmä- ja ihovaurioiden toteamiseksi. Myös altistumisen syy on tässä yhteydessä selvitettävä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4" finlex:entryIntoForce="true" finlex:vsId="291/2008">Voimaantulo ja siirtymäsäännökset</crossHeading>
+                <section eId="sec_16" finlex:entryIntoForce="true" finlex:vsId="291/2008">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2008.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan laserlaitteista ja niiden tarkastuksesta 6 päivänä kesäkuuta 1985 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute/1985/472">(472/1985)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_3">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa vireillä olevaan tyyppihyväksyntään ja -tarkastukseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5538.pdf">Liite PDF-tiedostona.</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20130645" name="entryIntoForce">
+                    <heading>29.8.2013/645:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2013.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

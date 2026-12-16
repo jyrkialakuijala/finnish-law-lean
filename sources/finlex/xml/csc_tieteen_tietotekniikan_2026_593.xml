@@ -1,0 +1,137 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/593/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/593"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/593/ajantasa"/>
+                    <FRBRdate date="2026-06-26" name="dateIssued"/>
+                    <FRBRdate date="2026-06-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="593"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/593/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/593/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/593/ajantasa/2026-06-26/fin"/>
+                    <FRBRdate date="2026-06-26" name="dateIssued"/>
+                    <FRBRdate date="2026-06-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260593"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/593/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/593/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/593/ajantasa/2026-06-26/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2026-06-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2026</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-07-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>593/2026</docNumber>
+                <docTitle>Laki CSC − Tieteen tietotekniikan keskus Oy -nimisen osakeyhtiön sidosyksikköaseman edellytyksistä, sen omistaman tutkimusinfrastruktuurin yhteiskäytöstä sekä varautumisvelvollisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Sidosyksikköaseman edellyttämä omistusosuus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                CSC − Tieteen tietotekniikan keskus Oy:öön (<i>yhtiö</i>) ei sovelleta julkisista hankinnoista ja käyttöoikeussopimuksista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2016/1397">(1397/2016)</ref>, jäljempänä 
+                                <i>hankintalaki</i>, 15 §:n 2 momenttia sidosyksikköaseman edellyttämästä 10 prosentin vähimmäisomistusosuudesta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tutkimusinfrastruktuurin yhteiskäyttö ja sidosyksikön ulosmyyntiraja</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                <i>Yhteiskäyttöisellä tutkimusinfrastruktuurilla</i>
+                                 tarkoitetaan laitteistoja, resursseja ja liitännäisiä palveluja, jotka liittyvät yhtiön kansalliseen suurteholaskentaympäristöön, sen ylläpitoon ja käyttöön. Suurteholaskentaympäristö käsittää supertietokoneet, laskentaresurssit, datanhallinnan, koulutuksen ja näiden käyttöön liittyvän asiantuntijatuen sekä resurssien käytön vaatimat ja mahdollistavat oheispalvelut.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Yhtiö voi hankintalain 15 §:n 1 momentissa säädetyn sidosyksikköasemaa koskevan ulosmyyntirajan rajoittamatta myydä markkinaehtoisesti yhteiskäyttöisen tutkimusinfrastruktuurin kapasiteettia sekä kapasiteetin toimittamiseen tarvittavia resursseja ja liitännäispalveluita muille tahoille kuin yhtiöön määräysvaltaa käyttäville hankintayksiköille, jos tällaiseen taloudelliseen toimintaan vuosittain kohdistettu kapasiteetti on enintään 20 prosenttia yhtiön vuotuisesta yhteiskäyttöisen tutkimusinfrastruktuurin kokonaiskapasiteetista ja siltä osin kuin kapasiteettia ei tarvita määräysvaltaa käyttävien hankintayksiköiden omaan käyttöön. Yhteiskäyttöisen tutkimusinfrastruktuurin ulosmyynti saa olla kuitenkin enintään 20 prosenttia yhtiön liikevaihdosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Yhtiön varautumisvelvollisuus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Yhtiön tulee valmiussuunnitelmin ja toiminnan etukäteisvalmisteluin sekä muilla toimenpiteillä varmistaa hallinnoimansa tutkimusinfrastruktuurin sekä muiden palveluidensa mahdollisimman häiriötön toiminta myös häiriötilanteissa ja poikkeusoloissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Yhtiön omistajat ohjaavat ja valvovat yhtiön varautumista. Häiriötilanteita ja poikkeusoloja koskevat tilannekuvatiedot on pyynnöstä toimitettava yhtiön omistajille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="593/2026">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 2026.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/18">HE 18/2026</ref>
+                        </p>
+                        <p>SiVM 6/2026</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+92/2026">EV 92/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

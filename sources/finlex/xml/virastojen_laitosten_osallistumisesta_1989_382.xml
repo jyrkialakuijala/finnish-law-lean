@@ -1,0 +1,184 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/382/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/382"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/382/ajantasa"/>
+                    <FRBRdate date="1989-04-28" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="382"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/382/fin@19990623/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/382/fin@19990623"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/382/ajantasa/1999-05-21/fin"/>
+                    <FRBRdate date="1989-04-28" name="dateIssued"/>
+                    <FRBRdate date="1999-05-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19990623"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/382/fin@19990623/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/382/fin@19990623.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/382/ajantasa/1999-05-21/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Salassapitosäännös" value="/akn/ontology/concept/statute-keyword.3485"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1989</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1989-06-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1999/623">623/1999</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1999-12-01">1.12.1999</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1989/383">383/1989</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>382/1989</docNumber>
+                <docTitle>Laki valtion virastojen ja laitosten osallistumisesta kehitysyhteistyöhön</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtion virasto tai laitos voi yhteistyössä ulkoasiainministeriön kanssa osallistua valtion tulo- ja menoarviossa kehitysyhteistyöhön osoitettujen määrärahojen rajoissa kehitysyhteistyötehtäviin kotimaassa ja ulkomailla sen mukaan kuin tässä laissa säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Osallistuminen kehitysyhteistyötehtäviin edellyttää, että tehtävät soveltuvat viraston tai laitoksen varsinaiseen toimintaan eivätkä aiheuta sille erityistä haittaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ulkoasiainministeriön ja muun valtion viraston tai laitoksen yhteistyön sisältö ja menettelytavat vahvistetaan kirjallisesti osapuolten kesken tehtävittäin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Yhteistyön sisällön ja menettelytavat vahvistavan asiakirjan hyväksyy asianomaisen hallinnonalan ministeriö, jollei viraston tai laitoksen osalta ole muuta säädetty tai kyseinen ministeriö toisin päätä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Tässä laissa tarkoitetuista kehitysyhteistyötehtävistä virastolle tai laitokselle aiheutuvat kustannukset veloitetaan ulkoasiainministeriön pääluokassa kehitysyhteistyöhön osoitetuista määrärahoista. Kustannukset lasketaan ottaen huomioon, mitä valtion maksuperustelain 
+                                <ref href="/akn/fi/act/statute/1973/980">(980/73) 2 §:n</ref>
+                                 1 momentissa on säädetty.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Ulkoasiainministeriöllä on oikeus saada hyväksyttäväkseen valtion viraston tai laitoksen tässä laissa tarkoitettuja tehtäviä varten tekemät henkilövalinnat sekä asetuksella säädettävissä tapauksissa edellyttää näitä tehtäviä suorittavan henkilön korvaamista toisella henkilöllä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v19990623" finlex:originalVersion="@19990623" finlex:originalVersionLabel="21.5.1999/623">
+                    <num>6 §</num>
+                    <content>
+                        <p>
+                            6 § on kumottu L:lla 
+                            <ref href="#entryIntoForce_19990623">21.5.1999/623</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tarkemmat säännökset tämän lain täytäntöönpanosta annetaan asetuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="382/1989">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä kesäkuuta 1989.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1988/203">HE 203/88</ref>
+                        </p>
+                        <p>ulkvk.miet 10/89</p>
+                        <p>svk.miet 13/89</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19990623" name="entryIntoForce">
+                    <heading>21.5.1999/623:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä joulukuuta 1999.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1998/30">HE 30/1998</ref>, HaVM 31/1998, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+303/1998">EV 303/1998</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,884 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/174/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/174"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/174/ajantasa"/>
+                    <FRBRdate date="2008-03-25" name="dateIssued"/>
+                    <FRBRdate date="2008-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="174"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/174/fin@20091115/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/174/fin@20091115"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/174/ajantasa/2009-12-17/fin"/>
+                    <FRBRdate date="2008-03-25" name="dateIssued"/>
+                    <FRBRdate date="2009-12-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20091115"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/174/fin@20091115/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/174/fin@20091115.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/174/ajantasa/2009-12-17/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2008-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-04-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 872/2011 9 luku 11 § ja L 873/2011 16 §</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1115">1115/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/493">493/1995</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/110">110/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/499">499/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>174/2008</docNumber>
+                <docTitle>Sisäasiainministeriön asetus poliisin tiedonhankinnan järjestämisestä ja valvonnasta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2014 alkaen. Ks. PoliisiL 
+                <ref href="/akn/fi/act/statute-consolidated/2011/872#chp_9__sec_11">872/2011 9 luku 11 §</ref>
+                 ja L 
+                <ref href="/akn/fi/act/statute/2011/873">873/2011 16 §</ref>. 
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään 7 päivänä huhtikuuta 1995 annetun poliisilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/493">(493/1995)</ref>
+                     sekä poliisin hallinnosta 14 päivänä helmikuuta 1992 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/110#sec_16">(110/1992) 16 §:n</ref>
+                     2 momentin nojalla, sellaisena kuin mainittu lainkohta on laissa 69/2005:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleiset säännökset</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Määritelmä</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Poliisin tiedonhankinnalla tarkoitetaan tässä asetuksessa poliisilain 28 §:ssä 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/493">(493/1995)</ref>
+                                 tarkoitettua tarkkailua, teknistä tarkkailua, peitetoimintaa, valeostoa, televalvontaa, telekuuntelua ja tietolähdetoimintaa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            PoliisiL 
+                            <ref href="/akn/fi/act/statute-consolidated/1995/493">493/1995</ref>
+                             on kumottu L:lla 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/872">872/2011</ref>, 1.1.2014 alkaen ks. PoliisiL 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/872#chp_4">872/2011 4 ja 5 luku</ref>. Ks. myös PakkokeinoL 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/806#chp_10">806/2011 10 luku</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <crossHeading eId="crossHeading_2">Tekninen tarkkailu, televalvonta ja telekuuntelu</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Teknistä tarkkailua, televalvontaa ja telekuuntelua koskevat pöytäkirjat</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Toimenpidettä esittäneen päällystöön kuuluvan poliisimiehen tai tutkinnanjohtajan on laadittava toiminnan päättymisen jälkeen ilman aiheetonta viivytystä pöytäkirja teknisestä tarkkailusta, televalvonnasta ja telekuuntelusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Pöytäkirjaan on merkittävä:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiedonhankintamääräyksen tai -päätöksen antaja ja antopäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiedonhankinnan kohteen yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>rikos, jonka estämiseksi tai paljastamiseksi tiedonhankintaa on suoritettu tai poliisilain 31 §:n 4 momentissa säädettyä teknistä tarkkailua, 31 c §:ssä säädettyä televalvontaa tai 31 d §:ssä säädettyä telekuuntelua koskeva tilanne;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tiedonhankinnan alkamis- ja päättymisajankohta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>poliisilain 33 §:n 1 momentissa tarkoitetun ilmoituksen tekeminen tai syy sen tekemättä jättämiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    poliisilain 34 §:n 1 momentissa tai pakkokeinolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1987/450#chp_5a__sec_12">(450/1987) 5 a luvun 12 §:ssä</ref>
+                                     tarkoitetun tarkastuksen suorittaminen ja suorittaja sekä poliisilain 34 §:n 2 momentissa ja henkilötietojen käsittelystä poliisitoimessa annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/761#sec_11">(761/2003) 11 §:n</ref>
+                                     1 momentissa tarkoitettu aineiston käsittely;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>arvio toiminnan merkityksellisyydestä rikosten ennalta estämisessä, paljastamisessa ja selvittämisessä sekä rikoshyödyn haltuun saamisessa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_3" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Ks. PoliisiL 
+                            <ref href="/akn/fi/act/statute-consolidated/1995/493#sec_31">493/1995 31 §</ref>
+                             4 mom., 31 c §, 31 d §, 33 § 1 mom. ja 34 §, 1.1.2014 alkaen ks. PoliisiL 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/872#chp_5">872/2011 5 luku</ref>. PakkokeinoL 
+                            <ref href="/akn/fi/act/statute-consolidated/1987/450">450/1987</ref>
+                             on kumottu L:lla 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/806">806/2011</ref>, 1.1.2014 alkaen ks. PakkokeinoL 
+                            <ref href="/akn/fi/act/statute-consolidated/2011/806#chp_10">806/2011 10 luku</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <crossHeading eId="crossHeading_3">Peitetoiminta</crossHeading>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Peitetoiminnan järjestäminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Peitetoiminnan toteuttaa keskusrikospoliisi tai suojelupoliisi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Keskusrikospoliisin ja suojelupoliisin päällikkö määräävät yksiköissään peitetoiminnan toteuttamisesta vastaavan päällystöön kuuluvan poliisimiehen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Peitetoimintaa suorittamaan voidaan määrätä vain Poliisihallituksen hyväksymän koulutuksen suorittanut poliisimies, joka on tehtävään vapaaehtoinen, henkilökohtaisilta ominaisuuksiltaan sopiva ja jolla on tehtävän edellyttämä poliisitoiminnan tuntemus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Peitetoiminnasta päättäminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Peitetoiminnasta päättää keskusrikospoliisin päällikkö. Poliisilaitos tekee keskusrikospoliisin päällikölle esityksen peitetoiminnasta sen käsiteltäväksi kuuluvassa asiassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Suojelupoliisin päällikkö tekee 1 momentissa tarkoitetun päätöksen sen käsiteltäväksi kuuluvassa asiassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Peitetoimintaa koskeva esitys ja suunnitelma</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <intro eId="sec_5__subsec_1__intro">
+                            <p>Peitetoimintaa koskevassa esityksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimenpiteen esittäjä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiedonhankinnan kohteena oleva henkilö tai henkilöryhmä riittävästi yksilöitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>estettävä, paljastettava tai selvitettävä rikos riittävästi yksilöitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>peitetoiminnan tavoite;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>peitetoiminnan tarpeellisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>muut peitetoiminnan edellytysten arviointia varten tarvittavat tiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Peitetoiminnan toteuttamisesta on laadittava kirjallinen suunnitelma, jonka tulee sisältää peitetoimintaa koskevan päätöksenteon ja peitetoiminnan toteuttamisen kannalta oleelliset ja riittävän yksityiskohtaiset tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Esitystä ja suunnitelmaa on olosuhteiden muuttuessa tarvittaessa tarkistettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Peitetoimintaa koskeva päätös ja pöytäkirja</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Päätös peitetoiminnasta on tehtävä kirjallisesti. Päätöksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimenpiteen esittäjä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>peitetoiminnan toteuttava poliisiyksikkö ja peitetoiminnan toteuttamisesta vastaava poliisimies;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tunnistetiedot peitetoiminnan suorittavista poliisimiehistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tiedonhankinnan kohteena oleva henkilö tai henkilöryhmä riittävästi yksilöitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>estettävä, paljastettava tai selvitettävä rikos riittävästi yksilöitynä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>peitetoiminnan tavoite;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>peitetoiminnan rajoitukset ja ehdot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos toimenpide ei siedä viivytystä, 1 momentissa tarkoitettu päätös voidaan tehdä muullakin tavalla. Päätös on kuitenkin laadittava kirjallisesti ilman aiheetonta viivytystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Päätöstä on olosuhteiden muuttuessa tarvittaessa tarkistettava. Peitetoiminnan lopettamisesta on tehtävä kirjallinen päätös.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <intro eId="sec_6__subsec_4__intro">
+                            <p>Peitetoiminnan toteuttamisesta vastanneen päällystöön kuuluvan poliisimiehen on laadittava peitetoiminnan toteuttamisesta pöytäkirja peitetoiminnan lopettamisen jälkeen ilman aiheetonta viivytystä. Pöytäkirjassa on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>peitetoimintapäätöksen tekijä ja päätöksen antopäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tunnistetiedot peitetoiminnan suorittajista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toiminnan alkamis- ja päättymisajankohta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toiminnan keskeiset vaiheet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>asunnossa tapahtunut peitetoiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tehtyjen ja käytettyjen harhauttavien tai peiteltyjen rekisterimerkintöjen sekä valmistettujen ja käytettyjen väärien asiakirjojen laji;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_4__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>toimenpiteen esittäjän tai hänen määräämänsä päällystöön kuuluvan poliisimiehen arvio toiminnan merkityksellisyydestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Valeosto</crossHeading>
+                <section eId="sec_7v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20091115__headingv20091115">Valeoston järjestäminen</heading>
+                    <subsection eId="sec_7v20091115__subsec_1v20091115">
+                        <content>
+                            <p>Valeoston toteuttaa Poliisihallituksen määräämä poliisilaitos, keskusrikospoliisi tai suojelupoliisi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20091115__subsec_2v20091115">
+                        <content>
+                            <p>Poliisihallituksen määräämän poliisilaitoksen, keskusrikospoliisin ja suojelupoliisin päällikkö määräävät yksiköissään valeoston toteuttamisesta vastaavan päällystöön kuuluvan poliisimiehen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20091115__subsec_3v20091115">
+                        <content>
+                            <p>Valeostoja suorittamaan voidaan määrätä vain Poliisihallituksen hyväksymän koulutuksen suorittanut poliisimies, joka on tehtävään vapaaehtoinen, henkilökohtaisilta ominaisuuksiltaan sopiva ja jolla on tehtävän edellyttämä poliisitoiminnan tuntemus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Valeoston toteuttamista koskeva suunnitelma ja päätös</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Valeoston toteuttamisesta on laadittava kirjallinen suunnitelma, jos se on tarpeen toiminnan laajuuden tai muun vastaavan syyn vuoksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Päätös valeoston toteuttamisesta on tehtävä kirjallisesti. Päätöksen tekee 7 §:n 2 momentissa tarkoitettu valeoston toteuttamisesta vastaava päällystöön kuuluva poliisimies.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <intro eId="sec_8__subsec_3__intro">
+                            <p>Päätöksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valeostosta päättänyt poliisimies, päätöksen antopäivä ja päätöksen sisältö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valeoston toteuttava poliisiyksikkö;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tunnistetiedot valeoston suorittavista poliisimiehistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_3__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>toteuttamisen rajoitukset ja ehdot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Jos toimenpide ei siedä viivytystä, 2 momentissa tarkoitettu päätös voidaan tehdä muullakin tavalla. Päätös on kuitenkin laadittava kirjallisesti ilman aiheetonta viivytystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_5">
+                        <content>
+                            <p>Valeoston toteuttamista koskevaa suunnitelmaa ja päätöstä valeoston toteuttamisesta on olosuhteiden muuttuessa tarvittaessa tarkistettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Valeostoa koskeva pöytäkirja</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>Valeoston toteuttamisesta vastanneen päällystöön kuuluvan poliisimiehen on laadittava valeoston toteuttamisesta pöytäkirja toiminnan päättymisen jälkeen ilman aiheetonta viivytystä. Pöytäkirjassa on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valeostoa koskevan päätöksen tekijä sekä valeostoa koskevan päätöksen ja valeoston toteuttamista koskevan päätöksen antopäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnan keskeiset vaiheet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>valeoston kohteena ollut henkilö tai henkilöryhmä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valeoston tulos sekä poliisin haltuun saadut esineet, aineet tai muu omaisuus ja selvitys siitä, mihin toimenpiteisiin niiden suhteen on ryhdytty;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tarjottu tai käytetty vastike;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tehtyjen ja käytettyjen harhauttavien tai peiteltyjen rekisterimerkintöjen sekä valmistettujen ja käytettyjen väärien asiakirjojen laji;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>valeostosta päättäneen arvio toiminnan merkityksellisyydestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Valeostosta päättäminen</heading>
+                    <subsection eId="sec_10__subsec_1v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Valeostosta päättää Poliisihallituksen määräämän poliisilaitoksen, keskusrikospoliisin tai suojelupoliisin päällikkö taikka hänen määräämänsä päällystöön kuuluva poliisimies.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <intro eId="sec_10__subsec_2__intro">
+                            <p>Päätös valeostosta on tehtävä kirjallisesti. Päätöksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>valeoston kohteena oleva henkilö tai henkilöryhmä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>valeoston kohteena oleva esine, aine tai omaisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>estettävä, paljastettava tai selvitettävä rikos;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>valeoston tarkoitus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>päätöksen voimassaoloaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>valeoston rajoitukset ja ehdot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Jos toimenpide ei siedä viivytystä, 2 momentissa tarkoitettu päätös voidaan tehdä muullakin tavalla. Päätös on kuitenkin laadittava ilman aiheetonta viivytystä kirjallisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Päätöstä valeostosta on olosuhteiden muuttuessa tarvittaessa tarkistettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Tietolähdetoiminta</crossHeading>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Tietolähdetoiminnan järjestäminen ja toteuttaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tietolähdetoiminnan järjestämisestä päättää poliisilaitoksen, keskusrikospoliisin tai suojelupoliisin päällikkö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Poliisilaitoksen, keskusrikospoliisin ja suojelupoliisin päällikkö määräävät yksiköissään tietolähdetoiminnan toteuttamisesta vastaavan päällystöön kuuluvan poliisimiehen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Tietolähteen käyttäminen on kirjattava.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_4">
+                        <content>
+                            <p>Keskusrikospoliisi toimii muulla kuin suojelupoliisin tehtäväalueella kansainvälisen tietolähdetoiminnan kansallisena keskuksena ja vastaa tietolähdetoiminnan kansallisesta kehittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Tietolähteen hyväksyminen ja rekisteröinti</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tietolähdetoiminnan toteuttamisesta vastaava päällystöön kuuluva poliisimies tekee päätöksen tietolähteen hyväksymisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Tietolähteeksi hyväksytty henkilö on rekisteröitävä. Rekisteröiminen ei saa vaarantaa tietolähteen henkilöllisyyden salassa pysymistä. Tietolähteen rekisteröinnistä päättää 1 momentissa tarkoitettu poliisimies.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Tietolähteelle maksettavasta palkkiosta päättäminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tietolähteelle maksettavasta palkkiosta päättää tietolähdetoiminnan toteuttamisesta vastaavan päällystöön kuuluvan poliisimiehen esimies.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_6">Tiedonhankinnan paljastumisen estäminen</crossHeading>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Harhauttavan tai peitellyn rekisterimerkinnän tekemisestä ja väärän asiakirjan valmistamisesta päättäminen</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Viranomaisen ylläpitämään rekisteriin tehtävän harhauttavan tai peitellyn rekisterimerkinnän tekemisestä tai viranomaisen antaman väärän asiakirjan valmistamisesta päättää keskusrikospoliisin päällikkö. Poliisilaitos tekee keskusrikospoliisin päällikölle esityksen rekisterimerkinnän tekemisestä ja asiakirjan valmistamisesta sen käsiteltäväksi kuuluvassa asiassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Muun kuin 1 momentissa tarkoitetun harhauttavan tai peitellyn rekisterimerkinnän tekemisestä tai väärän asiakirjan valmistamisesta päättää Poliisihallituksen määräämän poliisilaitoksen tai keskusrikospoliisin päällikkö taikka hänen määräämänsä päällystöön kuuluva poliisimies.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_3">
+                        <content>
+                            <p>Suojelupoliisin päällikkö tekee 1 ja 2 momentissa tarkoitetun päätöksen sen käsiteltäväksi kuuluvassa asiassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Harhauttavien tai peiteltyjen rekisterimerkintöjen sekä väärien asiakirjojen käyttämisen kirjaaminen ja valvonta</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Edellä 14 §:n 1–3 momentissa tarkoitetun poliisiyksikön päällikkö määrää yksikössään harhauttavien tai peiteltyjen rekisterimerkintöjen ja väärien asiakirjojen käyttämisestä vastaavan päällystöön kuuluvan poliisimiehen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Edellä 14 §:n 1–3 momentissa tarkoitettujen harhauttavien tai peiteltyjen rekisterimerkintöjen ja väärien asiakirjojen käyttäminen on kirjattava.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_3">
+                        <content>
+                            <p>Harhauttavien tai peiteltyjen rekisterimerkintöjen ja väärien asiakirjojen käyttämisestä päättäneen poliisiyksikön on valvottava harhauttavien tai peiteltyjen rekisterimerkintöjen ja väärien asiakirjojen käyttöä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Harhauttavien tai peiteltyjen rekisterimerkintöjen tekemisen ja oikaisemisen yleisistä periaatteista sopiminen</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Keskusrikospoliisi ja suojelupoliisi sopivat 14 §:n 1 momentissa tarkoitettujen rekisterien rekisterinpitäjien kanssa harhauttavien tai peiteltyjen rekisterimerkintöjen tekemisen sekä niiden oikaisemisen yleisistä periaatteista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Keskusrikospoliisi, suojelupoliisi ja Poliisihallituksen määräämä poliisilaitos sopivat tarvittaessa 14 §:n 2 momentissa tarkoitettujen rekisterien rekisterinpitäjien kanssa harhauttavien tai peiteltyjen rekisterimerkintöjen tekemisen sekä niiden oikaisemisen yleisistä periaatteista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Luettelot harhauttavista tai peitellyistä rekisterimerkinnöistä ja vääristä asiakirjoista sekä harhauttavien tai peiteltyjen rekisterimerkintöjen oikaiseminen ja väärien asiakirjojen hävittäminen</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Keskusrikospoliisin ja suojelupoliisin on pidettävä luetteloa 14 §:n 1 momentissa tarkoitetuista harhauttavista tai peitellyistä rekisterimerkinnöistä ja vääristä asiakirjoista, valvottava niiden käyttötarkoitusta sekä huolehdittava harhauttavien tai peiteltyjen rekisterimerkintöjen oikaisemisesta ja tarpeettomiksi käyneiden väärien asiakirjojen hävittämisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Keskusrikospoliisin, suojelupoliisin ja Poliisihallituksen määräämän poliisilaitoksen on pidettävä luetteloa 14 §:n 2 momentissa tarkoitetuista harhauttavista tai peitellyistä rekisterimerkinnöistä ja vääristä asiakirjoista, valvottava niiden käyttötarkoitusta sekä huolehdittava harhauttavien tai peiteltyjen rekisterimerkintöjen oikaisemisesta ja tarpeettomiksi käyneiden väärien asiakirjojen hävittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_7">Erinäiset säännökset</crossHeading>
+                <section eId="sec_18v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                    <num>18 §</num>
+                    <heading eId="sec_18v20091115__headingv20091115">Poliisin tiedonhankinnan valvonta</heading>
+                    <subsection eId="sec_18v20091115__subsec_1v20091115">
+                        <content>
+                            <p>Poliisihallitus ja tiedonhankintaa suorittava poliisiyksikkö valvovat tässä asetuksessa tarkoitettua poliisin tiedonhankintaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18v20091115__subsec_2v20091115">
+                        <content>
+                            <p>Poliisihallitus asettaa avukseen erityisesti peitetoimintaa, valeostoa, tietolähdetoimintaa ja tiedonhankinnan paljastumisen estämistä seuraamaan ryhmän, jonka jäseniksi määrätään sisäasiainministeriön poliisiosaston, Poliisihallituksen, keskusrikospoliisin, suojelupoliisin ja Helsingin poliisilaitoksen edustajat. Ryhmän jäseneksi kutsutaan oikeusministeriön nimeämä tuomioistuinlaitoksen edustaja, valtakunnansyyttäjän nimeämä syyttäjälaitoksen edustaja, Tullihallituksen nimeämä tullilaitoksen edustaja ja rajavartiolaitoksen esikunnan nimeämä rajavartiolaitoksen edustaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18v20091115__subsec_3v20091115">
+                        <intro eId="sec_18v20091115__subsec_3v20091115__introv20091115">
+                            <p>Ryhmän tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_18v20091115__subsec_3v20091115__para_1v20091115">
+                            <num>1)</num>
+                            <content>
+                                <p>toiminnan ja koulutuksen seuranta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18v20091115__subsec_3v20091115__para_2v20091115">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnassa havaittujen lainsäädännön tai laillisuusvalvonnan kannalta tärkeiden seikkojen käsitteleminen ja raportoiminen sisäasiainministeriölle ja Poliisihallitukselle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18v20091115__subsec_3v20091115__para_3v20091115">
+                            <num>3)</num>
+                            <content>
+                                <p>kehittämisehdotusten tekeminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18v20091115__subsec_3v20091115__para_4v20091115">
+                            <num>4)</num>
+                            <content>
+                                <p>osallistuminen eduskunnan oikeusasiamiehelle poliisilain 32 a §:n 3 momentin, 33 §:n 3 momentin ja 33 a §:n 5 momentin nojalla annettavan kertomuksen valmisteluun.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Peitetoiminnasta ja valeostosta laadittavat selvitykset</heading>
+                    <subsection eId="sec_19__subsec_1v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Keskusrikospoliisin ja suojelupoliisin on laadittava vuosittain selvitys peitetoiminnan käytöstä. Poliisihallituksen määräämän poliisilaitoksen, keskusrikospoliisin ja suojelupoliisin on laadittava vuosittain selvitys valeoston käytöstä. Selvitykset on toimitettava sisäasiainministeriölle ja Poliisihallitukselle vuosittain tammikuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <intro eId="sec_19__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetussa selvityksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_19__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiedonhankintaa koskevien päätösten lukumäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>estettävä, paljastettava tai selvitettävä rikos;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tiedonhankinnan kohteena olleiden henkilöiden lukumäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>asunnossa tapahtunut peitetoiminta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>toiminnan merkityksellisyys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toiminnan yhteydessä havaitut ongelmat, kehittämistarpeet ja muut merkittävät seikat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_20">
+                    <num>20 §</num>
+                    <heading eId="sec_20__heading">Harhauttavia tai peiteltyjä rekisterimerkintöjä sekä vääriä asiakirjoja koskevat selvitykset</heading>
+                    <subsection eId="sec_20__subsec_1v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Keskusrikospoliisin, suojelupoliisin ja Poliisihallituksen määräämän poliisilaitoksen on laadittava vuosittain selvitys harhauttavien tai peiteltyjen rekisterimerkintöjen tekemisestä ja väärien asiakirjojen valmistamisesta. Rekisterimerkintöjen ja asiakirjojen käyttämisestä päättäneen poliisiyksikön on laadittava vuosittain selvitys rekisterimerkintöjen ja asiakirjojen käyttämisestä. Selvitykset on toimitettava sisäasiainministeriölle ja Poliisihallitukselle vuosittain tammikuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_20__subsec_2">
+                        <intro eId="sec_20__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetussa selvityksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_20__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>harhauttavien tai peiteltyjen rekisterimerkintöjen ja väärien asiakirjojen määrä ja laji tiedonhankintamenetelmittäin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_20__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnan yhteydessä havaitut ongelmat, kehittämistarpeet ja muut merkittävät seikat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <heading eId="sec_21__heading">Tietolähdetoimintaa koskevat selvitykset</heading>
+                    <subsection eId="sec_21__subsec_1v20091115" finlex:originalVersion="@20091115" finlex:originalVersionLabel="17.12.2009/1115">
+                        <content>
+                            <p>Poliisilaitoksen, keskusrikospoliisin ja suojelupoliisin on laadittava vuosittain selvitys tietolähdetoiminnasta. Selvitykset on toimitettava sisäasiainministeriölle ja Poliisihallitukselle vuosittain tammikuun loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_2">
+                        <intro eId="sec_21__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetussa selvityksessä on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_21__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tietolähteen rekisteröintiä koskevien päätösten lukumäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toiminnan merkityksellisyys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>toiminnan yhteydessä havaitut ongelmat, kehittämistarpeet ja muut merkittävät seikat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_8" finlex:entryIntoForce="true" finlex:vsId="174/2008">Voimaantulo</crossHeading>
+                <section eId="sec_22" finlex:entryIntoForce="true" finlex:vsId="174/2008">
+                    <num>22 §</num>
+                    <heading eId="sec_22__heading">Voimaantulo</heading>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2008.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan peitetoiminnan ja valeoston järjestämisestä sekä valvonnasta 7 päivänä kesäkuuta 2001 annettu sisäasiainministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2001/499">(499/2001)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20091115" name="entryIntoForce">
+                    <heading>17.12.2009/1115:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

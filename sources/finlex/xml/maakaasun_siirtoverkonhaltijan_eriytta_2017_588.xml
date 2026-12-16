@@ -1,0 +1,601 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/588/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/588"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/588/ajantasa"/>
+                    <FRBRdate date="2017-08-25" name="dateIssued"/>
+                    <FRBRdate date="2017-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="588"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/588/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/588/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/588/ajantasa/2017-08-25/fin"/>
+                    <FRBRdate date="2017-08-25" name="dateIssued"/>
+                    <FRBRdate date="2017-08-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170588"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/588/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/588/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/588/ajantasa/2017-08-25/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2017-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kaasu" value="/akn/ontology/concept/statute-keyword.1791"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maakaasu" value="/akn/ontology/concept/statute-keyword.2523"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2018-01-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>588/2017</docNumber>
+                <docTitle>Laki maakaasun siirtoverkonhaltijan eriyttämisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tätä lakia sovelletaan maakaasun siirtoverkonhaltijoihin, joilla on omistuksessaan tai hallinnassaan Suomessa sijaitsevaa maakaasun siirtoverkkoa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>Maakaasuun rinnastetaan tässä laissa nesteytetty maakaasu sekä uusiutuvista energialähteistä peräisin oleva kaasu ja muu kaasu, joka on syötetty maakaasuverkkoon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Määritelmät</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Tässä laissa tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>maakaasun siirtoverkolla</i>
+                                         maakaasuputkistoa, jossa maakaasua siirretään pääasiallisesti korkeapaineisena, maakaasun paikalliseen jakeluun pääasiallisesti käytettäviä korkeapaineputkistojen osia lukuun ottamatta;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>siirtoverkonhaltijalla</i>
+                                         elinkeinonharjoittajaa, joka harjoittaa siirtotoimintaa ja on vastuussa siirtoverkon käytöstä, ylläpidosta ja tarvittaessa kehittämisestä toiminta-alueellaan, sen mahdollisista yhteyksistä muihin verkkoihin sekä sen varmistamisesta, että verkko pystyy täyttämään kohtuulliset kaasun siirtovaatimukset pitkällä aikavälillä;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        <i>siirtoverkkotoiminnalla</i>
+                                         liiketoimintaa, jossa toiminnanharjoittaja vastiketta vastaan harjoittaa maakaasun siirtotoimintaa maakaasun siirtoverkossa sekä tuottaa ja tarjoaa muita maakaasumarkkinalaissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2017/587">(587/2017)</ref>
+                                         tai sen nojalla annetuissa säännöksissä verkonhaltijan tehtäväksi säädettyjä maakaasun siirtoverkkoon perustuvia palveluja niitä tarvitseville;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        <i>vertikaalisesti integroituneella yrityksellä</i>
+                                         maakaasualan yritystä tai maakaasualan yritysten ryhmää, jossa samalla henkilöllä tai samoilla henkilöillä on oikeus käyttää, joko suoraan tai välillisesti, määräysvaltaa ja jossa yritys tai yritysten ryhmä harjoittaa ainakin joko maakaasun siirtoa, jakelua, nesteyttämistä tai varastointia ja ainakin joko maakaasun tuotantoa tai toimittamista;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <intro eId="chp_1__sec_2__subsec_1__para_5__intro">
+                                    <p>
+                                        <i>määräysvallalla</i>
+                                         oikeuksia, sopimuksia tai muita keinoja, jotka joko erikseen tai yhdessä ja ottaen huomioon asiaan liittyvät tosiasialliset tai oikeudelliset olosuhteet antavat mahdollisuuden käyttää ratkaisevaa vaikutusvaltaa yrityksessä, erityisesti:
+                                    </p>
+                                </intro>
+                                <subparagraph eId="chp_1__sec_2__subsec_1__para_5__subpara_a">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>antamalla omistusoikeuden tai käyttöoikeuden yrityksen kaikkiin tai joihinkin varoihin;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_2__subsec_1__para_5__subpara_b">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>oikeuksin tai sopimuksin, joiden perusteella saadaan ratkaiseva vaikutusvalta yrityksen toimielinten kokoonpanossa, äänestyksissä tai päätöksissä;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>
+                                        <i>ministeriöllä</i>
+                                         työ- ja elinkeinoministeriötä.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Siirtoverkkotoiminnan eriyttäminen</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Maakaasun siirtoverkkotoiminta on eriytettävä tämän lain vaatimusten mukaisesti maakaasun tai sähkön tuotannosta ja toimittamisesta. Siirtoverkonhaltijan on omistettava siirtoverkko, jossa siirtoverkonhaltija harjoittaa siirtoverkkotoimintaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Siirtoverkonhaltijan riippumattomuus</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <intro eId="chp_1__sec_4__subsec_1__intro">
+                                <p>Siirtoverkonhaltijan on varmistettava, että sen organisaatiossa ja päätöksenteossa:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_4__subsec_1__para_1">
+                                <num>1)</num>
+                                <intro eId="chp_1__sec_4__subsec_1__para_1__intro">
+                                    <p>samalla henkilöllä tai henkilöillä ei ole oikeutta:</p>
+                                </intro>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_a">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>käyttää suoraan tai välillisesti määräysvaltaa maakaasun tai sähkön tuotantoa tai toimittamista harjoittavassa yrityksessä ja käyttää suoraan tai välillisesti määräysvaltaa siirtoverkonhaltijaan tai siirtoverkkoon nähden taikka käyttää suoraan tai välillisesti 3 momentissa tarkoitettuja oikeuksia siirtoverkonhaltijaan tai siirtoverkkoon nähden; eikä</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_1__sec_4__subsec_1__para_1__subpara_b">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>käyttää suoraan tai välillisesti määräysvaltaa siirtoverkonhaltijaan tai siirtoverkkoon nähden ja käyttää suoraan tai välillisesti määräysvaltaa maakaasun tai sähkön tuotantoa tai toimittamista harjoittavassa yrityksessä taikka käyttää suoraan tai välillisesti 3 momentissa tarkoitettuja oikeuksia maakaasun tai sähkön tuotantoa tai toimittamista harjoittavaan yritykseen nähden;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>samalla henkilöllä tai samoilla henkilöillä ei ole oikeutta nimittää siirtoverkonhaltijan hallintoneuvoston, hallituksen tai siirtoverkonhaltijaa lain mukaan edustavan toimielimen jäseniä ja käyttää suoraan tai välillisesti määräysvaltaa maakaasun tuotantoa tai toimittamista harjoittavassa yrityksessä taikka käyttää suoraan tai välillisesti 3 momentissa tarkoitettuja oikeuksia maakaasun tuotantoa tai toimittamista harjoittavaan yritykseen nähden;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>sama henkilö ei ole hallintoneuvoston, hallituksen tai yritystä lain mukaan edustavan toimielimen jäsen sekä siirtoverkonhaltijassa että maakaasun tuotantoa tai toimittamista harjoittavassa yrityksessä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_2">
+                            <intro eId="chp_1__sec_4__subsec_2__intro">
+                                <p>Jos riippumattomuuden varmentamista on pyytänyt siirtoverkonhaltija, joka on kuulunut vertikaalisesti integroituneeseen yritykseen, on 1 momentissa säädettyjen vaatimusten lisäksi esitettävä selvitys siitä, että:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_4__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>vertikaalisesti integroituneeseen yritykseen kuuluneen siirtoverkonhaltijan tai sen henkilöstön hallussa olevia kaupallisesti arkaluonteisia tietoja ei ole siirretty maakaasun tuotantoa tai toimitusta harjoittaville yrityksille;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>vertikaalisesti integroituneessa yrityksessä siirtoverkonhaltijalle kuuluvia tehtäviä hoitanutta henkilöstöä ei ole siirretty maakaasun tuotantoa tai toimitusta harjoittaviin yrityksiin.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_3">
+                            <intro eId="chp_1__sec_4__subsec_3__intro">
+                                <p>Edellä 1 momentin 1 ja 2 kohdassa tarkoitettuja oikeuksia ovat:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_4__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>oikeus käyttää äänivaltaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>oikeus nimittää hallintoneuvoston, hallituksen tai yritystä lain mukaan edustavan toimielimen jäseniä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_4__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>enemmistöosuuden omistaminen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_4__subsec_4">
+                            <content>
+                                <p>Jos 1 momentissa tarkoitettu henkilö on valtio tai muu julkinen elin, kahta erillistä julkista elintä, jotka käyttävät määräysvaltaa yhtäältä siirtoverkonhaltijassa tai siirtoverkossa ja toisaalta maakaasun tai sähkön tuotantoa tai toimittamista harjoittavassa yrityksessä, ei katsota 1 momenttia sovellettaessa samaksi henkilöksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Riippumattomuuden varmentaminen</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Siirtoverkonhaltijan riippumattomuuden varmentaminen</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>
+                                    Siirtoverkonhaltijan riippumattomuus varmennetaan noudattaen, mitä tässä pykälässä ja maakaasunsiirtoverkkoihin pääsyä koskevista edellytyksistä ja asetuksen (EY) N:o 1775/2005 kumoamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 715/2009, jäljempänä 
+                                    <i>maakaasuverkkoasetus</i>, 3 artiklassa säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Siirtoverkonhaltijan on ilmoitettava Energiavirastolle kaikista suunnitelluista liiketoimista ja muista sen organisaatioon tai päätöksentekoon vaikuttavista toimenpiteistä, jotka voivat edellyttää sen uudelleenarviointia, ovatko liiketoimet tai toimenpiteet 3 ja 4 §:n vaatimusten mukaisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_3">
+                            <intro eId="chp_2__sec_5__subsec_3__intro">
+                                <p>Energiaviraston on aloitettava varmennusmenettely:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>siirtoverkonhaltijan tehtyä 2 momentissa tarkoitetun ilmoituksen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>omasta aloitteestaan, jos sen tiedossa on, että suunniteltu muutos siirtoverkon omistuksessa tai siirtoverkonhaltijan organisaatiossa tai päätöksenteossa saattaa johtaa 3 tai 4 §:n vastaiseen seuraukseen, tai jos sillä on syytä epäillä, että tällainen seuraus on saattanut tapahtua;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>Euroopan komission perustellusta pyynnöstä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_4">
+                            <content>
+                                <p>Energiaviraston on tehtävä välipäätös siirtoverkonhaltijan riippumattomuuden varmentamista koskevassa asiassa neljän kuukauden kuluessa siirtoverkonhaltijan tekemän ilmoituksen tai komission pyynnön saapumisesta. Välipäätös katsotaan tehdyksi, jos Energiavirasto ei ole antanut päätöstä tämän ajan kuluessa. Energiaviraston on ilmoitettava viipymättä välipäätöksestään komissiolle varmentamisen saattamiseksi päätökseen siten kuin maakaasuverkkoasetuksen 3 artiklassa säädetään. Energiaviraston on toimitettava ilmoituksen mukana komissiolle asian käsittelyn kannalta merkitykselliset tiedot. Välipäätökseen ei saa hakea erikseen muutosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Velvollisuus ilmoittaa kolmansista maista tulevista omistajista</heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Siirtoverkonhaltijan on ilmoitettava Energiavirastolle tilanteesta, joka johtaisi siihen, että kolmannesta maasta oleva henkilö tai kolmansista maista olevat henkilöt hankkivat määräysvallan siirtoverkkoon tai siirtoverkonhaltijaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2">
+                            <intro eId="chp_2__sec_6__subsec_2__intro">
+                                <p>Energiaviraston on ilmoitettava viipymättä ministeriölle ja komissiolle, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_6__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>siirtoverkonhaltijan riippumattomuuden varmentamista pyytää siirtoverkon omistaja tai siirtoverkonhaltija, joka on kolmannesta maasta olevan henkilön tai kolmansista maista olevien henkilöiden määräysvallassa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>Energiavirasto on muutoin saanut tietoonsa tilanteen, joka johtaisi siihen, että kolmannesta maasta oleva henkilö tai kolmansista maista olevat henkilöt hankkivat määräysvallan siirtoverkkoon tai siirtoverkonhaltijaan.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Siirtoverkonhaltijan riippumattomuuden varmentaminen kolmansista maista tulevan omistuksen osalta</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Siirtoverkonhaltijan riippumattomuus on varmennettava tässä pykälässä säädetyn menettelyn mukaisesti 6 §:ssä tarkoitetussa tilanteessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Energiaviraston on tehtävä välipäätös neljän kuukauden kuluessa siirtoverkonhaltijan 6 §:ssä tarkoitetun ilmoituksen saapumisesta. Välipäätökseen ei saa hakea erikseen muutosta. Energiaviraston on ilmoitettava viipymättä välipäätöksestään ministeriölle ja komissiolle sekä pyydettävä ministeriöltä 8 §:ssä tarkoitettu lausunto ja komissiolta lausunto siitä, täyttääkö siirtoverkonhaltija maakaasun sisämarkkinoita koskevista yhteisistä säännöistä ja direktiivin 2003/55/EY kumoamisesta annetun Euroopan parlamentin ja neuvoston direktiivin 2009/73/EY 9 artiklan vaatimukset. Energiaviraston on toimitettava ilmoituksen mukana ministeriölle ja komissiolle asian käsittelyn kannalta merkitykselliset tiedot.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Energiaviraston on tehtävä lopullinen päätöksensä siirtoverkonhaltijan riippumattomuuden varmentamisesta kahden kuukauden kuluessa siitä, kun 2 momentissa ja 8 §:ssä tarkoitettujen komission lausuntojen määräajat päättyvät. Energiaviraston on lopullista päätöstä tehdessään otettava komission lausunto mahdollisimman tarkasti huomioon. Jos komissio ei ole toimittanut lausuntoaan säädetyssä määräajassa, on katsottava, ettei sillä ole Energiaviraston välipäätöksen johdosta huomautettavaa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_4">
+                            <intro eId="chp_2__sec_7__subsec_4__intro">
+                                <p>Energiaviraston on annettava kielteinen ratkaisu siirtoverkonhaltijan riippumattomuuden varmentamista koskevassa asiassa, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_4__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ei ole osoitettu, että siirtoverkonhaltija täyttää 3 ja 4 §:n vaatimukset; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_4__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ministeriö on lausunnossaan todennut, että sille ei ole osoitettu, että varmennuksen myöntäminen ei vaaranna energian toimitusvarmuutta kansallisesti tai Euroopan unionissa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_5">
+                            <content>
+                                <p>Energiaviraston on liitettävä ministeriön ja komission lausunnot lopulliseen päätökseensä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Ministeriön lausunto toimitusvarmuudesta</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <intro eId="chp_2__sec_8__subsec_1__intro">
+                                <p>Ministeriön on annettava Energiavirastolle lausunto siitä, vaarantaako 6 §:ssä tarkoitetussa tilanteessa siirtoverkonhaltijan riippumattomuudelle myönnettävä varmennus energian toimitusvarmuutta kansallisesti tai Euroopan unionissa. Lausunto on toimitettava Energiavirastolle siten, että virastolle jää riittävästi aikaa lausunnon käsittelyyn. Ministeriön on asiaa harkitessaan otettava huomioon:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>ne Euroopan unionin oikeudet ja velvollisuudet asianomaista kolmatta maata kohtaan, jotka johtuvat kansainvälisestä oikeudesta, myös sellaisesta yhden tai useamman kolmannen maan kanssa tehdystä sopimuksesta, jossa Euroopan unioni on sopimuspuolena ja jossa käsitellään energian toimitusvarmuuteen liittyviä seikkoja;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ne Suomen oikeudet ja velvollisuudet kolmatta maata kohtaan, jotka johtuvat Suomen ja kyseisen kolmannen maan välisistä sopimuksista edellyttäen, että ne ovat Euroopan unionin oikeuden mukaisia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_8__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>muut tapaukseen ja asianomaiseen kolmanteen maahan liittyvät erityiset tosiseikat ja olosuhteet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Ministeriön on pyydettävä lausuntoansa varten komissiolta lausunto siitä, vaarantaako varmennuksen myöntäminen energian toimitusvarmuuden Euroopan unionissa. Ministeriön on omassa lausunnossaan otettava komission lausunto mahdollisimman tarkasti huomioon. Ministeriö voi poiketa komission lausunnosta, jos varmennuksen myöntäminen vaarantaa energian toimitusvarmuuden Suomessa tai muussa Euroopan unionin jäsenvaltiossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_3">
+                            <content>
+                                <p>Ministeriön lausuntoon ei saa erikseen hakea muutosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Siirtoverkonhaltijan riippumattomuuden varmennuksen sisältävää maakaasuverkkolupaa koskeva ilmoitus</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Energiaviraston on ilmoitettava komissiolle, kun se on myöntänyt maakaasumarkkinalain 4 §:ssä tarkoitetun maakaasuverkkoluvan siirtoverkonhaltijalle, jonka riippumattomuus on varmennettu tämän lain ja maakaasuverkkoasetuksen 3 artiklan mukaisesti. Luvan myöntäminen on tällöin julkaistava Euroopan unionin virallisessa lehdessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Liiketoimen täytäntöönpano</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Siirtoverkonhaltija tai osapuolet eivät saa ryhtyä 5 §:n 2 momentissa tai 6 §:n 1 momentissa tarkoitettuun liiketoimeen tai toimenpiteeseen, ennen kuin siirtoverkonhaltijan riippumattomuus on varmennettu liiketoimen tai toimenpiteen osalta, ellei jäljempänä toisin säädetä tai asian käsittelyssä toisin määrätä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>
+                                    Mitä 1 momentissa säädetään, ei estä osakeyhtiölain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2006/624#chp_18__sec_1">(624/2006) 18 luvun 1 §:n</ref>
+                                     1 momentin mukaisen lunastusvelvollisuuden tai -oikeuden käyttämistä eikä luvan myöntämistä mainitun lain 16 luvussa tarkoitettuun sulautumiseen. Sulautumista ei kuitenkaan saa rekisteröidä, ennen kuin siirtoverkonhaltijan riippumattomuus on varmennettu sulautumisen osalta.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_3">
+                            <content>
+                                <p>Edellä 1 momentissa säädettyä ei sovelleta päätökseen, joka koskee siirtoverkonhaltijan hallintoneuvoston, hallituksen tai yritystä lain mukaan edustavan toimielimen jäsenen nimittämistä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Toimenpiteet siirtoverkonhaltijan riippumattomuuden varmentamisen epäämisen johdosta</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Markkinaoikeus voi Energiaviraston esityksestä määrätä liiketoimen tai toimenpiteen purettavaksi, jos siirtoverkonhaltijan riippumattomuuden varmentaminen on evätty liiketoimen tai toimenpiteen osalta. Energiaviraston on ennen esityksen tekemistä neuvoteltava osapuolten kanssa liiketoimen tai toimenpiteen vapaaehtoisesta purkamisesta. Jos liiketoimen tai toimenpiteen vapaaehtoisesta purkamisesta sovitaan, Energiavirasto määrää noudatettavat ehdot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_2__sec_12__heading">Siirtoverkonhaltijan riippumattomuuden varmentamista koskevan uuden päätöksen antaminen</heading>
+                        <subsection eId="chp_2__sec_12__subsec_1">
+                            <content>
+                                <p>Energiavirasto voi aiemman päätöksen estämättä tehdä uuden päätöksen siirtoverkonhaltijan riippumattomuuden varmentamista koskevassa asiassa, jos aiempi päätös perustuu virheelliseen tai puutteelliseen selvitykseen, asiaan on tullut sellaista uutta selvitystä, joka voi olennaisesti vaikuttaa päätökseen, tai jos liiketoimi tai toimenpide on pantu täytäntöön 10 §:n vastaisesti. Uusi päätös voidaan antaa vain painavasta syystä, jos aiemman päätöksen lainvoimaiseksi tulosta taikka liiketoimen tai toimenpiteen täytäntöönpanosta on kulunut enemmän kuin viisi vuotta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Valvontaviranomaiset ja niiden tehtävät</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Ministeriön tehtävänä on lain täytäntöönpanon yleinen ohjaus ja seuranta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>
+                                    Energiaviraston tehtävänä on valvoa tämän lain sekä sen nojalla annettujen päätösten noudattamista. Valvonnasta säädetään erikseen sähkö- ja maakaasumarkkinoiden valvonnasta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/590">(590/2013)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Siirtoverkonhaltijan oikeus hankkia ja toimittaa maakaasua</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <intro eId="chp_3__sec_14__subsec_1__intro">
+                                <p>Siirtoverkonhaltija voi hankkia ja toimittaa maakaasua, jos toiminnan tarkoituksena on:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_14__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>maakaasuverkon rakentamisessa, käytössä ja ylläpidossa tarvittavan energian hankinta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>järjestelmävastuuseen kuuluvien tehtävien hoitaminen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>siirtorajoitusten hallinta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>siirtoverkon rakentamista, käyttöä ja kunnossapitoa palvelevien nesteytetyn maakaasun kaasuttamiseen tarkoitettujen laitteistojen käyttö ja niiden avulla tapahtuva maakaasun toimitus verkkoon;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_14__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>
+                                        huolehtia toimista kaasunsaannin turvaamiseksi ja neuvoston direktiivin 2004/67/EY kumoamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 994/2010 tai valmiuslain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2011/1552">(1552/2011)</ref>
+                                         mukaisista toimenpiteistä.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Riippumattomuuden varmentamisen suhde maakaasuverkkolupamenettelyyn</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <content>
+                                <p>Siirtoverkonhaltijan, jolla on voimassa oleva maakaasuverkkolupa, on haettava uutta maakaasuverkkolupaa sen jälkeen, kun sen riippumattomuus on varmennettu ensimmäisen kerran.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_3__sec_16__heading">Muutoksenhaku</heading>
+                        <subsection eId="chp_3__sec_16__subsec_1">
+                            <content>
+                                <p>Muutoksenhausta Energiaviraston päätökseen, joka koskee tämän lain noudattamista tai Energiaviraston tämän lain nojalla tekemien päätösten noudattamista, säädetään sähkö- ja maakaasumarkkinoiden valvonnasta annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_2">
+                            <content>
+                                <p>
+                                    Energiaviraston tämän lain nojalla tekemään päätökseen saa hakea muutosta valittamalla markkinaoikeuteen siten kuin hallintolainkäyttölaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1996/586">(586/1996)</ref>
+                                     säädetään. Asian käsittelystä markkinaoikeudessa säädetään oikeudenkäynnistä markkinaoikeudessa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/100">(100/2013)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_16__subsec_3">
+                            <content>
+                                <p>Markkinaoikeuden päätökseen saa hakea muutosta valittamalla korkeimpaan hallinto-oikeuteen siten kuin hallintolainkäyttölaissa säädetään. Markkinaoikeuden päätöstä on valituksesta huolimatta noudatettava, jollei korkein hallinto-oikeus toisin määrää. Energiavirastolla on oikeus hakea valittamalla muutosta muutoksenhakutuomioistuimen päätökseen, jolla tämä on kumonnut sen antaman päätöksen tai muuttanut sitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Energiaviraston päätöksen täytäntöönpanokelpoisuus</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Energiaviraston tämän lain nojalla tekemää päätöstä on noudatettava muutoksenhausta huolimatta, jollei Energiavirasto päätöksessään toisin määrää. Muutoksenhakutuomioistuimella on lisäksi oikeus antaa määräyksiä päätösten täytäntöönpanosta siten kuin hallintolainkäyttölaissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_18" finlex:entryIntoForce="true" finlex:vsId="588/2017">
+                        <num>18 §</num>
+                        <heading eId="chp_3__sec_18__heading">Voimaantulo</heading>
+                        <subsection eId="chp_3__sec_18__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2018.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_18__subsec_2">
+                            <content>
+                                <p>Lain voimaan tullessa siirtoverkkotoimintaa harjoittavan siirtoverkonhaltijan on toimitettava 5 §:n 2 momentissa tarkoitettu ilmoitus siirtoverkonhaltijan riippumattomuuden varmentamisesta Energiavirastolle viimeistään 14 päivänä tammikuuta 2020.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2017/50">HE 50/2017</ref>
+                        </p>
+                        <p>TaVM 11/2017</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+83/2017">EV 83/2017</a>
+                        </p>
+                        <p>Euroopan parlamentin ja neuvoston asetus (EY) N:o 715/2009 (32009R0715); EUVL L 211, 14.8.2009, s. 36</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2009/73/EY (32009L0073); EYVL L 211, 14.8.2009 s. 94</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

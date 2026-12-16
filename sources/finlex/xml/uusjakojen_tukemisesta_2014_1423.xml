@@ -1,0 +1,610 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1423/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1423"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1423/ajantasa"/>
+                    <FRBRdate date="2014-12-30" name="dateIssued"/>
+                    <FRBRdate date="2014-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1423"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1423/fin@20240221/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1423/fin@20240221"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1423/ajantasa/2024-05-03/fin"/>
+                    <FRBRdate date="2014-12-30" name="dateIssued"/>
+                    <FRBRdate date="2024-05-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240221"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/1423/fin@20240221/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/1423/fin@20240221.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/1423/ajantasa/2024-05-03/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maanmittaustoimitus" value="/akn/ontology/concept/statute-keyword.2541"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Uusjako" value="/akn/ontology/concept/statute-keyword.4133"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/221">221/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-07-01">1.7.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 6 ja 7 §; muutt. 1, 2, 3–5, 8–10, 11, 12, 18, 19, 21 ja 22 §, 2 luvun otsikko, 3 luvun otsikko sekä 13, 14 ja 17 §:ää; lis. 12 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/1449">1449/2014</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2024/267">267/2024</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1981/24">24/1981</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1423/2014</docNumber>
+                <docTitle>Laki uusjakojen tukemisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20240221__headingv20240221">Lain tavoitteet</heading>
+                        <subsection eId="chp_1__sec_1v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Tämän lain tavoitteena on parantaa tilojen toimintaedellytyksiä ja maa- ja metsätalouden kannattavuutta edistämällä tehokkaan ja tarkoituksenmukaisen kiinteistörakenteen sekä sitä palvelevan tieverkoston ja vesienhallinnan luomista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2v20240221__headingv20240221">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_2v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Tässä laissa säädetään uusjaoista aiheutuvien toimituskustannusten ja uusjakojen yhteydessä suoritettavista mukauttamistoimenpiteistä aiheutuvien kustannusten rahoittamisesta valtion varoin sekä jako-osakkaalle valtion varoista myönnettävästä tuesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Tässä laissa säädetään uusjaoista aiheutuvien toimituskustannusten ja uusjakojen yhteydessä suoritetuista toimenpiteistä aiheutuvien kustannusten rahoittamiseksi valtion varoista myönnettävästä tuesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__headingv20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        Uusjaon tukeminen 
+                        <ref href="#entryIntoForce_20240221">(3.5.2024/221)</ref>
+                    </heading>
+                    <section eId="chp_2__sec_3v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3v20240221__headingv20240221">Tuen myöntäminen uusjaolle</heading>
+                        <subsection eId="chp_2__sec_3v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Uusjaon toteuttamista voidaan tukea valtion varoin, jos jaolla voidaan oleellisesti kehittää maa- ja metsätalouskäytössä olevan alueen kiinteistörakennetta ja jaolla saavutettavat hyödyt ovat kustannuksia suuremmat.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Maanmittauslaitos päättää uusjaon tukemisesta valtion varoin toimitusmiesten esityksestä, jos toimituksen hakija tai toimituksessa jako-osakkaana oleva muu asianosainen sitä pyytää.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20240221__subsec_3v20240221">
+                            <content>
+                                <p>Päätös tuen myöntämisestä uusjaolle on tehtävä ennen toimituksessa tehtävää päätöstä toimituksen edellytyksistä ja laajuudesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3v20240221__subsec_4v20240221">
+                            <content>
+                                <p>Valtioneuvoston asetuksella säädetään toimitusmiesten esityksen sisällöstä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4v20240221__headingv20240221">Uusjaon yhteydessä suoritettavan mukauttamistoimenpiteen rahoittaminen</heading>
+                        <subsection eId="chp_2__sec_4v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Uusjaon yhteydessä suoritettava tieverkostoa tai vesienhallintaa koskeva mukauttamistoimenpide voidaan rahoittaa valtion varoin, jos mukauttamistoimenpide on tarkoituksenmukaisen kiinteistörakenteen vaatima ja välttämätön sekä esitetty suoritettavaksi uusjakotoimituksessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Valtion varoista voidaan rahoittaa vain tuettavan mukauttamistoimenpiteen toteuttamisesta aiheutuvat toimitusmiesten hyväksymän kustannusarvion mukaiset tarpeelliset ja kohtuulliset rakentamiskustannukset ja suunnittelukustannukset.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4v20240221__subsec_3v20240221">
+                            <content>
+                                <p>Maanmittauslaitos päättää valtion varoin uusjaon yhteydessä rahoitettavat ja tuettavat tieverkostoa ja vesienhallintaa koskevat mukauttamistoimenpiteet toimitusmiesten esityksestä hyväksytyn ja lainvoimaisen uusjakosuunnitelman ja toimenpidekohtaisten suunnitelmien perusteella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5v20240221__headingv20240221">Tukimuodot</heading>
+                        <subsection eId="chp_2__sec_5v20240221__subsec_1v20240221">
+                            <intro eId="chp_2__sec_5v20240221__subsec_1v20240221__introv20240221">
+                                <p>Valtion varoista voidaan myöntää uusjaon jako-osakkaalle tukea:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5v20240221__subsec_1v20240221__para_1v20240221">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        uusjakotoimituksesta aiheutuviin kiinteistötoimitusmaksuihin (<i>hallinnollisten kustannusten tuki</i>); ja
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5v20240221__subsec_1v20240221__para_2v20240221">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        kustannuksiin, jotka aiheutuvat uusjaossa suoritettavasta tieverkostoa tai vesienhallintaa koskevasta mukauttamistoimenpiteestä (<i>investointituki</i>).
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Toimitusmiesten on informoitava uusjaon asianosaisia tuen hakumenettelystä sekä myöntämisen pääasiallisista edellytyksistä ja ehdoista toimituksen edellytyksiä ja laajuutta selvitettäessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>6 §</num>
+                        <content>
+                            <p>
+                                6 § on kumottu L:lla 
+                                <ref href="#entryIntoForce_20240221">3.5.2024/221</ref>.
+                            </p>
+                        </content>
+                    </section>
+                    <section eId="chp_2__sec_7v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>7 §</num>
+                        <content>
+                            <p>
+                                7 § on kumottu L:lla 
+                                <ref href="#entryIntoForce_20240221">3.5.2024/221</ref>.
+                            </p>
+                        </content>
+                    </section>
+                    <section eId="chp_2__sec_8v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8v20240221__headingv20240221">Tuki-intensiteetti</heading>
+                        <subsection eId="chp_2__sec_8v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Uusjakotoimituksen kiinteistötoimitusmaksusta jätetään valtion lopulliseksi menoksi 75 prosenttia hallinnollisten kustannusten tukena.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Uusjakotoimituksen yhteydessä suoritetun tieverkostoa tai vesienhallintaa koskevan mukauttamistoimenpiteen kustannuksista jätetään valtion lopulliseksi menoksi 50 prosenttia investointitukena.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9v20240221__headingv20240221">Tuen saaja</heading>
+                        <subsection eId="chp_2__sec_9v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Tukea voidaan myöntää uusjaossa jako-osakkaana olevalle luonnolliselle henkilölle, yksityisoikeudelliselle tai julkisoikeudelliselle yhteisölle, säätiölle ja kuolinpesälle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10v20240221__headingv20240221">Tuen hakeminen</heading>
+                        <subsection eId="chp_2__sec_10v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Hallinnollisten kustannusten tukea ja investointitukea on haettava Maanmittauslaitokselta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Investointitukea on haettava ennen tuettavien mukauttamistoimenpiteiden aloittamista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10v20240221__subsec_3v20240221">
+                            <intro eId="chp_2__sec_10v20240221__subsec_3v20240221__introv20240221">
+                                <p>Tukihakemuksen on sisällettävä tiedot:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_10v20240221__subsec_3v20240221__para_1v20240221">
+                                <num>1)</num>
+                                <content>
+                                    <p>hakijasta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10v20240221__subsec_3v20240221__para_2v20240221">
+                                <num>2)</num>
+                                <content>
+                                    <p>tukimuodosta ja </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10v20240221__subsec_3v20240221__para_3v20240221">
+                                <num>3)</num>
+                                <content>
+                                    <p>mukauttamistoimenpiteestä, johon tukea haetaan.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10v20240221__subsec_4v20240221">
+                            <content>
+                                <p>Maanmittauslaitos voi antaa tarkemmat määräykset tuen hakumenettelystä ja hakemukseen liitettävistä asiakirjoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__headingv20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        Uusjakokustannusten maksaminen ja tuen myöntäminen jako-osakkaalle 
+                        <ref href="#entryIntoForce_20240221">(3.5.2024/221)</ref>
+                    </heading>
+                    <section eId="chp_3__sec_11v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11v20240221__headingv20240221">Kustannusten maksaminen </heading>
+                        <subsection eId="chp_3__sec_11v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Maanmittauslaitos maksaa tuettavasta tieverkoston tai vesienhallinnan mukauttamistoimenpiteestä aiheutuvat kustannukset valtion varoista toimenpiteen suorittajalle hyväksytysti tehtyä työtä vastaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12v20240221__headingv20240221">Maksupäätös</heading>
+                        <subsection eId="chp_3__sec_12v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Maanmittauslaitos päättää tuen myöntämisestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12v20240221__subsec_2v20240221">
+                            <content>
+                                <p>
+                                    Jako-osakkaalta peritään uusjaon kiinteistötoimitusmaksuna 25 prosenttia maksun täydestä määrästä. Päätöksestä on käytävä ilmi hallinnollisten kustannusten tukena perimättä jätettävän kiinteistötoimitusmaksuosuuden rahallinen arvo. Kiinteistötoimitusmaksun perimisestä säädetään kiinteistötoimitusmaksusta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/558">(558/1995)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12v20240221__subsec_3v20240221">
+                            <content>
+                                <p>Jako-osakkaalta peritään investointikustannuksena 50 prosenttia tuettavan mukauttamistoimenpiteen osakaskohtaista kustannusosuutta vastaavasta täydestä määrästä. Päätös on tehtävä sen jälkeen, kun investointikustannusten suuruus ja osittelu on ratkaistu lainvoimaisesti. Päätöksestä on käytävä ilmi investointitukena perimättä jätettävän kustannusosuuden rahallinen arvo, perittävän pääoman määrä, 13 §:n 1 momentissa säädetty korko, koronmaksuvelvollisuuden alkamishetki sekä osasuoritusten eräpäivät.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12v20240221__subsec_4v20240221">
+                            <content>
+                                <p>Jos 3 momentissa tarkoitetun toimenpiteen suorittamista tuetaan valtion varoin muun kuin tämän lain nojalla, toimenpiteeseen ei myönnetä tässä laissa tarkoitettua investointitukea.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12v20240221__subsec_5v20240221">
+                            <content>
+                                <p>Maanmittauslaitoksen on toimitettava jäljennös päätöksestä jako-osakkaalta investointikustannuksena perittävästä maksusta Valtiokonttorille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12av20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>12 a §</num>
+                        <heading eId="chp_3__sec_12av20240221__headingv20240221">Euroopan unionin valtion tukea koskevan lainsäädännön soveltaminen</heading>
+                        <subsection eId="chp_3__sec_12av20240221__subsec_1v20240221">
+                            <content>
+                                <p>Hallinnollisten kustannusten tuki ja investointituki myönnetään tuen hakijana olevan yrityksen toimialasta riippuen joko maatalouden ryhmäpoikkeusasetuksen mukaisena tukena tai vähämerkityksisenä tukena sen Euroopan unionin säädöksen mukaan, joka kulloinkin on voimassa ja jota voidaan soveltaa edellä mainittuun tukeen. Euroopan unionin säädöksen tarkemmasta yksilöinnistä säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Tuen saajan osuuden perintä</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Tuen saajan on suoritettava osuutensa 12 prosentin suuruisina osasuorituksina, joista luetaan koroksi neljä prosenttia kulloinkin suorittamatta olevalle pääomalle ja muu osa pääoman lyhennykseksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>Perittävälle pääomalle on suoritettava korkoa perintäpäätöksen antopäivästä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_3v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                            <content>
+                                <p>Tuen saajan maksuvelvollisuus alkaa toisena vuotena sen vuoden jälkeen, jona Maanmittauslaitoksen 12 §:n 3 momentissa tarkoitettu maksupäätös annettiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_4">
+                            <content>
+                                <p>
+                                    Tuen saajan 1 momentissa tarkoitettujen osasuoritusten suorasta ulosottokelpoisuudesta ilman ulosottoperustetta säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/706">(706/2007)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_5">
+                            <content>
+                                <p>
+                                    Valtiokonttori huolehtii tuen saajan osuuden sekä koron perinnästä. Perintään sovelletaan, mitä eräiden maa- ja metsätalousministeriön hallinnonalan lainojen ja saamisten siirtämisestä Valtiokonttorin hoidettavaksi annetussa laissa 
+                                    <ref href="/akn/fi/act/statute/2007/78">(78/2007)</ref>
+                                     säädetään uusjakotoimituksiin liittyvien saatavien perinnästä, jollei jäljempänä toisin säädetä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_6">
+                            <content>
+                                <p>Valtioneuvoston asetuksella säädetään osasuorituksen eräpäivästä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__headingv20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                            Osuuden kertasuoritus ja ylimääräiset lyhennykset 
+                            <ref href="#entryIntoForce_20240221">(3.5.2024/221)</ref>
+                        </heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <content>
+                                <p>Tuen saajan on maksettava pääomamäärältään enintään 1 000 euron määräinen osuus investointikustannuksista kertasuorituksena.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_14__subsec_2">
+                            <content>
+                                <p>Tuen saaja voi tehdä ylimääräisiä lyhennyksiä. Lyhennyksestä luetaan koroksi neljä prosenttia suorittamatta olevalle pääomalle ja muu osa pääoman lyhennykseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Viivästyskorko</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <content>
+                                <p>
+                                    Jos perittävää määrää ei makseta viimeistään perintäpäätöksessä määrättynä eräpäivänä, sille on suoritettava vuotuista viivästyskorkoa korkolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">(633/1982) 4 §:n</ref>
+                                     1 momentissa säädetyn korkokannan mukaisesti.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Lakisääteinen panttioikeus</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>
+                                    Jaonalainen kiinteistö on panttina tuen saajalta perittävästä investointikustannusten osuudesta ja sille määrätystä korosta sekä takaisin perittävän tuen ja sille määrätyn koron suorittamisesta niin kuin maakaaren 
+                                    <ref href="/akn/fi/act/statute-consolidated/1995/540#chp_20">(540/1995) 20 luvussa</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17__heading">Lainhuuto- ja kiinnitysrekisterimerkinnät</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                            <content>
+                                <p>Kun Maanmittauslaitos on tehnyt 12 §:n 3 momentissa tarkoitetun päätöksen, sen on tehtävä viipymättä merkintä 16 §:ssä tarkoitetusta panttivastuusta lainhuuto- ja kiinnitysrekisteriin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_17__subsec_2">
+                            <content>
+                                <p>Kun perittävät kustannukset korkoineen on täysin maksettu, lainhuuto- ja kiinnitysrekisteriin tehtävään ilmoitukseen sovelletaan, mitä eräiden maa- ja metsätalousministeriön hallinnonalan lainojen ja saamisten siirtämisestä Valtiokonttorin hoidettavaksi annetun lain 16 §:n 2 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_18v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>18 §</num>
+                        <heading eId="chp_4__sec_18v20240221__headingv20240221">Toimenpiteen kilpailuttaminen</heading>
+                        <subsection eId="chp_4__sec_18v20240221__subsec_1v20240221">
+                            <content>
+                                <p>
+                                    Valtion varoista tuettavien 4 §:n 2 kohdassa tarkoitettujen mukauttamistoimenpiteiden urakalla teettämiseen sovelletaan, mitä julkisista hankinnoista ja käyttöoikeussopimuksista annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2016/1397">(1397/2016)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_19v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>19 §</num>
+                        <heading eId="chp_4__sec_19v20240221__headingv20240221">Uusjakokohtaisen tukipäätöksen muuttaminen</heading>
+                        <subsection eId="chp_4__sec_19v20240221__subsec_1v20240221">
+                            <content>
+                                <p>Maanmittauslaitos päättää 3 §:n mukaisen tukipäätöksen muuttamisesta toimitusmiesten esityksestä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_19v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Toimitusmiesten on tehtävä Maanmittauslaitokselle esitys tukipäätöksen muuttamisesta, jos uusjako on suoritettu huomattavalta osalta toisin kuin päätöstä annettaessa oli edellytetty.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20__heading">Uusjakojen tukemisvarojen käytön valvonta</heading>
+                        <subsection eId="chp_4__sec_20__subsec_1">
+                            <content>
+                                <p>Maanmittauslaitoksen keskushallinto valvoo uusjaon tukemisvarojen käyttämistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_20__subsec_2">
+                            <content>
+                                <p>Valvonnassa noudatettavasta menettelystä säädetään valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21v20240221__headingv20240221">Tuen takaisinperintä</heading>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_1v20240221">
+                            <intro eId="chp_4__sec_21v20240221__subsec_1v20240221__introv20240221">
+                                <p>Valtion lopulliseksi menoksi 8 §:n mukaan jäävä osuus tuesta on perittävä takaisin, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_21v20240221__subsec_1v20240221__para_1v20240221">
+                                <num>1)</num>
+                                <content>
+                                    <p>tuettava uusjakotoimitus tai mukauttamistoimenpide on toteutettu siten, etteivät tuen myöntämisen edellytykset täyty;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_21v20240221__subsec_1v20240221__para_2v20240221">
+                                <num>2)</num>
+                                <content>
+                                    <p>Euroopan unionin lainsäädäntö tätä edellyttää.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_2v20240221">
+                            <content>
+                                <p>Maanmittauslaitos päättää tuen takaisinperinnästä. Päätöksellä vahvistetaan takaisinperittävä määrä ja sille suoritettava korko sekä niiden suorittamiselle asetettava eräpäivä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_3v20240221">
+                            <content>
+                                <p>
+                                    Tuen saajan on maksettava takaisinperittävälle määrälle 
+                                    <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_3">korkolain 3 §:n</ref>
+                                     2 momentissa säädettyä vuotuista korkoa lisättynä kolmella prosenttiyksiköllä. Korkoa on suoritettava 12 §:ssä tarkoitetun maksun eräpäivästä tämän pykälän 2 momentissa tarkoitettuun eräpäivään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_4v20240221">
+                            <content>
+                                <p>Maanmittauslaitoksen on toimitettava jäljennös päätöksestään toimitusinsinöörille ja Valtiokonttorille.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_5v20240221">
+                            <content>
+                                <p>Takaisinperittävä saatava on suoraan ulosottokelpoinen sen jälkeen, kun päätös sen takaisinperinnästä on saanut lainvoiman. Saatavan perimisestä säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_21v20240221__subsec_6v20240221">
+                            <content>
+                                <p>Valtiokonttori huolehtii tuen sekä sille määrätyn koron takaisinperinnästä. Perintään sovelletaan, mitä eräiden maa- ja metsätalousministeriön hallinnonalan lainojen ja saamisten siirtämisestä Valtiokonttorin hoidettavaksi annetussa laissa säädetään uusjakotoimituksiin liittyvien saatavien perinnästä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22v20240221" finlex:originalVersion="@20240221" finlex:originalVersionLabel="3.5.2024/221">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22v20240221__headingv20240221">Muutoksenhaku</heading>
+                        <subsection eId="chp_4__sec_22v20240221__subsec_1v20240221">
+                            <content>
+                                <p>
+                                    Tämän lain nojalla tehtyyn päätökseen muussa kuin 21 §:n 2 momentissa tarkoitetussa asiassa saa vaatia oikaisua. Oikaisuvaatimuksesta säädetään hallintolaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22v20240221__subsec_2v20240221">
+                            <content>
+                                <p>
+                                    Muutoksenhausta hallintotuomioistuimeen säädetään oikeudenkäynnistä hallintoasioissa annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/808">(808/2019)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <section eId="sec_23" finlex:entryIntoForce="true" finlex:vsId="1423/2014">
+                    <num>23 §</num>
+                    <heading eId="sec_23__heading">Voimaantulo</heading>
+                    <subsection eId="sec_23__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2015.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_23__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan uusjakojen tukemisesta annettu laki 
+                                <ref href="/akn/fi/act/statute-consolidated/1981/24">(24/1981)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_23__subsec_3">
+                        <content>
+                            <p>Ennen tämän lain voimaantuloa vireille tulleen uusjakotoimituksen yhteydessä myönnettävään tukeen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/193">HE 193/2014</ref>
+                        </p>
+                        <p>MmVM 26/2014</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+231/2014">EV 231/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240221" name="entryIntoForce">
+                    <heading>3.5.2024/221:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 2024.</p>
+                        <p>Tämän lain voimaan tullessa vireillä olevan uusjakotoimituksen yhteydessä myönnettävään tukeen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2023/94">HE 94/2023</ref>, MmVM 1/2024, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+16/2024">EV 16/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

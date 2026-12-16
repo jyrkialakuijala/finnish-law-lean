@@ -1,0 +1,633 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1544/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1544"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1544/ajantasa"/>
+                    <FRBRdate date="2016-12-29" name="dateIssued"/>
+                    <FRBRdate date="2016-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1544"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1544/fin@20251137/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1544/fin@20251137"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1544/ajantasa/2025-12-04/fin"/>
+                    <FRBRdate date="2016-12-29" name="dateIssued"/>
+                    <FRBRdate date="2025-12-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20251137"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/1544/fin@20251137/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/1544/fin@20251137.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/1544/ajantasa/2025-12-04/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Metsäkeskus" value="/akn/ontology/concept/statute-keyword.2706"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2017-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/1448">1448/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/1137">1137/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-01-01">1.1.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 22 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/418">418/2011</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1544/2016</docNumber>
+                <docTitle>Valtioneuvoston asetus Suomen metsäkeskuksen toiminnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään Suomen metsäkeskuksesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2011/418">(418/2011)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Metsäkeskuksen johtokunta</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Metsäkeskuksen johtokunnan asettaminen ja tarkempi kokoonpano</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Suomen metsäkeskuksen johtokunnassa on maa- ja metsätalousministeriön edustajan ja henkilöstön edustajan lisäksi oltava metsänomistajien ja puuta jalostavan teollisuuden edustus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Johtokunnan jäsenten kelpoisuus</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Johtokunnan jäseneksi ei saa nimittää henkilöä, jonka muu tehtävä tai asema voi olla ristiriidassa metsäkeskuksen julkisten hallintotehtävien kanssa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Eron myöntäminen sekä johtokunnan täydentäminen</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Eron johtokunnan puheenjohtajalle ja varapuheenjohtajalle myöntää pyynnöstä maa- ja metsätalousministeriö. Muulle johtokunnan jäsenelle eron myöntää pyynnöstä johtokunta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Jos johtokunnan jäsen eroaa tai kuolee kesken toimikauden, nimitetään hänen tilalleen uusi jäsen johtokunnan jäljellä olevaksi toimikaudeksi samassa järjestyksessä kuin alkuperäinen jäsen on nimitetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_3">
+                            <content>
+                                <p>Jos johtokunnan jäsen vaihtuu, aiemman jäsenen henkilökohtainen varajäsen on myös vaihdettava 2 momentin mukaisessa järjestyksessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Johtokunnan eräät tehtävät</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Johtokunnan on tuotava maa- ja metsätalousministeriön kanssa käytävään tulossopimusneuvotteluun esitys metsäkeskukselle osoitettujen varojen kohdentamisesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_1__sec_5__heading">Johtokunnan järjestäytyminen ja päätösvaltaisuus</heading>
+                        <subsection eId="chp_1__sec_5__subsec_1">
+                            <content>
+                                <p>Johtokunta kokoontuu puheenjohtajan tai, tämän ollessa estynyt, varapuheenjohtajan kutsusta. Puheenjohtaja kutsuu koolle johtokunnan vähintään neljännesvuosittain.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_2">
+                            <content>
+                                <p>Johtokunnan kokous voidaan järjestää myös tietoliikenneyhteyden tai muun teknisen apuvälineen avulla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_3">
+                            <content>
+                                <p>Johtokunta on päätösvaltainen, kun kokouksen puheenjohtaja ja vähintään puolet muista jäsenistä on saapuvilla. Johtokunnan päätökseksi tulee se mielipide, jota enemmän kuin puolet läsnä olevista on kannattanut, tai äänten mennessä tasan se mielipide, johon puheenjohtaja on yhtynyt.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_1__sec_6__heading">Johtokunnan toiminta</heading>
+                        <subsection eId="chp_1__sec_6__subsec_1">
+                            <content>
+                                <p>Jos johtokunta asettaa jaostoja, jaoston puheenjohtajalla on johtokunnan niin päättäessä läsnäolo- ja puheoikeus, kun johtokunta käsittelee jaoston valmistelemia asioita.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_6__subsec_2">
+                            <content>
+                                <p>Johtokunnan puheenjohtajan on varmistettava, että aiempaan metsäkeskuksen liiketoimintayksikköön liittyviä asioita esiteltäessä, käsiteltäessä ja niistä päätettäessä aiemman liiketoimintayksikön harjoittaman liiketoiminnan kanssa kilpailevan yhteisön tai muun organisaation sellainen toimihenkilö tai luottamushenkilö, joka voi toiminnassaan hyödyntää liiketoimintayksikön liikesalaisuudeksi katsottavaa tietoa, ei osallistu johtokunnan kokoukseen eikä hänelle toimiteta asiaan liittyvää materiaalia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_6__subsec_3">
+                            <content>
+                                <p>Johtokunnan puheenjohtajan ja sihteerin on varmistettava, että johtokunnan kokousten aineisto ja pöytäkirjat toimitetaan viivytyksettä maa- ja metsätalousministeriöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Maakunnalliset metsäneuvostot</heading>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Maakunnallisten metsäneuvostojen toiminta-alueet ja nimet</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Metsäkeskuksen on sisällytettävä työjärjestykseen maakunnallisten metsäneuvostojen toiminta-alueet ja nimet. Metsäneuvostojen toiminta-alueet on rajattava siten, että ne noudattavat maakuntajakoja. Metsäneuvostot on muodostettava tarkoituksenmukaisiksi siten, että niiden toiminta edistää alueellista yhteistyötä. Toiminta-alueiden on myös oltava tarkoituksenmukaisia metsiin perustuvien elinkeinojen edistämisen kannalta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Maakunnallisen metsäneuvoston asettaminen ja muut menettelyt</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Maakunnallisessa metsäneuvostossa on oltava jäseniä, joilla on metsäneuvoston toiminta-alueen metsiin perustuvien elinkeinojen paikallistuntemusta. Lisäksi metsäneuvostojen jäseniä nimitettäessä tulee ottaa huomioon jäsenten asiantuntemus metsien taloudelliseen, sosiaaliseen ja ekologiseen kestävyyteen liittyvissä asiakokonaisuuksissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Maakunnallisen metsäneuvoston jäsen voi halutessaan ilmoittaa kirjallisesti irtisanoutumisestaan metsäneuvoston jäsenyydestä. Ilmoitus on toimitettava metsäneuvoston sihteerille.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_3">
+                            <content>
+                                <p>Jos metsäneuvoston jäsen eroaa 2 momentin mukaisesti, päättyy samalla myös hänen henkilökohtaisen varajäsenensä jäsenyys metsäneuvostossa. Jäsenen tai varajäsenen erotessa metsäkeskus harkitsee, pyydetäänkö eronneen tilalle uusia jäsenesityksiä vai jatkaako metsäneuvosto suppeammalla kokoonpanolla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Maakunnallisen metsäneuvoston järjestäytyminen ja toiminta</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Maakunnallinen metsäneuvosto kokoontuu puheenjohtajan tai, tämän ollessa estynyt, varapuheenjohtajan kutsusta. Maakunnallisen metsäneuvoston ensimmäisen kokouksen kutsuu koolle metsäkeskus.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Maakunnallinen metsäneuvosto on päätösvaltainen, kun kokouksen puheenjohtaja ja vähintään puolet muista jäsenistä on saapuvilla. Maakunnallisen metsäneuvoston päätökseksi tulee se mielipide, jota enemmän kuin puolet läsnä olevista on kannattanut, tai äänten mennessä tasan se mielipide, johon puheenjohtaja on yhtynyt.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3">
+                            <content>
+                                <p>Maakunnallisen metsäneuvoston kokous voidaan järjestää myös tietoliikenneyhteyden tai muun teknisen apuvälineen avulla.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_4">
+                            <content>
+                                <p>Metsäkeskuksen edustaja esittelee maakunnallisessa metsäneuvostossa käsiteltävät asiat. Metsäkeskuksen on varattava riittävä resurssi metsäneuvostojen työskentelyyn.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Metsäkeskuksen toimet</heading>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_3__sec_10__heading">Toimien haku- ja täyttömenettely</heading>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Metsäkeskuksen toimen, jossa voidaan käyttää julkista valtaa, täyttämisessä on noudatettava, mitä valtion viran haku- ja täyttämismenettelyä koskevissa säännöksissä säädetään. Toimen, jossa ei käytetä julkista valtaa, avoinnaolosta on ilmoitettava asianmukaisella tavalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_3__sec_11__heading">Toimien täyttäminen ja todistukset</heading>
+                        <subsection eId="chp_3__sec_11__subsec_1">
+                            <content>
+                                <p>Johtaja voi valtuuttaa metsäjohtajan tai rahoitus- ja tarkastuspäällikön täyttämään esittelijän ja tarkastajan toimet. Muiden toimien osalta johtaja voi valtuuttaa työnjohdollisessa esimiesasemassa olevan toimihenkilön tai hallinnollisista asioista vastuussa olevan johtavan toimihenkilön täyttämään tietyt toimet.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>Maa- ja metsätalousministeriö antaa johtajalle todistuksen irtisanoutumisesta ja palvelussuhteen päättymisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Sijaisuudet</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Johtajan on määrättävä metsäjohtajan sijaiseksi yksi tai useampi rahoitus- ja tarkastuspäällikkö. Määräyksessä on todettava sijaisuusjärjestys.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>Jos sekä johtaja että metsäjohtaja ovat estyneitä hoitamaan tehtäviään, metsäjohtajan ensimmäiseksi sijaiseksi sijaisuusjärjestyksen mukaisesti määrätty rahoitus- ja tarkastuspäällikkö toimii johtajan sijaisena. Mahdollisessa kyseisen rahoitus- ja tarkastuspäällikön esteellisyystilanteessa toimitaan 1 momentissa tarkoitetun sijaisuusjärjestyksen mukaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_3">
+                            <content>
+                                <p>Rahoitus- ja tarkastuspäällikön sijaiseksi on määrättävä toinen rahoitus- ja tarkastuspäällikkö.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Julkisen vallan käyttö</heading>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_4__sec_13__heading">Tehtävien hoidon järjestäminen</heading>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Metsäkeskuksen toimien, joissa voidaan käyttää julkista valtaa, toimenkuvissa on määriteltävä henkilölle sallitut työyhdistelmät hänen julkisen vallan käyttöä koskevissa tehtävissään ja muissa tehtävissään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_13__subsec_2">
+                            <content>
+                                <p>Metsäkeskuksen toimien toimenkuvat on vahvistettava siten, että sama toimihenkilö ei tarkasta tai valvo sellaista hallinnollista asiakokonaisuutta, johon liittyvän asian esittely ratkaisua varten sisältyy hänen tehtäviinsä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_13__subsec_3">
+                            <content>
+                                <p>
+                                    Julkisen vallan käyttöä sisältävän toimen toimenkuvaan ei voi sisältyä metsänomistajan tai muun asianosaisen metsätalouteen liittyvää avustamista. Metsätaloutta ja lainsäädäntöä koskeva yleinen neuvonta, siten kuin hallintolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/434#sec_8">(434/2003) 8 §:ssä</ref>
+                                     säädetään, voi kuitenkin sisältyä tässä tarkoitetun toimihenkilön toimenkuvaan. Myös metsätaloutta ja lainsäädäntöä koskeva yleinen koulutus voi sisältyä toimihenkilön toimenkuvaan.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_4__sec_14__heading">Julkista valtaa käyttävien toimihenkilöiden määrääminen </heading>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <content>
+                                <p>Johtaja määrää, ketkä toimihenkilöt voivat hänen, metsäjohtajan ja rahoitus- ja tarkastuspäälliköiden lisäksi käyttää julkista valtaa tehtäviensä hoitamisessa. Määräyksessä on yksilöitävä, onko toimihenkilö esittelijän vai tarkastajan asemassa. Määräys on pidettävä ajan tasalla, yleisön nähtävillä sekä sähköisesti toimitettavissa ja siitä on pyynnöstä annettava jäljennös.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_2">
+                            <content>
+                                <p>Johtaja antaa toimihenkilölle määräyksen esittely- tai tarkastusoikeudesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15__heading">Asioiden ratkaiseminen</heading>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>
+                                    Julkisen vallan käyttöön liittyvien asioiden ratkaisemisesta esittelystä säädetään Suomen metsäkeskuksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2011/418#sec_14">(418/2011) 14 §:ssä</ref>. Myös johtokunnan päätettäviksi säädetyt asiat ratkaistaan esittelystä. Esittelystä muissa asioissa määrätään metsäkeskuksen työjärjestyksessä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_2">
+                            <content>
+                                <p>Julkista valtaa sisältävien asioiden päätökset allekirjoittaa asian ratkaisija ja varmentaa esittelijä. Päätökset voidaan allekirjoittaa koneellisesti milloin tästä on erikseen säädetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15__subsec_3">
+                            <content>
+                                <p>Lähetteet, ilmoitukset ja niihin verrattavat kirjeet allekirjoittaa 2 momentissa tarkoitettu asian esittelijä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Kirjanpito, raportointi ja tilintarkastus</heading>
+                    <section eId="chp_5__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_5__sec_16__heading">Tilikausi ja tilinpäätös</heading>
+                        <subsection eId="chp_5__sec_16__subsec_1">
+                            <content>
+                                <p>
+                                    Metsäkeskuksen tilikausi on kalenterivuosi. Kultakin tilikaudelta laadittavaan tilinpäätökseen sisällytetään kirjanpitolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/1336">(1336/1997)</ref>
+                                     edellyttämät tuloslaskelma, tase ja niiden liitetiedot sekä toimintakertomus, jonka liitteenä tulee olla sisäisen valvonnan arviointi- ja vahvistuslausuma.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_16__subsec_2">
+                            <content>
+                                <p>Metsäkeskuksen, jos sillä on kirjanpitolaissa tarkoitetulla tavalla määräysvalta toisessa kirjanpitovelvollisessa yhteisössä, on laadittava ja sisällytettävä tilinpäätökseensä konsernitase liitteineen, mikäli tämä on tarpeen oikean ja riittävän tiedon saamiseksi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_5__sec_17__heading">Tilinpäätöksen allekirjoittaminen ja vahvistaminen sekä raportointi</heading>
+                        <subsection eId="chp_5__sec_17__subsec_1">
+                            <content>
+                                <p>Metsäkeskuksen johtaja allekirjoittaa tilinpäätöksen ja johtokunta vahvistaa metsäkeskuksen tilinpäätöksen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_17__subsec_2">
+                            <content>
+                                <p>Vahvistettu ja tarkastettu tilinpäätös ja tilikausikohtainen tuloksellisuusraportti ja henkilöstötilinpäätös on toimitettava tilikautta seuraavan vuoden huhtikuun 30 päivään mennessä maa- ja metsätalousministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_17__subsec_3">
+                            <content>
+                                <p>Tuloksellisuusraportin tulee sisältää kuvaus metsäkeskukselle myönnettyjen siirtomenojen vaikuttavuudesta ja niillä rahoitetun toiminnan toiminnallisesta tuloksellisuudesta sekä sille myönnettyjen sijoitusmenojen vaikuttavuudesta, taloudellisuudesta ja kannattavuudesta. Tuloksellisuutta koskevien tietojen tulee sisältää myös vertailut vahvistettuihin tulostavoitteisiin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_17__subsec_4">
+                            <content>
+                                <p>Henkilöstötilinpäätöksen tulee sisältää ne tiedot, jotka maa- ja metsätalousministeriö katsoo tarpeellisiksi metsäkeskuksen valvonnan kannalta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_5__sec_18__heading">Tilintarkastuskertomuksen sisältö</heading>
+                        <subsection eId="chp_5__sec_18__subsec_1">
+                            <intro eId="chp_5__sec_18__subsec_1__intro">
+                                <p>
+                                    Metsäkeskuksen tilintarkastuskertomuksessa on sen lisäksi, mitä tilintarkastuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/1141#chp_3__sec_5">(1141/2015) 3 luvun 5 §:n</ref>
+                                     1 momentissa säädetään, oltava lausunto:
+                                </p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>siitä, onko metsäkeskuksen hallintoa ja taloutta hoidettu säännösten ja määräysten mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>siitä, onko tilinpäätös laadittu sitä koskevien säännösten ja määräysten mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>siitä, antaako tilinpäätös oikeat ja riittävät tiedot tilikauden toiminnasta ja taloudesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>siitä, ovatko varojen käytöstä toimintakertomuksessa annetut tiedot oikeita;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>kestävän metsätalouden rahoituslainsäädännön mukaisten varojen ja hirvieläinten metsälle aiheuttamien vahinkojen korvaamiseen tarkoitettujen varojen osalta siitä, onko nämä varat pidetty erillään metsäkeskuksen muista varoista ja siitä, että varoja on maksettu ja tilitetty asianmukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>siitä, onko valtionapua tai siihen verrattavia varoja käytetty voimassaolevan lainsäädännön ja valtionapua koskevan päätöksen mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>siitä, onko riskienhallinta ja sisäinen valvonta järjestetty ja toteutettu asianmukaisesti ja riittävällä tasolla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>siitä, onko lähipiirisidonnaisuutta koskeva selvitys tehty ja arviointi sen asianmukaisuudesta; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_18__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>tilinpäätöksen vahvistamisesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_5__sec_18__subsec_2">
+                            <content>
+                                <p>Tilintarkastajan on toimitettava tilintarkastuskertomus myös maa- ja metsätalousministeriöön.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_5__sec_19__heading">Tilintarkastajan muistutukset ja ilmoitukset</heading>
+                        <subsection eId="chp_5__sec_19__subsec_1">
+                            <content>
+                                <p>Jos tilintarkastaja havaitsee, että metsäkeskuksen taloutta ja hallintoa on hoidettu vastoin säännöksiä ja määräyksiä tai asianomainen vastuuvelvollinen on muuten syyllistynyt tekoon tai laiminlyöntiin, josta saattaa seurata vahingonkorvausvelvollisuus, tilintarkastajan tulee esittää siitä tilintarkastuskertomuksessa muistutus. Jos muistutus kohdistuu johtokunnan toimintaan, on tilintarkastajan saatettava asia maa- ja metsätalousministeriön tietoon, joka päättää asian vaatimista toimenpiteistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_19__subsec_2">
+                            <content>
+                                <p>Jos tilintarkastaja kesken tilikauden havaitsee merkittävää huomautettavaa metsäkeskuksen hallinnossa ja taloudessa, on tilintarkastajan viipymättä ilmoitettava asiasta metsäkeskuksen johtajalle, johtokunnalle sekä maa- ja metsätalousministeriölle. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_5__sec_20__heading">Tilintarkastajan riippumattomuus</heading>
+                        <subsection eId="chp_5__sec_20__subsec_1">
+                            <intro eId="chp_5__sec_20__subsec_1__intro">
+                                <p>Tilintarkastuslain 4 luvun 6 §:ssä säädetyn lisäksi tilintarkastuksen suorittava tarkastaja on esteellinen, jos hän on:</p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>metsäkeskuksen johtokunnan jäsen tai varajäsen taikka sanotun organisaation palveluksessa oleva henkilö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>sellaisen yhteisön hallituksen tai hallintoneuvoston jäsen, toimitusjohtaja tai vastaavassa asemassa oleva, jossa metsäkeskuksella on kirjanpitolaissa tarkoitetulla tavalla määräysvalta, taikka se, jonka tehtävänä on yhteisön kirjanpidon tai varojen hoito taikka hoidon valvonta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>metsäkeskuksen johtokunnan jäseneen tai varajäseneen, johtajaan tai tämän sijaiseen taikka metsäkeskuksen kirjanpidosta tai varojen hoidosta vastaavaan henkilöön hallintolain 28 §:n 2 momentissa tarkoitetussa suhteessa oleva henkilö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>sellaisen rahalaitoksen palveluksessa oleva, johon metsäkeskuksella on vakinainen asiakassuhde;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>metsänhoitoyhdistyksen hallituksen jäsen tai sanotun yhdistyksen palveluksessa oleva henkilö;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>metsäkeskuksen aiemman liiketoimintayksikön kanssa kilpailevan yhteisön tai muun organisaation palveluksessa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_20__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>muussa sellaisessa asemassa, joka saattaa vaarantaa hänen riippumattomuutensa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_5__sec_21__heading">Velvollisuus avustaa tilintarkastajaa</heading>
+                        <subsection eId="chp_5__sec_21__subsec_1">
+                            <content>
+                                <p>Tilintarkastuslain 3 luvun 9 §:ssä säädetty velvollisuus avustaa tilintarkastajaa koskee metsäkeskuksen johtajaa, metsäjohtajaa ja hallintojohtajaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Metsäkeskuksen tehtävien järjestäminen</heading>
+                    <section eId="chp_6__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_6__sec_22__heading">Johtajan tehtävät</heading>
+                        <subsection eId="chp_6__sec_22__subsec_1v20251137" finlex:originalVersion="@20251137" finlex:originalVersionLabel="4.12.2025/1137">
+                            <content>
+                                <p>Johtajan on huolehdittava Lupa- ja valvontaviraston, elinvoimakeskusten ja maakuntien liittojen kanssa tehtävästä yhteistyöstä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_22__subsec_2">
+                            <content>
+                                <p>Johtajan on huolehdittava metsiin perustuvien elinkeinojen edistämisestä yhteistyössä alueellisten ja maakunnallisten elinkeinotoimintaa edistävien ja harjoittavien organisaatioiden ja toimielinten kanssa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_22__subsec_3">
+                            <content>
+                                <p>Johtaja määrää tarvittavan toimihenkilöedustuksen metsäkeskuksen yhteistyötahojen toimielimiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_6__sec_23__heading">Haasteen tiedoksianto</heading>
+                        <subsection eId="chp_6__sec_23__subsec_1">
+                            <content>
+                                <p>Haasteen tai muun tiedoksiannon katsotaan tulleen metsäkeskuksen tietoon, kun se on annettu tiedoksi metsäkeskuksen johtajalle, metsäjohtajalle, rahoitus- ja tarkastuspäällikölle tai hallintojohtajalle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_23__subsec_2">
+                            <content>
+                                <p>Jos haaste tai muu tiedoksianto toimitetaan tiedoksi metsäjohtajalle, rahoitus- ja tarkastuspäällikölle tai hallintojohtajalle, on asiasta viipymättä tiedotettava johtajalle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_24">
+                        <num>24 §</num>
+                        <heading eId="chp_6__sec_24__heading">Palkkiot ja korvaukset</heading>
+                        <subsection eId="chp_6__sec_24__subsec_1">
+                            <content>
+                                <p>Johtokunnan ja sen jaostojen jäsenille maksetaan palkkiota kokoukseen osallistumisesta valtiovarainministeriön kokouspalkkioita koskevan kulloinkin voimassa olevan suosituksen mukaisesti. Kokoukseen osallistumisesta ei makseta muuta palkkiota.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_24__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitettuihin palkkioihin ei sisälly korvausta mahdollisista ansionmenetyksistä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_24__subsec_3">
+                            <content>
+                                <p>Maa- ja metsätalousministeriö määrää lisäksi metsäkeskuksen johtokunnan, sen jaostojen ja maakunnallisten metsäneuvostojen jäsenten ja varajäsenten päivärahan ja matkakustannusten korvausten perusteet.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7" finlex:entryIntoForce="true" finlex:vsId="1544/2016">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Voimaantulo</heading>
+                    <section eId="chp_7__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_7__sec_25__heading">Voimaantulo</heading>
+                        <subsection eId="chp_7__sec_25__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2017.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_25__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan Suomen metsäkeskuksen toiminnasta annettu valtioneuvoston asetus 
+                                    <ref href="/akn/fi/act/statute/2014/1448">(1448/2014)</ref>. 
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_25__subsec_3">
+                            <content>
+                                <p>Tilintarkastuslain 3 luvun 9 §:ssä säädetty velvollisuus avustaa tilintarkastajaa koskee metsäkeskuksen aiemman liiketoimintayksikön liiketoimintajohtajaa siltä osin, kuin avustustarve kohdistuu siihen ajanjaksoon, jolloin hän toimi liiketoimintajohtajana.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20251137" name="entryIntoForce">
+                    <heading>4.12.2025/1137:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2026.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

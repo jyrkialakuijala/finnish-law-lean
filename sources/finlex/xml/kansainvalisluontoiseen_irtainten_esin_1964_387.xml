@@ -1,0 +1,197 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1964/387/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1964/387"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1964/387/ajantasa"/>
+                    <FRBRdate date="1964-06-26" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="387"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1964/387/fin@19880468/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1964/387/fin@19880468"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1964/387/ajantasa/1988-05-27/fin"/>
+                    <FRBRdate date="1964-06-26" name="dateIssued"/>
+                    <FRBRdate date="1988-05-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19880468"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1964/387/fin@19880468/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1964/387/fin@19880468.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1964/387/ajantasa/1988-05-27/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kauppa" value="/akn/ontology/concept/statute-keyword.1927"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Irtaimen kauppa" value="/akn/ontology/concept/statute-keyword.5374"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1964</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1988/468">468/1988</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>387/1964</docNumber>
+                <docTitle>Laki kansainvälisluontoiseen irtainten esineiden kauppaan sovellettavasta laista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä lakia sovelletaan kansainvälisluontoiseen irtainten esineiden kauppaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v19880468" finlex:originalVersion="@19880468" finlex:originalVersionLabel="27.5.1988/468">
+                        <intro eId="sec_1__subsec_2v19880468__introv19880468">
+                            <p>Lakia ei kuitenkaan sovelleta:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2v19880468__para_1v19880468">
+                            <num>1)</num>
+                            <content>
+                                <p>rekisteröidyn aluksen tai ilma-aluksen eikä arvopaperien kauppaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v19880468__para_2v19880468">
+                            <num>2)</num>
+                            <content>
+                                <p>elinkeinonharjoittajan ja kuluttajan väliseen kauppaan; eikä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2v19880468__para_3v19880468">
+                            <num>3)</num>
+                            <content>
+                                <p>kauppaan, joka perustuu oikeusviranomaisen toimenpiteeseen tai aiheutuu ulosmittauksesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Mitä tässä laissa sanotaan kaupasta, on vastaavasti sovellettava irtainten esineiden valmistamista tarkoittavaan sopimukseen, kun sen, joka on toimitusvelvollinen, tulee hankkia valmistamista varten raaka-aineet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä laki ei koske sopimuskumppanien oikeustoimikelpoisuutta, sopimuksen muotoa eikä muiden kuin sopimuspuolten osalta kaupan oikeusvaikutuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ostaja ja myyjä saavat nimenomaisin määräyksin sopia, että kauppaan on sovellettava määrätyn maan lakia. Tällainen välipuhe on voimassa myös milloin se muutoin selvästi käy ilmi sopimuksesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kysymys siitä, ovatko sopimuspuolet muutoin pätevästi sopineet tietyn maan lain soveltamisesta, ratkaistaan tuon lain mukaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Elleivät sopimuskumppanit ole 3 §:ssä mainituin tavoin sopineet sovellettavasta laista, on kauppaan nähden voimassa sen maan laki, jossa myyjällä oli kotipaikkansa, kun hän otti vastaan tilauksen. Jos tilauksen on ottanut vastaan myyjän omistama liikelaitos, sovelletaan sen maan lakia, jossa liikelaitos sijaitsee.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Kuitenkin on sen maan lakia, missä ostajalla on kotipaikka tai missä hän omistaa liikelaitoksen, joka on tehnyt tilauksen, sovellettava, jos myyjä tai hänen edustajansa on siinä maassa ottanut vastaan tilauksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Mikäli kauppa tapahtuu pörssissä tai huutokupassa sovelletaan sen maan lakia, jossa pörssi sijaitsee tai huutokauppa toimitetaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Ellei toisin ole nimenomaan sovittu, on kaupan perusteella toimitetun tavaran tarkastuksessa noudatettavan muodon ja määrä ajan sekä sitä koskevien ilmoitusten ja niiden toimenpiteiden osalta, joihin on ryhdyttävä kieltäydyttäessä tavaraa vastaanottamasta, sovellettava sen maan lakia, jossa tarkastuksen tulee tapahtua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ulkomaisessa laissa olevaa määräystä, joka on Suomen oikeusjärjestyksen perusteiden vastainen, älköön täällä sovellettako.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <heading>Voimaantulo ja soveltaminen</heading>
+                <content>
+                    <p finlex:vsId="387/1964">Siitä, milloin tämä laki tulee voimaan, säädetään asetuksella. </p>
+                </content>
+            </hcontainer>
+            <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                <content>
+                    <p>
+                        L 
+                        <ref href="/akn/fi/act/statute-consolidated/1964/387">387/1964</ref>
+                         tuli A:n 
+                        <ref href="/akn/fi/act/statute/1964/388">388/1964</ref>
+                         mukaisesti voimaan 1.9.1964.
+                    </p>
+                </content>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19880468" name="entryIntoForce">
+                    <heading>27.5.1988/468:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä heinäkuuta 1988. Lakia sovelletaan sopimuksiin, jotka on tehty lain voimaantulon jälkeen.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1987/44">HE 44/87</ref>, lvk.miet. 2/88, svk.miet. 28/88
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

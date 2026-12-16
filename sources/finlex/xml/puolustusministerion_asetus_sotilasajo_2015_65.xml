@@ -1,0 +1,756 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/65/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/65"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/65/ajantasa"/>
+                    <FRBRdate date="2015-01-30" name="dateIssued"/>
+                    <FRBRdate date="2015-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="65"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/65/fin@20200121/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/65/fin@20200121"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/65/ajantasa/2020-03-11/fin"/>
+                    <FRBRdate date="2015-01-30" name="dateIssued"/>
+                    <FRBRdate date="2020-03-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200121"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/65/fin@20200121/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/65/fin@20200121.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/65/ajantasa/2020-03-11/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2015-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-defence" href="/akn/ontology/organization/fi.ministry-of-defence" showAs="Puolustusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2015</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-defence"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-02-09"/>
+                    <finlex:noteEditorial>9 § 1.1.2016</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/744">744/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/121">121/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-03-23">23.3.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/719">719/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/957">957/2013</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/1090">1090/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>65/2015</docNumber>
+                <docTitle>Puolustusministeriön asetus sotilasajoneuvojen katsastustoiminnasta ja liikennekelpoisuuden valvonnasta puolustusvoimissa</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Puolustusministeriön päätöksen mukaisesti säädetään ajoneuvojen katsastustoiminnasta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2013/957#sec_2">(957/2013) 2 §:n</ref>, ajoneuvolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2002/1090#sec_1">(1090/2002) 1 §:n</ref>
+                     5 momentin ja vaarallisten aineiden kuljetuksesta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/719#sec_7c">(719/1994) 7 c §:n</ref>
+                     2 momentin nojalla, sellaisina kuin niistä ovat ajoneuvolain 1 §:n 5 momentti laissa 1042/2014 ja vaarallisten aineiden kuljetuksesta annetun lain 7 c §:n 2 momentti laissa 1095/2014:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleiset säännökset</heading>
+                    <section eId="chp_1__sec_1v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20200121__headingv20200121">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1v20200121__subsec_1v20200121">
+                            <content>
+                                <p>
+                                    Puolustusvoimien suorittamassa määräaikaiskatsastuksessa noudatetaan ajoneuvojen liikennekelpoisuuden valvonnasta annettua valtioneuvoston asetusta 
+                                    <ref href="/akn/fi/act/statute-consolidated/2019/1455">(1455/2019)</ref>, jäljempänä 
+                                    <i>valvonta-asetus</i>, jollei tässä asetuksessa toisin säädetä.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2v20200121__headingv20200121">Viranomaiset ja päätösvalta</heading>
+                        <subsection eId="chp_1__sec_2v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Pääesikunta johtaa ja valvoo sotilasajoneuvojen katsastustoimintaa ja liikennekelpoisuuden valvontaa puolustusvoimissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Pääesikunnan apuna valvonnassa toimivat ajoneuvotarkastajat.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Pääesikunta päättää joukko-osastot ja toimipaikat, joissa Puolustusvoimien suorittamia sotilasajoneuvojen katsastuksia ja vuositarkastuksia tehdään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Ajoneuvotarkastaja ja vuositarkastuksien suorittaja</heading>
+                    <section eId="chp_2__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_2__sec_3__heading">Tarkastusoikeudet</heading>
+                        <subsection eId="chp_2__sec_3__subsec_1">
+                            <intro eId="chp_2__sec_3__subsec_1__intro">
+                                <p>Ajoneuvotarkastusoikeus myönnetään katsastusten suorittamiseen yhteen tai useampaan katsastuslajin seuraavasti:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>määräaikaiskatsastus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>rekisteröinti-, muutos- ja kytkentäkatsastus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>raskaiden ajoneuvojen jarrujen laaja tarkastus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tela-alustaisen panssariajoneuvon määräaikaiskatsastus;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_3__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>
+                                        puolustusvoimien vaarallisten aineiden kuljetukseen käytettävän ajoneuvon hyväksyntä (<i>puolustusvoimien VAK-hyväksyntä</i>) ja vaarallisten aineiden kuljetukseen käytettävän ajoneuvon katsastus (<i>puolustusvoimien VAK-katsastus</i>).
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_2">
+                            <content>
+                                <p>Ajoneuvotarkastusoikeus käsittää aina vähintään yhden 1 momentin 1, 2 tai 4 kohdassa tarkoitetuista katsastuslajeista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_3__subsec_3">
+                            <content>
+                                <p>Vuositarkastuksien suorittajalle myönnetään 24 §:ssä tarkoitettua vuositarkastusta varten vuositarkastusoikeus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_4v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>4 §</num>
+                        <heading eId="chp_2__sec_4v20200121__headingv20200121">Pätevyysvaatimukset</heading>
+                        <subsection eId="chp_2__sec_4v20200121__subsec_1v20200121">
+                            <intro eId="chp_2__sec_4v20200121__subsec_1v20200121__introv20200121">
+                                <p>Ajoneuvotarkastusoikeuden myöntämisen edellytyksenä on</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_4v20200121__subsec_1v20200121__para_1v20200121">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        ajoneuvojen katsastustoiminnasta annetussa laissa 
+                                        <ref href="/akn/fi/act/statute-consolidated/2013/957">(957/2013)</ref>
+                                         tarkoitettu peruskoulutus;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4v20200121__subsec_1v20200121__para_2v20200121">
+                                <num>2)</num>
+                                <content>
+                                    <p>tämän asetuksen mukainen tarkastajakoulutukseen sisältyvä katsastuslajia vastaavan jakson suorittaminen;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4v20200121__subsec_1v20200121__para_3v20200121">
+                                <num>3)</num>
+                                <content>
+                                    <p>vähintään Puolustusvoimien C-ajokortti; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_4v20200121__subsec_1v20200121__para_5v20200121">
+                                <num>4)</num>
+                                <content>
+                                    <p>Puolustusvoimien perehdytys katsastettavaan ajoneuvottyppiin.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Vuositarkastusoikeuden myöntämisen edellytyksenä on kuljetus- tai panssarialan opistoupseerin tutkinto tai aliupseerin tarkastustoimintaan soveltuvan alan täydentävät opinnot tai tarkastustoimintaan soveltuva asentajakoulutus sekä tämän asetuksen mukaisen vuositarkastusjakson suorittaminen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Tarkastusoikeuksien myöntäminen</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Ajoneuvotarkastusoikeuden ja vuositarkastusoikeuden myöntää hakemuksesta pääesikunta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6v20200121__headingv20200121">Tarkastusoikeuden voimassaolo</heading>
+                        <subsection eId="chp_2__sec_6v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Ajoneuvotarkastusoikeus ja vuositarkastusoikeus ovat voimassa palvelusajan päättymiseen saakka.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6v20200121__subsec_2v20200121">
+                            <intro eId="chp_2__sec_6v20200121__subsec_2v20200121__introv20200121">
+                                <p>Ajoneuvotarkastusoikeus ja vuositarkastusoikeus on peruutettava, jos:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_6v20200121__subsec_2v20200121__para_1v20200121">
+                                <num>1)</num>
+                                <content>
+                                    <p>ajoneuvotarkastaja tai vuositarkastaja ei ole osallistunut tämän asetuksen mukaiseen täydennyskoulutukseen; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_6v20200121__subsec_2v20200121__para_2v20200121">
+                                <num>2)</num>
+                                <content>
+                                    <p>ajoneuvotarkastaja ei ole suorittanut 3 §:ssä tarkoitettuja katsastuslajeja tai vuositarkastaja ei ole suorittanut vuositarkastuksia viimeisen kahden vuoden aikana.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Ajoneuvotarkastusoikeus ja vuositarkastusoikeus voidaan palauttaa, jos henkilö ennen seuraavaa mahdollista täydennyskoulutusta osoittaa hallitsevansa 2 momentissa tarkoitetussa täydennyskoulutuksessa käsitellyt tiedot ja taidot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Puolustusvoimissa järjestettävä ajoneuvotarkastajan jatkokoulutus ja vuositarkastuskoulutus</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <intro eId="chp_2__sec_7__subsec_1__intro">
+                                <p>Koulutusta ajoneuvojen katsastus- ja tarkastustoimintaa varten annetaan puolustusvoimien ajoneuvotarkastuskurssilla tarkastusoikeuden myöntäjän hyväksymän opetussuunnitelman mukaisesti. Koulutuksen jaksot ja vähimmäiskestoajat ovat:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>määräaikaiskatsastuksen osalta 40 tuntia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>rekisteröinti-, muutos- ja kytkentäkatsastuksen osalta 16 tuntia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>raskaiden ajoneuvojen jarrujen laajan tarkastuksen osalta 21 tuntia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>puolustusvoimien VAK-hyväksynnän myöntämisen ja puolustusvoimien VAK-katsastuksen osalta 16 tuntia;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_7__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>vuositarkastuksen osalta 24 tuntia.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentin 1 kohdassa tarkoitettu jakso on järjestettävä erikseen tela-alustaiselle panssariajoneuvolle ja muille ajoneuvoille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8v20200121__headingv20200121">Ajoneuvotarkastajan jatkokoulutukseen ja vuositarkastuskoulutukseen hyväksymisen edellytykset</heading>
+                        <subsection eId="chp_2__sec_8v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Katsastus- ja jarrutarkastuskoulutukseen hyväksymisen edellytyksenä on vähintään vuoden kokemus raskaiden ajoneuvojen käytöstä ja kunnossapidosta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Puolustusvoimien VAK-katsastuskoulutukseen hyväksymisen edellytyksenä on vähintään vuoden kokemus Puolustusvoimien määräaikaiskatsastuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Vuositarkastuskoulutukseen hyväksymisen edellytyksenä on 4 §:n 2 momentissa tarkoitetun koulutuksen lisäksi vähintään vuoden kokemus raskaiden ajoneuvojen käytöstä ja kunnossapidosta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9v20200121__headingv20200121">Täydennyskoulutus</heading>
+                        <subsection eId="chp_2__sec_9v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Ajoneuvotarkastajien ja vuositarkastajien ammattitaidon ylläpitämiseksi tarkastusoikeuksien myöntäjän on järjestettävä vuosittain täydennyskoulutusta. Täydennyskoulutuksessa on käsiteltävä ajoneuvoja koskevaa ajantasaista lainsäädäntöä, määräyksiä ja ohjeita, uutta tekniikkaa ja työmenetelmiä sekä muita katsastukseen liittyviä ajankohtaisia aiheita.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Yleisen koulutuksen korvaavuus</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <intro eId="chp_2__sec_10__subsec_1__intro">
+                                <p>
+                                    Ajoneuvojen katsastustoiminnasta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2013/957">(957/2013)</ref>
+                                     tarkoitettu jatkokoulutus otetaan huomioon seuraavasti:
+                                </p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <intro eId="chp_2__sec_10__subsec_1__para_1__intro">
+                                    <p>kevyiden ajoneuvojen määräaikaiskatsastuskoulutus korvaa:</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_10__subsec_1__para_1__subpara_a">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>8 §:n 1 momentissa tarkoitetun kokemusvaatimuksen; ja</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_10__subsec_1__para_1__subpara_b">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>7 §:n 1 momentin 1 kohdan muusta kuin tela-alustaista panssariajoneuvoa koskevasta koulutuksesta 10 tuntia;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_2">
+                                <num>2)</num>
+                                <intro eId="chp_2__sec_10__subsec_1__para_2__intro">
+                                    <p>raskaiden ajoneuvojen määräaikaiskatsastuskoulutus korvaa:</p>
+                                </intro>
+                                <subparagraph eId="chp_2__sec_10__subsec_1__para_2__subpara_a">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>8 §:n 1 momentissa tarkoitetun kokemusvaatimuksen; ja</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_2__sec_10__subsec_1__para_2__subpara_b">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>7 §:n 1 momentin 1 kohdan muusta kuin tela-alustaista panssariajoneuvoa koskevasta koulutuksesta 25 tuntia;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>raskaiden ajoneuvojen jarrujen laajan tarkastuksen erikoiskoulutus korvaa 7 §:n 1 momentin 3 kohdassa tarkoitetun koulutuksen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>
+                                    Vaarallisten aineiden kuljetuksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/719#sec_7c">(719/1994) 7 c §:n</ref>
+                                     2 momentissa tarkoitettu VAK-hyväksyntöjä myöntävän ja VAK-katsastuksia suorittavan henkilön erikoiskoulutus korvaa 10 tuntia tämän asetuksen 7 §:n 1 momentin 4 kohdassa tarkoitetusta koulutuksesta.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Tarkastusoikeuksien merkitseminen</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Ajoneuvotarkastajan oikeudet ja vuositarkastusoikeus merkitään puolustusvoimien ajo-oikeuksista pidettävään rekisteriin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_2">
+                            <content>
+                                <p>Ajoneuvotarkastajalle annetaan puolustusvoimien tunnuskuvalla varustettu kortti, josta käy ilmi myönnetyt tarkastusoikeudet, haltijan nimi sekä henkilötunnus. Pääesikunta päättää kortin vaatimuksista sekä siihen sisällytettävistä muista tiedoista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_3">
+                            <content>
+                                <p>Ajoneuvotarkastajalle annettava kortti on pidettävä mukana tarkastusta suoritettaessa, minkä lisäksi ajoneuvotarkastajan on esitettävä pyydettäessä puolustusvoimien henkilötodistus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Katsastustoiminta</heading>
+                    <section eId="chp_3__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_3__sec_12__heading">Sotilasajoneuvon katsastus puolustusvoimissa</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Ajoneuvotarkastaja ei saa katsastaa ajoneuvoa, jonka kunnossapidosta tai käytöstä hän on ollut vastuussa edellisen katsastuksen jälkeen. Ajoneuvotarkastaja ei saa katsastaa ajoneuvoa, jos ajoneuvon kunnossapito tai käyttö tulee hänen vastuulleen suoritettavan katsastuksen voimassaoloaikana ja hän on tietoinen tästä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13v20200121__headingv20200121">Katsastuspaikan toimitilat ja katsastuslaitteet</heading>
+                        <subsection eId="chp_3__sec_13v20200121__subsec_1v20200121">
+                            <intro eId="chp_3__sec_13v20200121__subsec_1v20200121__introv20200121">
+                                <p>Toiminta katsastus- ja vuositarkastuspaikoissa on järjestettävä siten, että siellä voidaan suorittaa tarvittavat toimenpiteet asianmukaisesti. Katsastus- ja vuositarkastuspaikan toimitilojen hyväksymisen edellytyksenä on:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_13v20200121__subsec_1v20200121__para_1v20200121">
+                                <num>1)</num>
+                                <content>
+                                    <p>suoja säänvaihteluilta; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_13v20200121__subsec_1v20200121__para_2v20200121">
+                                <num>2)</num>
+                                <content>
+                                    <p>ajoneuvojen katsastuksiin ja vuositarkastuksiin soveltuvat laitteet ja varusteet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Pääesikunta päättää katsastus- ja vuositarkastuslajiin soveltuvista laitteista, varusteista ja tiloista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Pääesikunta voi erityisestä syystä päättää, että katsastus tai vuositarkastus saadaan suorittaa muualla kuin 1 momentissa tarkoitetuissa katsastus- tai vuositarkastuspaikoissa. Edellytyksenä on, että tilat ja katsastuslaitteet vastaavat suoritettavan katsastuksen ja vuositarkastuksen edellyttämässä laajuudessa tämän asetuksen vaatimuksia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14v20200121__headingv20200121">Katsastus- ja vuositarkastuspaikalla säilytettävät asiakirjat</heading>
+                        <subsection eId="chp_3__sec_14v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Katsastus- ja vuositarkastuspaikalla on säilytettävä ja ylläpidettävä katsastuksiin käytettävien katsastuslaitteiden huolto- ja tarkastuspöytäkirjat.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Määräaikaiskatsastus</heading>
+                    <section eId="chp_4__sec_15v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>15 §</num>
+                        <heading eId="chp_4__sec_15v20200121__headingv20200121">Määräaikaiskatsastusvelvollisuus ja -aika</heading>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_1v20200121">
+                            <intro eId="chp_4__sec_15v20200121__subsec_1v20200121__introv20200121">
+                                <p>Puolustusvoimien suorittamassa määräaikaiskatsastuksessa tarkastetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_1v20200121">
+                                <num>1)</num>
+                                <content>
+                                    <p>erikoisajoneuvot ja niiden perävaunut;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_2v20200121">
+                                <num>2)</num>
+                                <intro eId="chp_4__sec_15v20200121__subsec_1v20200121__para_2v20200121__introv20200121">
+                                    <p>ajoneuvo, jonka:</p>
+                                </intro>
+                                <subparagraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_2v20200121__subpara_av20200121">
+                                    <num>a)</num>
+                                    <content>
+                                        <p>leveys ylittää 260 senttimetriä;</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_2v20200121__subpara_bv20200121">
+                                    <num>b)</num>
+                                    <content>
+                                        <p>massa-arvo ylittää yleisesti sallitun massa-arvon; tai</p>
+                                    </content>
+                                </subparagraph>
+                                <subparagraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_2v20200121__subpara_cv20200121">
+                                    <num>c)</num>
+                                    <content>
+                                        <p>jarruja ei voida tarkastaa jarrutestauslaitteessa ilman ajoneuvon osien purkamista;</p>
+                                    </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_3v20200121">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        sotilaallisesta kriisinhallinnasta annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2006/211">(211/2006)</ref>
+                                         mukaisessa tehtävässä ulkomailla oleva ajoneuvo;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_4v20200121">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        sotilasajoneuvoista annetun puolustusministeriön asetuksen 
+                                        <ref href="/akn/fi/act/statute-consolidated/2006/180#sec_2">(180/2006) 2 §:n</ref>
+                                         1 momentin 1 ja 2 kohdassa tarkoitetut sotilasajoneuvot;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_15v20200121__subsec_1v20200121__para_5v20200121">
+                                <num>5)</num>
+                                <content>
+                                    <p>jarruin varustetut sotilasajoneuvoista annetun puolustusministeriön asetuksen 2 §:n 1 momentin 3 ja 4 kohdissa tarkoitetut ajoneuvot sekä kokonaismassaltaan yli 3 500 kg hinattavat jarruin varustetut laitteet.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Puolustusvoimien suorittaman rekisteröinti-, muutos- tai kytkentäkatsastuksen yhteydessä saadaan määräaikaiskatsastus suorittaa myös muulle kuin 1 momentissa mainitulle sotilasajoneuvorekisteriin merkitylle sotilasajoneuvolle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Puolustusvoimien suorittamassa määräaikaiskatsastuksessa saadaan tarkastaa myös sotilasajoneuvorekisteriin merkitty N2G ja N3G -luokan auto (maastokuorma-auto), jos samassa yhteydessä suoritetaan määräaikaiskatsastus sen vetämälle sellaiselle tässä pykälässä tarkoitetulle ajoneuvolle, joka on hinattava.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_4v20200121">
+                            <content>
+                                <p>Pääesikunta voi antaa poikkeustapauksessa luvan katsastaa maastokuorma-autoja Puolustusvoimissa. Edellytyksenä on, että ajoneuvoja on liikenneturvallisuuden, ympäristöseikkojen tai muun vastaavan syyn vuoksi epätarkoituksenmukaista siirtää katsastustoimipaikalle katsastettaviksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_5v20200121">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitetut ajoneuvot on esitettävä määräaikaiskatsastukseen ensimmäisen kerran viimeistään vuoden kuluttua ajoneuvon käyttöönottopäivästä ja sen jälkeen vapaasti valittavana ajankohtana viimeistään vuoden kuluttua edellisestä katsastuspäivästä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_6v20200121">
+                            <content>
+                                <p>Jos ajoneuvon katsastus on hyväksytty enintään 30 vuorokautta ennen 5 momentissa tarkoitettua viimeistä katsastuspäivää, ajoneuvon seuraava katsastuspäivä ei muutu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_15v20200121__subsec_7v20200121">
+                            <content>
+                                <p>Tämän pykälän 1 momentin 3 kohdassa tarkoitetun ajoneuvon määräaikaiskatsastuksen tai vuositarkastuksen voimassaoloaikaa voidaan erityisestä syystä jatkaa pääesikunnan päätöksellä enintään kolme kuukautta kerrallaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_16v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16v20200121__headingv20200121">Määräaikaiskatsastuksen sisältö</heading>
+                        <subsection eId="chp_4__sec_16v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Panssari- ja erikoisajoneuvon määräaikaiskatsastuksen toimenpiteisiin sovelletaan sitä, mitä ajoneuvolain 53 §:ssä ja sen nojalla annetuissa Liikenne- ja viestintäviraston määräyksissä säädetään ja määrätään auton katsastuksesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_16v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Hinattavan laitteen määräaikaiskatsastus sisältää samat toimenpiteet kuin kokonaismassaltaan vastaavan perävaunun katsastus.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>17 §</num>
+                        <heading eId="chp_4__sec_17v20200121__headingv20200121">Jarrujen tarkastus</heading>
+                        <subsection eId="chp_4__sec_17v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Katsastuksen suorittava ajoneuvotarkastaja voi erityisestä syystä vaatia ajoneuvon esitettäväksi jarrutarkastukseen määräämällään tavalla kuormattuna tai jarrutestauslaitteessa. Jarrujen tarkastus jarrutestauslaitteessa voi edellyttää ajoneuvon osien purkamista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_4__sec_18__heading">Pakokaasupäästöjen tarkastus</heading>
+                        <subsection eId="chp_4__sec_18__subsec_1">
+                            <content>
+                                <p>Ottomoottorilla varustetun maastoauton ja erikoisauton pakokaasupäästöjen raja-arvo joutokäynnillä hiilimonoksidille on 4,5 prosenttia ja hiilivedylle 1 500 miljoonasosaa, jos auto on otettu käyttöön 1 päivän tammikuuta 1978 ja 31 päivän joulukuuta 1996 välisenä aikana.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18__subsec_2">
+                            <content>
+                                <p>Ahdetulla dieselmoottorilla varustetun maastokuorma-auton ja erikoisauton pakokaasupäästöjen raja-arvo on 7,0 Bosch -yksikköä, jos auto on otettu käyttöön 1 päivän tammikuuta 1980 ja 31 päivän joulukuuta 1991 välisenä aikana.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18__subsec_3">
+                            <content>
+                                <p>
+                                    Jollei vuoden 1991 jälkeen käyttöönotetun dieselkäyttöisen maastokuorma-auton ja erikoisauton valmistaja tai maahantuoja ole tyyppihyväksynnässä ilmoittanut savutuksen raja-arvoa autossa käytetylle moottorille, absorptiokertoimen raja-arvo ahdetulle moottorille on 5,0 m
+                                    <sup>-1</sup>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_18__subsec_4">
+                            <content>
+                                <p>Pakokaasupäästöjen tarkastusta ei tehdä panssari- ja erikoisajoneuvolle, maastoajoneuvolle eikä moottoripyörälle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_19v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>19 §</num>
+                        <heading eId="chp_4__sec_19v20200121__headingv20200121">Ajokieltoon määrääminen määräaikaiskatsastuksessa</heading>
+                        <subsection eId="chp_4__sec_19v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Ajoneuvotarkastaja voi määrätä ajoneuvon ajokieltoon sellaisen vaarallisen vian tai puutteellisuuden perusteella, jonka Liikenne- ja viestintävirasto on ajoneuvolain nojalla määrännyt ajokieltoon johtavaksi. Ajoneuvotarkastajan määräämä ajokielto voidaan osoittaa myös rekisterikorttiin tai Puolustusvoimien ajoneuvoreksiteriin tehtävällä merkinnällä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_20v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>20 §</num>
+                        <heading eId="chp_4__sec_20v20200121__headingv20200121">Määräaikaiskatsastuksesta ja vuositarkastuksesta tehtävät merkinnät</heading>
+                        <subsection eId="chp_4__sec_20v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Määräaikaiskatsastuksesta tai vuositarkastuksesta on tehtävä merkintä sotilasajoneuvorekisteriin rekisteröidyn ajoneuvon rekisterikorttiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_4__sec_21__heading">Määräaikaiskatsastuksesta rekisteriin talletettavat tiedot</heading>
+                        <subsection eId="chp_4__sec_21__subsec_1">
+                            <content>
+                                <p>Määräaikaiskatsastuksesta on talletettava sotilasajoneuvorekisteriin hyväksymistä, hylkäämistä tai ajokieltoa koskevat tiedot.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_22v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>22 §</num>
+                        <heading eId="chp_4__sec_22v20200121__headingv20200121">Katsastamattoman ajoneuvon käyttö valmiudellisista syistä</heading>
+                        <subsection eId="chp_4__sec_22v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Pääesikunnan taikka Maa-, Meri- tai Ilmavoimien komentajan taikka puolustusvoimien logistiikkalaitoksen johtajan päätöksellä toimeenpantavassa valmiudellisessa harjoituksessa voidaan käyttää varastoitua sotilasajoneuvoa, jonka määräaikaiskatsastus ei ole voimassa. Edellytyksenä ajoneuvon käyttämiselle on, että ajoneuvoa ei ole käytetty katsastuksen ja varastoinnin välillä varastointiin liittyvää käyttöä lukuun ottamatta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Perustuslain 129 §:ssä tarkoitetun liikekannallepanon aikana pääesikunnan tai Maa-, Meri- tai Ilmavoimien komentajan taikka puolustusvoimien logistiikkalaitoksen johtajan päätöksellä voidaan käyttää varastoitua sotilasajoneuvoa, jonka määräaikaiskatsastus ei ole voimassa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_22v20200121__subsec_3v20200121">
+                            <content>
+                                <p>Tässä pykälässä tarkoitetun ajoneuvon käyttöönotossa on erityisesti varmistettava ajoneuvon jarrujen, ohjauksen ja muiden hallintalaitteiden sekä valaisimien toiminta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_4__sec_23__heading">Katsastamattoman ja epäkuntoisen ajoneuvon käytön estäminen</heading>
+                        <subsection eId="chp_4__sec_23__subsec_1">
+                            <content>
+                                <p>Ajoneuvotarkastaja voi estää sotilasajoneuvon käytön ajoneuvolain 84 §:n 1 momentissa tarkoitettuja toimenpiteitä käyttämällä, jos edellytykset ajoneuvon ajokieltoon määräämiselle täyttyvät. Ajoneuvotarkastaja voi kuitenkin antaa kirjallisen luvan ajoneuvon kuljettamiseksi määräpaikkaan, korjattavaksi tai katsastettavaksi. Ajokielto merkitään sotilasajoneuvorekisteriin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_23__subsec_2">
+                            <content>
+                                <p>Ajoneuvotarkastaja voi sotilasajoneuvon käyttöä estämättä määrätä määräajan puutteellisuuksien korjaamiselle, jos puutteellisuus ei aiheuta välitöntä vaaraa liikenneturvallisuudelle tai merkittävää haittaa ympäristölle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_24v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>24 §</num>
+                        <heading eId="chp_4__sec_24v20200121__headingv20200121">Vuositarkastus</heading>
+                        <subsection eId="chp_4__sec_24v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Muille kuin 15 §:ssä tarkoitetuille ja yleisen määräaikaiskatsastusvelvollisuuden piirissä oleville sotilasajoneuvoille suoritetaan vuosittain tarkastus ajoneuvolain 9 §:ssä tarkoitetun liikennekelpoisuuden varmistamiseksi. Pääesikunta voi kuitenkin päättää, ettei vuositarkastusta suoriteta, jos ajoneuvon rakenteen yksinkertaisuuden vuoksi liikennekelpoisuudesta voidaan varmistua muulla tavoin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_24v20200121__subsec_2v20200121">
+                            <content>
+                                <p>Vuositarkastuksessa noudatetaan ajoneuvon käyttötarkoitus ja rakenne huomioon ottaen, mitä tässä asetuksessa säädetään määräaikaiskatsastuksesta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5" finlex:entryIntoForce="true" finlex:vsId="65/2015">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Voimaantulo</heading>
+                    <section eId="chp_5__sec_25">
+                        <num>25 §</num>
+                        <heading eId="chp_5__sec_25__heading">Voimaantulo</heading>
+                        <subsection eId="chp_5__sec_25__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 9 päivänä helmikuuta 2015. Sen 9 § tulee kuitenkin voimaan vasta 1 päivänä tammikuuta 2016.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_2">
+                            <content>
+                                <p>
+                                    Tällä asetuksella kumotaan eräiden liikenteessä käytettävien sotilasajoneuvojen liikennekelpoisuuden valvonnasta annettu puolustusministeriön asetus 
+                                    <ref href="/akn/fi/act/statute-consolidated/2009/744">(744/2009)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_3">
+                            <content>
+                                <p>Ennen tämän asetuksen voimaantuloa myönnetyt auton- ja panssaritarkastajaoikeudet ovat voimassa 6 §:ssä säädetyin ehdoin siten kuin ne on myönnetty.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_25__subsec_4">
+                            <content>
+                                <p>Ennen tämän asetuksen voimaantuloa suoritettu määräaikaiskatsastus tai vuositarkastus on voimassa katsastus- tai tarkastuspäätöksen mukaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_26v20200121" finlex:originalVersion="@20200121" finlex:originalVersionLabel="11.3.2020/121">
+                        <num>26 §</num>
+                        <heading eId="chp_5__sec_26v20200121__headingv20200121">Määräaikaiskatsastusaikaa ja vuositarkastusta koskeva siirtymäsäännös</heading>
+                        <subsection eId="chp_5__sec_26v20200121__subsec_1v20200121">
+                            <content>
+                                <p>Tämän asetuksen voimaan tullessa määräytyneet viimeiset määräaikaiskatsastuspäivät ja vuositarkastuspäivät määräytyvät asetuksen voimaan tullessa voimassa olleiden säännösten mukaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20200121" name="entryIntoForce">
+                    <heading>11.3.2020/121:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 23 päivänä maaliskuuta 2020.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

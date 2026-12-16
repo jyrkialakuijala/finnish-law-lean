@@ -1,0 +1,483 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/555/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/555"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/555/ajantasa"/>
+                    <FRBRdate date="2013-07-11" name="dateIssued"/>
+                    <FRBRdate date="2013-07-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="555"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/555/fin@20150066/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/555/fin@20150066"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/555/ajantasa/2015-01-30/fin"/>
+                    <FRBRdate date="2013-07-11" name="dateIssued"/>
+                    <FRBRdate date="2015-01-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20150066"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/555/fin@20150066/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/555/fin@20150066.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/555/ajantasa/2015-01-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2013-07-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2013</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-07-17"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/66">66/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2015-03-01">1.3.2015</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 4 § sekä 9 ja 12 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2012/954">954/2012</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>555/2013</docNumber>
+                <docTitle>Ympäristöministeriön asetus eräiden rakennustuotteiden tuotehyväksynnästä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään eräiden rakennustuotteiden tuotehyväksynnästä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2012/954">(954/2012)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20150066" finlex:originalVersion="@20150066" finlex:originalVersionLabel="30.1.2015/66">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20150066__headingv20150066">Tyyppihyväksyntäpäätös</heading>
+                    <subsection eId="sec_1v20150066__subsec_1v20150066">
+                        <content>
+                            <p>
+                                Tyyppihyväksyntäpäätöksessä tai sen liitteessä on ilmoitettava, miltä osin rakennustuote täyttää rakennuksen suunniteltuun käyttöön liittyvät maankäyttö- ja rakennuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/132">(132/1999)</ref>
+                                 tai sen nojalla annetut säännökset olennaisista teknisistä vaatimuksista. Päätöksen on sisällettävä ehto, jonka mukaan tyyppihyväksyntä on peruutettava, jos rakennustuote ei täytä maankäyttö- ja rakennuslain tai sen nojalla annettujen säännösten olennaisia teknisiä vaatimuksia. Lisäksi päätöksessä voidaan selostaa rakennustuotteen käyttöön liittyvät ominaisuudet lukuarvoina tai luokkina. Päätös ja sen liitteet on tallennettava sähköisessä muodossa tyyppihyväksyntälaitoksen verkkosivuille.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tyyppihyväksyntämerkintä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p> Tyyppihyväksytty rakennustuote on merkittävä seuraavalla merkillä käyttäen kuvassa esitettyjä merkin mittasuhteita:</p>
+                            <block name="image">
+                                <img alt="" height="379" src="media/6258.gif" width="402"/>
+                            </block>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Tyyppihyväksyntään liittyvä valvonta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tyyppihyväksyntälaitoksen ja laadunvalvonnan varmentajan on kirjallisesti huomautettava valmistajalle laadunvalvonnassa ilmenneestä tuotelaadun tai turvallisuuden heikkenemisestä ja vaadittava valmistajaa saattamaan rakennustuote määräajassa tyyppihyväksynnän mukaiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20150066" finlex:originalVersion="@20150066" finlex:originalVersionLabel="30.1.2015/66">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20150066__headingv20150066">Varmennustodistus</heading>
+                    <subsection eId="sec_4v20150066__subsec_1v20150066">
+                        <content>
+                            <p>Varmennustodistuksella voidaan ilmoittaa ne rakennustuotteiden ominaisuuksia kuvaavat luokat tai lukuarvot, jotka vaikuttavat maankäyttö- ja rakennuslain tai sen nojalla annettujen säännösten olennaisten teknisten vaatimusten täyttymiseen. Varmennustodistuksen on sisällettävä ehto, jonka mukaan varmennustodistus on peruutettava, jos rakennustuote ei täytä maankäyttö- ja rakennuslain tai sen nojalla annettujen säännösten olennaisia teknisiä vaatimuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Varmennustodistuksen hakeminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>  Rakennustuotteen valmistaja voi hakea varmennustodistusta hyväksytyltä toimielimeltä toimielimen käyttämällä lomakkeella tai vapaamuotoisella kirjallisella hakemuksella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Varmennustodistuksen arviointiperusteet</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Arviointiperusteet, joilla hyväksytty toimielin myöntää varmennustodistuksen, ovat julkisia ja hyväksytyn toimielimen on julkaistava ne internetsivustollaan ja toimitettava tiedot kirjallisesti niitä pyytävälle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Ympäristöministeriö valvoo, että samaa rakennustuotetta tai tuoteryhmää koskevat arviointiperusteet ovat ajanmukaiset ja samat kaikilla hyväksytyillä toimielimillä. Ympäristöministeriö voi edellyttää kaikkien hyväksyttyjen toimielinten käyttämien arviointiperusteiden tarkistamista, jos se hyväksyy uuden toimielimen kyseistä tuoteryhmää tai tuotetta koskien tai jos arviointiperusteissa havaitaan virhe.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Varmennustodistuksen merkitseminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Hyväksytyn toimielimen on käytettävä varmennustodistuksessa merkkiä, jolla varmennustodistus erotetaan muista hyväksytyn toimielimen myöntämistä vapaaehtoisista sertifikaateista. Valmistajan on kiinnitettävä merkki rakennustuotteeseen, pakkaukseen tai asiakirjoihin. Merkissä tulee olla teksti ”varmennustodistus”.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Varmennustodistukseen liittyvä valvonta</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Hyväksytyn toimielimen ja laadunvalvonnan varmentajan on kirjallisesti huomautettava valmistajalle laadunvalvonnassa ilmenneestä tuotelaadun tai turvallisuuden heikkenemisestä ja vaadittava valmistajaa saattamaan rakennustuote määräajassa varmennustodistuksen mukaiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Valmistuksen laadunvalvonnan varmentaminen</heading>
+                    <subsection eId="sec_9__subsec_1v20150066" finlex:originalVersion="@20150066" finlex:originalVersionLabel="30.1.2015/66">
+                        <content>
+                            <p>Valmistuksen laadunvalvonnan varmentajan on ilmoitettava käyttämänsä arviointiperusteet sertifikaatissaan. Sertifikaatin on sisällettävä ehto, jonka mukaan sertifikaatti on peruutettava, jos rakennustuote ei täytä maankäyttö- ja rakennuslain tai sen nojalla annettujen säännösten olennaisia teknisiä vaatimuksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Valmistuksen laadunvalvonnan varmentajan on käytettävä laadunvalvonnan varmentamisessa merkkiä, joka eroaa varmentajan muista mahdollisesti käyttämistä merkeistä. Merkissä tulee olla teksti ”valmistuksen laadunvalvonta”.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Liitteet hakemukseen laadunvalvonnan varmentajaksi</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Toimielimen, joka hakee laadunvalvonnan varmentajaksi, on liitettävä hakemukseen:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimielimen laadunvalvonnan varmentamiseen käyttämä merkki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>selvitys toimielimen käyttämistä valvonnan arviointiperusteista kunkin tuoteryhmän tai rakennustuotteen osalta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>selvitys tarkastuskäyntien lukumäärästä valmistajan tiloissa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Valmistuksen laadunvalvontaan liittyvä valvonta</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Laadunvalvonnan varmentajan on kirjallisesti huomautettava valmistajalle laadunvalvonnassa ilmenneestä tuotelaadun tai turvallisuuden heikkenemisestä ja vaadittava valmistajaa saattamaan rakennustuote määräajassa laadunvalvontasopimuksen mukaiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Rakennustuotteen ominaisuuksien arvioinnissa ja varmentamisessa käytettävät järjestelmät</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p> Rakennustuotteen ominaisuuksien arvioinnissa ja varmentamisessa käytetään rakennustuotteiden kaupan pitämistä koskevien ehtojen yhdenmukaistamisesta ja neuvoston direktiivin 89/106/ETY kumoamisesta annetun Euroopan neuvoston ja parlamentin asetuksen (EU) N:o 305/2011 liitteessä V tarkoitettuja suoritustason pysyvyyden arviointi- ja varmennusjärjestelmiä 2 momentissa tarkoitettuihin tuoteryhmiin siten, että mainitussa asetuksessa tarkoitetun ilmoitetun tuotesertifiointilaitoksen ja ilmoitetun laadunvalvonnan sertifioinnista vastaavan sertifiointilaitoksen sijaan käytetään eräiden rakennustuotteiden tuotehyväksynnästä annetussa laissa tarkoitettua laadunvalvonnan varmentajaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2v20150066" finlex:originalVersion="@20150066" finlex:originalVersionLabel="30.1.2015/66">
+                        <intro eId="sec_12__subsec_2v20150066__introv20150066">
+                            <p>Seuraaviin tuoteryhmiin kuuluvien rakennustuotteiden suoritustason pysyvyyden arviointi- ja varmennusjärjestelmät ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_1v20150066">
+                            <num>1)</num>
+                            <content>
+                                <p>rakenteelliset teräs- ja alumiinikokoonpanot (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_2v20150066">
+                            <num>2)</num>
+                            <content>
+                                <p>teräkset rakenteelliseen käyttöön (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_3v20150066">
+                            <num>3)</num>
+                            <content>
+                                <p>kantavat metalliohutlevypintaiset eristävät sandwich-elementit (järjestelmä 1 tai järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_4v20150066">
+                            <num>4)</num>
+                            <content>
+                                <p>raudoitustangot, raudoitusverkot ja jänneteräkset (järjestelmä 1+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_5v20150066">
+                            <num>5)</num>
+                            <content>
+                                <p>raudoitteet sekä teräsvalmistajan tai jatkojalostajan oikaisema kieppiteräs (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_6v20150066">
+                            <num>6)</num>
+                            <content>
+                                <p>hitsattu ja voimia siirtävä raudoite (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_7v20150066">
+                            <num>7)</num>
+                            <content>
+                                <p>raudoitustankojen erikoisjatkokset (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_8v20150066">
+                            <num>8)</num>
+                            <content>
+                                <p>paalujen kalliokärjet ja paalujen jatkokset (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_9v20150066">
+                            <num>9)</num>
+                            <content>
+                                <p>teräs- ja alumiinirakenteiden voimia siirtävät kiinnittimet (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_10v20150066">
+                            <num>10)</num>
+                            <content>
+                                <p>valmisbetoni (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_11v20150066">
+                            <num>11)</num>
+                            <content>
+                                <p>juotosbetoni sekä betonin mekaanisiin ja säilyvyysominaisuuksiin olennaisesti vaikuttavat seos- ja lisäaineet (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_12v20150066">
+                            <num>12)</num>
+                            <content>
+                                <p>erikoislaastit ja erikoisbetonit sekä rakenteiden saumauslaastit (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_13v20150066">
+                            <num>13)</num>
+                            <content>
+                                <p>LVI-hormielementit (kevytrakenteiset järjestelmä 1 ja raskasrakenteiset järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_14v20150066">
+                            <num>14)</num>
+                            <content>
+                                <p>nestesäiliöelementit, massiivibetoniset laattaelementit ja muut massiivibetoniset elementit (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_15v20150066">
+                            <num>15)</num>
+                            <content>
+                                <p>muurauskappaleista tai muottiharkoista kootut seinäelementit (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_16v20150066">
+                            <num>16)</num>
+                            <content>
+                                <p>kantavat muurauskappaleista ja laastista tai betonista koostuvat palkit (järjestelmä 2 +);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_17v20150066">
+                            <num>17)</num>
+                            <content>
+                                <p>isot betoniputket ja isot tarkastuskaivot (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_18v20150066">
+                            <num>18)</num>
+                            <content>
+                                <p>kantava betonimuottiharkko (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_19v20150066">
+                            <num>19)</num>
+                            <content>
+                                <p>betonirakenteiden kuormia siirtävät teräsosat (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_20v20150066">
+                            <num>20)</num>
+                            <content>
+                                <p>betonirakenteiden korjausvahvikkeet (järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_21v20150066">
+                            <num>21)</num>
+                            <content>
+                                <p>puurakenteiset seinä-, alapohja-, välipohja- ja yläpohjaelementit (mekaaniset liittimet järjestelmä 2+ ja liimaliitoksilla kootut kantavat elementit järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_22v20150066">
+                            <num>22)</num>
+                            <content>
+                                <p>puurakenteiden vetorasitetut ja liimatut terästanko- tai ruuviliittimet (järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_23v20150066">
+                            <num>23)</num>
+                            <content>
+                                <p>puurakenteiden leikkausrasitetut kiinnittimet ja liittimet (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_24v20150066">
+                            <num>24)</num>
+                            <content>
+                                <p>porrastuotejärjestelmät (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_25v20150066">
+                            <num>25)</num>
+                            <content>
+                                <p>talonrakentamiseen tarkoitetut kumilevylaakerit (järjestelmä 2 +);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_26v20150066">
+                            <num>26)</num>
+                            <content>
+                                <p>palosuojatuotteet ja -tarvikkeet (järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_27v20150066">
+                            <num>27)</num>
+                            <content>
+                                <p>nostoelimet ja nostolenkit (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_28v20150066">
+                            <num>28)</num>
+                            <content>
+                                <p>kattopollarit sekä talotikkaat, lumiesteet ja katon vaakaturvakiskot (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_29v20150066">
+                            <num>29)</num>
+                            <content>
+                                <p>höyrynsulkuteipit ja muut tiivistystarvikkeet (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_30v20150066">
+                            <num>30)</num>
+                            <content>
+                                <p>rakenteiden jälkijännitystuotejärjestelmät (järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_31v20150066">
+                            <num>31)</num>
+                            <content>
+                                <p>puu-teräs-liittopalkit (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_32v20150066">
+                            <num>32)</num>
+                            <content>
+                                <p>kantavat mekaanisin liitoksin kootut puurakennekokoonpanot (järjestelmä 2+);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_33v20150066">
+                            <num>33)</num>
+                            <content>
+                                <p>kantavat liimatuin liitoksin kootut puurakennekokoonpanot (järjestelmä 1);</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_34v20150066">
+                            <num>34)</num>
+                            <content>
+                                <p>märkätilaelementit (järjestelmä 2+)</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_2v20150066__para_35v20150066">
+                            <num>35)</num>
+                            <content>
+                                <p>kupariputkien puristusliittimet (järjestelmä 2+).</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Rakennuspaikkakohtainen kelpoisuuden osoittaminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Rakennushankkeeseen ryhtyvä voi osoittaa rakennustuotteen kelpoisuuden rakennuspaikkakohtaisesti tutkimusraporttiin, Euroopan talousalueella tai Turkissa annettuun hyväksyntään, rakennustuotteesta otettavaan näytteeseen tai laskentaan perustuvalla, rakennusvalvontaviranomaisen päteväksi katsoman tahon selvityksellä. Näytteiden ottamisessa on käytettävä laadunvalvonnan varmentajaa tai tutkimusmenetelmälle akkreditoitua tutkimuslaitosta tai muuta rakennusvalvontaviranomaisen päteväksi katsomaa tahoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Toimielimiä koskevat vaatimukset</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Toimielimen riippumattomuuden varmistamiseksi toimielimen on osoitettava, että samat henkilöt eivät myönnä tyyppihyväksyntöjä tai varmennustodistuksia, ja samanaikaisesti huolehdi laadunvalvonnan varmentamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15" finlex:entryIntoForce="true" finlex:vsId="555/2013">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Voimaantulo</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 17 päivänä heinäkuuta 2013.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20150066" name="entryIntoForce">
+                    <heading>30.1.2015/66:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 2015.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

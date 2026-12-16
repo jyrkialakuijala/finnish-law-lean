@@ -1,0 +1,180 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/510/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/510"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/510/ajantasa"/>
+                    <FRBRdate date="2014-06-27" name="dateIssued"/>
+                    <FRBRdate date="2014-07-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="510"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/510/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/510/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/510/ajantasa/2014-06-27/fin"/>
+                    <FRBRdate date="2014-06-27" name="dateIssued"/>
+                    <FRBRdate date="2014-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20140510"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/510/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/510/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/510/ajantasa/2014-06-27/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-07-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Korvaus" value="/akn/ontology/concept/statute-keyword.2117"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtionapu" value="/akn/ontology/concept/statute-keyword.4296"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Internointi" value="/akn/ontology/concept/statute-keyword.5969"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-09-01"/>
+                </finlex:inForce>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>510/2014</docNumber>
+                <docTitle>Laki valtion korvauksesta eräille internoiduille siviilihenkilöille</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Korvauksen edellytykset</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämän lain mukaan suoritetaan korvausta sille, joka on Sosialististen Neuvostotasavaltain Liiton sekä Ison-Britannian ja Pohjois-Irlannin Yhdistyneen Kuningaskunnan kanssa tehdyn välirauhasopimuksen (SopS 4/1944) 2 artiklan toisen kappaleen nojalla internoitu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Korvauksen edellytyksenä on, että internointi on kohdistunut:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>alle 18-vuotiaaseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>henkilöön, jolla oli tai oli ollut Suomen kansalaisuus ennen 19 päivää syyskuuta 1944; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>2 kohdassa tarkoitetun 18 vuotta täyttäneeseen lapseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Jos internointi on kestänyt alle kolme vuorokautta, oikeutta korvaukseen ei ole.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Korvauksen määrä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Korvausta maksetaan 1 §:n 2 momentissa tarkoitetulle kertakorvauksena 3 000 euroa. Jos internointi on kestänyt alle 30 vuorokautta, korvaus on kuitenkin 1 500 euroa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Korvauksen hakeminen ja maksaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämän lain mukaiset korvaukset myöntää ja maksaa Valtiokonttori. Korvaushakemus on toimitettava Valtiokonttorille vuoden 2015 loppuun mennessä. Myöhästyneenä saapunutta hakemusta ei tutkita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Valtiokonttori hankkii hakemuksen käsittelemiseksi tarpeelliset selvitykset, jotka sillä on oikeus saada maksutta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Muutoksenhaku</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valtiokonttorin tämän lain nojalla tekemästä päätöksestä saa valittaa vakuutusoikeuteen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Vakuutusoikeuden päätökseen ei saa hakea muutosta valittamalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>
+                                Muilta osin muutoksenhausta säädetään hallintolainkäyttölaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/586">(586/1996)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="510/2014">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä syyskuuta 2014.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/69">HE 69/2014</ref>
+                        </p>
+                        <p>LaVM 6/2014</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+71/2014">EV 71/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,940 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/715/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/715"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/715/ajantasa"/>
+                    <FRBRdate date="2001-08-09" name="dateIssued"/>
+                    <FRBRdate date="2001-08-17" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="715"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/715/fin@20260126/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/715/fin@20260126"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/715/ajantasa/2026-02-12/fin"/>
+                    <FRBRdate date="2001-08-09" name="dateIssued"/>
+                    <FRBRdate date="2026-02-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260126"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/715/fin@20260126/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/715/fin@20260126.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/715/ajantasa/2026-02-12/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-08-17" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kemikaali" value="/akn/ontology/concept/statute-keyword.1966"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Työturvallisuus" value="/akn/ontology/concept/statute-keyword.4060"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2001-09-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liite, jätetty edelleen voimaan, ks. L 738/2002 68 §</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/920">920/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2002/190">190/2002</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1958/299">299/1958</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/602">602/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2015-06-01">1.6.2015</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/126">126/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-04-01">1.4.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 20 ja 21 §; muutt. 3 §:ää sekä 12, 13 ja 15 § sekä liite</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>715/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus kemiallisista tekijöistä työssä</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2002/738#sec_68">738/2002 68 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään 28 päivänä kesäkuuta 1958 annetun työturvallisuuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1958/299#sec_47">(299/1958) 47 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 144/1993:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tarkoitus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämän asetuksen tarkoituksena on työntekijöiden suojeleminen työssä esiintyvien kemiallisten tekijöiden aiheuttamilta vaaroilta ja haitoilta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Soveltamisala</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan työhön, jossa esiintyy tai saattaa esiintyä vaarallisia kemiallisia tekijöitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20150602" finlex:originalVersion="@20150602" finlex:originalVersionLabel="13.5.2015/602">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20150602__headingv20150602">Määritelmät</heading>
+                    <subsection eId="sec_3v20150602__subsec_1v20150602">
+                        <intro eId="sec_3v20150602__subsec_1v20150602__introv20150602">
+                            <p>Tässä asetuksessa tarkoitetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20150602__subsec_1v20150602__para_1v20150602">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>kemiallisella tekijällä </i>
+                                    yksinään tai seoksessa olevaa alkuainetta tai yhdistettä, sellaisena kuin se esiintyy luonnontilassa tai jonkin työtehtävän yhteydessä tuotettuna, käytettynä tai vapautuneena taikka jätepäästönä riippumatta siitä, onko se tuotettu tarkoituksellisesti vai tahattomasti ja onko se saatettu markkinoille vai ei;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20150602__subsec_1v20150602__para_2v20150602">
+                            <num>2)</num>
+                            <intro eId="sec_3v20150602__subsec_1v20150602__para_2v20150602__introv20150602">
+                                <p>
+                                    <i>vaarallisella kemiallisella tekijällä:</i>
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_3v20150602__subsec_1v20150602__para_2v20150602__subpara_av20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                                <num>a)</num>
+                                <content>
+                                    <p>kemiallista tekijää, joka täyttää aineiden ja seosten luokituksesta, merkinnöistä ja pakkaamisesta sekä direktiivien 67/548/ETY ja 1999/45/EY muuttamisesta ja kumoamisesta ja asetuksen (EY) N:o 1907/2006 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 1272/2008 liitteessä I vahvistetut fysikaalisia vaaroja tai terveydelle aiheutuvia vaaroja aiheuttavan aineen tai seoksen luokituskriteerit, riippumatta siitä, onko kyseinen kemiallinen tekijä luokiteltu mainitun asetuksen nojalla;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3v20150602__subsec_1v20150602__para_2v20150602__subpara_bv20150602">
+                                <num>b)</num>
+                                <content>
+                                    <p>kemiallista tekijää, joka ei täytä a alakohdan mukaisia vaarallisuusluokitusperusteita, mutta saattaa aiheuttaa vaaraa työntekijöiden terveydelle ja turvallisuudelle fysikaalis-kemiallisten, kemiallisten tai toksikologisten ominaisuuksiensa vuoksi ja sen tavan johdosta, jolla sitä käytetään tai se esiintyy työpaikalla, mukaan lukien kemialliset tekijät, joille 12–15 §:n mukaisesti on määritelty työperäistä altistumista koskeva raja-arvo tai biologinen raja-arvo;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_3v20150602__subsec_1v20150602__para_3v20150602">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>ilman epäpuhtauden raja-arvolla</i>
+                                     ilmassa työntekijän hengitysalueella olevan kemiallisen tekijän aikapainotetun keskimääräisen pitoisuuden raja-arvoa suhteessa määritettyyn vertailuaikaan (keskiarvotusaika);
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20150602__subsec_1v20150602__para_4v20150602">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>biologisella raja-arvolla</i>
+                                     soveltuvassa biologisessa väliaineessa olevan asianomaisen tekijän, sen aineenvaihduntatuotteen tai vaikutusindikaattorin pitoisuuden raja-arvoa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20150602__subsec_1v20150602__para_5v20150602">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>riskillä</i>
+                                     mahdollisesti toteutuvan vaaran tai haitan todennäköisyyttä ja vaaran tai haitan vakavuutta käyttö- tai altistusolosuhteissa.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            STMp kemikaalien luokitusperusteista ja merkintöjen tekemisestä on kumottu STMa:lla kemikaalien luokitusperusteista ja merkintöjen tekemisestä 
+                            <ref href="/akn/fi/act/statute-consolidated/2001/807">807/2001</ref>. L 
+                            <ref href="/akn/fi/act/statute-consolidated/1989/744">744/1989</ref>
+                             on kumottu KemikaaliL:lla 
+                            <ref href="/akn/fi/act/statute-consolidated/2013/599">599/2013</ref>. 
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tiedot vaarojen tunnistamiseksi</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Vaarojen tunnistamista ja riskien arviointia varten työnantajalla tulee olla riittävät tiedot työssä käytettävien ja esiintyvien kemiallisten tekijöiden ominaisuuksista ja vaarallisuudesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Työnantajan on osaltaan varmistettava, että vaarallisen kemikaalin päällykset on merkitty ja että kemikaalista on toimitettu työpaikalle asianmukainen käyttöturvallisuustiedote siten kuin siitä erikseen säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Käyttöturvallisuustiedotteet ja luettelo työpaikalla käytettävistä kemikaaleista</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Työnantajan on pidettävä ajan tasalla olevaa kauppanimen mukaista luetteloa työpaikalla käytettävistä kemikaaleista. Luettelosta on käytävä ilmi kemikaalin luokitustiedot ja se, mistä kemikaalista on saatavilla käyttöturvallisuustiedote.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Käyttöturvallisuustiedotteet ja luettelo työpaikalla käytettävistä kemikaaleista on pidettävä työpaikalla työntekijöiden nähtäväksi saatavina. Käyttöturvallisuustiedotteet ja luettelo tai niiden jäljennökset on toimitettava sopivalla tavalla työpaikan työsuojeluvaltuutetulle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Vaarojen tunnistaminen ja riskien arviointi</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Työnantajan on tunnistettava  työssä esiintyvien kemiallisten tekijöiden aiheuttamat vaarat ja arvioitava niistä työntekijöiden turvallisuudelle ja terveydelle mahdollisesti aiheutuvat riskit ottaen huomioon:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kemiallisten tekijöiden vaaralliset ominaisuudet ja määrät sekä tekijöiden mahdolliset yhteisvaikutukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kemikaalintoimittajan luovuttamat turvallisuutta ja terveyttä koskevat tiedot mukaan lukien käyttöturvallisuustiedotteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>altistumisen taso, tyyppi ja kesto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>eri työtilanteet, joissa kemiallisia tekijöitä käytetään tai esiintyy, mukaan lukien korjaus- ja kunnossapitotyöt ja muut satunnaisesti tehtävät altistusta aiheuttavat työt;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>ilman epäpuhtauksien raja-arvot tai biologiset raja-arvot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>mahdollisten ennalta ehkäisevien toimenpiteiden ja suojelutoimenpiteiden vaikutus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>käytettävissä olevat työntekijöiden terveydentilan seurannan johtopäätökset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Riskien arviointi on esitettävä tarkoituksenmukaisella tavalla kirjallisessa muodossa ja siinä on eriteltävä toteutetut ennalta ehkäisevät toimenpiteet ja suojelutoimenpiteet. Riskien arviointiin voi sisältyä selvitys siitä, että perustellusta syystä yksityiskohtaisempi riskien arviointi ei ole tarpeellinen. Riskien arviointi on pidettävä ajan tasalla ja se on tarkistettava erityisesti, jos työpaikan olosuhteiden muutokset tai työntekijöiden terveydentilan seurannan tulokset edellyttävät sitä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Uusi työtoiminta tai prosessi, jossa saattaa esiintyä vaarallisia kemiallisia tekijöitä, voidaan aloittaa vasta kun sen riskit on arvioitu ja tarpeelliset ennalta ehkäisevät toimenpiteet toteutettu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_4">
+                        <content>
+                            <p>Jos riskien arvioinnin tuloksista ilmenee, että työntekijöiden turvallisuudelle ja terveydelle aiheutuu riskejä, joita ei voida poistaa tai riittävästi vähentää 8 §:ssä säädettyjä yleisiä riskien vähentämisperiaatteita soveltamalla, on sovellettava myös 9, 11 ja 19 §:ssä tarkoitettuja erityisiä ennalta ehkäiseviä sekä suojelu- ja seurantatoimenpiteitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Mittaukset</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos työntekijöiden altistumista vaarallisille kemiallisille tekijöille ei voida muutoin luotettavasti arvioida, on työnantajan suoritettava mittauksia säännöllisesti ja aina kun olosuhteissa tapahtuu työntekijän altistumista lisäävä muutos. Mittaustuloksia on verrattava 12–15 §:ssä tarkoitettuihin raja-arvoihin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Jos mittaustulokset osoittavat, että 1 momentissa tarkoitetut raja-arvot eivät ylity, on tilanteen pysyvyyden toteamiseksi suoritettava tarvittaessa sopivin välein uusintamittauksia. Mitä lähempänä ilman epäpuhtauksien mittausten tulokset ovat raja-arvoa, sitä useammin mittauksia on suoritettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Riskien vähentämisen yleiset periaatteet</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Työnantajan on noudatettava vaarallisen kemiallisen tekijän määrä ja ominaisuudet huomioon ottaen riittävää huolellisuutta ja varovaisuutta. Työnantaja ei saa käyttää sellaista kemikaalia, josta hänellä ei ole käytettävissä varoitusmerkintöjä ja käyttöturvallisuustiedotetta tai niitä vastaavia tietoja. Varoitusmerkintöjen tekemisestä ja käyttöturvallisuustiedotteen laatimisesta ja toimittamisesta säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <intro eId="sec_8__subsec_2__intro">
+                            <p>Vaarallisten kemiallisten tekijöiden aiheuttamat työntekijöiden terveyttä ja turvallisuutta uhkaavat vaarat on poistettava tai riskit vähennettävä mahdollisimman pieniksi seuraavien keinojen avulla:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>työmenetelmien suunnittelu ja järjestely;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>turvallisuuden kannalta asianmukaisten laitteiden ja työvälineiden käyttäminen ja turvallisuuden varmistavat kunnossapitomenetelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>altistuvien työntekijöiden lukumäärän vähentäminen mahdollisimman pieneksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>altistumisen keston ja voimakkuuden vähentäminen mahdollisimman pieneksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yleiseen hygieniaan liittyvät tarkoituksenmukaiset toimenpiteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>vaarallisten kemiallisten tekijöiden määrän vähentäminen kyseisen työn edellyttämään vähimmäismäärään; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>asianmukaiset työmenetelmät mukaan lukien järjestelyt työpaikalla vaarallisten kemiallisten tekijöiden sekä tällaisia kemiallisia tekijöitä sisältävien jätteiden turvalliseksi käsittelemiseksi, varastoimiseksi ja kuljettamiseksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Erityiset ennalta ehkäisevät ja suojelutoimenpiteet</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Työnantajan on varmistettava, että vaarallisesta kemiallisesta tekijästä työntekijöiden turvallisuudelle ja terveydelle työssä aiheutuva vaara poistetaan tai riski vähennetään mahdollisimman pieneksi. Tässä tarkoituksessa vaarallinen kemiallinen tekijä tai työmenetelmä on poistettava tai korvattava riskiltään työntekijöiden turvallisuudelle ja terveydelle vähemmän vaarallisella tekijällä tai työmenetelmällä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <intro eId="sec_9__subsec_2__intro">
+                            <p>Jos toiminnan luonteen vuoksi tekijää tai työmenetelmää ei voida poistaa tai korvata, työnantajan on huolehdittava siitä, että riski vähennetään mahdollisimman pieneksi riskin arviointiin perustuvilla ennalta ehkäisevillä tai suojelutoimenpiteillä. Näihin toimenpiteisiin kuuluvat ensisijaisuusjärjestyksessä:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>työntekijöiden turvallisuudelle ja terveydelle vaaraa aiheuttavien kemiallisten tekijöiden päästöjen välttäminen käyttämällä turvallisia työmenetelmiä, ohjaus- ja valvontajärjestelmiä sekä tarkoituksenmukaisia laitteita ja materiaaleja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>riittävä ilmanvaihto tai muut rakenteelliset ja teknilliset suojelutoimenpiteet vaaran syntyvaiheessa; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>henkilönsuojainten ja muiden henkilökohtaisten suojelutoimenpiteiden käyttäminen, jos altistumista ei voida estää edellä mainituin tavoin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Työntekijän velvollisuudesta käyttää hänelle määrättyjä suojeluvälineitä ja huolehtia omasta ja muiden työntekijöiden turvallisuudesta ja terveydestä säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Kemiallisten tekijöiden fysikaalisten ominaisuuksien aiheuttamat vaarat</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Työnantajan on riskien arvioinnin ja riskien vähentämisen yleisten periaatteiden mukaisesti suoritettava tarpeelliset toimenpiteet työntekijöiden suojelemiseksi kemiallisten tekijöiden fysikaalisten ominaisuuksien kuten palo- ja räjähdysvaaran aiheuttamilta vaaroilta. Näitä toimenpiteitä ovat kemiallisten tekijöiden turvallinen varastointi, käsittely ja yhteensopimattomien kemiallisten tekijöiden erottelu. Työnantajan on lisäksi valvottava tuotantolaitosta, laitteita ja koneita riittävästi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <intro eId="sec_10__subsec_2__intro">
+                            <p>Työnantajan on ensisijaisuusjärjestyksessä:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ehkäistävä herkästi syttyvien aineiden vaarallisten pitoisuuksien syntyminen ja vältettävä kemiallisesti epävakaiden aineiden vaarallisten määrien säilytys työpaikalla tai, jos se työn luonteen vuoksi ei ole mahdollista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vältettävä sellaisten sytytyslähteiden esiintymistä, jotka saattaisivat aiheuttaa tulipaloja tai räjähdyksiä sekä sellaisia olosuhteita, joissa kemiallisesti epävakaat aineet tai aineseokset voivat aiheuttaa vaarallisia reaktioita; taikka</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>rajoitettava työntekijöiden terveydelle ja turvallisuudelle vahingollisia vaikutuksia aineiden syttymisestä aiheutuvien tulipalojen tai räjähdysten sattuessa taikka kemiallisesti epävakaista aineista tai aineseoksista aiheutuvia haitallisia vaikutuksia.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Räjähdysvaarallisissa tiloissa käytettäviksi tarkoitetuista työvälineistä ja suojajärjestelmistä säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Työnantajan on tarvittaessa käytettävä räjähdyksen vaimennuslaitteita taikka suoritettava räjähdyspaineen alentamista koskevia toimenpiteitä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Onnettomuudet sekä vaara- ja hätätilanteet</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Työnantajalla on oltava onnettomuuksien sekä vaara- ja hätätilanteiden varalta toimintasuunnitelma, joka sisältää menettelytavat työntekijöiden suojelemiseksi, pelastustoimenpiteiksi, ensiavun antamiseksi ja asianmukaisten turvallisuusharjoituksien järjestämiseksi säännöllisin väliajoin. Työnantajan on järjestettävä onnettomuuksien sekä vaara- ja hätätilanteiden varalta lisääntyneestä vaarasta ilmoittamiseksi tarpeelliset varoitus- ja muut viestintäjärjestelmät.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Työnantajan on varmistettava, että kemiallisten tekijöiden aiheuttamiin onnettomuuksiin sekä vaara- ja hätätilanteisiin liittyvät menettelytapaohjeet ovat myös sisäisten ja ulkoisten pelastuspalvelujen saatavilla. Ohjeisiin tulee sisällyttää saatavilla olevat tiedot erityisistä vaaroista, joita saattaa esiintyä onnettomuuden taikka vaara- tai hätätilanteen sattuessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_3">
+                        <content>
+                            <p>Onnettomuuden taikka vaara- tai hätätilanteen sattuessa työnantajan on mahdollisimman pian rajoitettava sen vaikutuksia ja ilmoitettava siitä asianomaisille työntekijöille. Tilanne on palautettava turvalliseksi mahdollisimman pian. Vain ne työntekijät, joita tarvitaan korjausten ja muiden välttämättömien töiden suorittamiseksi, voivat työskennellä vaara-alueella. Näille työntekijöille on annettava asianmukaiset suojavaatteet, henkilönsuojaimet sekä erikoisturvavarusteet ja -laitteet, joita heidän on käytettävä niin kauan kuin vaaratilanne kestää. Suojaamattomien henkilöiden pääsy vaara-alueelle tulee estää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12v20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                    <num>12 §</num>
+                    <heading eId="sec_12v20260126__headingv20260126">Ilman epäpuhtauksien sitovat raja-arvot</heading>
+                    <subsection eId="sec_12v20260126__subsec_1v20260126">
+                        <content>
+                            <p>Työntekijän altistuminen kemialliselle tekijälle ei saa ylittää sille liitteessä vahvistettua sitovaa raja-arvoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13v20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                    <num>13 §</num>
+                    <heading eId="sec_13v20260126__headingv20260126">Haitalliseksi tunnetut pitoisuudet</heading>
+                    <subsection eId="sec_13v20260126__subsec_1v20260126">
+                        <content>
+                            <p>
+                                Työturvallisuuslain 38 §:n 4 momentin nojalla säädetyt haitalliseksi tunnetut pitoisuudet (<i>HTP-arvot</i>) ovat ilman epäpuhtauksien raja-arvoja, joita suurempien pitoisuuksien on arvioitu voivan aiheuttaa haittaa tai vaaraa työntekijän turvallisuudelle ja terveydelle taikka lisääntymisterveydelle.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20260126__subsec_2v20260126">
+                        <content>
+                            <p>Työnantajan on otettava HTP-arvot huomioon työpaikan ilman puhtautta, työntekijöiden altistumista ja mittaustulosten merkitystä arvioidessaan. Jos työntekijän altistuminen ylittää HTP-arvon, työnantajan on ryhdyttävä tarvittaviin toimenpiteisiin altistumisen vähentämiseksi noudattaen 8 ja 9 §:ssä säädettyjä periaatteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_3" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Ks. STMa haitallisiksi tunnetuista pitoisuuksista 
+                            <ref href="/akn/fi/act/statute-consolidated/2018/538">538/2018</ref>, joka tulee voimaan 1.8.2018.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Biologisten näytteiden sitovat raja-arvot</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Jos työntekijän altistuminen ylittää erikseen säädetyn biologisesta näytteestä mitattavan altistumisindikaattorin sitovan raja-arvon, työnantajan on viipymättä vähennettävä altistuminen sellaiseksi, ettei raja-arvo ylity.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15v20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                    <num>15 §</num>
+                    <heading eId="sec_15v20260126__headingv20260126">Biologisten näytteiden viiteraja-arvot</heading>
+                    <subsection eId="sec_15v20260126__subsec_1v20260126">
+                        <content>
+                            <p>Työnantajan on otettava huomioon työturvallisuuslain 38 §:n 4 momentin nojalla säädetyt biologisista näytteistä mitattavien biologisten altistumisindikaattorien viiteraja-arvot työpaikan työolosuhteita, työntekijöiden altistumista ja biologisten altistumismittauksien tuloksia arvioidessaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Työntekijöille annettava opetus ja ohjaus</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <intro eId="sec_16__subsec_1__intro">
+                            <p>Työnantajan on annettava työntekijöille opetusta ja ohjausta, johon on sisällytettävä: </p>
+                        </intro>
+                        <paragraph eId="sec_16__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tämän asetuksen 6 §:n mukaisen riskien arvioinnin edellyttämät tiedot ja lisätietoja aina tilanteen muuttuessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>opetusta ja ohjausta asianmukaisista varotoimista ja toimenpiteistä, jotka työntekijän on tehtävä suojatakseen itseään ja muita työntekijöitä työpaikalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>työpaikalla esiintyvien vaarallisien kemiallisten tekijöiden nimet, tekijöiden turvallisuudelle ja terveydelle aiheuttamat vaarat, työperäisen altistumisen raja-arvot ja muut määräykset; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käyttöturvallisuustiedotteiden, päällysmerkintöjen ja käyttöohjeiden edellyttämää opetusta ja ohjausta kemikaalien turvallista käyttöä ja käsittelyä varten.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Tiedot on pidettävä ajan tasalla ja esitettävä tavalla, joka vastaa 6 §:n mukaisen riskien arvioinnin tuloksia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_3">
+                        <content>
+                            <p>Työnantajan on tarvittaessa laadittava kirjalliset opetukseen ja ohjaukseen liitettävät yksityiskohtaiset vaarallisen kemikaalin käyttö- ja turvallisuusohjeet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_4">
+                        <content>
+                            <p>Jos kemikaalin turvallisesta käsittelystä on käytettävissä yksityiskohtaiset käyttö- ja turvallisuusohjeet, on työnantajan varmistuttava ennen työn aloittamista, että työntekijä on omaksunut annetut ohjeet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_5">
+                        <content>
+                            <p>Työnantajan on varmistettava, että säiliöiden ja putkien sisältö ja sen ominaisuudet sekä siihen liittyvät vaarat ovat selvästi tunnistettavissa. Vaarallisia kemikaaleja sisältävien säiliöiden merkitsemisestä säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Yhteistoiminta</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Työnantajan ja työntekijöiden välisestä yhteistoiminnasta ja tiedottamisesta säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Kiellot</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Liitteessä esitettyjen kemiallisten tekijöiden tuotanto, valmistus tai käyttö työssä ja niihin liittyvät tehtävät on kielletty liitteessä määritellyssä laajuudessa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2">
+                        <intro eId="sec_18__subsec_2__intro">
+                            <p>Asianomainen työsuojeluviranomainen voi sallia poikkeuksia 1 momentissa tarkoitettuihin kieltoihin seuraavissa tapauksissa:</p>
+                        </intro>
+                        <paragraph eId="sec_18__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tieteellisiin tutkimus- ja testaustarkoituksiin ja analysointiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tehtäviin, joiden tarkoituksena on poistaa sivutuotteen tai jätetuotteen muodossa olevat kemialliset tekijät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>edellä 1 momentissa tarkoitettujen kemiallisten tekijöiden valmistamiseen väliaineina, jotka reagoivat välittömästi edelleen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_3">
+                        <content>
+                            <p>Työntekijöiden altistuminen 1 momentissa tarkoitetuille kemiallisille tekijöille on estettävä erityisesti huolehtimalla siitä, että kyseisten kemiallisten tekijöiden valmistus ja varhaisin mahdollinen käyttö väliaineina tapahtuu suljetussa järjestelmässä, josta edellä mainittuja kemiallisia tekijöitä voidaan poistaa vain siinä määrin kuin on tarpeen prosessin valvomiseksi tai järjestelmän huoltamiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_4">
+                        <intro eId="sec_18__subsec_4__intro">
+                            <p>Poikkeusta anottaessa on työnantajan toimitettava asianomaiselle työsuojeluviranomaiselle seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_18__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>poikkeuksen pyytämisen syy;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vuosittain käytettäväksi tarkoitettu kemiallisen tekijän määrä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kyseessä olevat tehtävät ja/tai reaktiot tai prosessit;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>altistuvien ja käsittelyyn osallistuvien työntekijöiden todennäköinen lukumäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_4__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>asianomaisten työntekijöiden turvallisuuden ja terveyden suojelemiseksi suunnitellut toimenpiteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_4__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>työntekijöiden altistumisen estämiseksi toteutetut tekniset ja järjestelyihin liittyvät toimenpiteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Terveydentilan seuranta</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Työnantajan velvollisuudesta järjestää työterveyshuolto säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <intro eId="sec_19__subsec_2__intro">
+                            <p>Jos työterveyshuollon toteuttaman terveydentilan seurannan tuloksena tai muutoin työntekijällä todetaan olevan sairaus tai terveydellinen haitta, jonka voidaan työlääketieteellisesti katsoa aiheutuvan työssä tapahtuneesta altistumisesta vaaralliselle kemialliselle tekijälle, tai havaitaan sitovan biologisen raja-arvon ylittyneen, työnantajan on:</p>
+                        </intro>
+                        <paragraph eId="sec_19__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tarkistettava riskien arviointi tarpeellisilta osin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tarkistettava vaaran poistamiseksi tai riskin vähentämiseksi tarkoitetut toimenpiteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>otettava huomioon työterveyshuollon ohjeet suorittaessaan vaaran poistamiseksi tai riskin pienentämiseksi vaadittavia toimenpiteitä, mukaan lukien mahdollisuus siirtää työntekijä altisteettomaan työhön; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_19__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>varmistettava terveydentilan jatkuva seuranta ja huolehdittava muiden samalla tavalla altistuneiden työntekijöiden terveydentilan tarkastamisesta siten kuin siitä säädetään erikseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_20v20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                    <num>20 §</num>
+                    <content>
+                        <p>
+                            20 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20260126">12.2.2026/126</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_21v20260126" finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                    <num>21 §</num>
+                    <content>
+                        <p>
+                            21 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_20260126">12.2.2026/126</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_22" finlex:entryIntoForce="true" finlex:vsId="715/2001">
+                    <num>22 §</num>
+                    <heading eId="sec_22__heading">Voimaantulo</heading>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2001.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan työntekijöiden suojelemisesta kemiallisille tekijöille altistumiseen liittyviltä vaaroilta 8 päivänä lokakuuta 1992 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/920">(920/1992)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Neuvoston direktiivi 98/24/EY; EYVL N:o L 131, 5.5.1998, s. 11</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading finlex:originalVersion="@20260126" finlex:originalVersionLabel="12.2.2026/126">
+                        Liite 
+                        <ref href="#entryIntoForce_20260126">(12.2.2026/126)</ref>
+                    </heading>
+                    <content>
+                        <p>
+                            <b>A. TYÖSSÄ TAPAHTUVAN ALTISTUMISEN SITOVAT RAJA-ARVOT
+</b>
+                        </p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-20" rowspan="1">
+                                    <p>Kemiallisen tekijän nimi</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top" colspan="2">
+                                    <p>Raja-arvot</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-20" rowspan="1">
+                                    <p>Huomautus</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-20" rowspan="1">
+                                    <p>Siirtymäsäännös</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                    <p>
+                                        8 tuntia (<sup>1</sup>) mg/m
+                                        <sup>3</sup>
+                                         (<sup>3</sup>)
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-20">
+                                    <p>
+                                        Lyhytaikainen (<sup>2</sup>) mg/m
+                                        <sup>3</sup>
+                                         (<sup>3</sup>)
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                    <p>
+                                        Di-isosyanaatit (NCO:na mitattuna (<sup>4</sup>))
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                    <p>0,006</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                    <p>0,012</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-20">
+                                    <p>
+                                        Iho (<sup>5</sup>) Iho- ja hengitystieherkistyminen (<sup>6</sup>)
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-20">
+                                    <p>
+                                        VnA:n 
+                                        <ref href="/akn/fi/act/statute/2026/126">(126/2026)</ref>
+                                         (<sup>7</sup>) voimaantulosäännöksen 2 momentti 
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>
+                            (<sup>1</sup>) Mitattuna tai laskettuna suhteessa 8 tunnin vertailuajan aikapainotettuun keskiarvoon (Time Weighted Average (TWA)).
+                        </p>
+                        <p>
+                            (<sup>2</sup>) Lyhytaikaisen altistumisen raja-arvo (Short-Term Exposure Limit (STEL)). Raja-arvo, jota altistuminen ei saa ylittää ja joka koskee 15 minuutin ajanjaksoa. 
+                        </p>
+                        <p>
+                            (<sup>3</sup>) mg/m
+                            <sup>3</sup>
+                             = milligrammaa ilmakuutiometriä kohti 20°C:ssa ja 101,3 kPa:ssa (760 mm elohopeamittarilla).
+                        </p>
+                        <p>
+                            (<sup>4</sup>) NCO viittaa di-isosyanaattien toiminnallisiin isosyanaattiryhmiin.
+                        </p>
+                        <p>
+                            (<sup>5</sup>) Huomattava kehon kokonaiskuormituksen lisääntyminen ihon kautta altistumalla mahdollista.
+                        </p>
+                        <p>
+                            (<sup>6</sup>) Aine voi aiheuttaa herkistymistä
+                        </p>
+                        <p>
+                            (<sup>7</sup>) Valtioneuvoston asetus kemiallisista tekijöistä työssä annetun valtioneuvoston asetuksen muuttamisesta 
+                            <ref href="/akn/fi/act/statute/2026/126">(126/2026)</ref>
+                        </p>
+                        <p>B. KIELLOT</p>
+                        <p>Jäljempänä esitettyjen kemiallisten tekijöiden tuotanto, valmistus tai käyttö työssä ja tehtävät, joihin niitä liittyy, on kielletty. Kieltoa ei sovelleta, jos kemiallinen tekijä esiintyy toisessa kemiallisessa tekijässä tai on jätetuotteen aineosana, edellyttäen, että sen erillinen pitoisuus siinä on määritettyä rajaa alempi.</p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>Kemiallisen tekijän nimi</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>
+                                        EY-nro (<sup>1</sup>)
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>
+                                        CAS-nro (<sup>2</sup>)
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-25">
+                                    <p>Poikkeuksia koskeva pitoisuusraja</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>2-Naftyyliamiini ja sen suolat</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>202-080-4</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>91-59-8</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-25">
+                                    <p>0,1 painoprosenttia</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>4-Aminodifenyyli ja sen suolat</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>202-177-1</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>92-67-1</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-25">
+                                    <p>0,1 painoprosenttia</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>Bentsidiini ja sen suolat</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>202-199-1</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-1 valign-top width-25">
+                                    <p>92-87-5</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-1 valign-top width-25">
+                                    <p>0,1 painoprosenttia</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-25">
+                                    <p>4-Nitrodifenyyli</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-25">
+                                    <p>202-204-7</p>
+                                </td>
+                                <td class="align-left colsep-1 rowsep-0 valign-top width-25">
+                                    <p>92-93-3</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-25">
+                                    <p>0,1 painoprosenttia</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>
+                            (<sup>1</sup>) EY-numero eli EINECS-, ELINCS- tai NLP -numero on aineen virallinen numero aineiden ja seosten luokituksesta, merkinnöistä ja pakkaamisesta sekä direktiivien 67/548/ETY ja 1999/45/EY muuttamisesta ja kumoamisesta ja asetuksen (EY) N:o 1907/2006 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EY) N:o 1272/2008 liitteessä VI olevan 1 osan 1.1.1.2 kohdassa määritellyn mukaisesti.
+                        </p>
+                        <p>
+                            (<sup>2</sup>) CAS-nro: Chemical Abstracts Service -rekisterinumero.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20150602" name="entryIntoForce">
+                    <heading>13.5.2015/602:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2015.</p>
+                        <p>Neuvoston direktiivi 98/24/EY, EYVL L 131, 5.5.1998, s. 11-23, Euroopan parlamentin ja neuvoston direktiivi 2014/27/EU, EUVL L 65, 5.3.2014, s. 1-7</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260126" name="entryIntoForce">
+                    <heading>12.2.2026/126:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2026.</p>
+                        <p>Asetuksen liitteessä mainittuja di-isosyanaattien raja-arvoja sovelletaan 1 päivästä tammikuuta 2029. Siihen asti sovelletaan kahdeksan tunnin altistumisen raja-arvoa 0,010 milligrammaa kuutiometrissä ja lyhytaikaisen altistumisen raja-arvoa 0,020 milligrammaa kuutiometrissä toiminnallisina isosyanaattiryhminä mitattuna.</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2024/869, EUVL L, 19.3.2024</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

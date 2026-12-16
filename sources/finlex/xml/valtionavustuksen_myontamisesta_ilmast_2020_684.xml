@@ -1,0 +1,147 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/684/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/684"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/684/ajantasa"/>
+                    <FRBRdate date="2020-10-01" name="dateIssued"/>
+                    <FRBRdate date="2020-10-06" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="684"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/684/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/684/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/684/ajantasa/2020-10-01/fin"/>
+                    <FRBRdate date="2020-10-01" name="dateIssued"/>
+                    <FRBRdate date="2020-10-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200684"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/684/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/684/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/684/ajantasa/2020-10-01/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-10-06" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-10-15"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/688">688/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>684/2020</docNumber>
+                <docTitle>Valtioneuvoston asetus valtionavustuksen myöntämisestä Suomen ilmastopaneelin tehtävien täyttämiseksi</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään valtionavustuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2001/688#sec_8">(688/2001) 8 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan myönnettäessä valtionavustuksia valtion talousarvion määrärahojen puitteissa Suomen ilmastopaneelin toimintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Avustuksista säädetään lisäksi valtionavustuslaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/688">(688/2001)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Valtionapuviranomainen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämän asetuksen mukaisia valtionavustuksia myöntää ympäristöministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Valtionavustuksen tarkoitus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Valtionavustusta voidaan myöntää Suomen ilmastopaneelin ilmastolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/609#sec_16">(609/2015) 16 §:ssä</ref>
+                                 säädetyn tehtävän täyttämiseksi. Avustusta ei voi käyttää muihin tarkoituksiin.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Valtionavustuksen hakeminen</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Suomen ilmastopaneelin jäsen toimittaa valtionavustushakemuksen yhteisymmärryksessä taustaorganisaationsa kanssa valtionapuviranomaiselle. Taustaorganisaatiolla tarkoitetaan sitä yliopistoa tai korkeakoulua, jossa Suomen ilmastopaneelin jäsen kulloinkin toimii. Yhteisymmärryksellä tarkoitetaan sitä, että taustaorganisaatio on antanut sitoumuksensa valtionavustuksen hakemiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Valtion virastoille ja tutkimuslaitoksille ei voida myöntää avustusta tämän asetuksen nojalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Valtionapuviranomainen järjestää avustushaun enintään kaksi kertaa vuodessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="684/2020">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 15 päivänä lokakuuta 2020.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

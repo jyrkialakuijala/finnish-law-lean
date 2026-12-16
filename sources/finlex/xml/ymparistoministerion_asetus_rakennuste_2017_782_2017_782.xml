@@ -1,0 +1,602 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/782/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/782"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/782/ajantasa"/>
+                    <FRBRdate date="2017-11-24" name="dateIssued"/>
+                    <FRBRdate date="2017-12-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="782"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/782/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/782/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/782/ajantasa/2017-11-24/fin"/>
+                    <FRBRdate date="2017-11-24" name="dateIssued"/>
+                    <FRBRdate date="2017-11-24" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170782"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/782/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/782/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/782/ajantasa/2017-11-24/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2017-12-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2018-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 752/2023 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>782/2017</docNumber>
+                <docTitle>Ympäristöministeriön asetus rakennusten kosteusteknisestä toimivuudesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2023/752">752/2023</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_103h">(132/1999) 103 h §:n</ref>
+                     3 momentin ja 117 c §:n 3 momentin nojalla, sellaisina kuin niistä ovat 103 h §:n 3 momentti laissa 682/2014 ja 117 c §:n 3 momentti laissa 958/2012:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleistä</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Soveltamisala</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tämä asetus koskee uuden rakennuksen kosteusteknisen toimivuuden suunnittelua ja rakentamista. Asetus koskee myös rakennuksen laajennusta, kerrosalaan laskettavan tilan lisäämistä, korjaus- ja muutostyötä sekä rakennuksen käyttötarkoituksen muutosta. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Määritelmät</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Tässä asetuksessa tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>höyrynsululla</i>
+                                         ainekerrosta, joka estää haittaa aiheuttavan vesihöyryn diffuusion rakenteeseen tai rakenteessa,  
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>ilmansululla</i>
+                                         ainekerrosta, joka estää haittaa aiheuttavan ilmavirtauksen rakenteen läpi puolelta toiselle,
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        <i>kapillaarivirtauksella</i>
+                                         huokosalipaineen paikallisten erojen aiheuttamaa nesteen siirtymistä huokoisessa aineessa, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        <i>kosteudella </i>
+                                        kemiallisesti sitoutumatonta vettä kaasumaisessa, nestemäisessä tai kiinteässä olomuodossa,
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>
+                                        <i>märkätilalla </i>
+                                        huonetilaa, joka ei ole asuinhuone ja jonka lattiapinta on tilan käyttötarkoituksen vuoksi vedelle alttiina ja jonka seinäpinnoille voi normaalissa käyttötilanteessa roiskua tai tiivistyä vettä,
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>
+                                        <i>rakennuskosteudella</i>
+                                         rakennusvaiheen aikana tai sitä ennen rakenteisiin tai rakennusmateriaaleihin joutunutta rakennuksen käytönaikaisen tasapainokosteuden ylittävää kosteutta, jonka on poistuttava, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>
+                                        <i>ryömintätilalla</i>
+                                         rakennuksen alapohjan, perusmuurin ja perusmaan rajoittamaa tarkoituksellisesti järjestettyä ulkoilmaan tuulettuvaa ilmatilaa,  
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>
+                                        <i>teknisellä käyttöiällä </i>
+                                        aikaa, jonka rakenne tai rakennusosa teknisesti kestää, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>
+                                        <i>tuuletusaukolla tai -raolla</i>
+                                         ulkopuolelta rakenteen tuuletusväliin tai -tilaan johtavaa tuuletusilmavirran sisäänmeno- tai poistumisaukkoa tai -rakoa, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>
+                                        <i>tuuletustilalla</i>
+                                         rakenteessa olevaa yhtenäistä ilmatilaa, jonka kautta rakennetta tuulettava ilmavirtaus kulkee ja jonka korkeus tai paksuus ilmavirran suuntaa vastaan kohtisuorassa suunnassa on yli 0,2 metriä, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>
+                                        <i>tuuletusvälillä</i>
+                                         rakenteessa olevaa yhtenäistä ilmaväliä, jonka kautta rakennetta tuulettava ilmavirtaus kulkee ja jonka korkeus tai paksuus ilmavirran suuntaa vastaan kohtisuorassa suunnassa on enintään 0,2 metriä, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_12">
+                                <num>12)</num>
+                                <content>
+                                    <p>
+                                        <i>vedeneristyksellä</i>
+                                         ainekerrosta, joka kestää jatkuvaa kastumista ja estää veden haitallisen tunkeutumisen rakenteeseen, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_13">
+                                <num>13)</num>
+                                <content>
+                                    <p>
+                                        <i>vedenpaineeneristyksellä</i>
+                                         ainekerrosta, joka saumoineen ja tukirakenteineen kestää rakenteelle asetetun jatkuvan vedenpainevaatimuksen ja estää veden haitallinen tunkeutuminen rakenteeseen vedenpaineen vaikutuksesta, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_14">
+                                <num>14)</num>
+                                <content>
+                                    <p>
+                                        <i>vesihöyryn diffuusiolla</i>
+                                         kaasuseoksessa vakiokokonaispaineessa tapahtuvaa vesihöyrymolekyylien liikettä, joka pyrkii tasoittamaan kaasuseoksen höyrypitoisuus- tai höyryn osapaine-eroja, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_15">
+                                <num>15)</num>
+                                <content>
+                                    <p>
+                                        <i>vesihöyryn konvektiolla</i>
+                                         kaasuseoksen sisältämän vesihöyryn siirtymistä kaasuseoksen mukana sen liikkuessa kokonaispaine-eron vaikutuksesta, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_16">
+                                <num>16)</num>
+                                <content>
+                                    <p>
+                                        <i>vesihöyrynvastuksella</i>
+                                         tasapaksun ainekerroksen tai tällaisista muodostuvan tasapaksun kerroksellisen rakenteen pinnoilla eri puolilla vallitsevien vesihöyrypitoisuuksien tai vesihöyryn osapaineiden eron ja ainekerroksen tai rakenteen läpi jatkuvuustilassa pinta-alayksikköä kohti diffusoituvan vesihöyryvirran suhdetta, 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_17">
+                                <num>17)</num>
+                                <content>
+                                    <p>
+                                        <i>vesikatolla</i>
+                                         katteen ja mahdollisen aluskatteen ja näitä välittömästi kannattavien rakenneosien muodostamaa rakennetta.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3__heading">Rakennuksen kosteusteknisen toimivuuden olennaiset tekniset vaatimukset</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Pääsuunnittelijan, rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti huolehdittava rakennuksen suunnittelusta siten, että rakennus käyttötarkoituksensa mukaisesti täyttää sen kosteustekniselle toimivuudelle asetetut olennaiset tekniset vaatimukset. Suunnittelijan on rakennuksen korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa selvitettävä rakennuksen rakennusaikainen rakentamistapa ja rakenteen kosteustekninen toimivuus. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Rakennuksen, rakenteiden ja rakennusosien on oltava sisäiset ja ulkoiset kosteusrasitukset huomioon ottaen kosteusteknisesti toimiva niiden suunnitellun teknisen käyttöiän ajan. Rakennuksen liian suuri kosteuspitoisuus tai kosteuden kertyminen rakennuksen osiin tai sisäpinnoille ei saa vaurioittaa rakennusta eikä aiheuttaa rakennuksessa oleskeleville terveyshaittaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Rakennuksen kosteustekninen toimivuus rakennuksen korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Rakennuksen korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa rakennuksen kosteustekniseen toimivuuteen ei tarvitse tehdä muutoksia, jos rakennus on kosteusteknisesti toimiva. Korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa kosteusteknisesti toiminut rakenne, jonka tekninen käyttöikä on loppunut tai joka on kosteustekniseltä toiminnaltaan vaurioitunut, voidaan korjata rakennusaikaista rakentamistapaa noudattaen. Jos rakenteessa ei ole kosteustekniseltä toimivuudeltaan muutosta vaativaa suunnittelu- tai toteutusvirhettä, on korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa ensisijaisesti noudatettava alkuperäisen rakenteen toimintatapaa. Korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa voidaan noudattaa tätä asetusta, jos tarkoituksena on parantaa rakennuksen kosteusteknistä toimivuutta. Jos rakenne on omiaan aiheuttamaan terveyshaittaa tai vaurioita rakennuksen kosteustekniselle toimivuudelle, on korjaus- ja muutostyössä tai käyttötarkoituksen muutoksessa noudatettava tätä asetusta. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Yleiset kosteustekniset periaatteet</heading>
+                    <section eId="chp_2__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_2__sec_5__heading">Rakennuksen kosteustekninen toiminta </heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <content>
+                                <p>Sisäisistä ja ulkoisista kosteuslähteistä peräisin oleva vesihöyry, vesi, lumi tai jää ei saa haittaa aiheuttaen kulkeutua rakenteisiin. Sadevesi tai lumi ei saa kulkeutua eikä kosteus saa kerääntyä vaipparakenteeseen myöskään ikkunoiden, ovien tai muiden vaippaan liittyvien rakenteiden, rakennusosien ja laitteiden kautta. Rakennuksen vaipan ja sen rakennekerrosten ja liitosten on muodostettava kokonaisuus, joka estää tuulta, viistosadetta ja tuulenpainetta kuljettamasta vettä vaipan pintaa pitkin rakenteisiin. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Rakennuskosteuden ja rakenteisiin ulko- tai sisäpuolelta satunnaisesti kulkeutuvan kosteuden on voitava poistua haittaa aiheuttamatta. Pinnoiltaan kastuvien rakenteiden on kestettävä veden vaikutus. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <heading eId="chp_2__sec_6__heading">Rakenteiden ilmanpitävyys ja höyrytiiviys </heading>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Rakennuksen vaipan liitoksineen sekä rakennuksen sisärakenteiden ilmanpitävyyden ja höyrytiiviyden on estettävä vesihöyryn rakenteiden kosteusteknisen toimivuuden kannalta haitallinen siirtyminen rakenteisiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_2__sec_7__heading">Rakenteiden tuuletustilat ja -välit</heading>
+                        <subsection eId="chp_2__sec_7__subsec_1">
+                            <content>
+                                <p>Tuuletustilalla tai -välillä varustetun rakenteen tuuletustilaan tai -väliin johtavien tuuletusaukkojen tai -rakojen on sijaittava niin, että tuuletustila tai -väli on kokonaisuudessaan tuuletusilman virtausreittinä ja ettei tuuletustilaan tai -väliin jää kokonaan suljettuja, tuulettumattomia alueita. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Rakennuksen korkeusasema</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti otettava rakennuksen korkeusaseman valinnassa huomioon rakennuspaikan pinta- ja pohjavedenpinnan taso ja tulvariski. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Kosteusvaurioriskien vähentämiseksi kosteudelle alttiiden rakenteiden ja rakennuspohjan kuivatusjärjestelmien on oltava toimintavarmoja niiden suunnitellun käyttöiän ajan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 § </num>
+                        <heading eId="chp_2__sec_9__heading">Rakennuksen alus- ja vierustäytöt </heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>Uuden rakennuksen alla, ryömintätilan alustäytössä ja rakennuksen vierellä salaojituskerroksena toimivassa vierustäytössä ei saa olla humusmaata, kosteuden vaikutuksesta hajoavia tai lahoavia orgaanisia aineita eikä rakennusjätettä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Rakennuksen perustuksia, perusmuuria tai alapohjaa koskevassa korjaus- ja muutostyössä on noudatettava 1 momenttia ainoastaan korjattavilta tai muutettavilta osin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Ilmanvaihto-, lämmitys- ja jäähdytyslaitteistojen ja muiden laitteistojen vesivuotojen havaitseminen, jäätyminen ja veden tiivistyminen </heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <content>
+                                <p>Rakenteellisten ratkaisujen on ohjattava uuden rakennuksen ilmanvaihto-, lämmitys- ja jäähdytyslaitteistosta tai muusta laitteistosta sekä niihin liitetystä laitteesta aiheutuva vesivuoto näkyville. Jos kyseisiin laitteistoihin tai laitteisiin liittyy vesivuodon mahdollisuus, on niiden oltava tarkastettavissa, korjattavissa ja uusittavissa. Rakennuksen korjaus- ja muutostyöhön ja käyttötarkoituksen muutokseen sovelletaan 4 §:n säännöksiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Vesi ei saa jäätyä laitteistojen putkistoissa, kanavissa ja laitteissa. Vettä ei saa tiivistyä haittaa aiheuttaen laitteistojen putkien, kanavien ja laitteiden pinnoille tai tiivistyvä vesi on oltava johdettavissa pois haittaa aiheuttamatta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Rakennustuotteiden olennaiset tekniset vaatimukset</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Rakenteissa käytettävien rakennustuotteiden ominaisuuksien on vastattava suunnitelmissa esitettyjä vaatimuksia ja rakennustuotteiden on oltava rakennuspaikan olosuhteisiin soveltuvia. Rakennustuotteen on oltava käyttötarkoituksensa mukaisessa kunnossa sitä asennettaessa. Rakennustuotteen on kestettävä asentamisen sekä asennus- ja käyttöolosuhteiden aiheuttamat rasitukset koko rakenteen käyttöiän tai suunnitellun huolto- ja korjausvälin ajan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Rakennushankkeen kosteudenhallinta</heading>
+                    <section eId="chp_3__sec_12">
+                        <num>12 § </num>
+                        <heading eId="chp_3__sec_12__heading">Rakennushankkeen kosteudenhallintaselvityksen laatiminen ja sisältö</heading>
+                        <subsection eId="chp_3__sec_12__subsec_1">
+                            <content>
+                                <p>Rakennushankkeeseen ryhtyvän on huolehdittava rakennushankkeen kosteudenhallintaselvityksen laatimisesta. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_12__subsec_2">
+                            <content>
+                                <p>Rakennushankkeen kosteudenhallintaselvitykseen on sisällyttävä hankkeen yleistiedot, vaatimukset kosteudenhallinnalle hankkeen eri vaiheissa, toimenpiteet ja menettelyt kosteudenhallinnan vaatimusten varmentamiseen sekä kosteudenhallinnan henkilöresurssit. Rakennushankkeen kosteudenhallintaselvitykseen on sisällyttävä myös tieto hankkeen kosteudenhallinnan valvonnasta vastaavasta henkilöstä. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_13">
+                        <num>13 §</num>
+                        <heading eId="chp_3__sec_13__heading">Työmaan kosteudenhallintasuunnitelman laatiminen ja sisältö</heading>
+                        <subsection eId="chp_3__sec_13__subsec_1">
+                            <content>
+                                <p>Vastaavan työnjohtajan on huolehdittava työmaan kosteudenhallintasuunnitelman laatimisesta rakennushankkeen kosteudenhallintaselvitykseen pohjautuen. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_13__subsec_2">
+                            <content>
+                                <p>
+                                    Työmaan kosteudenhallintasuunnitelman sisältöön sovelletaan rakentamisen suunnitelmista ja selvityksistä annetun ympäristöministeriön asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/216#sec_15">(216/2015) 15 §:ää</ref>. Sen lisäksi työmaan kosteudenhallintasuunnitelmaan on sisällyttävä tiedot rakennustyömaan kosteudenhallinnasta vastaavista rakennusvaiheen vastuuhenkilöistä. 
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_14">
+                        <num>14 §</num>
+                        <heading eId="chp_3__sec_14__heading">Rakennustuotteiden ja -osien suojaus</heading>
+                        <subsection eId="chp_3__sec_14__subsec_1">
+                            <content>
+                                <p>Rakennusvaiheen vastuuhenkilön on huolehdittava rakennustuotteiden ja keskeneräisten rakennusosien suojaamisesta kastumiselta ja epäpuhtauksilta työmaavarastoinnin ja rakentamisen aikana.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_3__sec_15__heading">Rakenteiden kuivuminen</heading>
+                        <subsection eId="chp_3__sec_15__subsec_1">
+                            <content>
+                                <p>Rakennusvaiheen vastuuhenkilön on huolehdittava siitä, että rakenteissa olevan kosteuden ja rakennuskosteuden kuivumisaste mahdollistaa rakenteiden peittämisen kuivumista hidastavalla ainekerroksella, pinnoitteella tai rakenteella vaurioita aiheuttamatta. Rakennusvaiheen vastuuhenkilön on huolehdittava kosteusmittauksin rakenteiden asianmukaisesta kosteuspitoisuudesta seuraavaan työvaiheeseen siirtymistä varten. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Rakennuspohjan kuivatus</heading>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_4__sec_16__heading">Hulevesien poisjohtaminen</heading>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>Rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti suunniteltava maanpinnan kuivatus ja hulevesien hallinta siten, että hulevedet johdetaan pois rakennuksen vierestä hulevesijärjestelmän avulla. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_17">
+                        <num>17 § </num>
+                        <heading eId="chp_4__sec_17__heading">Rakennuspohjan salaojitus</heading>
+                        <subsection eId="chp_4__sec_17__subsec_1">
+                            <content>
+                                <p>Rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti suunniteltava rakennuspohjan salaojitus veden kapillaarivirtauksen katkaisemiseksi ja pohjavedenpinnan pitämiseksi riittävällä etäisyydellä rakennuksen alapohjasta sekä perustusten kuivatusvesien johtamiseksi pois perustusten vierestä ja rakennuksen alta. Rakennuspohja voidaan jättää salaojittamatta, jos erityissuunnittelija on varmistunut perustamis- ja pohjaolosuhdeselvityksen perusteella, että perusmaan vedenläpäisykyky ja pohjaveden korkeus eivät ole omiaan aiheuttamaan haittaa rakennuksen kosteustekniselle toimivuudelle. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Rakennuksen alapohja ja maanvastaiset seinärakenteet</heading>
+                    <section eId="chp_5__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_5__sec_18__heading">Maanvastainen alapohja</heading>
+                        <subsection eId="chp_5__sec_18__subsec_1">
+                            <content>
+                                <p>Maanvastaisen alapohjan lattian yläpinnan on oltava vähintään 0,3 metriä rakennuksen ulkopuolella olevan maanpinnan yläpuolella lukuun ottamatta osittain tai kokonaan maanpinnan alapuolella olevien tilojen lattioita.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_18__subsec_2">
+                            <content>
+                                <p>Jos lattian yläpinta on erityisestä syystä viereiseen maanpintaan verrattuna alempana kuin 0,3 metriä maanpinnan yläpuolella, rakennussuunnittelijan ja erityissuunnittelijan on tehtäviensä mukaisesti kiinnitettävä erityistä huomiota rakenteen kosteustekniseen toimivuuteen. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_5__sec_19__heading">Ryömintätilainen alapohja</heading>
+                        <subsection eId="chp_5__sec_19__subsec_1">
+                            <content>
+                                <p>Alapohjan alapuoliseen ryömintätilaan ei saa kerääntyä vettä. Ryömintätilan on tuuletuttava. Ryömintätilan kosteus ei saa aiheuttaa haittaa rakenteiden toiminnalle ja kestävyydelle.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_5__sec_20__heading">Ryömintätilan korkeus ja kulkuyhteys</heading>
+                        <subsection eId="chp_5__sec_20__subsec_1">
+                            <content>
+                                <p>Uuden rakennuksen ryömintätilan korkeuden on oltava keskimäärin vähintään 0,8 metriä. Ryömintätilaan on oltava pääsy sen tarkastamista ja siellä sijaitsevien laitteiden ja järjestelmien huoltamista varten.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_21">
+                        <num>21 §</num>
+                        <heading eId="chp_5__sec_21__heading">Maanvastaiset seinärakenteet</heading>
+                        <subsection eId="chp_5__sec_21__subsec_1">
+                            <content>
+                                <p>Maanvastaisen ulkoseinän rakenteen on estettävä ympäröivän maan kosteuden sekä hulevesien haitallinen tunkeutuminen seinärakenteeseen vedeneristyksellä tai vedenpaineen eristyksellä taikka rakenteellisesti hallitulla vedenpoistolla, joka mahdollistaa kellarin seinän kuivumisen ulospäin. Vedeneristyksen tai vedenpaineen eristyksen on oltava maanvastaisen ulkoseinärakenteen ulkopinnassa tai ulkopuolisen, maata vasten olevan lämmöneristyksen sisäpuolella. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_5__sec_22__heading">Perusmuurista ja alapohjasta siirtyvä kosteus</heading>
+                        <subsection eId="chp_5__sec_22__subsec_1">
+                            <content>
+                                <p>Kosteus ei saa siirtyä haitallisesti perusmuurista ja alapohjan betonilaatasta alasidepuuhun eikä yläpuolisiin seinä- ja lattiarakenteisiin. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_23">
+                        <num>23 §</num>
+                        <heading eId="chp_5__sec_23__heading">Vedenpaineen alaiset rakenteet</heading>
+                        <subsection eId="chp_5__sec_23__subsec_1">
+                            <content>
+                                <p>Vedenpaineen alaisten rakenteiden on kestettävä jatkuvan vedenpaineen vaikutus rakenteen suunnitellun käyttöiän ajan. Tällaisissa rakenteissa on oltava vedenpaineeneristys, joka estää ulkopuolisen veden haitallisen tunkeutumisen rakenteeseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku</num>
+                    <heading eId="chp_6__heading">Yläpohja ja ulkoilman vastaiset seinä- ja kattorakenteet</heading>
+                    <section eId="chp_6__sec_24">
+                        <num>24 § </num>
+                        <heading eId="chp_6__sec_24__heading">Ulkoseinän rakenteet</heading>
+                        <subsection eId="chp_6__sec_24__subsec_1">
+                            <content>
+                                <p>Ulkoseinän ja sen eri kerrosten on muodostettava kokonaisuus, joka estää veden haitallisen kulkeutumisen rakenteiden sisään. Ulkoseinän ja sen eri kerrosten sekä ulkoseinään liittyvien rakenteiden ja ulkoseinän liitosten vesihöyrynvastuksen ja ilmatiiviyden on oltava sellainen, ettei seinän kosteuspitoisuus sisäilman vesihöyryn diffuusion tai konvektion vuoksi muodostu rakenteen kosteusteknisen toimivuuden kannalta haitalliseksi. Jos rakenteessa on käytetty ilmansulkua tai höyrynsulkua, on saumojen, reunojen ja läpivientikohtien oltava tiiviitä. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_25">
+                        <num>25 § </num>
+                        <heading eId="chp_6__sec_25__heading">Ulkoverhous</heading>
+                        <subsection eId="chp_6__sec_25__subsec_1">
+                            <content>
+                                <p>Seinärakenteen ulkoverhouksen taakse ei saa joutua vettä tai ulkoverhouksen taakse tunkeutuneen veden ja kosteuden on päästävä poistumaan rakenteita vahingoittamatta. Ulkoverhouksen taustan on oltava tuulettuva, ellei kosteus pääse muutoin poistumaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_26">
+                        <num>26 §</num>
+                        <heading eId="chp_6__sec_26__heading">Veden poisjohtaminen vesikatolta </heading>
+                        <subsection eId="chp_6__sec_26__subsec_1">
+                            <content>
+                                <p>Veden on poistuttava vesikatolta rakennusta vahingoittamatta. Vesikatolla on rakenteineen ja liitoksineen oltava katteelle sopiva kaltevuus ja tiiviys veden poisjohtamiseksi. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_6__sec_27__heading">Yläpohjan rakenteet </heading>
+                        <subsection eId="chp_6__sec_27__subsec_1">
+                            <content>
+                                <p>Yläpohjan kerrosten ja katon tuuletuksen on estettävä vesihöyryn diffuusiosta tai ilmavirtauksista johtuva, haittaa aiheuttava kosteuden kertyminen yläpohjarakenteeseen. Jos rakenteessa on käytetty ilmansulkua tai höyrynsulkua, on saumojen, reunojen ja läpivientikohtien oltava tiiviitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7">
+                    <num>7 luku</num>
+                    <heading eId="chp_7__heading">Märkätila </heading>
+                    <section eId="chp_7__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_7__sec_28__heading">Märkätilan vedeneristys ja rakenteet </heading>
+                        <subsection eId="chp_7__sec_28__subsec_1">
+                            <content>
+                                <p>Vesi ei saa valua tai siirtyä kapillaarivirtauksena märkätilasta ympäröiviin rakenteisiin ja huonetiloihin. Valuvalle vedelle, toistuvalle roiskevedelle tai pintaan tiivistyvälle vedelle altistuvien pintojen takana olevan rakenteen on oltava vedeneristetty. Märkätilan lattiapäällysteen ja seinäpinnoitteen on toimittava vedeneristyksenä tai lattiassa päällysteen alla ja seinässä pinnoitteen takana on oltava erillinen vedeneristys. Vedeneristystä ei tarvita erillisen WC-tilan ja löylyhuoneen seinässä pinnoitteen takana. Märkätilan kattopinnoitteen on kestettävä tilan käytöstä johtuen roiskevesiä, ajoittaista korkeaa ilman suhteellista kosteutta ja tilapäisesti esiintyvää kosteuden tiivistymistä kattopinnoille. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_28__subsec_2">
+                            <content>
+                                <p>Märkätilan vedeneristyksen on muodostettava kokonaisuus, joka on tiivis kaikilta vedeneristetyiltä pinnoiltaan sekä niiden saumoista, läpivienneistä ja liittymistä. Märkätilojen vedeneristyksenä toimivan lattiapäällysteen tai lattiapäällysteen alla olevan vedeneristyksen on liityttävä vedenpitävästi seinän vedeneristykseen. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_28__subsec_3">
+                            <content>
+                                <p>Märkätilan rakenteiden on oltava niin jäykkiä, että lämpö- ja kosteusliikkeet eivät vaurioita märkätilan vedeneristystä tai pintarakenteita. Jos märkätilan rakenteissa ei erityisestä syystä käytetä vedeneristystä, on rakennussuunnittelijan ja erityissuunnittelijan tehtäviensä mukaisesti osoitettava suunnitelmissa, että vedeneristyksen puuttuminen ei vaaranna maankäyttö- ja rakennuslain 117 c §:n mukaisten olennaisten teknisten vaatimusten täyttymistä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_29">
+                        <num>29 §</num>
+                        <heading eId="chp_7__sec_29__heading">Märkätilan lattian kaltevuus ja läpiviennit </heading>
+                        <subsection eId="chp_7__sec_29__subsec_1">
+                            <content>
+                                <p>Märkätilan lattian kaltevuuden on mahdollistettava veden valuminen lattiakaivoon. Vedeneristyksen ja lattiakaivon liitoksen on oltava tiivis.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_30" finlex:entryIntoForce="true" finlex:vsId="782/2017">
+                        <num>30 §</num>
+                        <heading eId="chp_7__sec_30__heading">Voimaantulo</heading>
+                        <subsection eId="chp_7__sec_30__subsec_1">
+                            <content>
+                                <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2018.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_30__subsec_2">
+                            <content>
+                                <p>Tämän asetuksen voimaan tullessa vireillä olevaan hankkeeseen sovelletaan tämän asetuksen voimaan tullessa voimassa olleita säännöksiä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2015/1535/EU (32015L1535); EUVL L 241, 17.9.2015, s. 1</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

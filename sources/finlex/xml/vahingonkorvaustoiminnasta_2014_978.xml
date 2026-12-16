@@ -1,0 +1,272 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/978/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/978"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/978/ajantasa"/>
+                    <FRBRdate date="2014-11-28" name="dateIssued"/>
+                    <FRBRdate date="2014-12-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="978"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/978/fin@20261188/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/978/fin@20261188"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/978/ajantasa/2024-07-05/fin"/>
+                    <FRBRdate date="2014-11-28" name="dateIssued"/>
+                    <FRBRdate date="2026-12-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240490"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/978/fin@20261188/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/978/fin@20261188.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/978/ajantasa/2024-07-05/fin/xml"/>
+                    <FRBRdate date="2026-12-15" name="dateProduced"/>
+                    <FRBRdate date="2014-12-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2015-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderAmendmentsOfThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2024/519">519/2024</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderAmendmentsOfThisAct>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/127">127/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-04-01">1.4.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/490">490/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-09-01">1.9.2024</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 mom.</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/1188">1188/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2027-01-01">1.1.2027</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 ja 2 §; lis. 4 a ja 4 b §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>978/2014</docNumber>
+                <docTitle>Laki valtion vahingonkorvaustoiminnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <block eId="alert_1" finlex:outline="Alert" name="alert">
+                Säädösteksti on ajantasaistettu
+muutossäädökseen 
+                <ref href="/akn/fi/act/statute/2024/490">490/2024</ref>
+                 asti. Säädös on juuri
+muuttunut, ja muutokset päivittyvät tekstiin viiveellä.
+            </block>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1v20240490" finlex:originalVersion="@20240490" finlex:originalVersionLabel="5.7.2024/490">
+                        <content>
+                            <p>Tätä lakia sovelletaan valtioon kohdistuvan vahingonkorvausvaatimuksen käsittelyyn, jos vaatimus perustuu valtion viranomaisen virheeseen tai laiminlyöntiin taikka toimintaan, josta valtio vastaa tahallisuudesta tai huolimattomuudesta riippumatta. Tätä lakia sovelletaan myös kolmannen osapuolen esittämään korvausvaatimukseen, jonka Suomen valtio on sitoutunut käsittelemään Suomea sitovan joukkojen tai kansainvälisen sotilasesikunnan asemaa koskevan sopimuksen tai puolustusyhteistyöstä Suomen tasavallan hallituksen ja Amerikan yhdysvaltojen hallituksen välillä tehdyn sopimuksen perusteella. Kun kyse on Euroopan ihmisoikeustuomioistuimen tuomioon tai ihmisoikeuksien ja perusvapauksien suojaamiseksi tehdyn yleissopimuksen (SopS 19/1990) 39 artiklan mukaiseen sovintoratkaisuun perustuvasta korvauksesta taikka muun kansainvälisen lainkäyttö- tai tutkintaelimen tuomioon tai päätökseen perustuvasta korvauksesta, lakia sovelletaan kuitenkin vain korvauksen maksamiseen valtion varoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Tätä lakia ei sovelleta oikeuskanslerinvirastoon eikä eduskunnan oikeusasiamiehen kansliaan kohdistuviin vahingonkorvausvaatimuksiin eikä sellaisen esine- tai varallisuusvahinkoon perustuvan korvausvaatimuksen käsittelyyn, joka koskee:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1v20240127" finlex:originalVersion="@20240127" finlex:originalVersionLabel="22.3.2024/127">
+                            <num>1)</num>
+                            <content>
+                                <p>Puolustusvoimien toiminnassa kiinteistölle aiheutunutta vahinkoa tai sotilaallisesta kriisinhallinnasta taikka Puolustusvoimien ulkomailla tapahtuvasta kansainvälisestä yhteistoiminnasta, harjoitustoiminnasta tai muusta kansainvälisestä toiminnasta johtuvaa vahinkoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>poliisin ja rajavartiolaitoksen toiminnassa aiheutunutta vahinkoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ulosotossa aiheutunutta vahinkoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>maanmittaustoimituksessa aiheutunutta vahinkoa tai maanmittauslaitoksen ylläpitämien rekistereiden virheestä tai puutteellisuudesta aiheutunutta vahinkoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>verotukseen perustuvaa vahinkoa taikka Tullin kantamien tullien, verojen ja maksujen määräämisessä aiheutunutta vahinkoa; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>liikenneväylien ylläpitämisestä johtuvaa vahinkoa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Tätä lakia ei sovelleta myöskään sopimukseen, valtion palvelussuhteeseen taikka julkisista hankinnoista annettuun lakiin 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/348">(348/2007)</ref>
+                                 perustuvan vahingonkorvausvaatimuksen käsittelyyn.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Toimivaltainen viranomainen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämän lain soveltamisalaan kuuluvassa vahingonkorvaustoiminnassa toimivaltainen viranomainen on Valtiokonttori.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kuuleminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Valtiokonttorin tulee ennen vahingonkorvausasian ratkaisua varata sille viranomaiselle, jonka toimialalla vahinko on aiheutettu, tilaisuus tulla kuulluksi, jollei kuuleminen ole ilmeisen tarpeetonta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Korvausvaatimuksen ratkaisu ja valituskielto</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valtiokonttorin on annettava valtion varoista maksettavasta vahingonkorvauksesta kirjallinen ratkaisu. Maksettavasta vahingonkorvauksesta voidaan sopia vahinkoa kärsineen kanssa. Euroopan ihmisoikeustuomioistuimen tuomioon tai ihmisoikeuksien ja perusvapauksien suojaamiseksi tehdyn yleissopimuksen 39 artiklan mukaiseen sovintoratkaisuun taikka muun kansainvälisen lainkäyttö- tai tutkintaelimen tuomioon tai päätökseen perustuvasta korvauksesta ei kuitenkaan voida sopia vahinkoa kärsineen kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Valtiokonttorin ratkaisuun ei saa hakea muutosta valittamalla. Ratkaisuun tyytymätön voi nostaa kanteen valtiota vastaan käräjäoikeudessa riita-asioista säädetyssä järjestyksessä. Valtiokonttorin tulee ilmoittaa tästä mahdollisuudesta hakijalle korvausratkaisun antamisen yhteydessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Hallintolain soveltaminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>
+                                Vahingonkorvausasioiden käsittelyyn Valtiokonttorissa sovelletaan hallintolakia 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434">(434/2003)</ref>
+                                 siltä osin kuin tässä laissa ei toisin säädetä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="978/2014">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2015.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Ennen tämän lain voimaantuloa valtion viranomaiselle esitettyyn vahingonkorvausvaatimukseen sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/159">HE 159/2014</ref>
+                        </p>
+                        <p>VaVM 17/2014</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+145/2014">EV 145/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240127" name="entryIntoForce">
+                    <heading>22.3.2024/127:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2024.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2023/90">HE 90/2023</ref>, UaVM 2/2024, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PuVL+1/2024">PuVL 1/2024</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/PeVL+2/2024">PeVL 2/2024</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/LaVL+2/2024">LaVL 2/2024</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+10/2024">EV 10/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20240490" name="entryIntoForce">
+                    <heading>5.7.2024/490:</heading>
+                    <content>
+                        <p>Tämän lain voimaantulosta säädetään valtioneuvoston asetuksella.</p>
+                        <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            L 
+                            <ref href="/akn/fi/act/statute/2024/490">490/2024</ref>
+                             tuli voimaan A:n 
+                            <ref href="/akn/fi/act/statute-consolidated/2024/519">519/2024</ref>
+                             mukaisesti 1.9.2024.
+                        </block>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2024/58">HE 58/2024</ref>, UaVM 5/2024, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+67/2024">EV 67/2024</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

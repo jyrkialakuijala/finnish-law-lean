@@ -1,0 +1,888 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/107/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/107"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/107/ajantasa"/>
+                    <FRBRdate date="2026-01-30" name="dateIssued"/>
+                    <FRBRdate date="2026-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="107"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/107/fin@20260321/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/107/fin@20260321"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/107/ajantasa/2026-04-24/fin"/>
+                    <FRBRdate date="2026-01-30" name="dateIssued"/>
+                    <FRBRdate date="2026-04-24" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260321"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/107/fin@20260321/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/107/fin@20260321.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/107/ajantasa/2026-04-24/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2026-02-03" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2026</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-04-01"/>
+                </finlex:inForce>
+                <finlex:commonName>Huoltovarmuuslaki</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/321">321/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-05-01">1.5.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 ja 16 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/1390">1390/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>107/2026</docNumber>
+                <docTitle>Laki huoltovarmuuden turvaamisesta ja Huoltovarmuuskeskuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yhteistyö huoltovarmuusasioissa</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1__heading">Huoltovarmuuden turvaaminen</heading>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Tässä laissa säädetään huoltovarmuuden turvaamisesta. Huoltovarmuudella tarkoitetaan väestön toimeentulon ja suojaamisen, maan talouselämän, maanpuolustuksen sekä turvallisuuden kannalta välttämättömien taloudellisten toimintojen, välttämättömien tavaroiden, materiaalien ja palveluiden tuotannon ja saatavuuden sekä kriittisen infrastruktuurin turvaamista normaaliolojen vakavien häiriötilanteiden ja poikkeusolojen varalta ja niiden aikana. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_2">
+                            <content>
+                                <p>Valtioneuvosto asettaa päätöksellään huoltovarmuudelle yleiset tavoitteet, joissa määritellään varautumisen taso huoltovarmuuden turvaamiseksi. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_1__subsec_3">
+                            <content>
+                                <p>Jokainen ministeriö vastaa huoltovarmuudesta omalla toimialallaan. Huoltovarmuuden kehittämisen yhteensovittaminen kuuluu työ- ja elinkeinoministeriölle. Huoltovarmuuskeskus, sektorit, poolit ja toimikunnat osallistuvat huoltovarmuuden turvaamiseen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Huoltovarmuusneuvosto</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <content>
+                                <p>Viranomaisten, elinkeinoelämän ja järjestöjen yhteistyöelimenä huoltovarmuusasioissa toimii Huoltovarmuusneuvosto. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>Valtioneuvosto asettaa työ- ja elinkeinoministeriön esityksestä Huoltovarmuusneuvoston enintään kolmen vuoden toimikaudeksi. Huoltovarmuusneuvostossa tulee olla edustus viranomaisista sekä huoltovarmuuden kannalta kriittisistä yrityksistä sekä järjestöistä. Puheenjohtaja ja vähintään puolet muista jäsenistä edustavat elinkeinoelämän yrityksiä. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_3">
+                            <intro eId="chp_1__sec_2__subsec_3__intro">
+                                <p>Huoltovarmuusneuvoston tehtävänä on:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>edistää viranomaisten, elinkeinoelämän ja järjestöjen yhteistyötä huoltovarmuusasioissa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>analysoida huoltovarmuuden uhkia ja edistää alan tutkimusta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>antaa lausuntoja huoltovarmuuteen liittyvästä yhteistyöstä ja muista huoltovarmuuden turvaamisen edistämiseen liittyvistä asioista sekä tehdä aloitteita huoltovarmuuden kehittämiseksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_3__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>arvioida sektori-, pooli- ja toimikuntatoiminnan kattavuutta ja tarkoituksenmukaisuutta sekä toiminnan tuloksellisuutta ja ehdottaa sektori-, pooli- ja toimikuntatoiminnan vuosittaisia painopisteitä. </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_4">
+                            <content>
+                                <p>Huoltovarmuusneuvoston jäsen ei saa paljastaa Huoltovarmuusneuvoston jäsenenä tietoon saamansa asiakirjan salassa pidettävää sisältöä tai tietoa, joka asiakirjaan merkittynä olisi salassa pidettävä, eikä muutakaan tietoonsa saamaa seikkaa, josta lailla on säädetty vaitiolovelvollisuus. Vaitiolovelvollisuuden piiriin kuuluvaa tietoa ei saa paljastaa senkään jälkeen, kun Huoltovarmuusneuvoston jäsenyys on päättynyt.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_5">
+                            <content>
+                                <p>Huoltovarmuusneuvostosta ja sen tehtävistä voidaan säätää tarkemmin valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 § </num>
+                        <heading eId="chp_1__sec_3__heading">Sektorit, poolit ja toimikunnat</heading>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <content>
+                                <p>Viranomaisten, elinkeinoelämän ja järjestöjen huoltovarmuusyhteistyötä varten on huoltovarmuuden kannalta kriittisiä toimialoja edustavia sektoreita, joihin kuuluu pooleja ja toimikuntia. Poolien ja toimikuntien toiminnasta sovitaan Huoltovarmuuskeskuksen sekä yritysten, järjestöjen tai viranomaisten välisillä sopimuksilla. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>Sektorien, poolien ja toimikuntien tehtävänä on edistää viranomaisten, elinkeinoelämän ja järjestöjen välistä yhteistyötä huoltovarmuusasioissa. Sektorit seuraavat ja arvioivat huoltovarmuuden ja varautumisen tilaa toimialallaan valtioneuvoston asettamien huoltovarmuuden yleisten tavoitteiden perusteella. Poolit ja toimikunnat edistävät huoltovarmuutta, varautumista ja jatkuvuudenhallintaa oman toimialansa viranomaisten, elinkeinoelämän ja järjestöjen verkostossa valtakunnallisella ja alueellisella tasolla työ- ja elinkeinoministeriön ja Huoltovarmuuskeskuksen tulossopimuksessa sovittujen painopisteiden mukaisesti. Poolit ja toimikunnat tukevat Huoltovarmuuskeskusta 5 §:n 1 momentin 2 kohdassa tarkoitetun huoltovarmuuden tilannekuvan tuottamisessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_3">
+                            <content>
+                                <p>Huoltovarmuuskeskus nimittää sektoreiden, poolien ja toimikuntien toimielinten jäseniksi viranomaisten, huoltovarmuuden kannalta kriittisten yritysten sekä järjestöjen edustajia.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Huoltovarmuuskeskusta koskevat yleiset säännökset</heading>
+                    <section eId="chp_2__sec_4">
+                        <num>4 § </num>
+                        <heading eId="chp_2__sec_4__heading">Huoltovarmuuskeskuksen asema ja toimiala</heading>
+                        <subsection eId="chp_2__sec_4__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskus on työ- ja elinkeinoministeriön hallinnonalaan kuuluva valtion virasto.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_4__subsec_2">
+                            <content>
+                                <p>Huoltovarmuuskeskus tukee viranomaisia, elinkeinoelämää ja järjestöjä huoltovarmuuden ylläpidossa ja kehittämisessä sekä suunnittelee ja toteuttaa huoltovarmuutta turvaavia varautumistoimenpiteitä normaaliolojen vakavien häiriötilanteiden ja poikkeusolojen varalta ja niiden aikana.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_5">
+                        <num>5 § </num>
+                        <heading eId="chp_2__sec_5__heading">Huoltovarmuuskeskuksen tehtävät</heading>
+                        <subsection eId="chp_2__sec_5__subsec_1">
+                            <intro eId="chp_2__sec_5__subsec_1__intro">
+                                <p>Huoltovarmuuskeskuksen tehtävänä on:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kehittää ja tukea viranomaisten, elinkeinoelämän ja järjestöjen yhteistoimintaa huoltovarmuusasioissa sekä edistää näiden valmiutta toimia normaaliolojen vakavissa häiriötilanteissa ja poikkeusoloissa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>huolehtia huoltovarmuuden ennakointi- ja analyysityöstä sekä ylläpitää säännöllistä tilannekuvaa huoltovarmuuden kannalta kriittisten toimialojen huoltovarmuustilanteesta ja jakaa tilannekuvaa valtioneuvostolle, muille viranomaisille, Huoltovarmuusneuvostolle ja sektoreille, pooleille ja toimikunnille; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>edistää yhteistyössä muiden viranomaisten ja elinkeinoelämän kanssa huoltovarmuuden kannalta välttämättömän kriittisen infrastruktuurin toimivuuden turvaamista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>edistää huoltovarmuuden kannalta välttämättömien tavaroiden, materiaalien ja palveluiden saatavuuden turvaamista normaaliolojen vakavissa häiriötilanteissa ja poikkeusoloissa sekä edistää sotilaallista maanpuolustusta tukevan tuotannon turvaamista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>ylläpitää valtion varmuusvarastoissa materiaaleja, jotka ovat välttämättömiä huoltovarmuuden turvaamiseksi ja Suomea sitovien kansainvälisten sopimusvelvoitteiden täyttämiseksi sekä toteuttaa varmuusvarastointiin liittyvä suunnittelu, varastojen hallinnointi, kauppatoimet, hallinto ja valvonta; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>hoitaa turva- ja velvoitevarastointia koskevassa lainsäädännössä Huoltovarmuuskeskukselle säädetyt tehtävät;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_7">
+                                <num>7)</num>
+                                <content>
+                                    <p>hoitaa kansalliselle toimivaltaiselle viranomaiselle kuuluvat tehtävät, joista säädetään toimista kaasun toimitusvarmuuden turvaamiseksi ja asetuksen (EU) N:o 994/2010 kumoamisesta annetussa Euroopan parlamentin ja neuvoston asetuksessa (EU) 2017/1938;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_8">
+                                <num>8)</num>
+                                <content>
+                                    <p>hoitaa keskusyhteystoimistolle kuuluvat tehtävät, joista säädetään sisämarkkinoiden hätätilaa ja sisämarkkinoiden häiriönsietokykyä koskevan toimenpidekehyksen perustamisesta ja neuvoston asetuksen (EY) N:o 2679/98 muuttamisesta annetussa Euroopan parlamentin ja neuvoston asetuksessa (EU) 2024/2747;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_9">
+                                <num>9)</num>
+                                <content>
+                                    <p>hoitaa tehtävät, joista säädetään puitteiden vahvistamisesta kriittisten raaka-aineiden turvatun ja kestävän tarjonnan varmistamiseksi ja asetusten (EU) N:o 168/2013, (EU) 2018/858, (EU) 2018/1724 ja (EU) 2019/1020 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) 2024/1252 21 artiklan 2 kohdan a ja c alakohdassa ja 3 kohdassa ja 24 artiklan 1 kohdassa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_10">
+                                <num>10)</num>
+                                <content>
+                                    <p>toteuttaa Euroopan unionin varautumistoimintaan liittyvät Huoltovarmuuskeskukselle annetut tehtävät; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_11">
+                                <num>11)</num>
+                                <content>
+                                    <p>
+                                        tukea pelastuslain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2011/379#sec_38">(379/2011) 38 §:ssä</ref>
+                                         säädettyjen tehtävien edellyttämässä materiaaliavun hankinnassa, kuljetuksessa ja varastoinnissa sekä järjestää tarvittaessa yhteistoiminnassa ministeriöiden kanssa kansainvälisen materiaaliavun lähettämiseen ja vastaanottamiseen liittyvät logistiikkatehtävät, jollei muualla lainsäädännössä toisin säädetä; 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_12">
+                                <num>12)</num>
+                                <content>
+                                    <p>toteuttaa Huoltovarmuuskeskuksen ulkomaisten toimijoiden kanssa tekemien kahden- tai monenkeskisten sopimusten edellyttämät tehtävät Huoltovarmuuskeskuksen toimialalla; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_13">
+                                <num>13)</num>
+                                <content>
+                                    <p>hoitaa muualla lainsäädännössä Huoltovarmuuskeskukselle säädetyt tehtävät; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_5__subsec_1__para_14">
+                                <num>14)</num>
+                                <content>
+                                    <p>hoitaa työ- ja elinkeinoministeriön määräämät tehtävät.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5__subsec_2">
+                            <content>
+                                <p>Huoltovarmuuskeskuksen tehtävistä voidaan antaa tarkempia säännöksiä valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Huoltovarmuuskeskuksen johtaminen ja päätöksenteko </heading>
+                    <section eId="chp_3__sec_6">
+                        <num>6 § </num>
+                        <heading eId="chp_3__sec_6__heading">Johtaminen ja ratkaisuvalta</heading>
+                        <subsection eId="chp_3__sec_6__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskusta johtaa pääjohtaja, jonka nimittää valtioneuvosto. Pääjohtaja vastaa viraston toiminnan kehittämisestä ja tuloksellisuudesta sekä tavoitteiden saavuttamisesta. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_6__subsec_2">
+                            <content>
+                                <p>Pääjohtaja nimittää Huoltovarmuuskeskuksen virkamiehet ja ratkaisee Huoltovarmuuskeskuksessa ratkaistavat asiat, jollei niitä ole säädetty tai työjärjestyksessä määrätty muun virkamiehen ratkaistaviksi. Pääjohtaja voi myös ottaa yksittäistapauksessa ratkaistavakseen asian, joka muutoin olisi hänen alaisensa ratkaistava.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_6__subsec_3">
+                            <content>
+                                <p>Pääjohtajan tukena toimii johtoryhmä. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_6__subsec_4">
+                            <content>
+                                <p>Tarkempia säännöksiä johtamisesta ja ratkaisuvallasta voidaan antaa valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_7">
+                        <num>7 § </num>
+                        <heading eId="chp_3__sec_7__heading">Työjärjestys</heading>
+                        <subsection eId="chp_3__sec_7__subsec_1">
+                            <content>
+                                <p>Pääjohtaja vahvistaa viraston työjärjestyksen. Siinä annetaan tarkemmat määräykset viraston organisaatiosta, asioiden valmistelusta ja ratkaisemisesta sekä hallinnon, toimintojen ja työskentelyn järjestämisestä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Huoltovarmuuskeskuksen ohjaus </heading>
+                    <section eId="chp_4__sec_8">
+                        <num>8 § </num>
+                        <heading eId="chp_4__sec_8__heading">Huoltovarmuuskeskuksen ohjaus </heading>
+                        <subsection eId="chp_4__sec_8__subsec_1">
+                            <content>
+                                <p>Työ- ja elinkeinoministeriö vastaa Huoltovarmuuskeskuksen ohjauksesta ja valvonnasta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_8__subsec_2">
+                            <content>
+                                <p>Liikenne- ja viestintäministeriö, maa- ja metsätalousministeriö, opetus- ja kulttuuriministeriö, oikeusministeriö, puolustusministeriö, sisäministeriö, sosiaali- ja terveysministeriö, ulkoministeriö, valtiovarainministeriö, valtioneuvoston kanslia sekä ympäristöministeriö osallistuvat Huoltovarmuuskeskuksen ohjaukseen oman toimialansa osalta yhteistoiminnassa työ- ja elinkeinoministeriön kanssa. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_8__subsec_3">
+                            <content>
+                                <p>Huoltovarmuuskeskuksen ohjauksesta voidaan säätää tarkemmin valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_9">
+                        <num>9 § </num>
+                        <heading eId="chp_4__sec_9__heading">Huoltovarmuuskeskuksen ohjausryhmä</heading>
+                        <subsection eId="chp_4__sec_9__subsec_1">
+                            <content>
+                                <p>Työ- ja elinkeinoministeriö asettaa Huoltovarmuuskeskuksen ohjauksen tueksi enintään neljäksi vuodeksi kerrallaan ohjausryhmän, jossa ovat edustettuina kaikki ministeriöt. Huoltovarmuuskeskuksen pääjohtaja ja Huoltovarmuusneuvoston keskuudestaan enintään kolmeksi vuodeksi kerrallaan nimeämät kaksi elinkeinoelämän edustajaa toimivat ohjausryhmän asiantuntijajäseninä. Ohjausryhmä voi tarvittaessa kuulla muita asiantuntijoita.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_9__subsec_2">
+                            <intro eId="chp_4__sec_9__subsec_2__intro">
+                                <p>Huoltovarmuuskeskuksen ohjausryhmän tehtävänä on:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_9__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>käsitellä Huoltovarmuuskeskuksen tulossopimus ja seurata tulossopimuksessa asetettujen tavoitteiden toteutumista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_9__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>seurata Huoltovarmuuskeskuksen ja huoltovarmuusrahaston toiminnan rahoitusta ja rahoituksen kohdistumista;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_9__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>käsitellä muut Huoltovarmuuskeskuksen ja huoltovarmuusrahaston toiminnan kannalta merkittävät asiat kuin 1 ja 2 kohdassa tarkoitetut asiat.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_9__subsec_3">
+                            <content>
+                                <p>Ohjausryhmässä elinkeinoelämää edustava asiantuntijajäsen ei saa paljastaa ohjausryhmän jäsenenä saamaansa asiakirjan salassa pidettävää sisältöä, tai tietoa, joka asiakirjaan merkittynä olisi salassa pidettävä, eikä muutakaan ohjausryhmän asiantuntijajäsenenä tietoonsa saamaa seikkaa, josta lailla on säädetty vaitiolovelvollisuus. Vaitiolovelvollisuuden piiriin kuuluvaa tietoa ei saa paljastaa senkään jälkeen, kun ohjausryhmän jäsenyys on päättynyt.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_9__subsec_4">
+                            <content>
+                                <p>
+                                    Elinkeinoelämän edustajaan sovelletaan rikosoikeudellista virkavastuuta koskevia säännöksiä hänen suorittaessaan tässä pykälässä tarkoitettuja tehtäviä. Vahingonkorvausvastuusta säädetään vahingonkorvauslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/1974/412">(412/1974)</ref>. 
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_9__subsec_5">
+                            <content>
+                                <p>Huoltovarmuuskeskuksen ohjausryhmästä, sen tehtävistä ja menettelytavoista voidaan säätää tarkemmin valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_5">
+                    <num>5 luku</num>
+                    <heading eId="chp_5__heading">Materiaalinen varautuminen </heading>
+                    <section eId="chp_5__sec_10">
+                        <num>10 § </num>
+                        <heading eId="chp_5__sec_10__heading">Valtion varmuusvarastointi </heading>
+                        <subsection eId="chp_5__sec_10__subsec_1">
+                            <content>
+                                <p>Valtion varmuusvarastoja pidetään väestön toimeentulon ja suojaamisen, elinkeinoelämän toiminnan, maanpuolustusta ja turvallisuutta tukevan tuotannon sekä huoltovarmuutta koskevien Suomen kansainvälisten sopimusvelvoitteiden kannalta välttämättömistä materiaaleista. Huoltovarmuuskeskuksen on varmistettava, että varmuusvarastot ovat käytettävissä ja että niihin on fyysinen pääsy. Huoltovarmuuskeskuksen määräämät henkilöt ovat oikeutettuja suorittamaan tarkastuksia varmuusvarastoijan tiloissa varmuusvaraston valvonnan toteuttamiseksi. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_10__subsec_2">
+                            <content>
+                                <p>Raakaöljyn ja öljytuotteiden varmuusvarastot on sijoitettava siten, että raakaöljyt ja öljytuotteet voidaan laskea liikkeelle ja tosiasiallisesti toimittaa loppukäyttäjille ja markkinoille määräajassa ja olosuhteissa, jotka lieventävät mahdollisesti esiintyviä toimitusongelmia. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_5__sec_11__heading">Valtion varmuusvarastoja koskeva päätöksenteko</heading>
+                        <subsection eId="chp_5__sec_11__subsec_1">
+                            <content>
+                                <p>Valtioneuvoston yleisistunto päättää varmuusvarastojen käyttöönotosta poikkeusoloissa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_5__sec_11__subsec_2">
+                            <content>
+                                <p>Varmuusvarastojen käyttöönotosta muissa kuin 1 momentissa tarkoitetuissa tilanteissa päättää työ- ja elinkeinoministeriö.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_12">
+                        <num>12 § </num>
+                        <heading eId="chp_5__sec_12__heading">Varmuusvarastoitujen lääkkeiden, lääkinnällisten laitteiden, henkilösuojainten ja muiden sosiaali- ja terveydenhuollossa käytettävien tavaroiden käyttöönotto ja jakelu </heading>
+                        <subsection eId="chp_5__sec_12__subsec_1">
+                            <intro eId="chp_5__sec_12__subsec_1__intro">
+                                <p>Sosiaali- ja terveysministeriö päättää 11 §:ssä säädetystä poiketen valtion varmuusvarastoitavien lääkkeiden, lääkinnällisten laitteiden, henkilösuojainten ja muiden sosiaali- ja terveydenhuollossa käytettävien tavaroiden käyttöönotosta ja jakelusta. Valtion varmuusvarastoissa olevia lääkkeitä, lääkinnällisiä laitteita, henkilösuojaimia ja muita sosiaali- ja terveydenhuollossa käytettäviä tavaroita voidaan ottaa käyttöön silloin, kun:</p>
+                            </intro>
+                            <paragraph eId="chp_5__sec_12__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>niiden käyttö on välttämätöntä väestön asianmukaisen hoidon ja huolenpidon tai sairauksien ehkäisyn toteuttamiseksi eikä maassa ole riittäviä kaupallisia varastoja eikä velvoite- tai turvavarastoja käyttöön otettavasta tavarasta; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_12__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        niiden käyttöönotolle on tartuntatautilain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2016/1227#sec_73">(1227/2016) 73 §:n</ref>
+                                         mukaiset perusteet; tai 
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_5__sec_12__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>niitä käytetään kansainvälisen avun antamiseen toiselle valtiolle, Euroopan unionille tai kansainväliselle järjestölle tai yhteistoimintaan toisen valtion, Euroopan unionin tai kansainvälisen järjestön kanssa Suomen alueen ulkopuolella eikä käyttöönotto ole tarpeen 1 tai 2 kohdan nojalla. </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_5__sec_12__subsec_2">
+                            <content>
+                                <p>Sosiaali- ja terveysministeriön käyttöönottoa ja jakelua koskevassa päätöksessä voidaan määrätä 1 momentissa tarkoitettujen tavaroiden jakelusta, käyttökohteista, määristä, vastikkeista ja muista jakeluun liittyvistä seikoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_5__sec_13">
+                        <num>13 § </num>
+                        <heading eId="chp_5__sec_13__heading">Tuotanto- ja suorituskykyvaraukset</heading>
+                        <subsection eId="chp_5__sec_13__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskus voi tehdä tuotantovaraussopimuksia tai suorituskykyvarausten hankintaa koskevia sopimuksia väestön toimeentulon ja suojaamisen, elinkeinoelämän toiminnan sekä maanpuolustusta ja turvallisuutta tukevan tuotannon turvaamiseksi. Tuotantovarauksia ja suorituskykyvarauksia koskevat järjestelyt voidaan ottaa käyttöön vain normaaliolojen vakavissa häiriötilanteissa ja poikkeusoloissa. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_6">
+                    <num>6 luku </num>
+                    <heading eId="chp_6__heading">Huoltovarmuuden rahoittaminen </heading>
+                    <section eId="chp_6__sec_14">
+                        <num>14 § </num>
+                        <heading eId="chp_6__sec_14__heading">Huoltovarmuusrahasto ja huoltovarmuusmaksu </heading>
+                        <subsection eId="chp_6__sec_14__subsec_1">
+                            <content>
+                                <p>
+                                    Huoltovarmuuskeskuksen hoidossa on valtion talousarvion ulkopuolinen huoltovarmuusrahasto, jäljempänä 
+                                    <i>rahasto</i>, johon tuloutetaan nestemäisten polttoaineiden valmisteverosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/1472">(1472/1994)</ref>
+                                     sekä sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1996/1260">(1260/1996)</ref>
+                                     perusteella kannettava huoltovarmuusmaksu.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_14__subsec_2v20260321" finlex:originalVersion="@20260321" finlex:originalVersionLabel="24.4.2026/321">
+                            <content>
+                                <p>Rahastosta maksetaan materiaalisen varautumisen hankinnat ja investoinnit sekä muualla lainsäädännössä rahastosta katettavaksi säädetyt korvaukset. Rahastosta voidaan lisäksi korvata Huoltovarmuuskeskuksen ohjelmatoimintaan liittyviä huoltovarmuustoimenpiteitä sekä muita kuin materiaaliseen varautumiseen liittyviä huoltovarmuuden kannalta välttämättömiä investointeja sekä kriisitoimenpiteisiin liittyviä kustannuksia. Huoltovarmuuskeskus tekee rahaston lukuun materiaaliseen varautumiseen tarvittavat liiketoimintaperusteiset osto- ja myyntitoimet sekä kiinteistöjen, maa-alueiden, rakennusten ja rakennelmien hankintaan, vuokraukseen ja ylläpitoon liittyvät liiketoimet. Rahastoon tuloutetaan edellä mainittuihin toimintoihin kytkeytyvät tulot.</p>
+                            </content>
+                        </subsection>
+                        <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            <content>
+                                <p>2 momenttia sovelletaan 1.4.2026 alkaen.</p>
+                            </content>
+                        </hcontainer>
+                        <subsection eId="chp_6__sec_14__subsec_3">
+                            <content>
+                                <p>Rahaston pääoman muodostavat sekä materiaalisen varautumisen edellyttämä että muu huoltovarmuuden kannalta välttämätön kiinteä ja irtain omaisuus, varmuusvarastoissa olevat tavarat sekä sijoittamattomat varat. Varmuusvarastoitujen tavaroiden luovutuksessa syntynyt voitto tai tappio on otettava huomioon rahaston pääoman muutoksena.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_6__sec_15__heading">Huoltovarmuusrahaston hallinto</heading>
+                        <subsection eId="chp_6__sec_15__subsec_1">
+                            <content>
+                                <p>
+                                    Huoltovarmuuskeskus vastaa rahaston hallinnosta sekä talouden ja toiminnan asianmukaisesta järjestämisestä. Rahaston omistuksessa olevan kiinteän omaisuuden luovuttamiseen sovelletaan, mitä oikeudesta luovuttaa valtion kiinteistövarallisuutta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2002/973">(973/2002)</ref>
+                                     säädetään. Kiinteistöjen tuotto ja niiden luovutuksista saatavat vastikkeet tuloutetaan huoltovarmuusrahastoon. 
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_15__subsec_2">
+                            <content>
+                                <p>Jos rahaston likvidit varat ylittävät 150 miljoonaa euroa, ylimenevä osa tuloutetaan talousarvioon. Jos valtioneuvosto päättää lakkauttaa tai supistaa valtion varmuusvarastoja, lakkautusta tai supistusta vastaava osa huoltovarmuusrahaston pääomasta on tuloutettava valtion talousarvioon.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_15__subsec_3">
+                            <content>
+                                <p>Rahaston hallinnosta voidaan antaa tarkempia säännöksiä valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_6__sec_16__heading">Tilinpäätös, kirjanpito ja tilintarkastus </heading>
+                        <subsection eId="chp_6__sec_16__subsec_1">
+                            <content>
+                                <p>Rahaston tilikausi on kalenterivuosi. Viraston on laadittava erillinen tilinpäätös rahaston toiminnasta. Rahaston taloushallinnon järjestämiseen ja toimeenpanoon sovelletaan, mitä valtion talousarviosta annetun lain 21 a §:ssä säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_2">
+                            <content>
+                                <p>Valtiontalouden tarkastusvirasto suorittaa vuosittain rahaston tilintarkastuksen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_3">
+                            <intro eId="chp_6__sec_16__subsec_3__intro">
+                                <p>Tilintarkastajien on tarkastettava rahaston hallinto, kirjanpito ja tilinpäätös. Tilintarkastajien on annettava kultakin tilikaudelta tilintarkastuskertomus, jossa on erityisesti lausuttava:</p>
+                            </intro>
+                            <paragraph eId="chp_6__sec_16__subsec_3__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>siitä, onko tilinpäätös laadittu tilinpäätöksen laatimista koskevien säännösten ja määräysten mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_3__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>siitä, antaako tilinpäätös oikeat ja riittävät tiedot rahaston toiminnan tuloksesta ja tuloksellisuudesta sekä sen taloudellisesta asemasta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_3__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>siitä, onko rahaston hallintoa ja toimintaa hoidettu sitä koskevien säännösten ja määräysten mukaisesti;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_3__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tilinpäätöksen vahvistamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_6__sec_16__subsec_3__para_5v20260321" finlex:originalVersion="@20260321" finlex:originalVersionLabel="24.4.2026/321">
+                                <num>5)</num>
+                                <content>
+                                    <p>rahaston tuloksen käsittelystä. </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_4">
+                            <content>
+                                <p>Kun tilintarkastus on tehty, tilintarkastajien on tehtävä siitä tilinpäätökseen merkintä, jossa viitataan tilintarkastuskertomukseen sekä lausutaan siitä, onko tilinpäätös laadittu hyvän kirjanpitotavan mukaisesti.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_5">
+                            <content>
+                                <p>Jos tilintarkastaja kesken tilikauden havaitsee merkittävää huomauttamista rahaston hallinnosta ja taloudesta, on asiasta viipymättä ilmoitettava Huoltovarmuuskeskukselle sekä työ- ja elinkeinoministeriölle.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_6">
+                            <content>
+                                <p>Huoltovarmuuskeskuksen on tarvittaessa avustettava tilintarkastajaa tarkastuksen suorittamisessa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_16__subsec_7">
+                            <content>
+                                <p>Valtioneuvosto vahvistaa rahaston tilinpäätöksen viimeistään varainhoitovuotta seuraavan huhtikuun 15 päivänä. Tilinpäätös sisältää tuloslaskelman, taseen ja toimintakertomuksen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_6__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_6__sec_17__heading">Lainanottovaltuus</heading>
+                        <subsection eId="chp_6__sec_17__subsec_1">
+                            <content>
+                                <p>Rahastolle voidaan valtioneuvoston luvalla ja sen määräämillä ehdoilla ottaa lainaa enintään 600 miljoonaa euroa. Lainojen korot ja takaisinmaksu suoritetaan rahaston varoista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_6__sec_17__subsec_2">
+                            <content>
+                                <p>Valtio vastaa rahaston 1 momentissa tarkoitetuista lainoista siltä osin kuin rahaston varat eivät riitä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_7">
+                    <num>7 luku </num>
+                    <heading eId="chp_7__heading">Huoltovarmuuskeskuksen myöntämät tuet</heading>
+                    <section eId="chp_7__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_7__sec_18__heading">Tuen myöntämisen yleiset edellytykset</heading>
+                        <subsection eId="chp_7__sec_18__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskus voi myöntää huoltovarmuusrahastosta tukea taloudelliseen tai muuhun toimintaan, jos se on tarpeellista tässä laissa säädettyjen tehtävien tai 1 §:n 2 momentissa tarkoitetussa valtioneuvoston päätöksessä asetettujen tavoitteiden toteutumiseksi. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_18__subsec_2">
+                            <intro eId="chp_7__sec_18__subsec_2__intro">
+                                <p>Tuen myöntämisen edellytyksenä on lisäksi, että:</p>
+                            </intro>
+                            <paragraph eId="chp_7__sec_18__subsec_2__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>toimenpiteen tukeminen ei ole lakisääteisesti jonkun toisen viranomaisen vastuulla;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_7__sec_18__subsec_2__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>tuki kohdistuu markkinoiden toimintapuutteiden korjaamiseen ja sillä on kannustava vaikutus; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_7__sec_18__subsec_2__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>yrityksellä katsotaan olevan edellytykset jatkuvaan kannattavaan toimintaan; </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_7__sec_18__subsec_2__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>tuki ei saa uhata vääristää tai vääristää kilpailua, ja myönnettäessä tukea taloudelliseen toimintaan huomioidaan, mitä Euroopan unionin toiminnasta tehdyn sopimuksen 107 ja 108 artiklassa säädetään; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_7__sec_18__subsec_2__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>tuki on määräaikainen.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_7__sec_18__subsec_3">
+                            <content>
+                                <p>
+                                    Muutoksenhaussa Huoltovarmuuskeskuksen tukipäätökseen noudatetaan, mitä valtion-avustuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2001/688#sec_34">(688/2001) 34 §:ssä</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_7__sec_18__subsec_4">
+                            <content>
+                                <p>Valtioneuvoston asetuksella voidaan antaa tarkempia säännöksiä tuen myöntämisen edellytyksistä ja tuen määrästä sekä tuen määräytymisen perusteista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_7__sec_19">
+                        <num>19 §</num>
+                        <heading eId="chp_7__sec_19__heading">Muissa laeissa säädetyt tuet ja korvaukset</heading>
+                        <subsection eId="chp_7__sec_19__subsec_1">
+                            <content>
+                                <p>Sen lisäksi mitä 18 §:ssä säädetään, huoltovarmuusrahastosta myönnettävistä tuista ja korvauksista sekä niiden myöntämisen edellytyksistä säädetään muualla lainsäädännössä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_8">
+                    <num>8 luku</num>
+                    <heading eId="chp_8__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_8__sec_20">
+                        <num>20 §</num>
+                        <heading eId="chp_8__sec_20__heading">Osakkeiden hankkiminen, luovuttaminen ja päätöksenteko</heading>
+                        <subsection eId="chp_8__sec_20__subsec_1">
+                            <content>
+                                <p>
+                                    Osakkeiden hankkimiseen Huoltovarmuuskeskukselle, Huoltovarmuuskeskuksen omistamien osakkeiden luovuttamiseen ja osakeomistusta koskevaan muuhun päätöksentekoon sovelletaan, mitä valtion yhtiöomistuksesta ja omistajaohjauksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/1368#sec_4">(1368/2007) 4 §:n</ref>
+                                     1 momentissa säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_21">
+                        <num>21 § </num>
+                        <heading eId="chp_8__sec_21__heading">Huoltovarmuuskeskuksen tiedonsaantioikeus </heading>
+                        <subsection eId="chp_8__sec_21__subsec_1">
+                            <content>
+                                <p>
+                                    Huoltovarmuuskeskuksella on sen estämättä, mitä tietojen salassa pitämisestä säädetään, oikeus saada pyynnöstä maksutta viranomaisten toiminnan julkisuudesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/621#sec_4">(621/1999) 4 §:n</ref>
+                                     1 momentin 1, 4 ja 7 kohdassa tarkoitetulta viranomaiselta tämän lain 5 §:n 1 momentin 3, 4 ja 7 kohdassa säädettyjen tehtävien suorittamiseksi välttämättömät tiedot. 
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_22">
+                        <num>22 §</num>
+                        <heading eId="chp_8__sec_22__heading">Tietojenantovelvollisuus</heading>
+                        <subsection eId="chp_8__sec_22__subsec_1">
+                            <content>
+                                <p>Elinkeinonharjoittaja ja elinkeinoelämän järjestö ovat velvollisia Huoltovarmuuskeskuksen pyynnöstä antamaan salassapitosäännösten tai muiden tietojen luovuttamista koskevien rajoitusten estämättä Huoltovarmuuskeskukselle 5 §:n 1 momentin 2–4 kohdassa säädettyjen tehtävien suorittamiseksi välttämättömät tiedot.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_22__subsec_2">
+                            <content>
+                                <p>Tiedot on toimitettava maksutta, ilman aiheetonta viivytystä ja vaadittaessa kirjallisina. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_22__subsec_3">
+                            <content>
+                                <p>
+                                    Huoltovarmuuskeskuksella ei ole oikeutta saada sananvapauden käyttämisestä joukkoviestinnässä annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2003/460#sec_16">(460/2003) 16 §:ssä</ref>
+                                     tarkoitetun lähdesuojan piiriin kuuluvia tietoja. 
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_23">
+                        <num>23 § </num>
+                        <heading eId="chp_8__sec_23__heading">Salassa pidettävää tietoa sisältävän tilannekuvan luovuttaminen </heading>
+                        <subsection eId="chp_8__sec_23__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskuksella on sen estämättä, mitä tietojen salassa pitämisestä säädetään, oikeus luovuttaa 5 §:n 1 momentin 2 kohdassa tarkoitettu tilannekuva viranomaisten toiminnan julkisuudesta annetun lain 4 §:n 1 momentin 1, 4, 5 ja 7 kohdassa tarkoitetuille viranomaisille, Huoltovarmuusneuvostolle sekä sektoreiden, poolien ja toimikuntien toimielimille.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_24">
+                        <num>24 § </num>
+                        <heading eId="chp_8__sec_24__heading">Virka-apu </heading>
+                        <subsection eId="chp_8__sec_24__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskuksella on oikeus saada poliisilta virka-apua 5 §:n 1 momentin 5 kohdassa säädetyn valtion varmuusvarastojen valvonnan toteuttamiseksi sekä 11 ja 12 §:ssä säädetyn valtion varmuusvarastojen käyttöönoton suorittamiseksi, jos virka-avun antaminen voi tapahtua vaarantamatta poliisille säädettyjen muiden tehtävien suorittamista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_24__subsec_2">
+                            <content>
+                                <p>Virka-avun pyytämisestä päättää pääjohtaja. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_8__sec_25">
+                        <num>25 § </num>
+                        <heading eId="chp_8__sec_25__heading">Uhkasakko</heading>
+                        <subsection eId="chp_8__sec_25__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskus voi asettaa 22 §:ssä säädetyn tietojenantovelvollisuuden noudattamisen tehosteeksi uhkasakon. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_8__sec_25__subsec_2">
+                            <content>
+                                <p>Huoltovarmuuskeskus voi asettaa 5 §:n 1 momentin 9 kohdassa tarkoitetun asetuksen 24 artiklan 2 kohdassa tarkoitetun riskienarviointivelvoitteen noudattamisen tehosteeksi uhkasakon.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_9" finlex:entryIntoForce="true" finlex:vsId="107/2026">
+                    <num>9 luku</num>
+                    <heading eId="chp_9__heading">Voimaantulo ja siirtymäsäännökset</heading>
+                    <section eId="chp_9__sec_26">
+                        <num>26 § </num>
+                        <heading eId="chp_9__sec_26__heading">Voimaantulo</heading>
+                        <subsection eId="chp_9__sec_26__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä huhtikuuta 2026.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_27">
+                        <num>27 §</num>
+                        <heading eId="chp_9__sec_27__heading">Kumottavat säännökset</heading>
+                        <subsection eId="chp_9__sec_27__subsec_1">
+                            <content>
+                                <p>
+                                    Tällä lailla kumotaan huoltovarmuuden turvaamisesta annettu laki 
+                                    <ref href="/akn/fi/act/statute-consolidated/1992/1390">(1390/1992)</ref>, jäljempänä 
+                                    <i>kumottava laki</i>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_28">
+                        <num>28 §</num>
+                        <heading eId="chp_9__sec_28__heading">Henkilöstöä koskeva siirtymäsäännös</heading>
+                        <subsection eId="chp_9__sec_28__subsec_1">
+                            <content>
+                                <p>Kumottavassa laissa säädettyjä tehtäviä hoitava työsopimussuhteinen henkilöstö siirtyy tämän lain voimaan tullessa Huoltovarmuuskeskuksen virkasuhteeseen. Määräaikaisessa työsopimussuhteessa näissä tehtävissä oleva henkilöstö siirtyy palvelussuhteensa keston ajaksi Huoltovarmuuskeskuksen määräaikaiseen virkasuhteeseen. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_29">
+                        <num>29 §</num>
+                        <heading eId="chp_9__sec_29__heading">Omaisuuteen liittyvät järjestelyt</heading>
+                        <subsection eId="chp_9__sec_29__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskuksen 31.3.2026 välitilinpäätöksessä olevat osakeomistukset siirtyvät tämän lain voimaan tullessa Huoltovarmuuskeskuksen taseeseen, jonne merkitään myös muut viraston toiminnan edellyttämät omaisuuserät. Rahaston taseeseen siirretään Huoltovarmuuskeskuksen 31.3.2026 välitilinpäätöksen muut omaisuuserät.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_30">
+                        <num>30 § </num>
+                        <heading eId="chp_9__sec_30__heading">Sopimuksia, sitoumuksia ja vireillä olevia asioita koskeva siirtymäsäännös</heading>
+                        <subsection eId="chp_9__sec_30__subsec_1">
+                            <content>
+                                <p>Huoltovarmuuskeskukselle kuuluvien 5 §:ssä tarkoitettujen tai muualla lainsäädännössä Huoltovarmuuskeskukselle säädettyihin tehtäviin liittyvät arkistot, rekisterit ja tietoaineistot sekä Huoltovarmuuskeskuksessa vireillä olevat asiat ja Huoltovarmuuskeskuksen tekemät sopimukset ja sitoumukset samoin kuin niistä johtuvat oikeudet ja velvollisuudet pysyvät tämän lain voimaan tullessa Huoltovarmuuskeskuksella, ellei niitä koskevista vastuista ja velvollisuuksista tämän tai muun lainsäädännön nojalla erikseen säädetä tai muuta sovita, eikä niiden sisällöstä muuta johdu. </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_9__sec_31">
+                        <num>31 § </num>
+                        <heading eId="chp_9__sec_31__heading">Muutoksenhakua koskevat siirtymäsäännökset</heading>
+                        <subsection eId="chp_9__sec_31__subsec_1">
+                            <content>
+                                <p>Päätökseen, joka on tehty ennen tämän lain voimaantuloa, haetaan muutosta tämän lain voimaan tullessa voimassa olleiden säännösten mukaisesti. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_9__sec_31__subsec_2">
+                            <content>
+                                <p>Tämän lain voimaan tullessa tuomioistuimessa vireillä olevien asioiden käsittelyyn muutoksenhaussa sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä. </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_9__sec_31__subsec_3">
+                            <content>
+                                <p>Jos tuomioistuin kumoaa päätöksen, joka on tehty ennen tämän lain voimaantuloa, ja palauttaa asian kokonaisuudessaan uudelleen käsiteltäväksi, asia käsitellään ja ratkaistaan tämän lain mukaisesti.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2025/145">HE 145/2025</ref>
+                        </p>
+                        <p>TaVM 22/2025</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+177/2025">EV 177/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20260321" name="entryIntoForce">
+                    <heading>24.4.2026/321:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä toukokuuta 2026. Lain 14 §:n 2 momenttia sovelletaan 1 päivästä huhtikuuta 2026 alkaen.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2026/42">HE 42/2026</ref>, TaVM 7/2026, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+36/2026">EV 36/2026</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
