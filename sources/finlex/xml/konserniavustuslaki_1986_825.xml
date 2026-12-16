@@ -1,0 +1,311 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/825/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/825"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/825/ajantasa"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="825"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/825/fin@20201190/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/825/fin@20201190"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/825/ajantasa/2020-12-30/fin"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="2020-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201190"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/825/fin@20201190/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/825/fin@20201190.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/825/ajantasa/2020-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Konserniavustus" value="/akn/ontology/concept/statute-keyword.2083"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtionapu" value="/akn/ontology/concept/statute-keyword.4296"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Verotus" value="/akn/ontology/concept/statute-keyword.4391"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1986</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:commonName>Konserniavustuslaki</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/1190">1190/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-01-01">1.1.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 ja 7 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/728">728/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-06-14">14.6.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 310/2019 voimaantulosäännöstä</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1992/1540">1540/1992</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1993-01-01">1.1.1993</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1988/1234">1234/1988</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1988/1249">1249/1988</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/310">310/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-01-01">1.1.2020</finlex:dateEntryIntoForce>
+                            <finlex:noteEditorial/>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>825/1986</docNumber>
+                <docTitle>Laki konserniavustuksesta verotuksessa</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v19881249" finlex:originalVersion="@19881249" finlex:originalVersionLabel="29.12.1988/1249">
+                    <num>1 §</num>
+                    <subsection eId="sec_1v19881249__subsec_1v19881249">
+                        <content>
+                            <p>Konserniavustuksen vähentämisestä antajan tulosta ja sen lukemisesta saajan tuloksi verotuksessa säädetään tässä laissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20190310" finlex:originalVersion="@20190310" finlex:originalVersionLabel="15.3.2019/310">
+                    <num>2 §</num>
+                    <subsection eId="sec_2v20190310__subsec_1v20190310">
+                        <content>
+                            <p>
+                                Osakeyhtiö tai osuuskunta voi antaa toiselle osakeyhtiölle tai osuuskunnalle konserniavustuksen, jos sekä konserniavustuksen antajan että saajan verotuksessa sovelletaan elinkeinotulon verottamisesta annettua lakia 
+                                <ref href="/akn/fi/act/statute-consolidated/1968/360">(360/1968)</ref>. Konserniavustuksella tarkoitetaan muuna kuin pääomansijoituksena suoritettua avustusta, jota ei elinkeinotulon verottamisesta annetun lain mukaan saa vähentää tulosta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20190310__subsec_2v20201190" finlex:originalVersion="@20201190" finlex:originalVersionLabel="30.12.2020/1190">
+                        <content>
+                            <p>
+                                Mitä 1 momentissa säädetään osakeyhtiöstä ja osuuskunnasta, sovelletaan myös sellaiseen tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535#sec_9">(1535/1992) 9 §:n</ref>
+                                 1 momentin 1 kohdassa tarkoitettuun yleisesti verovelvolliseen ulkomaiseen yhteisöön, joka rinnastuu mainitun lain 3 §:n 4 kohdassa tarkoitettuun osakeyhtiöön tai osuuskuntaan.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1v19921540" finlex:originalVersion="@19921540" finlex:originalVersionLabel="30.12.1992/1540">
+                        <content>
+                            <p>Jos kotimainen osakeyhtiö tai osuuskunta (emoyhteisö) omistaa vähintään yhdeksän kymmenesosaa toisen kotimaisen osakeyhtiön tai osuuskunnan (tytäryhteisö) osakepääomasta tai osuuksista, emoyhteisö saa vähentää tytäryhteisölleen suorittamansa konserniavustuksen veronalaisesta elinkeinotulosta. Suoritetun konserniavustuksen määrä luetaan tytäryhteisön veronalaiseksi elinkeinotuloksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Tytäryhteisönä pidetään myös sellaista osakeyhtiötä tai osuuskuntaa, jonka osakepääomasta tai osuuksista emoyhteisö yhden tai useamman tytäryhteisönsä kanssa omistaa vähintään yhdeksän kymmenesosaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Mitä 1 momentissa on säädetty, sovelletaan vastaavasti myös konserniavustukseen, jonka tytäryhteisö on suorittanut emoyhteisölleen tai emoyhteisön toiselle tytäryhteisölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Konserniavustus luetaan antajansa verotuksessa kuluksi ja saajan verotuksessa tuotoksi sinä verovuonna, jona se on suoritettu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Verovelvollisella on oikeus vähentää antamansa konserniavustus kuluna vain, mikäli vastaavat meno- ja tulokirjaukset on tehty antajan ja saajan kirjanpidossa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v19921540" finlex:originalVersion="@19921540" finlex:originalVersionLabel="30.12.1992/1540">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v19921540__subsec_1v19921540">
+                        <content>
+                            <p>Konserniavustus ei saa ylittää elinkeinotoiminnan tulosta ennen konserniavustuksen vähentämistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6av19921540" finlex:originalVersion="@19921540" finlex:originalVersionLabel="30.12.1992/1540">
+                    <num>6 a §</num>
+                    <content>
+                        <p>
+                            6 a § on kumottu L:lla 
+                            <ref href="#entryIntoForce_19921540">30.12.1992/1540</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Edellytyksenä avustuksen käsittelemiselle konserniavustuksena on lisäksi:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>että 3 §:ssä tarkoitettu konsernisuhde antajan ja saajan kesken on kestänyt koko verovuoden;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    että sekä antajan että saajan tilikaudet päättyvät samanaikaisesti, mikäli kirjanpitolautakunta ei ole myöntänyt osakeyhtiölain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1978/734#chp_11__sec_10">(734/78) 11 luvun 10 §:ssä</ref>
+                                     tarkoitettua poikkeusta; ja
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3v19921540" finlex:originalVersion="@19921540" finlex:originalVersionLabel="30.12.1992/1540">
+                            <num>3)</num>
+                            <content>
+                                <p>ettei antaja eikä saaja ole elinkeinotulon verottamisesta annetussa laissa tarkoitettu talletuspankki eikä luotto-, vakuutus- tai eläkelaitos.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2v20201190" finlex:originalVersion="@20201190" finlex:originalVersionLabel="30.12.2020/1190">
+                        <content>
+                            <p>Sovellettaessa 1 momentin 1 kohtaa 2 §:n 2 momentissa tarkoitetussa tilanteessa konsernisuhteen katsotaan olleen olemassa vain sen ajan, jona ulkomainen yhteisö oli Suomessa yleisesti verovelvollinen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="825/1986">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1987.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Lakia sovelletaan ensimmäisen kerran vuodelta 1987 toimitettavassa verotuksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1986/92">HE 92/86</ref>
+                        </p>
+                        <p>vvvk.miet. 50/86</p>
+                        <p>svk.miet. 111/86</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19881234" name="entryIntoForce">
+                    <heading>29.12.1988/1234:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1990, ja sitä sovelletaan ensimmäisen kerran vuodelta 1990 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1988/112">HE 112/88</ref>, svk.miet 206/88, vvvk.miet 84/88, vvvk.miet. 84a/88
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19881249" name="entryIntoForce">
+                    <heading>29.12.1988/1249:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1989. Lakia sovelletaan ensimmäisen kerran vuodelta 1989 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1988/110">HE 110/88</ref>, svk.miet 204/88, vvvk.miet 82/88, vvvk.miet. 82a/88
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19921540" name="entryIntoForce">
+                    <heading>30.12.1992/1540:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1993. Sitä sovelletaan ensimmäisen kerran vuodelta 1993 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1992/203">HE 203/92</ref>, VaVM 76/92
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190310" name="entryIntoForce">
+                    <heading>15.3.2019/310:</heading>
+                    <content>
+                        <p>
+                            Tämä laki tulee voimaan 1 päivänä tammikuuta 2020. 
+                            <ref href="#entryIntoForce_20190728">(7.6.2019/728)</ref>
+                        </p>
+                        <p>Lakia sovelletaan ensimmäisen kerran verovuodelta 2020 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/257">HE 257/2018</ref>, VaVM 29/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+222/2018">EV 222/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190728" name="entryIntoForce">
+                    <heading>7.6.2019/728:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 14 päivänä kesäkuuta 2019.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2019/1">HE 1/2019</ref>, VaVM 1/2019, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+1/2019">EV 1/2019</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20201190" name="entryIntoForce">
+                    <heading>30.12.2020/1190:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        <p>Lakia sovelletaan ensimmäisen kerran vuodelta 2021 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2020/136">HE 136/2020</ref>, VaVM 33/2020, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+217/2020">EV 217/2020</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

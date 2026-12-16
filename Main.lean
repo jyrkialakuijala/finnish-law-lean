@@ -99,6 +99,19 @@ open FinnishLaw.Civil.KuluttajaturvaMediaVekseliJaVAK
 open FinnishLaw.Public.YlioppilastutkintoKulttuuriJaTiede
 open FinnishLaw.Public.AjoneuvoPysakointiAvaruusJaAluevalvonta
 open FinnishLaw.Public.KotoutuminenSaamePuolustusJaRahoitus
+open FinnishLaw.Constitutional.EduskuntaMinisteritJaKonsuli
+open FinnishLaw.Tax.YleVakuutusKonserniJaKansainvalinenVero
+open FinnishLaw.Corporate.PankitKeksintoPiirimalliJaYTJ
+open FinnishLaw.Civil.KuolleeksijulistaminenKuittiJaTallettaminen
+open FinnishLaw.Criminal.RikosuhrimaksuKoppikorvausJaPakotteet
+open FinnishLaw.Labor.TyovoimapalveluHallintoedustusJaMerimiesloma
+open FinnishLaw.Social.SoteValvontaAitiysavustusJaResepti
+open FinnishLaw.Public.YTHSVapaakappaleYKIJaKoulumatka
+open FinnishLaw.Property.EtuostoKorkotukiLatauspisteJaHissi
+open FinnishLaw.Property.MaastoliikenneMetsatuhoTulvaJaVieraslajit
+open FinnishLaw.Public.AlusrekisteriPNRJaTarkastusmaksu
+open FinnishLaw.Public.KyberturvallisuusSuomiFiJaTilasto
+open FinnishLaw.Public.KaksikayttoHuoltovarmuusJaTurvallisuusselvitys
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -490,7 +503,137 @@ def allFormalizedStatutes : List StatuteId := [
   Statutes.kriisinhallintalaki,
   Statutes.kuntienvaltionosuuslaki,
   Statutes.hyvinvointialuerahoituslaki,
-  Statutes.pelastustoimenjarjestamislaki
+  Statutes.pelastustoimenjarjestamislaki,
+  Statutes.eduskunnantyojarjestys,
+  Statutes.valtakunnanoikeuslaki,
+  Statutes.eduskunnanvirkamieslaki,
+  Statutes.kansanedustajanpalkkiolaki,
+  Statutes.ministeripalkkiolaki,
+  Statutes.presidentinpalkkiolaki,
+  Statutes.vaakunalaki,
+  Statutes.kansanaanestyslaki,
+  Statutes.konsulipalvelulaki,
+  Statutes.saadoskokoelmalaki,
+  Statutes.yleverolaki,
+  Statutes.vakuutusmaksuverolaki,
+  Statutes.tonnistoverolaki,
+  Statutes.korkotulonlahdeverolaki,
+  Statutes.konserniavustuslaki,
+  Statutes.valiyhteisolaki,
+  Statutes.menetelmalaki,
+  Statutes.verohallintolaki,
+  Statutes.veronumerolaki,
+  Statutes.harmaantalouslaki,
+  Statutes.ytjlaki,
+  Statutes.eurooppaosuuskuntalaki,
+  Statutes.tyosuhdekeksintolaki,
+  Statutes.korkeakoulukeksintolaki,
+  Statutes.piirimallilaki,
+  Statutes.yhteishallinnointilaki,
+  Statutes.kaupanvahvistajalaki,
+  Statutes.saastopankkilaki,
+  Statutes.osuuspankkilaki,
+  Statutes.liikepankkilaki,
+  Statutes.huoltotaantoonpanolaki,
+  Statutes.kuolleeksijulistamislaki,
+  Statutes.maksutalletuslaki,
+  Statutes.noutamattajattolaki,
+  Statutes.kuittilaki,
+  Statutes.luotonantajarekisterilaki,
+  Statutes.konkurssiasiamieslaki,
+  Statutes.haastemieslaki,
+  Statutes.oikeusapupiirilaki,
+  Statutes.oikeustulkkirekisterilaki,
+  Statutes.rikosuhrimaksulaki,
+  Statutes.koppikorvauslaki,
+  Statutes.rikostietosuojalaki,
+  Statutes.poliisitietosuojalaki,
+  Statutes.rajatietosuojalaki,
+  Statutes.tullitietosuojalaki,
+  Statutes.tullirikostorjuntalaki,
+  Statutes.rajarikostorjuntalaki,
+  Statutes.tiedusteluvalvontalaki,
+  Statutes.pakotelaki,
+  Statutes.tyoelakemuutoksenhakulaki,
+  Statutes.sosiaaliturvamuutoksenhakulaki,
+  Statutes.tapaturmamuutoksenhakulaki,
+  Statutes.tyovoimapalvelulaki,
+  Statutes.hallintoedustuslaki,
+  Statutes.valtionytlaki,
+  Statutes.kunnan_ytlaki,
+  Statutes.myel_tapaturmalaki,
+  Statutes.urheilijanturvalaki,
+  Statutes.merimiesvuosilomalaki,
+  Statutes.sotejarjestamislaki,
+  Statutes.sotevalvontalaki,
+  Statutes.laakemaarayslaki,
+  Statutes.laakinnallinenlaitelaki,
+  Statutes.rajatylittavaterveyslaki,
+  Statutes.veripalvelulaki,
+  Statutes.aitiysavustuslaki,
+  Statutes.asumisperusteinenlaki,
+  Statutes.sosiaalinenluototuslaki,
+  Statutes.perhehoitolaki,
+  Statutes.koulumatkatukilaki,
+  Statutes.tutkintoviitekehyslaki,
+  Statutes.ulkomaantutkintolaki,
+  Statutes.ammattipatevyyslaki,
+  Statutes.opintorekisterilaki,
+  Statutes.ythslaki,
+  Statutes.vapaakappalelaki,
+  Statutes.kavilaki,
+  Statutes.auktorisoitukaantajalaki,
+  Statutes.ykilaki,
+  Statutes.korkotukilaki,
+  Statutes.aravarajoituslaki,
+  Statutes.kiinteistorekisterilaki,
+  Statutes.kiinteistotoimitusmaksulaki,
+  Statutes.ulkomaalaiskiinteistolaki,
+  Statutes.valtionetuostolaki,
+  Statutes.etuostolaki,
+  Statutes.rakennustuotelaki,
+  Statutes.latauspistelaki,
+  Statutes.hissiturvallisuuslaki,
+  Statutes.maastoliikennelaki,
+  Statutes.kolttalaki,
+  Statutes.metsatuholaki,
+  Statutes.metsanhoitoyhdistyslaki,
+  Statutes.yhteismetsalaki,
+  Statutes.metsakeskuslaki,
+  Statutes.metsahallituslaki,
+  Statutes.riistahallintolaki,
+  Statutes.vieraslajilaki,
+  Statutes.tulvariskilaki,
+  Statutes.alusrekisterilaki,
+  Statutes.alustekninenturvalaki,
+  Statutes.laivavaki_laki,
+  Statutes.meriliikennetukilaki,
+  Statutes.alusliikennepalvelulaki,
+  Statutes.pnrlaki,
+  Statutes.lentoasemaverkkolaki,
+  Statutes.ajoneuvonsiirtolaki,
+  Statutes.kadunkunnossapitolaki,
+  Statutes.tarkastusmaksulaki,
+  Statutes.tilastolaki,
+  Statutes.yhteispalvelulaki,
+  Statutes.tuvelaki,
+  Statutes.suomifilaki,
+  Statutes.sovalaki,
+  Statutes.kyberturvallisuuslaki,
+  Statutes.valtorilaki,
+  Statutes.paikkatietolaki,
+  Statutes.akkreditointilaki,
+  Statutes.puolustushankintalaki,
+  Statutes.kaksikayttovientilaki,
+  Statutes.puolustustarvikevientilaki,
+  Statutes.huoltovarmuuslaki,
+  Statutes.velvoitevarastointilaki,
+  Statutes.laakevarastointilaki,
+  Statutes.biopolttoainelaki,
+  Statutes.jalometallilaki,
+  Statutes.painelaitelaki,
+  Statutes.turvallisuusselvityslaki,
+  Statutes.siviilikriisinhallintalaki
 ]
 
 def main : IO Unit := do
@@ -766,6 +909,21 @@ def main : IO Unit := do
   IO.println s!"82. Ylioppilastutkintolaki (502/2019): 5 exams in 3 sessions passes = {passesMatriculationStructure 5 true true 3}"
   IO.println s!"83. Ratalaki 37 § & Avaruustoimintalaki 5 §: 25m inside 30m rail zone = {isWithinStandardRailwayProtectionZone 25} | unlicensed space launch = {isSpaceActivityAuthorized false}"
   IO.println s!"84. Saamen kielilaki 3 § & Kriisinhallintalaki 5 §: Inari Sámi right = {hasSamiLanguageServiceRight .inariSami true} | 2,000 peacekeeping cap ok = {isWithinCrisisManagementTroopCap 2000}"
+
+  -- 85–97. Ring 16 (130 surrounding acts → 520 Finlex statutes across all 13 pillars!)
+  IO.println s!"85. Valtakunnanoikeuslaki 8 § & Presidentinpalkkiolaki 1 §: 4+4 quorum = {highCourtOfImpeachmentHasQuorum 4 4} | annual cash allowance = {formatEuroCents presidentTotalAnnualCashAllowanceCents}"
+  IO.println s!"86. Yle-verolaki 2 § (2025) & Vakuutusmaksuverolaki 3 §: 30k € Yle tax = {formatEuroCents (individualYleTaxCents 30 (euros 30000))} | 1k € insurance tax (25.5%) = {formatEuroCents (insurancePremiumTaxCents (euros 1000))}"
+  IO.println s!"87. Työsuhdekeksintölaki 6 § & Piirimallilaki 5 §: 4-mo claim timely = {employerInventionClaimTimely 4} | 24-mo topography filing timely = {circuitTopographyFilingTimely 24}"
+  IO.println s!"88. Kuolleeksijulistamislaki 4 § & Kuittilaki 6 §: mortal-peril wait = {declarationOfDeathWaitYears .lifeThreateningOrLikely} yr | 500 € receipt fine in bounds = {receiptNegligenceFeeWithinStatutoryRange (euros 500)}"
+  IO.println s!"89. Rikosuhrimaksulaki 3 § (2025) & Koppikorvauslaki 5 §: >6mo offence surcharge = {formatEuroCents (crimeVictimSurchargeCents false 25 12)} | legal entity = {formatEuroCents (crimeVictimSurchargeCents true 0 0)}"
+  IO.println s!"90. Työvoimapalvelulaki 12 § (TE2024) & Hallintoedustuslaki 2 §: 20k solo municipality = {municipalityMayOrganizeEmploymentServicesSolo 20000} | 150-staff board rep = {boardRepresentationActApplies 150}"
+  IO.println s!"91. Äitiysavustuslaki 2 § & Perhehoitolaki 8 §: 154-day pregnancy eligible = {maternityGrantEligible 154 true} | professional family home max = {familyCareMaxClients .professionalFamilyHome}"
+  IO.println s!"92. Koulumatkatukilaki 3 § & Vapaakappalelaki 4 §: 7 km / 10 d eligible = {schoolTransportSubsidyEligible 7 10} | book legal deposit copies = {mandatoryLegalDepositCopies .generalPrintPublication}"
+  IO.println s!"93. Etuostolaki 5 § & Latauspistelaki 5 §: 6,000 m² municipal pre-emption = {municipalPreEmptionAvailable 6000 false false 3} | 80-space non-res min EV chargers = {newNonResidentialMinEvChargers 80 false}"
+  IO.println s!"94. Maastoliikennelaki 6 § & Metsätuholaki 5 §: age-15 off-road lawful = {offRoadMotorDrivingLawful 15 true false} | 25 m³/ha spruce removal = {mandatorySpruceRemovalCubicMetersPerHa 25} m³/ha"
+  IO.println s!"95. Alusrekisterilaki 1 § & PNR-laki 12 §: 15m ship = {repr (finnishMerchantVesselRegistration 15)} | 60-mo PNR status = {repr (pnrRetentionStatus 60)}"
+  IO.println s!"96. Kyberturvallisuuslaki 11 & 35 § (NIS2 2025) & Puolustushankintalaki 13 §: 24h warning ok = {nis2EarlyWarningTimely 24} | public authority fine = {nis2AdminFinePermitted true true}"
+  IO.println s!"97. Lääkevarastointilaki 5 § & Jalometallilaki 3 §: antibiotic reserve = {mandatoryMedicineReserveMonths .group1To2AntimicrobialsAndIvFluids} mo | 585‰ gold compliant = {preciousMetalArticleCompliant .gold 585 true true}" 
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

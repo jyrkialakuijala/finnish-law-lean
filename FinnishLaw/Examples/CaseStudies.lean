@@ -100,6 +100,19 @@ import FinnishLaw.Tax.PerintoJaVarainsiirtovero
 import FinnishLaw.Tax.KiinteistoAutoJaValmistevero
 import FinnishLaw.Tax.ElinkeinoMaatilaLahdeJaTulli
 import FinnishLaw.Tax.OmaAloitteisetValmisteverotJaPerinta
+import FinnishLaw.Constitutional.EduskuntaMinisteritJaKonsuli
+import FinnishLaw.Tax.YleVakuutusKonserniJaKansainvalinenVero
+import FinnishLaw.Corporate.PankitKeksintoPiirimalliJaYTJ
+import FinnishLaw.Civil.KuolleeksijulistaminenKuittiJaTallettaminen
+import FinnishLaw.Criminal.RikosuhrimaksuKoppikorvausJaPakotteet
+import FinnishLaw.Labor.TyovoimapalveluHallintoedustusJaMerimiesloma
+import FinnishLaw.Social.SoteValvontaAitiysavustusJaResepti
+import FinnishLaw.Public.YTHSVapaakappaleYKIJaKoulumatka
+import FinnishLaw.Property.EtuostoKorkotukiLatauspisteJaHissi
+import FinnishLaw.Property.MaastoliikenneMetsatuhoTulvaJaVieraslajit
+import FinnishLaw.Public.AlusrekisteriPNRJaTarkastusmaksu
+import FinnishLaw.Public.KyberturvallisuusSuomiFiJaTilasto
+import FinnishLaw.Public.KaksikayttoHuoltovarmuusJaTurvallisuusselvitys
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -120,6 +133,19 @@ open FinnishLaw.Procedural.TuomioistuinLaitosJaAsianajo
 open FinnishLaw.Constitutional.Perustuslaki
 open FinnishLaw.Constitutional.AsevelvollisuusJaVaalit
 open FinnishLaw.Constitutional.OikeusasiamiesPuolueetJaAhvenanmaa
+open FinnishLaw.Constitutional.EduskuntaMinisteritJaKonsuli
+open FinnishLaw.Tax.YleVakuutusKonserniJaKansainvalinenVero
+open FinnishLaw.Corporate.PankitKeksintoPiirimalliJaYTJ
+open FinnishLaw.Civil.KuolleeksijulistaminenKuittiJaTallettaminen
+open FinnishLaw.Criminal.RikosuhrimaksuKoppikorvausJaPakotteet
+open FinnishLaw.Labor.TyovoimapalveluHallintoedustusJaMerimiesloma
+open FinnishLaw.Social.SoteValvontaAitiysavustusJaResepti
+open FinnishLaw.Public.YTHSVapaakappaleYKIJaKoulumatka
+open FinnishLaw.Property.EtuostoKorkotukiLatauspisteJaHissi
+open FinnishLaw.Property.MaastoliikenneMetsatuhoTulvaJaVieraslajit
+open FinnishLaw.Public.AlusrekisteriPNRJaTarkastusmaksu
+open FinnishLaw.Public.KyberturvallisuusSuomiFiJaTilasto
+open FinnishLaw.Public.KaksikayttoHuoltovarmuusJaTurvallisuusselvitys
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -1340,6 +1366,113 @@ theorem case84_sami_language_and_crisis_management_cap :
     samiParliamentMemberCount = 21 ∧
     isWithinCrisisManagementTroopCap 2000 = true ∧
     isWithinCrisisManagementTroopCap 2001 = false := by
+  decide
+
+/-! ## Cases 85–97: Second 130-Statute Mega-Expansion Across All 13 Pillars (520 Finlex Statutes Total!) -/
+
+theorem case85_parliament_impeachment_and_president_remuneration :
+    highCourtOfImpeachmentHasQuorum 4 4 = true ∧
+    highCourtOfImpeachmentHasQuorum 3 5 = false ∧
+    highCourtElectedMemberEligibleByAge 66 = true ∧
+    parliamentVacancyNoticeValid 14 = true ∧
+    presidentTotalAnnualCashAllowanceCents = euros 297000 := by
+  decide
+
+theorem case86_yle_tax_2025_insurance_tax_and_cfc :
+    individualYleTaxCents 30 (euros 30000) = euros 160 ∧
+    corporateYleTaxCents (euros 50000) = euros 140 ∧
+    insurancePremiumTaxCents (euros 1000) = euros 255 ∧
+    interestWithholdingTaxCents 1055 = 310 ∧
+    groupContributionEligible 9000 true true = true ∧
+    cfcTaxableInFinland 2500 true false = true := by
+  decide
+
+theorem case87_inventions_topography_and_banking_statutes :
+    employerInventionClaimTimely 4 = true ∧
+    universityMayClaimInvention .contractResearch 6 false = true ∧
+    universityMayClaimInvention .openResearch 5 false = false ∧
+    circuitTopographyFilingTimely 24 = true ∧
+    governingBankStatute .cooperativeBank = Statutes.osuuspankkilaki := by
+  decide
+
+theorem case88_death_declaration_child_veto_and_cash_receipt :
+    declarationOfDeathWaitYears .lifeThreateningOrLikely = 1 ∧
+    declarationOfDeathWaitYears .standardDisappearance = 5 ∧
+    childWillBarsEnforcement 12 true false = true ∧
+    traderMaySellUncollectedItem true true 3 = true ∧
+    receiptNegligenceFeeWithinStatutoryRange (euros 500) = true := by
+  decide
+
+theorem case89_crime_victim_surcharge_2025_and_detention_claim :
+    crimeVictimSurchargeCents false 25 6 = euros 60 ∧
+    crimeVictimSurchargeCents false 25 12 = euros 120 ∧
+    crimeVictimSurchargeCents true 0 0 = euros 1200 ∧
+    surchargeImposableWithFine (euros 60) (euros 40) = false ∧
+    wrongfulDetentionClaimTimely 6 = true := by
+  decide
+
+theorem case90_te2024_employment_area_board_rep_and_seafarer_leave :
+    municipalityMayOrganizeEmploymentServicesSolo 20000 = true ∧
+    municipalityMayOrganizeEmploymentServicesSolo 15000 = false ∧
+    boardRepresentationActApplies 150 = true ∧
+    athleteMandatoryInsuranceApplies (euros 9600) = true ∧
+    seafarerAnnualLeaveWeekdays 6 = 15 := by
+  decide
+
+theorem case91_maternity_grant_residence_and_foster_care :
+    maternityGrantEligible 154 true = true ∧
+    retainsFinnishSocialSecurityAbroad true 6 = true ∧
+    retainsFinnishSocialSecurityAbroad true 7 = false ∧
+    familyCareMaxClients .professionalFamilyHome = 7 ∧
+    familyCarerMonthlyRestDays 14 = 2 := by
+  decide
+
+theorem case92_school_commute_legal_deposit_and_yki :
+    schoolTransportSubsidyEligible 7 10 = true ∧
+    mandatoryLegalDepositCopies .generalPrintPublication = 6 ∧
+    mandatoryLegalDepositCopies .filmRecording = 2 ∧
+    ykiSkillTier 4 = .intermediate ∧
+    ykiSkillTier 5 = .advanced := by
+  decide
+
+theorem case93_preemption_defence_land_permit_and_ev_charging :
+    municipalPreEmptionAvailable 6000 false false 3 = true ∧
+    municipalPreEmptionAvailable 5000 false false 1 = false ∧
+    stateSecurityPreEmptionZone 800 = true ∧
+    defenceMinistryLandPermitRequired false false = true ∧
+    newNonResidentialMinEvChargers 80 false = 2 := by
+  decide
+
+theorem case94_offroad_traffic_bark_beetle_and_invasive_species :
+    offRoadMotorDrivingLawful 15 true false = true ∧
+    offRoadMotorDrivingLawful 14 true false = false ∧
+    mandatorySpruceRemovalCubicMetersPerHa 25 = 15 ∧
+    landownerInvasiveSpeciesDutyApplies true true = true := by
+  decide
+
+theorem case95_vessel_register_pnr_retention_and_transit_penalty :
+    finnishMerchantVesselRegistration 15 = .mandatory ∧
+    pnrRetentionStatus 6 = .depersonalizedMasked ∧
+    pnrRetentionStatus 60 = .mustDelete ∧
+    standardParkingRelocationPermitted 48 = true ∧
+    maxPublicTransitInspectionFeeCents 310 = 12400 := by
+  decide
+
+theorem case96_nis2_cybersecurity_2025_and_defence_procurement :
+    nis2EarlyWarningTimely 24 = true ∧
+    nis2FollowUpNotificationTimely 72 = true ∧
+    nis2AdminFinePermitted true true = false ∧
+    defenceProcurementActApplies .goodsOrServices (euros 100000) = true ∧
+    defenceProcurementActApplies .constructionWorks (euros 400000) = false := by
+  decide
+
+theorem case97_medicine_reserves_precious_metals_and_security_clearance :
+    mandatoryMedicineReserveMonths .group1To2AntimicrobialsAndIvFluids = 10 ∧
+    mandatoryMedicineReserveMonths .group3To7CardioAndCritical = 6 ∧
+    preciousMetalArticleCompliant .gold 585 true true = true ∧
+    preciousMetalArticleCompliant .silver 800 true true = true ∧
+    requiredClearanceForClassificationLevel 2 = .comprehensive ∧
+    requiredClearanceForClassificationLevel 3 = .standard := by
   decide
 
 end FinnishLaw.Examples.CaseStudies

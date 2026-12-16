@@ -1,0 +1,636 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1316/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1316"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1316/ajantasa"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1316"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1316/fin@20230510/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1316/fin@20230510"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1316/ajantasa/2023-03-23/fin"/>
+                    <FRBRdate date="2010-12-30" name="dateIssued"/>
+                    <FRBRdate date="2023-03-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230510"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/1316/fin@20230510/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/1316/fin@20230510.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/1316/ajantasa/2023-03-23/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/793">793/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2018-01-01">1.1.2018</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/462">462/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/839">839/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-01-01">1.1.2020</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 10 ja 14 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/510">510/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-01-01">1.1.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/804">804/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1316/2010</docNumber>
+                <docTitle>Laki tapaturma-asioiden muutoksenhakulautakunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Tehtävä ja kokoonpano</heading>
+                    <section eId="chp_1__sec_1v20150462" finlex:originalVersion="@20150462" finlex:originalVersionLabel="24.4.2015/462">
+                        <num>1 §</num>
+                        <heading eId="chp_1__sec_1v20150462__headingv20150462">Tapaturma-asioiden muutoksenhakulautakunnan tehtävä ja toimivalta</heading>
+                        <subsection eId="chp_1__sec_1v20150462__subsec_1v20150462">
+                            <content>
+                                <p>
+                                    Tapaturma-asioiden muutoksenhakulautakunta (<i>muutoksenhakulautakunta</i>) toimii ensimmäisenä muutoksenhakuasteena työtapaturma- ja ammattitautilain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2015/459">(459/2015)</ref>
+                                     mukaisissa asioissa ja muissa asioissa siten kuin erikseen säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <heading eId="chp_1__sec_2__heading">Muutoksenhakulautakunnan jäsenet</heading>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Muutoksenhakulautakunnassa jäseninä ovat puheenjohtaja sekä vähintään:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kaksi varapuheenjohtajaa;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>kolme lakimiesjäsentä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>kolme lääkärijäsentä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>kuusi työelämän ja työmarkkinoiden olosuhteita tuntevaa jäsentä; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>kolme maatalousyrittäjien olosuhteita tuntevaa jäsentä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_2">
+                            <content>
+                                <p>Muutoksenhakulautakunnan puheenjohtaja on päätoiminen ja muut jäsenet ovat sivutoimisia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_3v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Puheenjohtajalla ja varapuheenjohtajilla on yksi yhteinen varajäsen, johon sovelletaan, mitä tässä laissa säädetään varapuheenjohtajasta. Muille jäsenille määrätään riittävä määrä varajäseniä noudattaen, mitä 5 §:ssä säädetään jäsenten nimittämisestä. Varajäseneen sovelletaan, mitä tässä laissa säädetään muutoksenhakulautakunnan jäsenestä ja tämän kelpoisuudesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_2__subsec_4v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Puheenjohtaja, varapuheenjohtaja ja muut jäsenet toimivat tuomarin vastuulla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                        <num>3 §</num>
+                        <heading eId="chp_1__sec_3v20170793__headingv20170793">Jäsenten kelpoisuus</heading>
+                        <subsection eId="chp_1__sec_3v20170793__subsec_1v20170793">
+                            <content>
+                                <p>Puheenjohtajalla, varapuheenjohtajilla ja lakimiesjäsenillä tulee olla tuomarin virkaan oikeuttava tutkinto ja heidän tulee olla perehtyneitä sosiaalivakuutusasioihin. Puheenjohtajan ja varapuheenjohtajan tulee olla lisäksi perehtyneitä erityisesti muutoksenhakulautakunnassa käsiteltäviin etuusjärjestelmiin. Puheenjohtajalta edellytetään myös käytännössä osoitettua johtamistaitoa. Lääkärijäsenen tulee olla laillistettu lääkäri. Muiden jäsenten tulee olla perehtyneitä sosiaalivakuutusasioihin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_4">
+                        <num>4 §</num>
+                        <heading eId="chp_1__sec_4__heading">Puheenjohtajan tehtävät</heading>
+                        <subsection eId="chp_1__sec_4__subsec_1">
+                            <content>
+                                <p>Puheenjohtaja johtaa muutoksenhakulautakuntaa ja vastaa sen toiminnasta, valvoo laintulkinnan yhdenmukaisuutta muutoksenhakulautakunnan ratkaisuissa sekä vastaa muutoksenhakulautakunnan hallinnollisista asioista työjärjestyksessä tarkemmin määrätyllä tavalla.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_5">
+                        <num>5 §</num>
+                        <heading eId="chp_1__sec_5__heading">Muutoksenhakulautakunnan nimittäminen</heading>
+                        <subsection eId="chp_1__sec_5__subsec_1v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Valtioneuvosto nimittää sosiaali- ja terveysministeriön esityksestä muutoksenhakulautakunnan puheenjohtajan toistaiseksi sekä muut jäsenet enintään viideksi vuodeksi kerrallaan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_2">
+                            <content>
+                                <p>Työelämän ja työmarkkinoiden olosuhteita tuntevista jäsenistä on ainakin kolme määrättävä työnantajayhdistysten edustavimpien keskusjärjestöjen ja ainakin kolme työntekijäin ja toimihenkilöiden ammattiyhdistysten edustavimpien keskusjärjestöjen ehdotuksesta. Maatalousyrittäjien olosuhteita tuntevat jäsenet on määrättävä maatalousyrittäjien edustavimpien keskusjärjestöjen ehdotuksesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_3">
+                            <content>
+                                <p>Muutoksenhakulautakunnan jäsenen oikeudesta pysyä tehtävässään on voimassa, mitä tuomarinviran haltijasta säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_4">
+                            <content>
+                                <p>Jos muutoksenhakulautakunnan jäsenen tehtävä vapautuu kesken toimikauden, määrätään seuraaja jäljellä olevaksi toimikaudeksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_5v20230510" finlex:originalVersion="@20230510" finlex:originalVersionLabel="23.3.2023/510">
+                            <content>
+                                <p>
+                                    Muutoksenhakulautakunnan jäseneksi esitettävän on ennen tehtävään nimittämistä annettava sosiaali- ja terveysministeriölle valtion virkamieslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1994/750#sec_8a">(750/1994) 8 a §:n</ref>
+                                     1 momentissa tarkoitettu selvitys sidonnaisuuksistaan. Jäseneksi nimitetyn on lisäksi toimitettava ilmoitus tiedoksi muutoksenhakulautakunnalle. Tehtävän aikana tapahtuneista sidonnaisuuksia koskevista muutoksista jäsenen on viipymättä ilmoitettava sosiaali- ja terveysministeriölle ja muutoksenhakulautakunnalle. Jäsenen on myös muutoin annettava vastaava selvitys sosiaali- ja terveysministeriön tai muutoksenhakulautakunnan sitä pyytäessä.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_5__subsec_6v20230510" finlex:originalVersion="@20230510" finlex:originalVersionLabel="23.3.2023/510">
+                            <content>
+                                <p>
+                                    Sidonnaisuuksia koskevien tietojen rekisteröinnistä säädetään sidonnaisuus- ja sivutoimirekisteristä annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2023/507">(507/2023)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_6v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                        <num>6 §</num>
+                        <heading eId="chp_1__sec_6v20170793__headingv20170793">Tuomarin vala ja eroamisikä</heading>
+                        <subsection eId="chp_1__sec_6v20170793__subsec_1v20170793">
+                            <content>
+                                <p>Muutoksenhakulautakunnan jäsenen on ryhtyessään tehtäväänsä annettava tuomarinvakuutus, jollei hän ole tehnyt sitä jo aiemmin. Tuomarinvakuutuksen antamisesta säädetään tuomioistuinlain 1 luvun 7 §:ssä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_6v20170793__subsec_2v20170793">
+                            <content>
+                                <p>Muutoksenhakulautakunnan jäsen on velvollinen eroamaan tehtävästään sen kuukauden päättyessä, jonka kuluessa hän täyttää 70 vuotta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_7">
+                        <num>7 §</num>
+                        <heading eId="chp_1__sec_7__heading">Esittelijät</heading>
+                        <subsection eId="chp_1__sec_7__subsec_1">
+                            <content>
+                                <p>Muutoksenhakulautakunnassa on tarpeellinen määrä esittelijöitä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_1__sec_7__subsec_2v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Muutoksenhakulautakunnan esittelijällä on oltava tuomarin virkaan oikeuttava tutkinto. Esittelijän tehtävistä määrätään tarkemmin muutoksenhakulautakunnan työjärjestyksessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Asioiden käsittely muutoksenhakulautakunnassa</heading>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <heading eId="chp_2__sec_8__heading">Muutoksenhakulautakunnan jaostot</heading>
+                        <subsection eId="chp_2__sec_8__subsec_1">
+                            <content>
+                                <p>Asiat ratkaistaan muutoksenhakulautakunnassa jaostoissa. Lainkäyttöasiat ratkaistaan esittelystä jaostossa, yhden tuomarin kokoonpanossa, vahvennetussa jaostossa tai täysistunnossa. Muut asiat ratkaistaan hallintojaostossa, jollei hallintojaosto ole antanut asiaa muutoksenhakulautakunnan puheenjohtajan tai varapuheenjohtajan päätettäväksi.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Jaostossa on puheenjohtajana muutoksenhakulautakunnan puheenjohtaja tai varapuheenjohtaja ja jäseninä lakimiesjäsen, lääkärijäsen ja kaksi työelämän ja työmarkkinoiden olosuhteita tuntevaa jäsentä sekä maatalousyrittäjien olosuhteita tunteva jäsen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_9">
+                        <num>9 §</num>
+                        <heading eId="chp_2__sec_9__heading">Jaoston päätösvaltaisuus</heading>
+                        <subsection eId="chp_2__sec_9__subsec_1">
+                            <content>
+                                <p>
+                                    Jaosto on päätösvaltainen, kun jaoston puheenjohtajan, lääkärijäsenen ja lakimiesjäsenen lisäksi läsnä ovat työelämän ja työmarkkinoiden olosuhteita tuntevat jäsenet. Maatalousyrittäjien tapaturmavakuutuslain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1981/1026">(1026/1981)</ref>
+                                     ja sairausvakuutuslain mukaisen omavastuuajan korvaamisesta maatalousyrittäjille annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1991/118">(118/1991)</ref>
+                                     mukaisissa asioissa jaoston puheenjohtajan, lääkärijäsenen ja lakimiesjäsenen lisäksi läsnä on oltava maatalousyrittäjäjärjestöjen ehdotuksen perusteella nimitetty jäsen.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_2">
+                            <content>
+                                <p>Jaoston päätösvaltaisuuden edellytyksenä on lisäksi, että enintään puolet läsnä olevista jäsenistä on työelämän ja työmarkkinoiden olosuhteita tuntevia jäseniä ja maatalousyrittäjätoimintaan perehtyneitä jäseniä ja että 1 momentissa tarkoitetuista työelämän ja työmarkkinoiden olosuhteita tuntevista jäsenistä toinen on työnantajayhdistysten edustavimpien keskusjärjestöjen ehdotuksesta määrätty jäsen ja toinen työntekijäin ja toimihenkilöiden ammattiyhdistysten edustavimpien keskusjärjestöjen ehdotuksesta määrätty jäsen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_9__subsec_3v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Jaosto on päätösvaltainen myös silloin, kun paikalla ovat jaoston puheenjohtaja ja vähintään kaksi muuta jäsentä edellyttäen, että ne jaoston jäsenet, jotka eivät ole paikalla, ovat kirjallisesti tai sähköiseen käsittelyjärjestelmään tekemällään merkinnällä ennen kokousta ilmoittaneet yhtyvänsä esittelijän esitykseen ja päätösehdotukseen ja tällä kannalla ovat myös läsnä olevat jäsenet.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                Maatalousyrittäjien tapaturmavakuutusL 
+                                <ref href="/akn/fi/act/statute-consolidated/1981/1026">1026/1981</ref>
+                                 on kumottu Maatalousyrittäjän työtapaturma- ja ammattitautiL:lla 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/873">873/2015</ref>.
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <section eId="chp_2__sec_10">
+                        <num>10 §</num>
+                        <heading eId="chp_2__sec_10__heading">Puheenjohtajan ratkaistavat asiat</heading>
+                        <subsection eId="chp_2__sec_10__subsec_1">
+                            <intro eId="chp_2__sec_10__subsec_1__intro">
+                                <p>Muutoksenhakulautakunnan puheenjohtaja tai varapuheenjohtaja ratkaisee esittelystä asiat, joissa on kysymys:</p>
+                            </intro>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>valituksen tai poistohakemuksen peruuttamisesta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_2v20190839" finlex:originalVersion="@20190839" finlex:originalVersionLabel="5.7.2019/839">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        oikeudenkäynnistä hallintoasioissa annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2019/808#sec_81">(808/2019) 81 §:n</ref>
+                                         2 momentin tai 82 §:n 3 momentin mukaisesta tutkimatta jättämisestä;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>uuden selvityksen johdosta vakuutuslaitokselle kokonaisuudessaan palautettavasta tai siirrettävästä asiasta;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>
+                                        hakemuksesta, joka koskee tietojen tai asiakirjojen tiedoksisaantia oikeudenkäynnin julkisuudesta hallintotuomioistuimissa annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2007/381">(381/2007)</ref>
+                                         nojalla tai pyynnöstä, joka koskee tiedon antamista asiakirjasta viranomaisten toiminnan julkisuudesta annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/1999/621">(621/1999)</ref>
+                                         nojalla;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_5">
+                                <num>5)</num>
+                                <content>
+                                    <p>täytäntöönpanon keskeyttämistä koskevasta asiasta ja siihen liittyvästä vaatimuksesta; tai</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_2__sec_10__subsec_1__para_6">
+                                <num>6)</num>
+                                <content>
+                                    <p>ulosmittausta koskevasta asiasta ja siihen liittyvästä vaatimuksesta.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_2__sec_10__subsec_2">
+                            <content>
+                                <p>Edellä 1 momentissa tarkoitettu asia voidaan ratkaista kuitenkin myös 8 §:n 2 momentissa tarkoitetussa jaostossa, jos asian laatu sitä edellyttää.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_11">
+                        <num>11 §</num>
+                        <heading eId="chp_2__sec_11__heading">Vahvennettu jaosto</heading>
+                        <subsection eId="chp_2__sec_11__subsec_1">
+                            <content>
+                                <p>Muutoksenhakulautakunnan puheenjohtaja tai jaosto voi määrätä jaostossa käsiteltävänä olevan asian tai siihen kuuluvan kysymyksen ratkaistavaksi vahvennetussa jaostossa yhdenmukaisen tulkinnan varmistamiseksi. Vahvennetussa jaostossa on puheenjohtajana muutoksenhakulautakunnan puheenjohtaja tai varapuheenjohtaja ja jäseninä varapuheenjohtajat sekä asiaa aikaisemmin käsitelleen jaoston jäsenet ja muiden jaostojen lakimiesjäsenet. Jos asian ratkaiseminen olennaisesti riippuu lääketieteellisestä kysymyksestä, jäseninä ovat lakimiesjäsenten sijasta muiden jaostojen lääkärijäsenet.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_11__subsec_2">
+                            <content>
+                                <p>Vahvennettu jaosto on päätösvaltainen, kun puheenjohtajan tai varapuheenjohtajan lisäksi läsnä on vähintään neljä viidesosaa vahvennettuun jaostoon kuuluvista jäsenistä. Tällöin jäseniin sovelletaan, mitä 9 §:n 2 momentissa säädetään.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_12">
+                        <num>12 §</num>
+                        <heading eId="chp_2__sec_12__heading">Täysistunto</heading>
+                        <subsection eId="chp_2__sec_12__subsec_1">
+                            <content>
+                                <p>Jos muutoksenhakulautakunnan ratkaistavalla asialla on periaatteellista merkitystä lain soveltamisen kannalta muissa vastaavanlaisissa tapauksissa tai jos jaoston ratkaisu tulisi poikkeamaan aikaisemmasta käytännöstä, muutoksenhakulautakunnan puheenjohtaja tai jaosto voi määrätä asian käsiteltäväksi muutoksenhakulautakunnan täysistunnossa. Myös muutoksenhakulautakunnan työjärjestystä koskevat asiat on käsiteltävä täysistunnossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_12__subsec_2v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Täysistunto on päätösvaltainen, kun puheenjohtaja tai varapuheenjohtaja sekä vähintään puolet muista jäsenistä on läsnä. Tilinpäätöksen vahvistamista ja vastuuvapauden myöntämistä hallintojaostolle koskevassa asiassa täysistunto on päätösvaltainen, kun vähintään puolet esteettömistä jäsenistä on läsnä. Päätösvaltaisuuden edellytyksenä on lisäksi, että läsnä on vähintään yksi työnantajajärjestöjen ehdotuksen perusteella nimitetty jäsen, yksi työntekijä- ja toimihenkilöjärjestöjen ehdotuksen perusteella nimitetty jäsen sekä yksi maatalousyrittäjäjärjestöjen ehdotuksen perusteella nimitetty jäsen. Käsiteltäessä muutoksenhakuasiaa enintään puolet läsnä olevista jäsenistä voi olla työelämän ja työmarkkinoiden olosuhteita tuntevia jäseniä ja maatalousyrittäjätoimintaan perehtyneitä jäseniä. Jos asian ratkaiseminen olennaisesti riippuu lääketieteellisestä kysymyksestä, tulee myös lääkärijäsenen olla läsnä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_13v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                        <num>13 §</num>
+                        <heading eId="chp_2__sec_13v20170793__headingv20170793">Hallintojaosto</heading>
+                        <subsection eId="chp_2__sec_13v20170793__subsec_1v20170793">
+                            <content>
+                                <p>Hallintoasiat käsitellään hallintojaostossa. Sen puheenjohtajana toimii muutoksenhakulautakunnan puheenjohtaja ja muina jäseninä ovat muutoksenhakulautakunnan varapuheenjohtajat. Lisäksi hallintojaostoon kuuluu kolme työelämän ja työmarkkinoiden olosuhteita tuntevaa jäsentä, joista yhden ovat nimenneet työnantajajärjestöjen ehdotuksen perusteella nimitetyt jäsenet, yhden työntekijä- ja toimihenkilöjärjestöjen ehdotuksen perusteella nimitetyt jäsenet ja yhden maatalousyrittäjien järjestöjen ehdotuksen perusteella nimitetyt jäsenet keskuudestaan. Täysistunto nimittää hallintojaoston.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_14v20150804" finlex:originalVersion="@20150804" finlex:originalVersionLabel="26.6.2015/804">
+                        <num>14 §</num>
+                        <heading eId="chp_2__sec_14v20150804__headingv20150804">Asian käsittely</heading>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_1v20190839" finlex:originalVersion="@20190839" finlex:originalVersionLabel="5.7.2019/839">
+                            <content>
+                                <p>Asian käsittelyyn muutoksenhakulautakunnassa sovelletaan oikeudenkäynnistä hallintoasioissa annettua lakia, jollei erikseen toisin säädetä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_2v20190839" finlex:originalVersion="@20190839" finlex:originalVersionLabel="5.7.2019/839">
+                            <content>
+                                <p>
+                                    <i>
+                                        2 momentti on kumottu L:lla 
+                                        <ref href="#entryIntoForce_20190839">5.7.2019/839</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_3v20190839" finlex:originalVersion="@20190839" finlex:originalVersionLabel="5.7.2019/839">
+                            <content>
+                                <p>Kustannukset, jotka oikeudenkäynnistä hallintoasioissa annetun lain 76 ja 77 §:n mukaan korvataan valtion varoista, korvataan muutoksenhakulautakunnan varoista lukuun ottamatta valtion nimeämälle todistajalle korvattavia kustannuksia.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_4v20190839" finlex:originalVersion="@20190839" finlex:originalVersionLabel="5.7.2019/839">
+                            <content>
+                                <p>Muutoksenhakulautakunnan toimivaltaan kuuluvassa asiassa ei noudateta oikeudenkäynnistä hallintoasioissa annetun lain 13 luvun säännöksiä ylimääräisestä muutoksenhausta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_5v20150804">
+                            <content>
+                                <p>Muutoksenhakulautakunta voi poistaa vakuutuslaitoksen lainvoimaisen päätöksen ja määrätä asian uudelleen käsiteltäväksi siten kuin siitä erikseen lailla säädetään.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_6v20150804">
+                            <content>
+                                <p>Muutoksenhakulautakunta voi jättää kirjallisen tai suullisen selvityksen huomioon ottamatta, jos selvitys saapuu muutoksenhakulautakuntaan vasta asian ratkaisupäivänä tai sen jälkeen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_14v20150804__subsec_7v20170793" finlex:originalVersion="@20170793" finlex:originalVersionLabel="1.12.2017/793">
+                            <content>
+                                <p>Vakuutuslaitos on velvollinen toimittamaan asiakirjat muutoksenhakulautakunnalle sen vaatimassa muodossa maksutta.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_15">
+                        <num>15 §</num>
+                        <heading eId="chp_2__sec_15__heading">Päätös</heading>
+                        <subsection eId="chp_2__sec_15__subsec_1">
+                            <content>
+                                <p>Muutoksenhakulautakunnan päätös annetaan tiedoksi lähettämällä se postitse kirjeellä vastaanottajalle hänen ilmoittamaansa postiosoitteeseen.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_15__subsec_2">
+                            <content>
+                                <p>Muutoksenhakulautakunnan päätös on maksuton.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_16">
+                        <num>16 §</num>
+                        <heading eId="chp_2__sec_16__heading">Käsittelyn julkisuus</heading>
+                        <subsection eId="chp_2__sec_16__subsec_1">
+                            <content>
+                                <p>Oikeudenkäynnin julkisuudesta muutoksenhakulautakunnassa ja muutoksenhakulautakunnan ratkaisukokoonpanosta asiassa, joka koskee oikeudenkäynnin julkisuutta, säädetään oikeudenkäynnin julkisuudesta hallintotuomioistuimissa annetussa laissa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Erinäiset säännökset</heading>
+                    <section eId="chp_3__sec_17">
+                        <num>17 §</num>
+                        <heading eId="chp_3__sec_17__heading">Muutoksenhakulautakunnan toiminnan rahoitus</heading>
+                        <subsection eId="chp_3__sec_17__subsec_1">
+                            <content>
+                                <p>Muutoksenhakulautakunnan toiminta rahoitetaan lakisääteistä tapaturmavakuutustoimintaa harjoittavilta vakuutuslaitoksilta perittävillä oikeushallintomaksuilla. Maksujen yhteismäärä vastaa niitä kokonaiskustannuksia, jotka aiheutuvat muutoksenhakulautakunnalle säädettyjen muutoksenhakua koskevien tehtävien hoitamisesta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_2">
+                            <content>
+                                <p>Finanssivalvonta vahvistaa vuosittain muutoksenhakulautakunnan talousarvion lautakunnan hallintojaoston esityksestä. Talousarvio sisältää muutoksenhakulautakunnan toiminnasta aiheutuvat kustannukset. Vuosittaisten kustannusten muutosten tulee vastata yleisen kustannustason sekä asioiden lukumäärän ja muutoksenhakulautakunnan toiminnan muutosta. Finanssivalvonta voi hallintojaoston esityksestä erityisestä syystä vahvistaa tilivuoden kuluessa lisätalousarvion lisäkustannuksista.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_3">
+                            <content>
+                                <p>Vakuutuslaitoksen oikeushallintomaksu määrätään siten, että 2 momentissa tarkoitetussa talousarviossa vahvistetut muutoksenhakulautakunnan kustannukset jaetaan tapaturmavakuutuslaitosten kesken määräämisvuotta edeltävänä vuonna vakuutuslaitosten lakisääteisen tapaturmavakuutuksen tuloslaskelman mukaisen vakuutusmaksutulon sekä Valtiokonttorin ja Maatalousyrittäjien eläkelaitoksen laskennallisen maksutulon perusteella. Oikeushallintomaksun määrän vahvistaa muutoksenhakulautakunnan hallintojaoston esityksestä Finanssivalvonta. Oikeushallintomaksun maksuunpanosta ja perinnästä vastaa muutoksenhakulautakunta. Tarkempia säännöksiä maksun täytäntöönpanosta voidaan antaa valtioneuvoston asetuksella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_4">
+                            <content>
+                                <p>
+                                    Muutoksenhakulautakunnan tilintarkastukseen sovelletaan, mitä tilintarkastuslaissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/459">(459/2007)</ref>
+                                     säädetään tilintarkastajan riippumattomuudesta, esteellisyydestä, salassapitovelvollisuudesta, erottamisesta ja eroamisesta. Muutoksenhakulautakunnan täysistunto valitsee vuosittain tilintarkastajan ja varatilintarkastajan. Tilintarkastajan ja varatilintarkastajan tulee olla Keskuskauppakamarin hyväksymä tilintarkastaja (KHT). Tilinpäätöksen vahvistaa ja vastuuvapauden hallintojaostolle myöntää muutoksenhakulautakunnan täysistunto. Muutoksenhakulautakunta antaa vahvistetun tilinpäätöksen tiedoksi Finanssivalvonnalle. Jos tilinpäätös osoittaa yli- tai alijäämää vahvistettuun talousarvioon nähden, erotus otetaan huomioon seuraavalta vuodelta määrättävän oikeushallintomaksun perusteissa.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_5">
+                            <content>
+                                <p>
+                                    Vakuutuslaitos voi valittaa Finanssivalvonnan oikeushallintomaksun vahvistamista koskevasta päätöksestä siten kuin Finanssivalvonnasta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2008/878">(878/2008)</ref>
+                                     säädetään.
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_17__subsec_6">
+                            <content>
+                                <p>
+                                    Oikeushallintomaksun suorasta ulosottokelpoisuudesta ilman ulosottoperustetta säädetään verojen ja maksujen täytäntöönpanosta annetussa laissa 
+                                    <ref href="/akn/fi/act/statute-consolidated/2007/706">(706/2007)</ref>. Jollei maksua suoriteta viimeistään eräpäivänä, maksamattomalle pääomalle peritään vuotuista viivästyskorkoa korkolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">(633/1982) 4 §:ssä</ref>
+                                     tarkoitetun korkokannan mukaan. Viivästyskoron sijasta muutoksenhakulautakunta voi periä viiden euron suuruisen viivästysmaksun, jos viivästyskoron määrä jää tätä pienemmäksi.
+                                </p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>
+                                Ks. L Finanssivalvonnasta 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/878#sec_73">878/2008 73 §</ref>. TilintarkastusL 
+                                <ref href="/akn/fi/act/statute-consolidated/2007/459">459/2007</ref>
+                                 on kumottu TilintarkastusL:lla 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/1141">1141/2015</ref>. 
+                            </p>
+                        </content>
+                    </hcontainer>
+                    <section eId="chp_3__sec_18">
+                        <num>18 §</num>
+                        <heading eId="chp_3__sec_18__heading">Työjärjestys</heading>
+                        <subsection eId="chp_3__sec_18__subsec_1">
+                            <content>
+                                <p>Työskentelyn järjestämisestä muutoksenhakulautakunnassa määrätään tarkemmin työjärjestyksessä, jonka muutoksenhakulautakunnan täysistunto vahvistaa.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_19" finlex:entryIntoForce="true" finlex:vsId="1316/2010">
+                        <num>19 §</num>
+                        <heading eId="chp_3__sec_19__heading">Voimaantulo</heading>
+                        <subsection eId="chp_3__sec_19__subsec_1">
+                            <content>
+                                <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_19__subsec_2">
+                            <content>
+                                <p>Ennen lain voimaantuloa voidaan ryhtyä lain täytäntöönpanon edellyttämiin toimiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2010/218">HE 218/2010</ref>
+                        </p>
+                        <p>StVM 42/2010</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+246/2010">EV 246/2010</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20150462" name="entryIntoForce">
+                    <heading>24.4.2015/462:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/277">HE 277/2014</ref>, StVM 49/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/TyVL+18/2014">TyVL 18/2014</a>, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+315/2014">EV 315/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20150804" name="entryIntoForce">
+                    <heading>26.6.2015/804:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2014/245">HE 245/2014</ref>, LaVM 23/2014, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+296/2014">EV 296/2014</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20170793" name="entryIntoForce">
+                    <heading>1.12.2017/793:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2018.</p>
+                        <p>Ennen tämän lain voimaantuloa lautakuntaan nimitettyyn henkilöön sovelletaan tämän lain voimaan tullessa voimassa ollutta 3 §:ää.</p>
+                        <p>Tämän lain 14 §:n 7 momenttia sovelletaan 1 päivästä huhtikuuta 2018 alkaen.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2017/74">HE 74/2017</ref>, StVM 8/2017, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+97/2017">EV 97/2017</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20190839" name="entryIntoForce">
+                    <heading>5.7.2019/839:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2020.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/29">HE 29/2018</ref>, LaVM 18/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+295/2018">EV 295/2018</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20230510" name="entryIntoForce">
+                    <heading>23.3.2023/510:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/301">HE 301/2022</ref>, StVM 51/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+308/2022">EV 308/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

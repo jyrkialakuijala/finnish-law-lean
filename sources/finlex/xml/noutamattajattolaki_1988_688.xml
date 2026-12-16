@@ -1,0 +1,293 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/688/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/688"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/688/ajantasa"/>
+                    <FRBRdate date="1988-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="688"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/688/fin@20040131/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/688/fin@20040131"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/688/ajantasa/2004-02-20/fin"/>
+                    <FRBRdate date="1988-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="2004-02-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20040131"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/688/fin@20040131/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/688/fin@20040131.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/688/ajantasa/2004-02-20/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Elinkeinonharjoittaja" value="/akn/ontology/concept/statute-keyword.1319"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1988</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1989-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1952/259">259/1952</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/965">965/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-01-01">1.1.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 10 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2004/131">131/2004</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2004-09-01">1.9.2004</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>688/1988</docNumber>
+                <docTitle>Laki elinkeinonharjoittajan oikeudesta myydä noutamatta jätetty esine</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Elinkeinonharjoittaja, joka elinkeinotoiminnassaan on ottanut vastaan toisen esineen suorittaakseen siihen kohdistuvaa työtä tai säilyttääkseen sen, saa myydä noutamatta jätetyn esineen sillä tavalla kuin tässä laissa säädetään. Sama koskee elinkeinonharjoittajan valmistamaa esinettä, jos työn tilaaja on toimittanut olennaisen osan tarveaineista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20040131" finlex:originalVersion="@20040131" finlex:originalVersionLabel="20.2.2004/131">
+                        <content>
+                            <p>
+                                Jos esineen omistaja on asetettu konkurssiin, sovelletaan konkurssilain 
+                                <ref href="/akn/fi/act/statute-consolidated/2004/120#chp_17">(120/2004) 17 luvun</ref>
+                                 säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämän lain säännöksistä työn tai säilytyksen tilanneen kuluttajan vahingoksi poikkeava ehto on tehoton.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Esineen, jota ei ole noudettu, saa myydä, jos</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>toimeksianto on suoritettu tai sopimus on lakannut olemasta voimassa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>työn tai säilytyksen tilaajalle on sen jälkeen ilmoitettu, että esine voidaan myydä, jollei sitä noudeta tietyn, vähintään kolmen kuukauden pituisen ajan kuluessa ilmoituksesta; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ilmoituksessa mainittu aika on kulunut.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jos elinkeinonharjoittajalla suorittamansa työn tai säilytyksen johdosta on erääntynyt saatava tilaajalta, ilmoituksessa on mainittava saatavan määrä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Nopeasti pilaantuva esine saadaan myydä 1 momentin 2 kohdassa säädettyä määräaikaa noudattamatta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Jos elinkeinonharjoittaja tietää, että joku muu kuin tilaaja omistaa esineen tai jollakin on pantti- tai hallintaoikeus esineeseen, esineen saa myydä ainoastaan, jos omistajalle taikka pantti- tai hallintaoikeuden haltijalle on hyvissä ajoin ennen myymistä ilmoitettu myymisestä ja mahdollisen saatavan määrästä. Jos viranomainen pitää rekisteriä omistus- tai hallintaoikeudesta taikka panttauksesta, elinkeinonharjoittajan on otettava kyseisistä tiedoista selko asianomaiselta rekisteriviranomaiselta tai kyseisiä tietoja sisältävästä julkisesta asiakirjasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Mitä 1 momentissa on säädetty elinkeinonharjoittajan velvollisuudesta ottaa selko panttauksesta, ei koske yrityskiinnityslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1984/634">(634/84)</ref>
+                                 mukaisen yrityskiinnityksen tuottamaa panttioikeutta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Esineen saa myydä tekemättä 3 ja 4 §:ssä tarkoitettua ilmoitusta, jos esineellä ei ole sanottavaa myyntiarvoa. Esineen saa tällöin myydä, kun vuosi on kulunut toimeksiannon suorittamisesta tai sopimuksen lakkaamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Jos esineellä ei ole sanottavaa myyntiarvoa ja myymisen edellytykset ovat olemassa, elinkeinonharjoittaja saa myymisen sijasta menetellä esineen suhteen parhaaksi katsomallaan tavalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos tuomioistuimessa, välimiesmenettelyssä tai kuluttajavalituslautakunnassa on vireillä elinkeinonharjoittajan vaatimuksen perustetta tai määrää taikka myynnin edellytystä koskeva riita, esinettä ei saa myydä, paitsi 3 §:n 3 momentissa tarkoitetussa tapauksessa, ennen kuin kohtuullinen aika on kulunut sen jälkeen, kun asia on ratkaistu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Esinettä myytäessä on otettava huomioon myös tilaajan ja 4 §:ssä tarkoitetun henkilön edut.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Jos esine myydään huutokaupalla, on tilaajalle ja 4 §:ssä tarkoitetulle henkilölle hyvissä ajoin ennen sitä ilmoitettava huutokaupan ajasta ja paikasta. Ilmoitusta ei kuitenkaan tarvitse tehdä, jos esine myydään 3 §:n 3 momentin tai 5 §:n mukaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Ilmoitus tilaajalle ja 4 §:ssä tarkoitetulle henkilölle katsotaan tehdyksi, kun se on kirjatussa kirjeessä lähetetty osoitteeseen, jonka tilaaja on antanut tai jonka elinkeinonharjoittaja muuten tuntee.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Jos elinkeinonharjoittajalla suorittamansa työn tai säilytyksen johdosta on erääntynyt saatava tilaajalta, hänellä on oikeus ottaa tämä samoin kuin korvaus myyntikustannuksista myyntihinnasta. Jos esineen suhteen on menetelty 6 §:ssä säädetyllä tavalla, esineen arvoa vastaava rahamäärä vähennetään elinkeinonharjoittajan saatavasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2v20010965" finlex:originalVersion="@20010965" finlex:originalVersionLabel="9.11.2001/965">
+                        <content>
+                            <p>Jos myyntihinta vähennettynä saatavan määrällä ja myyntikustannuksilla on vähintään 8 euroa, elinkeinonharjoittajan on viivytyksettä lähetettävä ylijäämä tilaajalle sikäli kuin sitä ei tule maksaa jollekin, jolla elinkeinonharjoittajan tieten on oikeus ennen tilaajaa saada maksu ylijäämästä. Maksun tallettamisesta lääninhallitukseen eräissä tapauksissa säädetään erikseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3v20010965" finlex:originalVersion="@20010965" finlex:originalVersionLabel="9.11.2001/965">
+                        <content>
+                            <p>Edellä 2 momentissa säädettyä rahamäärää voidaan tarkistaa valtioneuvoston asetuksella rahan arvon muutosta vastaavasti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Jos elinkeinonharjoittaja esineen myynnissä tahallisesti tai huolimattomuudesta laiminlyö noudattaa tätä lakia, hän on velvollinen korvaamaan laiminlyönnistä tilaajalle tai 4 §:ssä tarkoitetulle henkilölle aiheutuneen vahingon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="688/1988">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1989.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>
+                                Tällä lailla kumotaan käsityöläisen oikeudesta myydä noutamatta jätetty esine 20 päivänä kesäkuuta 1952 annettu laki 
+                                <ref href="/akn/fi/act/statute/1952/259">(259/52)</ref>. Kumottavaa lakia sovelletaan kuitenkin silloin, kun käsityöläinen on ennen tämän lain voimaantuloa tehnyt sopimuksen toisen esineeseen kohdistuvasta työstä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1988/1">HE 1/88</ref>
+                        </p>
+                        <p>lvk.miet. 8/88</p>
+                        <p>svk.miet. 70/88</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20010965" name="entryIntoForce">
+                    <heading>9.11.2001/965:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        <p>Ennen lain voimaantuloa myytyyn esineeseen sovelletaan lain voimaan tullessa voimassa olleita säännöksiä.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2001/103">HE 103/2001</ref>, LaVM 19/2001, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+119/2001">EV 119/2001</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20040131" name="entryIntoForce">
+                    <heading>20.2.2004/131:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä syyskuuta 2004.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2003/26">HE 26/2003</ref>, LaVM 6/2003, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+113/2003">EV 113/2003</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

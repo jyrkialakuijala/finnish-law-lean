@@ -1,0 +1,538 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/1217/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/1217"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/1217/ajantasa"/>
+                    <FRBRdate date="1994-12-16" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1217"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/1217/fin@20231310/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/1217/fin@20231310"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/1217/ajantasa/2023-12-28/fin"/>
+                    <FRBRdate date="1994-12-16" name="dateIssued"/>
+                    <FRBRdate date="2023-12-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20231310"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/1217/fin@20231310/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/1217/fin@20231310.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/1217/ajantasa/2023-12-28/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ulkomainen väliyhteisö" value="/akn/ontology/concept/statute-keyword.4101"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Väliyhteisö" value="/akn/ontology/concept/statute-keyword.4150"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Verotus" value="/akn/ontology/concept/statute-keyword.4391"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1994</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1995-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sovelletaan ensimmäisen kerran vuodelta 1995 toimitettavassa verotuksessa</finlex:noteEditorial>
+                <finlex:commonName>Väliyhteisölaki</finlex:commonName>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1364">1364/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 2 a §, muutt, 1, 2, 3 ja 4 § sekä 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1995/1572">1572/1995</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1996-01-01">1.1.1996</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 §:n</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/680">680/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2009-01-01">1.1.2009</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/187">187/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-03-18">18.3.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 a §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2009/1361">1361/2009</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-01-01">1.1.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2023/1310">1310/2023</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2024-01-01">1.1.2024</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1998/1091">1091/1998</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1999-01-01">1.1.1999</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 ja 4 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/1491">1491/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2017-01-01">1.1.2017</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 a §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2015/1706">1706/2015</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-01-01">1.1.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 a §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2011/1157">1157/2011</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/1284">1284/2013</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1739">1739/1995</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/541">541/2009</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/1488">1488/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1998/926">926/1998</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/1306">1306/1996</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1997/1392">1392/1997</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/1364/swe@">
+                        <finlex:datePublished date="2019-01-21">21.1.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20181364_1.pdf">1364/2018</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/1364/fin@">
+                        <finlex:datePublished date="2019-01-21">21.1.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20181364_1.pdf">1364/2018</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2018/1364/fin@">
+                        <finlex:datePublished date="2019-01-21">21.1.2019</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20181364_1.pdf">1364/2018</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1217/1994</docNumber>
+                <docTitle>Laki ulkomaisten väliyhteisöjen osakkaiden verotuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20181364__headingv20181364">Soveltamisala</heading>
+                    <subsection eId="sec_1v20181364__subsec_1v20181364">
+                        <content>
+                            <p>
+                                Verovelvollisen veronalaista tuloa on osuus ulkomaisen väliyhteisön tuloon siten kuin tässä laissa säädetään. Osuus ulkomaisen väliyhteisön tuloon on rajoitetusti verovelvollisen veronalaista tuloa, jos osuus liittyy rajoitetusti verovelvollisen Suomessa olevaan tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535#sec_13a">(1535/1992) 13 a §:ssä</ref>
+                                 tarkoitettuun kiinteään toimipaikkaan.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20181364__headingv20181364">Ulkomainen väliyhteisö</heading>
+                    <subsection eId="sec_2v20181364__subsec_1v20181364">
+                        <intro eId="sec_2v20181364__subsec_1v20181364__introv20181364">
+                            <p>Ulkomaista yksikköä pidetään tässä laissa tarkoitettuna ulkomaisena väliyhteisönä, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20181364__subsec_1v20181364__para_1v20181364">
+                            <num>1)</num>
+                            <content>
+                                <p>verovelvollisella on yksin tai yhdessä verovelvolliseen etuyhteydessä olevien yksiköiden ja luonnollisten henkilöiden kanssa suoraan tai välillisesti vähintään 25 prosenttia äänioikeuksista yksikössä, omistuksessaan suoraan tai välillisesti vähintään 25 prosenttia yksikön pääomasta tai oikeus saada vähintään 25 prosenttia yksikön voitosta tai varallisuuden tuotosta; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20181364__subsec_1v20181364__para_2v20181364">
+                            <num>2)</num>
+                            <content>
+                                <p>yksikön verotuksen tosiasiallinen taso yksikön verotuksellisen kotipaikan mukaisella lainkäyttöalueella on alhaisempi kuin 3/5 Suomessa asuvan yhteisön verotuksen tasosta täällä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2v20181364__subsec_2v20181364">
+                        <content>
+                            <p>Ulkomaiseen väliyhteisöön rinnastetaan ulkomaisen yksikön ulkomainen kiinteä toimipaikka, joka täyttäisi tämän lain edellytykset, jos se olisi itsenäinen yksikkö. Lisäksi edellytetään, että kiinteä toimipaikka sijaitsee eri lainkäyttöalueella kuin ulkomainen yksikkö ja että siihen liittyvää tuloa ei ole verotettu lainkäyttöalueella, jolla yksikkö sijaitsee.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2v20181364__subsec_3v20181364">
+                        <intro eId="sec_2v20181364__subsec_3v20181364__introv20181364">
+                            <p>Ulkomaisen väliyhteisön verotuksen tasoa määritettäessä ei oteta huomioon:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20181364__subsec_3v20181364__para_1v20181364">
+                            <num>1)</num>
+                            <content>
+                                <p>väliyhteisön kiinteää toimipaikkaa, joka ei ole veronalainen tai joka on vapautettu verosta ulkomaisen väliyhteisön lainkäyttöalueella; eikä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20181364__subsec_3v20181364__para_2v20181364">
+                            <num>2)</num>
+                            <content>
+                                <p>väliyhteisön toiselta väliyhteisöltä saamaa osinkoa, joka on jaettu voitosta, joka on jonkin osingonjakoa välittömästi edeltävän viiden verovuoden osalta otettu Suomessa huomioon viimeksi mainitun väliyhteisön tuloverotuksen tasoa arvioitaessa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2v20181364__subsec_4v20181364">
+                        <intro eId="sec_2v20181364__subsec_4v20181364__introv20181364">
+                            <p>Edellä 1 momentissa tarkoitetussa etuyhteydessä verovelvolliseen on:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20181364__subsec_4v20181364__para_1v20181364">
+                            <num>1)</num>
+                            <content>
+                                <p>yksikkö tai luonnollinen henkilö, jolla on suoraan tai välillisesti vähintään 25 prosentin osuus verovelvollisen äänioikeuksista tai pääomasta tai oikeus saada vähintään 25 prosenttia sen voitoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20181364__subsec_4v20181364__para_2v20181364">
+                            <num>2)</num>
+                            <content>
+                                <p>yksikkö, jonka äänioikeuksista ja pääomasta verovelvollisella on suoraan tai välillisesti vähintään 25 prosentin osuus tai jonka voitoista sillä on oikeus saada vähintään 25 prosenttia;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20181364__subsec_4v20181364__para_3v20181364">
+                            <num>3)</num>
+                            <content>
+                                <p>yksikkö, jolla on yhteys verovelvolliseen sen perusteella, että luonnollisella henkilöllä tai jollain yksiköllä suoraan tai välillisesti on sekä siitä että verovelvollisesta vähintään 25 prosentin osuus; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20181364__subsec_4v20181364__para_4v20181364">
+                            <num>4)</num>
+                            <content>
+                                <p>verovelvollisen ollessa luonnollinen henkilö tämän lähipiiriin kuuluva toinen luonnollinen henkilö.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2av20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                    <num>2 a §</num>
+                    <content>
+                        <p>
+                            2 a § on kumottu L:lla 
+                            <ref href="#entryIntoForce_20181364">28.12.2018/1364</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_3v20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20181364__headingv20181364">Taloudellinen toiminta</heading>
+                    <subsection eId="sec_3v20181364__subsec_1v20181364">
+                        <content>
+                            <p>Sen estämättä, mitä 2 §:ssä säädetään, ulkomaisena väliyhteisönä ei pidetä ulkomaista yksikköä, jonka kotipaikka on Euroopan talousalueeseen kuuluvassa valtiossa ja joka on todellisuudessa asettautunut asuinvaltioonsa ja tosiasiallisesti harjoittaa siellä taloudellista toimintaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181364__subsec_2v20181364">
+                        <intro eId="sec_3v20181364__subsec_2v20181364__introv20181364">
+                            <p>Edellä 1 momentissa säädettyä sovelletaan myös yksikköön, jonka verotuksellinen kotipaikka on Euroopan talousalueen ulkopuolisella lainkäyttöalueella, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181364__subsec_2v20181364__para_1v20181364">
+                            <num>1)</num>
+                            <content>
+                                <p>lainkäyttöalue ei ole ollut Euroopan unionin neuvoston hyväksymissä päätelmissä lueteltuna veroasioissa yhteistyöhaluttomaksi lainkäyttöalueeksi verovelvollisen verovuoden päättyessä sekä verovuotta edeltävän verovuoden päättyessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181364__subsec_2v20181364__para_2v20181364">
+                            <num>2)</num>
+                            <content>
+                                <p>lainkäyttöalueen kanssa on sovittu viranomaisten välisestä tietojenvaihdosta veroasioissa, joka mahdollistaa tämän lain soveltamisen kannalta riittävän tietojenvaihdon ja tietojenvaihto lainkäyttöalueen kanssa tosiasiallisesti toteutuu; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181364__subsec_2v20181364__para_3v20181364">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    yksikön tulon on selvitetty pääasiallisesti kertyneen yksikön lainkäyttöalueellaan harjoittamasta teollisesta tuotantotoiminnasta, siihen verrattavista muusta tuotanto- tai palvelutoiminnasta tai laivanvarustustoiminnasta taikka siellä harjoitetusta myynti- tai markkinointitoiminnasta, joka välittömästi palvelee teollista tuotantotoimintaa, siihen verrattavia muuta tuotanto- tai palvelutoimintaa tai laivanvarustustoimintaa harjoittavaa yksikköä, taikka suorituksista, joiden maksaja on sillä lainkäyttöalueella asuva ja siellä mainitunlaista toimintaa harjoittava, samaan osakeyhtiölain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2006/624#chp_8__sec_12">(624/2006) 8 luvun 12 §:ssä</ref>
+                                     tarkoitettuun konserniin kuuluva yksikkö.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v20181364__subsec_3v20181364">
+                        <intro eId="sec_3v20181364__subsec_3v20181364__introv20181364">
+                            <p>Ulkomainen yksikkö on 1 momentissa tarkoitetulla tavalla asettautunut verotuksellisen kotipaikkansa lainkäyttöalueelle ja harjoittaa siellä taloudellista toimintaa, kun yksikön harjoittaman toiminnan luonne huomioon ottaen:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20181364__subsec_3v20181364__para_1v20181364">
+                            <num>1)</num>
+                            <content>
+                                <p>yksiköllä on käytettävänään lainkäyttöalueella, jolla se sijaitsee, toimintansa harjoittamiseksi tarpeelliset toimitilat ja kalusto sekä varoja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181364__subsec_3v20181364__para_2v20181364">
+                            <num>2)</num>
+                            <content>
+                                <p>yksiköllä on käytettävänään lainkäyttöalueella, jolla se sijaitsee, riittävä henkilökunta, joka on toimivaltainen itsenäisesti harjoittamaan yksikön liiketoimintaa; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20181364__subsec_3v20181364__para_3v20181364">
+                            <num>3)</num>
+                            <content>
+                                <p>yksikön henkilökunta tekee itsenäisesti yksikön päivittäistä toimintaa koskevat päätökset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20181364__headingv20181364">Veronalainen tulo</heading>
+                    <subsection eId="sec_4v20181364__subsec_1v20181364">
+                        <content>
+                            <p>Veronalaista tuloa on verovelvollisen suoraa ja ulkomaista välillistä omistusosuutta taikka edunsaaja-asemaa vastaava osa ulkomaisen väliyhteisön tulosta. Siltä osin kuin tuloverolain 9 §:ssä tarkoitettu rajoitetusti verovelvollinen on velvollinen suorittamaan väliyhteisötulosta veroa tuloverolain 10 §:n nojalla tuloa ei lueta yleisesti verovelvollisen veronalaiseksi tuloksi. Edellä 2 §:n 3 momentin 2 kohdassa tarkoitetulla tavalla huomioon otetusta voitosta jaettua osinkoa ei pidetä veronalaisena tulona.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181364__subsec_2v20181364">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun osakkaan ulkomaisesta väliyhteisöstä saama osinko tai muu voitonjako on veronalaista tuloa vain siltä osin kuin se ylittää määrän, joka on samana tai viitenä edellisenä verovuonna 1 momentin nojalla luettu tämän osakkaan veronalaiseksi tuloksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181364__subsec_3v20181364">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetun osakkaan ulkomaisesta väliyhteisöstä saama tulo, joka syntyy, kun verovelvollinen luopuu osuudestaan väliyhteisössä, on veronalaista tuloa vain siltä osin kuin se ylittää määrän, joka on aiemmin tämän lain nojalla luettu veronalaiseksi tuloksi. Määrästä, joka on aiemmin tämän lain nojalla luettu veronalaiseksi tuloksi, on tällöin vähennettävä 2 momentissa tarkoitettu voitonjako, joka ei ole ollut veronalaista tuloa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181364__subsec_4v20181364">
+                        <content>
+                            <p>Osuus väliyhteisön tuloon luetaan sen tulolähteen tuloksi, johon väliyhteisön osakkeet kuuluvat. Veronalainen tulo säilyttää osakkaan verotuksessa myös alkuperäisen tulolajinsa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20181364__subsec_5v20181364">
+                        <content>
+                            <p>Väliyhteisötulo otetaan osakkaan verotuksessa huomioon verovuonna, jona ulkomaisen väliyhteisön verovuosi päättyy.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20080680" finlex:originalVersion="@20080680" finlex:originalVersionLabel="7.11.2008/680">
+                    <num>5 §</num>
+                    <heading eId="sec_5v20080680__headingv20080680">Tappion vähentäminen</heading>
+                    <subsection eId="sec_5v20080680__subsec_1v20080680">
+                        <content>
+                            <p>Edellä 4 §:ssä tarkoitetun osakkaan osuus ulkomaisen yhteisön tappiosta vähennetään osakkaan tämän lain mukaan verotettavasta osuudesta saman yhteisön tuloon tappiovuotta seuraavien kymmenen verovuoden aikana sitä mukaa kuin tuloa syntyy.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20091361" finlex:originalVersion="@20091361" finlex:originalVersionLabel="22.12.2009/1361">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20091361__headingv20091361">Ulkomaisen veron hyvittäminen</heading>
+                    <subsection eId="sec_6v20091361__subsec_1v20181364" finlex:originalVersion="@20181364" finlex:originalVersionLabel="28.12.2018/1364">
+                        <content>
+                            <p>
+                                Tämän lain nojalla verotettavasta tulosta maksettavasta verosta vähennetään se vieraalle valtiolle suoritettujen tuloverojen määrä, jonka ulkomainen väliyhteisö on maksanut samasta tulosta sekä ulkomaisen väliyhteisön jakamasta osingosta vieraalle valtiolle suoritettujen lähdeverojen määrä siltä osin kuin osinko on 4 §:n 2 momentin mukaan verovelvollisen verotuksessa verovapaa. Hyvitys ei voi ylittää samasta väliyhteisötulosta Suomessa suoritettavien verojen määrää. Jos ulkomaisen väliyhteisön suorittamien verojen tai osingosta suoritettujen lähdeverojen määrää ei kokonaan voida hyvittää, hyvittämättä jäänyt määrä vähennetään verovelvollisen vaatimuksesta tämän lain nojalla seuraavalta viideltä verovuodelta verotettavasta tulosta maksettavasta verosta. Käyttämättömään hyvitykseen sovelletaan kansainvälisen kaksinkertaisen verotuksen poistamisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/1552#sec_5">(1552/1995) 5 §:n</ref>
+                                 säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20091361__subsec_2v20091361">
+                        <content>
+                            <p>Jos ulkomainen yhteisö asuu valtiossa, jonka kanssa Suomella on voimassa kaksinkertaisen verotuksen välttämistä koskeva sopimus, hyvitetään 1 momentin mukaisesti ne verot, jotka sopimuksen mukaan hyvitettäisiin verovelvolliselle, jos tämä olisi ne maksanut. Tämän momentin nojalla ei hyvitetä sopimuksen mukaan hyvitettävää veroa siltä osin kuin se ylittää väliyhteisön tosiasiassa maksaman veron määrän.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20091361__subsec_3v20091361">
+                        <content>
+                            <p>Edellä 1 ja 2 momentissa tarkoitettu hyvitys ei voi ylittää Suomessa samasta tulosta suoritettavien verojen määrää. Hyvityksen määrään sovelletaan soveltuvilta osin kansainvälisen kaksinkertaisen verotuksen poistamisesta annettua lakia.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20091361__subsec_4v20231310" finlex:originalVersion="@20231310" finlex:originalVersionLabel="28.12.2023/1310">
+                        <content>
+                            <p>
+                                Edellä 1 momentissa säädetyn lisäksi tämän lain nojalla verotettavasta tulosta maksettavasta verosta vähennetään se Euroopan talousalueeseen kuuluvalle vieraalle valtiolle suoritetun, suurten konsernien vähimmäisverosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/1308#chp_1__sec_25">(1308/2023) 1 luvun 25 §:ssä</ref>
+                                 tarkoitetun ehdot täyttävän kotimaisen täydennysveron määrä, jonka ulkomainen väliyhteisö on suorittanut samasta tulosta. Hyvitys ei voi ylittää samasta väliyhteisötulosta Suomessa suoritettavien verojen määrää. Jos ulkomaisen väliyhteisön suorittamien verojen määrää ei kokonaan voida hyvittää, hyvittämättä jäänyt määrä vähennetään verovelvollisen vaatimuksesta tämän lain nojalla seuraavalta viideltä verovuodelta verotettavasta tulosta maksettavasta verosta. Hyvityksen määrään sovelletaan soveltuvilta osin kansainvälisen kaksinkertaisen verotuksen poistamisesta annettua lakia.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20080680" finlex:originalVersion="@20080680" finlex:originalVersionLabel="7.11.2008/680">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20080680__headingv20080680">Ilmoittamisvelvollisuus</heading>
+                    <subsection eId="sec_7v20080680__subsec_1v20080680">
+                        <content>
+                            <p>Verovelvollisen tulee veroilmoituksessaan ilmoittaa ja siihen liittää ulkomaista väliyhteisöä koskevat tiedot ja selvitykset siten kuin Verohallinto määrää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="1217/1994">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1995.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Lakia sovelletaan ensimmäisen kerran vuodelta 1995 toimitettavassa verotuksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1994/155">HE 155/94</ref>
+                        </p>
+                        <p>VaVM 75/94</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19951572" name="entryIntoForce">
+                    <heading>18.12.1995/1572:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1996.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1995/131">HE 131/95</ref>, VaVM 37/95, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+124/1995">EV 124/95</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19981091" name="entryIntoForce">
+                    <heading>23.12.1998/1091:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 1999. Sitä sovelletaan ensimmäisen kerran vuodelta 1999 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/1998/149">HE 149/1998</ref>, VaVM 51/1998, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+198/1998">EV 198/1998</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080680" name="entryIntoForce">
+                    <heading>7.11.2008/680:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2009.</p>
+                        <p>Lakia sovelletaan ensimmäisen kerran vuodelta 2009 toimitettavassa verotuksessa. Kiinteisiin toimipaikkoihin, jotka ovat olleet olemassa 31 päivänä joulukuuta 2007, lain 2 §:n 2 momenttia sovelletaan kuitenkin 1 päivästä tammikuuta 2015.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2008/74">HE 74/2008</ref>, VaVM 12/2008, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+92/2008">EV 92/2008</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20091361" name="entryIntoForce">
+                    <heading>22.12.2009/1361:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2010.</p>
+                        <p>Lakia sovelletaan ensimmäisen kerran vuodelta 2010 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2009/197">HE 197/2009</ref>, VaVM 33/2009, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+179/2009">EV 179/2009</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20130187" name="entryIntoForce">
+                    <heading>15.3.2013/187:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 18 päivänä maaliskuuta 2013. Sitä sovelletaan kuitenkin jo 1 päivästä tammikuuta 2013.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2012/190">HE 190/2012</ref>, VaVM 4/2013, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+16/2013">EV 16/2013</a>, Neuvoston direktiivi 2011/16/EU; EUVL N:o L 64, 11.3.2011, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20151706" name="entryIntoForce">
+                    <heading>30.12.2015/1706:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2015/129">HE 129/2015</ref>, VaVM 15/2015, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+105/2015">EV 105/2015</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20161491" name="entryIntoForce">
+                    <heading>29.12.2016/1491:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2017. </p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2016/142">HE 142/2016</ref>, 
+                            <ref href="/akn/fi/doc/government-proposal/2016/203">HE 203/2016</ref>, VaVM 18/2016, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+179/2016">EV 179/2016</a>
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20181364" name="entryIntoForce">
+                    <heading>28.12.2018/1364:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                        <p>Lakia sovelletaan ensimmäisen kerran vuodelta 2019 toimitettavassa verotuksessa.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2018/218">HE 218/2018</ref>, VaVM 24/2018, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+193/2018">EV 193/2018</a>, Neuvoston direktiivi (EU) 2016/1164 (32016L1164); EUVL L 193, 19.7.2016, s. 1
+                        </p>
+                        <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            Direktiiviviittaus 
+                            <ref href="/akn/fi/act/statute/2018/1364">(1364/2018)</ref>
+                             on lisätty oikaisuna.
+                        </block>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20231310" name="entryIntoForce">
+                    <heading>28.12.2023/1310:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2024.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2023/77">HE 77/2023</ref>, VaVM 13/2023, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+77/2023">EV 77/2023</a>, Neuvoston direktiivi (EU) 2022/2523  (32022L2523); EUVL L 328, 22.12.2022, s. 1
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
