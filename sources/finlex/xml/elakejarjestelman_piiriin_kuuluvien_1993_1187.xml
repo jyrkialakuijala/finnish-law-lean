@@ -1,0 +1,229 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1187/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1187"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1187/ajantasa"/>
+                    <FRBRdate date="1993-12-16" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1187"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1187/fin@19961112/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1187/fin@19961112"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1187/ajantasa/1996-12-19/fin"/>
+                    <FRBRdate date="1993-12-16" name="dateIssued"/>
+                    <FRBRdate date="1996-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19961112"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/1187/fin@19961112/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/1187/fin@19961112.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/1187/ajantasa/1996-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1996/1112">1112/1996</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1997-01-01">1.1.1997</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 7 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1994/1352">1352/1994</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1995-01-01">1.1.1995</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 5 §:n</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1989/1372">1372/1989</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1187/1993</docNumber>
+                <docTitle>Valtioneuvoston päätös valtion eläkejärjestelmän piiriin kuuluvien työnantajien eläkemaksusta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2007 alkaen. Ks. L valtion eläkerahastosta 
+                <ref href="/akn/fi/act/statute-consolidated/2006/1297#sec_10">1297/2006 10 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on valtion eläkerahastosta 29 päivänä joulukuuta 1989 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1989/1372#sec_4">(1372/89) 4 §:n</ref>
+                     1 momentin, sellaisena kuin se on 12 päivänä marraskuuta 1993 annetussa laissa 
+                    <ref href="/akn/fi/act/statute/1993/942">(942/93)</ref>, nojalla valtiovarainministeriön esittelystä päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtion virastot ja laitokset, valtion liikelaitokset sekä yhteisöt ja laitokset, joiden henkilöstö kuuluu valtion eläkejärjestelmän piiriin, suorittavat valtion eläkerahastolle työnantajan eläkemaksun tässä päätöksessä määrättävien perusteiden mukaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Työnantajan eläkemaksu vahvistetaan siten, että se yhdessä työntekijäin eläkemaksun kanssa noudattaa vakuutusmatemaattisia täyden rahastoinnin periaatteita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Työnantajan eläkemaksu määrätään prosentteina palkkasummasta, joka muodostuu valtion eläkejärjestelmän piiriin kuuluvan henkilöstön virka- tai työsuhteeseen perustuvasta ennakkoperintälain 
+                                <ref href="/akn/fi/act/statute/1959/418">(418/59) 4 §:ssä</ref>
+                                 ja rajoitetusti verovelvollisen tulon ja varallisuuden verottamisesta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1978/627#sec_4">(627/78) 4 §:ssä</ref>
+                                 tarkoitetusta palkasta. Palkkasummaan ei kuitenkaan lasketa palkkoja, joista viraston, laitoksen, liikelaitoksen tai yhteisön on maksettava muun kuin valtion eläkejärjestelmän mukainen eläkevakuutusmaksu.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>
+                                Sosiaali- ja terveysministeriön vahvistamia, työntekijäin eläkelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1961/395">(395/61)</ref>
+                                 mukaisen perusvakuutuksen kuolevuutta, syntyvyyttä, avioisuutta ja perheellisyyttä koskevia erityisperusteita käytetään soveltuvin osin perusteina työnantajan eläkemaksua määrättäessä. Työkyvyttömyys- ja työttömyyseläkkeiden alkavuudet voidaan ottaa huomioon virasto-, laitos-, liikelaitos- tai yhteisökohtaisesti.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Laskennallisen rahaston pääomalle lasketaan saatavan neljän prosentin reaalituotto, jonka katsotaan kattavan ansiotason ja eläkkeiden arvioidun reaalinousun sekä näiden lisäksi tulevan korkotuoton.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Työnantajan eläkemaksuprosentit vahvistaa valtiokonttori. Eläkemaksuprosentti voi olla joko yleinen taikka virasto-, laitos- tai yhteisökohtainen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Valtion liikelaitosten eläkemaksuprosentit vahvistetaan vuosittain liikelaitoskohtaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Vahvistettaessa valtion liikelaitosten työnantajan eläkemaksua vuodeksi 1994, vähennetään 2 ja 3 §:n mukaisesti lasketusta eläkemaksusta kaksi prosenttiyksikköä liiketoiminnan osalta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v19941352" finlex:originalVersion="@19941352" finlex:originalVersionLabel="21.12.1994/1352">
+                    <num>5 §</num>
+                    <content>
+                        <p>
+                            5 § on kumottu P:llä 
+                            <ref href="#entryIntoForce_19941352">21.12.1994/1352</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Kunnan peruskoulun ja lukion osalta ei suoriteta työnantajan eläkemaksua.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>
+                                Mitä edellä 1 momentissa määrätään kunnan peruskoulusta ja lukiosta koskee myös peruskoulua korvaavasta koulusta ja yksityisestä lukiosta annetussa asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/1984/720">(720/84)</ref>
+                                 tarkoitettua koulua, steinerpedagogisista erityisoppilaitoksista annetussa laissa 
+                                <ref href="/akn/fi/act/statute/1986/932">(932/86)</ref>
+                                 tarkoitettua koulua, peruskoululain 
+                                <ref href="/akn/fi/act/statute-consolidated/1983/476#sec_83">(476/83) 83 §:ssä</ref>
+                                 tarkoitettua peruskoulua vastaavaa yksityistä koulua sekä Anna Tapion koulusta annetun lain 
+                                <ref href="/akn/fi/act/statute/1988/1197">(1197/88)</ref>
+                                 mukaista koulua.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v19961112" finlex:originalVersion="@19961112" finlex:originalVersionLabel="19.12.1996/1112">
+                    <num>7 §</num>
+                    <subsection eId="sec_7v19961112__subsec_1v19961112">
+                        <content>
+                            <p>Pohjoismaiden investointipankki ja Itämeren merellisen ympäristön suojelukomissio eivät maksa työnantajan eläkemaksua tammikuun 1 päivän 1997 ja kesäkuun 30 päivän 1997 väliseltä ajalta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="1187/1993">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1994.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tarkemmat määräykset päätöksen soveltamisesta antaa tarvittaessa valtiovarainministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19941352" name="entryIntoForce">
+                    <heading>21.12.1994/1352:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1995.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19961112" name="entryIntoForce">
+                    <heading>19.12.1996/1112:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1997.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

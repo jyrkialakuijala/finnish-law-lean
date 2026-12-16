@@ -1,0 +1,116 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1016/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1016"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1016/ajantasa"/>
+                    <FRBRdate date="2020-12-16" name="dateIssued"/>
+                    <FRBRdate date="2020-12-18" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1016"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1016/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1016/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1016/ajantasa/2020-12-16/fin"/>
+                    <FRBRdate date="2020-12-16" name="dateIssued"/>
+                    <FRBRdate date="2020-12-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20201016"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/1016/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/1016/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/1016/ajantasa/2020-12-16/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-18" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/777">777/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1016/2020</docNumber>
+                <docTitle>Verohallinnon päätös autoverotuksen muistiinpanovelvollisuudesta, muistiinpanoista ja tositteiden säilyttämisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on autoverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2020/777#sec_62">(777/2020) 62 §:n</ref>
+                     3 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Muistiinpanovelvollisuus</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Määräykset muistiinpanovelvollisuudesta ja muistiinpanoista koskevat autoverovelvollista, joka ei ole kirjanpitolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/1336">(1336/1997)</ref>
+                                 tarkoitettu kirjanpitovelvollinen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Muistiinpanot ja tositteiden säilyttäminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Verovelvollisen, joka harjoittaa ajoneuvojen maahantuontia tai myyntiä tulonhankkimistarkoituksessa, on tehtävä verotuksessa ja palautuksen hakemisessa tarvittavista tiedoista sellaiset ajoneuvokohtaiset muistiinpanot, joista ja joihin liitettävistä tositteista riittävästi eriteltyinä käyvät selville ajoneuvon tekniset yksilöintitiedot, ajoneuvon päästötiedot, kauppakirjan tiedot, rekisteriotteen tiedot, verovapauden tai alennetun veron perusteena olevat tiedot sekä muut veron tai palautuksen perusteet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Verovelvollisen, joka ei harjoita ajoneuvojen maahantuontia tai myyntiä tulonhankkimistarkoituksessa, on pidettävä sellaisia ajoneuvokohtaisia muistiinpanoja, että niiden perusteella tosite tai asiakirja voidaan yhdistää veron tai palautuksen perusteen todentavaan tietoon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1016/2020">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

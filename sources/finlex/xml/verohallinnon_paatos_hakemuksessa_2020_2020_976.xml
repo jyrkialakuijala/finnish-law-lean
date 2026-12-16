@@ -1,0 +1,208 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/976/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/976"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/976/ajantasa"/>
+                    <FRBRdate date="2020-12-08" name="dateIssued"/>
+                    <FRBRdate date="2020-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="976"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/976/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/976/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/976/ajantasa/2020-12-08/fin"/>
+                    <FRBRdate date="2020-12-08" name="dateIssued"/>
+                    <FRBRdate date="2020-12-08" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200976"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/976/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/976/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/976/ajantasa/2020-12-08/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-12-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2020/777">777/2020</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>976/2020</docNumber>
+                <docTitle>Verohallinnon päätös hakemuksessa veron palauttamisesta vamman perusteella ilmoitettavista tiedoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on autoverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2020/777#sec_27">(777/2020) 27 §:n</ref>
+                     3 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Hakijan tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Hakijasta tulee ilmoittaa nimi ja henkilötunnus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Hakemus ennen ja jälkeen ajoneuvon rekisteröintiä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Hakemuksessa tulee ilmoittaa, tehdäänkö hakemus ennen ajoneuvon rekisteröintiä vai ajoneuvon rekisteröinnin jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Aiemmin annettu päätös</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Jos hakija vetoaa aiemmin annettuun päätökseen, hänen tulee vahvistaa, etteivät päätöksellä annetut tiedot ole muuttuneet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Hakemuksen peruste</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Hakemuksessa tulee ilmoittaa, haetaanko palautusta hakijan oman vai perheenjäsenen vamman perusteella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Selvitys ajoneuvon käytöstä</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Hakemuksessa tulee olla selvitys ajoneuvon käytöstä tai lisäperuste käytön tarpeelle esimerkiksi opiskelu, työ, toimi tai muu käytön tarve.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Ajoneuvon kuljettaja</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ajoneuvon kuljettajatiedoissa tulee ilmoittaa kuljettaako hakija itse ajoneuvoa vai kuljettaako hakijaa muu henkilö. Hakemuksesta tulee käydä ilmi ajoneuvon kuljettajan nimi, kuljettajan osoite ja ajoneuvon säilytysosoite.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Ajoneuvon tiedot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos hakemus tehdään vasta ajoneuvon hankinnan jälkeen, hakemuksessa on kerrottava, onko ajoneuvo automaatti- vai manuaalivaihteinen, ajoneuvon ensirekisteröintipäivä Suomessa, ajoneuvon suomalainen rekisteritunnus ja valmistenumero.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Aikaisemmat hakemukset</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Hakemuksessa tulee ilmoittaa, onko hakija hakenut aikaisemmin palautusta vamman perusteella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Liitteet</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Hakemukseen on liitettävä kaikki sen ratkaisemiseksi tarvittavat liitteet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Hakemuksen tekeminen</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Hakemus tulee tehdä sähköisesti tai paperisena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Siitä, mitä sähköistä menettelyä käyttäen hakemus on tehtävä, määrätään Verohallinnon sähköisestä asioinnista ja varmentamisesta antamassa päätöksessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Paperinen hakemus tehdään Verohallinnon vahvistamalla lomakkeella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Lomake toimitetaan siinä ilmoitettuun osoitteeseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Hakemuksen allekirjoittaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Hakemus on allekirjoitettava.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Sähköinen hakemus täyttää allekirjoitusvaatimuksen, jos se on varmennettu siten kuin Verohallinto on sähköisestä asioinnista ja varmentamisesta antamassaan päätöksessä määrännyt.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12" finlex:entryIntoForce="true" finlex:vsId="976/2020">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

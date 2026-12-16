@@ -3,6 +3,8 @@ import FinnishLaw.Core.ProvenanceExpandedA
 import FinnishLaw.Core.ProvenanceExpandedB
 import FinnishLaw.Core.ProvenanceExpandedC
 import FinnishLaw.Core.ProvenanceExpandedD
+import FinnishLaw.Core.ProvenanceExpandedE
+import FinnishLaw.Core.ProvenanceExpandedF
 import FinnishLaw.Core.Time
 import FinnishLaw.Core.Money
 import FinnishLaw.Core.Deontic
@@ -167,4 +169,16 @@ import FinnishLaw.Decrees.SisaministerioAsetukset
 import FinnishLaw.Decrees.OpetusJaKulttuuriministerioAsetukset
 import FinnishLaw.Decrees.PuolustusministerioAsetukset
 import FinnishLaw.Decrees.ValtioneuvostoJaEduskuntaAsetukset
+import FinnishLaw.Regulations.OikeusministerioSaadokset
+import FinnishLaw.Regulations.TyoJaElinkeinoministerioSaadokset
+import FinnishLaw.Regulations.MaaJaMetsatalousministerioSaadokset
+import FinnishLaw.Regulations.SosiaaliJaTerveysministerioSaadokset
+import FinnishLaw.Regulations.ValtiovarainministerioSaadokset
+import FinnishLaw.Regulations.YmparistoministerioSaadokset
+import FinnishLaw.Regulations.LiikenneJaViestintaministerioSaadokset
+import FinnishLaw.Regulations.UlkoministerioSaadokset
+import FinnishLaw.Regulations.SisaministerioSaadokset
+import FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
+import FinnishLaw.Regulations.PuolustusministerioSaadokset
+import FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
 import FinnishLaw.Examples.CaseStudies

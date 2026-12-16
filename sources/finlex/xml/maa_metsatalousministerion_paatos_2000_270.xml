@@ -1,0 +1,253 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/270/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/270"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/270/ajantasa"/>
+                    <FRBRdate date="2000-02-29" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="270"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/270/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/270/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/270/ajantasa/2000-02-29/fin"/>
+                    <FRBRdate date="2000-02-29" name="dateIssued"/>
+                    <FRBRdate date="2000-02-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20000270"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/270/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/270/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/270/ajantasa/2000-02-29/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2000</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2000-03-08"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/1059">1059/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>270/2000</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön päätös maidon tuotantotuen maksamismenettelystä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Maa- ja metsätalousministeriö on päättänyt maa- ja puutarhatalouden kansallisista tuista 30 päivänä marraskuuta 1994 annetun lain (1059/1994) 3 §:n 2 momentin nojalla:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading>Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä päätöstä sovelletaan maa- ja puutarhatalouden kansallisista tuista annetussa laissa (1059/1994) tarkoitettujen tukien maksamisessa silloin, kun tuet maksetaan maidon tuotantotukina meijereiden välityksellä tilityksen yhteydessä tuottajalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading>Tuen hakeminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Meijeriliikkeen harjoittaja (jäljempänä hakija) hakee tuen maa- ja metsätalousministeriöltä (jäljempänä ministeriö) kultakin kalenterikuukaudelta vastaanotettujen maitomäärien perusteella ministeriön vahvistamalla lomakkeella seuraavan kuukauden aikana.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Hakemuksessa on ilmoitettava hakemuskuukautta edeltävän kuukauden lopullisen tuen määrä sekä hakemuskuukauden vastaanotettujen maitomäärien mukaan laskettu arvio maksettavaksi tulevasta tuesta sekä mahdolliset oikaisut aiemmin tuottajille suoritettuihin tukiin. Hakemus voidaan toimittaa telekopiona, minkä jälkeen alkuperäinen hakemus on lähetettävä postitse.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading>Päätös tuen maksamisesta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ministeriö tekee päätöksen tuen maksamiseen tarvittavien varojen suorittamisesta hakijan tilille tai, milloin kysymyksessä on meijerialan keskusliike, joka hoitaa keskitetysti jäsenmeijeriensä tilityksen, meijerin määräämälle keskusliikkeen tilille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading>Tuen maksaminen tilityksen yhteydessä edelleen tuottajalle</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Ministeriön hakijalle suorittama määrä on maksettava tilityksen yhteydessä tuottajalle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Meijerin on annettava tuottajalle riittävät tiedot maksetun tuen perusteista. Meijerin tilityslomake katsotaan maksettavan tuen osalta tuottajan saamaksi tukipäätökseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Jos ministeriön meijerille maksamaa tuotantotuen ennakkosuoritusta ei voida suorittaa tuottajalle säännönmukaisen tilitysaikataulun mukaisesti, on ministeriön maksama määrä heti palautettava ministeriön postisiirtotilille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading>Hyväksyminen maidon tuotantotuen maksajaksi tuottajalle</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Maa- ja metsätalousministeriö pitää luetteloa meijereistä, jotka on hyväksytty tuen maksajiksi tuottajilleen. Jokaisen yrityksen, joka aikoo hakea maidon tuotantotukea maksettavaksi tuottajille tilityksen yhteydessä, on haettava hyväksymistä maidon tuotantotuen maksajaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Hakemus on tehtävä ministeriön vahvistamalla lomakkeella, ja siihen on liitettävä voimassa oleva kaupparekisteriote ja sitoumus tukien tilittämisestä valtioneuvoston sekä maa- ja metsätalousministeriön asiasta antamien säädösten ja ohjeiden mukaisesti edelleen tuottajille, sekä sitoumus niiden varojen palauttamisesta, joita ei ole käytetty tukien maksamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Kun kysymyksessä on uusi meijeriliikkeen harjoittaja, on hakijan toiminnasta tehtävä tarkastus paikan päällä tapahtuvalla käynnillä ennen hakijan hyväksymistä luetteloon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_4">
+                        <intro eId="sec_5__subsec_4__intro">
+                            <p>Hakemuksessa on ilmoitettava ainakin seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>hakijan nimi, postiosoite, puhelin- ja telekopionumero;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ly-tunnus ja kaupparekisteritunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>henkilöt, joilla on oikeus kirjoittaa kaupparekisteriotteen mukaan yhtiön nimi sekä heidän nimikirjoitusnäytteensä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>yhteyshenkilö, joka hoitaa hakemukseen liittyviä asioita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_5">
+                        <content>
+                            <p>Muutoksista on ilmoitettava viipymättä ministeriölle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading>Tuen maksaminen</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ministeriö maksaa tuen hakijan määräämälle pankkitilille. Ministeriön ennakkoon maksama määrä on kirjattava meijerin kirjanpidossa hakijan velkana ministeriölle tilityspäivään saakka. Ministeriön maksamien varojen käyttäminen yrityksen liiketoiminnan rahoitukseen on kielletty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading>Taloudellista tilaa koskevien tietojen toimittaminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Hakijoiden on toimitettava vuosittain tilinpäätös edelliseltä tilikaudelta ministeriölle. Ministeriö voi tarvittaessa vaatia yritykseltä selvityksiä tukien maksamisesta edelleen tuottajille sekä lausuntoja yrityksen taloudellisesta tilasta, jotka yrityksen tilintarkastajien on tarkastettava ja vahvistettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading>Toimenpiteet valtion varojen asianmukaisen käytön turvaamiseksi</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Jos tukea välittävän yrityksen toiminnassa on havaittavissa epäsäännöllisyyksiä, ministeriö voi ryhtyä seuraaviin toimenpiteisiin tuen asianmukaisen käytön turvaamiseksi:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>neuvottelu yrityksen kanssa riittävän vakuuden saamiseksi tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yrityksen asettaminen maksukieltoon ja tukien maksatuksen siirtäminen viranomaisten suoritettavaksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading>Korvauksen maksaminen tuen välittämisestä tuottajalle</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Yrityksille ei makseta korvausta tukien maksamisesta tilityksen yhteydessä tuottajille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading>Tuottajan valitusoikeus tuen määrästä</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Meijeriliikkeen harjoittajan on tiedotettava tuottajalle maaseutuelinkeinojen tukitehtäviä hoidettaessa noudatettavasta menettelystä annetussa laissa (1336/1992) säädetystä valitusoikeudesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading>Muiden säännösten soveltaminen</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tuen myöntämisessä, maksamisessa, takasinperinnässä, oikaisussa ja valvonnassa noudatetaan maaseutuelinkeinojen tukitehtäviä hoidettaessa noudatettavasta menettelystä annettua lakia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading>Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 8 päivänä maaliskuuta 2000.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

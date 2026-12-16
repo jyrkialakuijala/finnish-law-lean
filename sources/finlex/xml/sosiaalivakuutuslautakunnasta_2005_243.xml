@@ -1,0 +1,189 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/243/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/243"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/243/ajantasa"/>
+                    <FRBRdate date="2005-04-21" name="dateIssued"/>
+                    <FRBRdate date="2005-04-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="243"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/243/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/243/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/243/ajantasa/2005-04-21/fin"/>
+                    <FRBRdate date="2005-04-21" name="dateIssued"/>
+                    <FRBRdate date="2005-04-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20050243"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/243/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/243/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/243/ajantasa/2005-04-21/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-04-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-05-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. 1301/2006</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/1224">1224/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>243/2005</docNumber>
+                <docTitle>Valtioneuvoston asetus sosiaalivakuutuslautakunnasta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut. Ks. L sairasvakuutuslain muuttamisesta 
+                <ref href="/akn/fi/act/statute/2006/1301">1301/2006</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään 21 päivänä joulukuuta 2004 annetun sairausvakuutuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2004/1224#chp_17__sec_6">(1224/2004) 17 luvun 6 §:n</ref>
+                     5 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Käsiteltävät asiat</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Sosiaalivakuutuslautakunta toimii muutoksenhakuelimenä sille kuuluvissa sosiaalivakuutusasioissa siten kuin laissa säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Asioiden käsitteleminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sosiaalivakuutuslautakunta kokoontuu puheenjohtajan kutsusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Puheenjohtaja huolehtii lautakunnalle kuuluvien tehtävien asianmukaisesta ja joutuisasta hoitamisesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Lautakunnan kokouksissa pidetään pöytäkirjaa, jonka puheenjohtaja allekirjoittaa ja esittelijä varmentaa. Päätös laaditaan pöytäkirjasta erillään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <intro eId="sec_2__subsec_4__intro">
+                            <p>Sosiaalivakuutuslautakunnan kokouksista pidettävään pöytäkirjaan on merkittävä:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kokouksen päivämäärä, sen alkamis- ja päättymisaika sekä kokouspaikka;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kokouksessa saapuvilla olleet jäsenet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kokouksessa käsitellyt asiat, siinä tehdyt päätökset ja suoritetut äänestykset sekä eriävät mielipiteet; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>esteellisyydet ja muut tarpeellisiksi katsotut seikat.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_5">
+                        <content>
+                            <p>Sosiaalivakuutuslautakunnan päätöksen allekirjoittaa esittelijä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_6">
+                        <content>
+                            <p>Asian käsittelyn päätyttyä sosiaalivakuutuslautakunnassa muutoksenhakuasiakirjat palautetaan Kansaneläkelaitokselle, joka huolehtii niiden säilyttämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Sosiaalivakuutuslautakunnan henkilökunta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Sosiaalivakuutuslautakunnassa on yksi tai useampi esittelijä. Kelpoisuusvaatimuksena esittelijän virkaan on oikeustieteen kandidaatin tutkinto tai vastaava muu tuomarin virkaan oikeuttava tutkinto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Esittelijä toimii lautakunnan sihteerinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tuomarinvala tai -vakuutus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Sosiaalivakuutuslautakunnan puheenjohtajan ja jäsenen on ennen tehtäväänsä ryhtymistä annettava tuomarinvala tai -vakuutus, jollei hän ole sitä ennen antanut.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="243/2005">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2005.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

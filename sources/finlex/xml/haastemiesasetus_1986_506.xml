@@ -1,0 +1,212 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/506/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/506"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/506/ajantasa"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="506"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/506/fin@19941264/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/506/fin@19941264"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/506/ajantasa/1994-12-16/fin"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="1994-12-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19941264"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/506/fin@19941264/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/506/fin@19941264.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/506/ajantasa/1994-12-16/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Haastemies" value="/akn/ontology/concept/statute-keyword.1495"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1986</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1987-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan 2 §:ää lukuun ottamatta, ks. L 1049/2024 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1993/872">872/1993</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1993-12-01">1.12.1993</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1994/1264">1264/1994</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1995-01-01">1.1.1995</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1991/806">806/1991</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1991-06-01">1.6.1991</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1986/505">505/1986</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>506/1986</docNumber>
+                <docTitle>Haastemiesasetus</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan 2 §:ää lukuun ottamatta. Ks. L 
+                <ref href="/akn/fi/act/statute/2024/1049">1049/2024</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministerin esittelystä säädetään 27 päivänä kesäkuuta 1986 annetun haastemieslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1986/505#sec_6">(505/86) 6 §:n</ref>
+                     2 momentin ja 7 §:n nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1v19930872" finlex:originalVersion="@19930872" finlex:originalVersionLabel="15.10.1993/872">
+                        <content>
+                            <p>Käräjäoikeuden laamanni ja poliisipiirin päällikkö johtavat ja valvovat virastonsa tiedoksiantotoimintaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Haastemiesten ja muiden tiedoksiantotehtäviä toimittavien työnjako tiedoksiantoasioissa voidaan vahvistaa viraston työjärjestyksessä tai ohjesäännössä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>2 § on kumoutunut, ks. L 1049/2024.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Milloin tiedoksi annettavat asiakirjat on toimitettu ilmeisestä erehdyksestä tai tietämättömyydestä väärälle viranomaiselle, on ne lähetettävä asianomaiselle viranomaiselle, jollei ole syytä, minkä vuoksi asiakirjat olisi palautettava tiedoksiantoa pyytäneelle. Milloin tiedoksiannon voi toimittaa haastemieslain 6 §:n 1 momentin 3 tai 4 kohdassa tarkoitettu henkilö, voidaan asiakirjat lähettää suoraan asianomaiseen laitokseen taikka joukko-osastoon tai vastaavaan. Asiakirjojen lähettämisestä on ilmoitettava tiedoksiantoa pyytäneelle, jollei se ole ilmeisesti tarpeetonta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3av19910806" finlex:originalVersion="@19910806" finlex:originalVersionLabel="10.5.1991/806">
+                    <num>3 a §</num>
+                    <subsection eId="sec_3av19910806__subsec_1v19910806">
+                        <content>
+                            <p>Haastemies voi toimeksiantajan pyynnöstä suorittaa tiedoksiannon yhteydessä asiakirjaan tiedoksisaajalta sitä koskevia lausumia. Haastemies on tällöin velvollinen selostamaan tiedoksisaajalle häneltä pyydetyn lausuman merkityksen sekä sen, ettei tiedoksisaaja ole, jos hän ei sitä halua, velvollinen antamaan lausumaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Haastemieslain 6 §:n 1 momentin 2–4 kohdassa tarkoitetun henkilön, joka on määräyksen perusteella oikeutettu toimittamaan tiedoksiantoja, on kirjoittaessaan tiedoksiannosta todistuksen merkittävä siihen nimensä ja virka-asemansa lisäksi sanat "määrättynä toimittamaan tiedoksiantoja".</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Paikallispoliisiin kuuluva poliisimies on velvollinen suorittamaan tiedoksiantoja hallintoasioissa ja rikosasioissa sekä poliisipiirin päällikön antamasta määräyksestä muunkinlaisissa asioissa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v19941264" finlex:originalVersion="@19941264" finlex:originalVersionLabel="16.12.1994/1264">
+                        <content>
+                            <p>Rajavartiomies on velvollinen rajanylityspaikoilla sekä rajojen vartiointiin liittyen raja- ja merialueilla suorittamaan tiedoksiantoja hallintoasioissa ja rikosasioissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Oikeusministeriö ja sisäasiainministeriö antavat kumpikin omalla hallinnonalallaan tarkempia määräyksiä tämän asetuksen soveltamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Haastetiedoksiannoista suoritettavista maksuista on säädetty erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="506/1986">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 1987.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19910806" name="entryIntoForce">
+                    <heading>10.5.1991/806:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 1991.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19930872" name="entryIntoForce">
+                    <heading>15.10.1993/872:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä joulukuuta 1993.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19941264" name="entryIntoForce">
+                    <heading>16.12.1994/1264:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 1995.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

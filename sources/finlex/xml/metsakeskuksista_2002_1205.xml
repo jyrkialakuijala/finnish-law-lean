@@ -1,0 +1,355 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1205/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1205"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1205/ajantasa"/>
+                    <FRBRdate date="2002-12-19" name="dateIssued"/>
+                    <FRBRdate date="2002-12-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1205"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1205/fin@20080711/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1205/fin@20080711"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1205/ajantasa/2008-11-13/fin"/>
+                    <FRBRdate date="2002-12-19" name="dateIssued"/>
+                    <FRBRdate date="2008-11-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20080711"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1205/fin@20080711/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1205/fin@20080711.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1205/ajantasa/2008-11-13/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-12-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 418/2011</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1997/746">746/1997</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1474">1474/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/711">711/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2009-01-01">1.1.2009</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1205/2002</docNumber>
+                <docTitle>Valtioneuvoston asetus metsäkeskuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2012 alkaen. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2011/418#sec_31">418/2011 31 §</ref>
+                 2 mom.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministeriön esittelystä, säädetään metsäkeskuksista ja metsätalouden kehittämiskeskuksesta 18 päivänä joulukuuta 1995 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/1474#sec_2">(1474/1995) 2 §:n</ref>
+                     2 ja 3 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Metsäkeskusten lukumäärä, nimet ja toimialueet</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Metsäkeskusten lukumäärä, nimet ja toimialueet ovat seuraavat:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1v20080711" finlex:originalVersion="@20080711" finlex:originalVersionLabel="13.11.2008/711">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>Rannikon metsäkeskuksen</i>
+                                     toimialueeseen kuuluvat Uudenmaan maakunnan alueesta Espoo, Hanko, Helsinki, Inkoo, Karjaa, Kauniainen, Kirkkonummi, Pohja, Siuntio, Tammisaari ja Vantaa, Varsinais-Suomen maakunnan alueesta Dragsfjärd, Houtskari, Iniö, Kemiö, Korppoo, Nauvo, Parainen ja Västanfjärd, Itä-Uudenmaan maakunnan alue lukuun ottamatta Askolan ja Myrskylän kuntia sekä Pohjanmaan maakunnan alue lukuun ottamatta Isokyrön, Laihian ja Vähäkyrön kuntia sekä Keski-Pohjanmaan maakunnan alueesta Kokkolan kaupunki lukuun ottamatta Kälviän kunnan, Lohtajan kunnan ja Ullavan kunnan liittämisestä Kokkolan kaupunkiin annetulla valtioneuvoston päätöksellä 
+                                    <ref href="/akn/fi/act/statute/2008/304">(304/2008)</ref>
+                                     Kokkolan kaupunkiin liitettyjen kuntien alueita;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>Lounais-Suomen metsäkeskuksen</i>
+                                     toimialue muodostuu Varsinais-Suomen maakunnan alueesta lukuun ottamatta 1 kohdassa mainittuja Rannikon metsäkeskuksen toimialueeseen kuuluvia kuntia sekä Satakunnan maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <intro eId="sec_1__subsec_1__para_3__intro">
+                                <p>
+                                    <i>Hämeen-Uudenmaan metsäkeskuksen</i>
+                                     toimialue muodostuu Uudenmaan maakunnan alueesta lukuun ottamatta 1 kohdassa mainittuja Rannikon metsäkeskuksen toimialueeseen kuuluvia kuntia, Itä-Uudenmaan maakunnan alueeseen kuuluvista Askolan ja Myrskylän kunnista sekä
+                                </p>
+                            </intro>
+                            <subparagraph eId="sec_1__subsec_1__para_3__subpara_3__subpara_a">
+                                <content>
+                                    <p>Kanta-Hämeen ja Päijät-Hämeen maakuntien alueista;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>Kaakkois-Suomen metsäkeskuksen</i>
+                                     toimialue muodostuu Kymenlaakson ja Etelä- Karjalan maakuntien alueista;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>Pirkanmaan metsäkeskuksen</i>
+                                     toimialue muodostuu Pirkanmaan maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>Etelä</i>
+                                    -
+                                    <i>Savon metsäkeskuksen</i>
+                                     toimialue muodostuu Etelä-Savon maakunnan aluees-ta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7v20080711" finlex:originalVersion="@20080711" finlex:originalVersionLabel="13.11.2008/711">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>Etelä-Pohjanmaan metsäkeskuksen</i>
+                                     toimialue muodostuu Etelä-Pohjanmaan maakunnan alueesta, Pohjanmaan maakunnan alueeseen kuuluvista Isokyrön, Laihian ja Vähäkyrön kunnista sekä Keski-Pohjanmaan maakunnan alueesta, johon kuuluvasta Kokkolan kaupungista kuitenkin vain 1 kohdassa mainitulla valtioneuvoston päätöksellä siihen liitettyjen kuntien alueet;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>Keski-Suomen metsäkeskuksen</i>
+                                     toimialue muodostuu Keski-Suomen maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>
+                                    <i>Pohjois-Savon metsäkeskuksen</i>
+                                     toimialue muodostuu Pohjois-Savon maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>
+                                    <i>Pohjois-Karjalan metsäkeskuksen</i>
+                                     toimialue muodostuu Pohjois-Karjalan maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>
+                                    <i>Kainuun metsäkeskuksen</i>
+                                     toimialue muodostuu Kainuun maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>
+                                    <i>Pohjois-Pohjanmaan metsäkeskuksen</i>
+                                     toimialue muodostuu Pohjois-Pohjanmaan maakunnan alueesta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_13">
+                            <content>
+                                <p>
+                                    13) 
+                                    <i>Lapin metsäkeskuksen</i>
+                                     toimialue muodostuu Lapin maakunnan alueesta.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Metsäkeskusten toimipaikat</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Metsäkeskusten toimipaikat ovat seuraavat:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>Rannikon metsäkeskuksen Espoo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Lounais-Suomen metsäkeskuksen Turku;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Hämeen-Uudenmaan metsäkeskuksen Lahti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Kaakkois-Suomen metsäkeskuksen Kotka;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>Pirkanmaan metsäkeskuksen Tampere;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>Etelä-Savon metsäkeskuksen Mikkeli;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>Etelä-Pohjanmaan metsäkeskuksen Seinäjoki;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>Keski-Suomen metsäkeskuksen Jyväskylä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>Pohjois-Savon metsäkeskuksen Kuopio;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>Pohjois-Karjalan metsäkeskuksen Joensuu;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>Kainuun metsäkeskuksen Kajaani;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>Pohjois-Pohjanmaan metsäkeskuksen Oulu; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>Lapin metsäkeskuksen Rovaniemi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1205/2002">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo ja siirtymäsäännös</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2003.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan metsäkeskuksista 7 päivänä elokuuta 1997 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/746">(746/1997)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Tämän asetuksen voimaan tullessa Etelä-Savon metsäkeskuksessa vireillä olevat asiat, jotka koskevat Pohjois-Savon metsäkeskuksen toimialueeseen siirtyvää Kangaslammin kuntaa, käsitellään loppuun Etelä-Savon metsäkeskuksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20080711" name="entryIntoForce">
+                    <heading>13.11.2008/711:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2009.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

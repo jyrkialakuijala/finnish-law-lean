@@ -1,0 +1,162 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/214/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/214"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/214/ajantasa"/>
+                    <FRBRdate date="2002-03-21" name="dateIssued"/>
+                    <FRBRdate date="2002-03-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="214"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/214/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/214/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/214/ajantasa/2002-03-21/fin"/>
+                    <FRBRdate date="2002-03-21" name="dateIssued"/>
+                    <FRBRdate date="2002-03-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20020214"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/214/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/214/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/214/ajantasa/2002-03-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-03-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-04-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 1030/2008 10 §</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/844">844/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/657">657/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>214/2002</docNumber>
+                <docTitle>Valtioneuvoston asetus omapääoma-avustuksista asunnottomien asuttamiseksi</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2009 alkaen. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2008/1030#sec_10">1030/2008 10 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty ympäristöministeriön esittelystä, säädetään eräistä Valtion asuntorahastosta maksettavista avustuksista 30 päivänä kesäkuuta 2000 annetun lain 
+                    <ref href="/akn/fi/act/statute/2000/657">(657/2000) 3 §:n</ref>
+                     4 momentin ja 11 §:n nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Myönnettäessä eräistä Valtion asuntorahastosta maksettavista avustuksista annetun lain 
+                                <ref href="/akn/fi/act/statute/2000/657">(657/2000)</ref>
+                                 mukaisia omapääoma-avustuksia asunnottomien ja pakolaisten asuttamiseksi noudatetaan mitä tässä asetuksessa tarkemmin säädetään avustusten enimmäismääristä, myöntämisehdoista ja täytäntöönpanosta.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Avustusta myönnettäessä otetaan huomioon asuntotilanne ja asunnottomien lukumäärä paikkakunnalla siten, että avustusta myönnetään ensisijaisesti sellaisilla paikkakunnilla sijaitseville vuokrataloille tai -asunnoille, joilla vuokra-asuntojen kysyntä ylittää eniten tarjonnan. Asunnottomille ja pakolaisille osoitettavien tai hankittavien asuntojen tulee soveltua käyttötarkoitukseensa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Pakolaiselle osoitettavan tai hankittavan asunnon tulee olla pakolaisen ensimmäinen vakituinen asunto Suomessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Osoitettavaa tai hankittavaa vuokra-asuntoa vastaava avustuksen enimmäissuuruus on 8 500 euroa. Jos asunto sijaitsee Helsingissä, Espoossa, Vantaalla, Kauniaisissa, Järvenpäässä, Keravalla, Kirkkonummella, Nurmijärvellä, Sipoossa, Tuusulassa tai Vihdissä, asuntoa vastaavan avustuksen enimmäissuuruus on kuitenkin 10 000 euroa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jos avustusta ei voida myöntää enimmäissuuruisena, sitä myönnetään sama osuus hankinta-arvosta kaikille hyväksyttäville hakemuksille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Avustus ei saa yhdessä muun julkisen tuen kanssa ylittää 99 prosenttia rakennettavan tai hankittavan vuokratalon tai vuokra-asunnon vahvistetusta hankinta-arvosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valtion asuntorahasto maksaa rakentamista varten myönnettävän avustuksen rakennustöiden aloittamisen jälkeen yhdessä tai kahdessa erässä töiden edistymisen mukaan sen jälkeen, kun asunnottomille tai pakolaisille on osoitettu avustuksen myöntämisen ehtona olevat asunnot. Hankintaa varten myönnettävä avustus maksetaan yhdessä erässä sen jälkeen, kun asunto tai asunnot on osoitettu asunnottomille tai pakolaisille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="214/2002">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan 5 päivänä lokakuuta 2000 annettu valtioneuvoston asetus omapääoma-avustuksista asunnottomien asuttamiseksi 
+                                <ref href="/akn/fi/act/statute/2000/844">(844/2000)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Tätä asetusta sovelletaan vuokratalon tai vuokra-asunnon hankintaan, jos hankinta on tapahtunut asetuksen voimaantulon jälkeen. Asetusta voidaan soveltaa rakennettavaan vuokrataloon, jonka rakentaminen on aloitettu 1 päivänä tammikuuta 2002 tai sen jälkeen, jollei vuokratalolle ole jo myönnetty omapääoma-avustusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,171 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/365/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/365"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/365/ajantasa"/>
+                    <FRBRdate date="2022-05-19" name="dateIssued"/>
+                    <FRBRdate date="2022-05-25" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="365"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/365/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/365/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/365/ajantasa/2022-05-19/fin"/>
+                    <FRBRdate date="2022-05-19" name="dateIssued"/>
+                    <FRBRdate date="2022-05-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20220365"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/365/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/365/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/365/ajantasa/2022-05-19/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-05-25" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Poliisi" value="/akn/ontology/concept/statute-keyword.3130"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Poliisipiiri" value="/akn/ontology/concept/statute-keyword.3132"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2022-06-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/110">110/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/415">415/2013</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>365/2022</docNumber>
+                <docTitle>Valtioneuvoston asetus poliisilaitosten toimialueista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään poliisin hallinnosta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/110#sec_6">(110/1992) 6 §:n</ref>
+                     1 momentin nojalla, sellaisena kuin se on laissa 312/2022:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 § </num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Helsingin poliisilaitoksen toimialueena on Helsingin kaupunki. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Länsi-Uudenmaan poliisilaitoksen toimialueena ovat Espoon, Hangon, Kauniaisten, Karkkilan, Lohjan ja Raaseporin kaupungit sekä Inkoon, Kirkkonummen, Siuntion ja Vihdin kunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Itä-Uudenmaan poliisilaitoksen toimialueena ovat Hyvinkään, Järvenpään, Keravan, Loviisan, Porvoon ja Vantaan kaupungit sekä Askolan, Lapinjärven, Myrskylän, Mäntsälän, Nurmijärven, Pornaisten, Pukkilan, Sipoon ja Tuusulan kunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Lounais-Suomen poliisilaitoksen toimialueena ovat Satakunnan ja Varsinais-Suomen maakunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_5">
+                        <content>
+                            <p>Hämeen poliisilaitoksen toimialueena ovat Kanta-Hämeen ja Päijät-Hämeen maakunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_6">
+                        <content>
+                            <p>Kaakkois-Suomen poliisilaitoksen toimialueena ovat Etelä-Karjalan ja Kymenlaakson maakunnat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_7">
+                        <content>
+                            <p>Pohjanmaan poliisilaitoksen toimialueena ovat Etelä-Pohjanmaan, Keski-Pohjanmaan ja Pohjanmaan maakunnat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_8">
+                        <content>
+                            <p>Sisä-Suomen poliisilaitoksen toimialueena ovat Keski-Suomen ja Pirkanmaan maakunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_9">
+                        <content>
+                            <p>Itä-Suomen poliisilaitoksen toimialueena ovat Etelä-Savon, Pohjois-Karjalan ja Pohjois-Savon maakunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_10">
+                        <content>
+                            <p>Oulun poliisilaitoksen toimialueena ovat Kainuun ja Pohjois-Pohjanmaan maakunnat. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_11">
+                        <content>
+                            <p>Lapin poliisilaitoksen toimialueena on Lapin maakunta. </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 § </num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Länsi-Uudenmaan poliisilaitoksessa on alueellinen yksikkö, jonka toimialueena on Hangon ja Raaseporin kaupungit sekä Inkoon kunta. Pohjanmaan poliisilaitoksessa on alueellisia yksiköitä, joiden toimialueina ovat Kaskisten, Kristiinankaupungin, Närpiön, Pietarsaaren ja Uudenkaarlepyyn kaupungit sekä Korsnäsin, Kruunupyyn, Luodon, Maalahden, Mustasaaren, Pedersören ja Vöyrin kunnat. Lounais-Suomen poliisilaitoksessa on alueellinen yksikkö, jonka toimialueena on Paraisten kaupunki ja Kemiönsaaren kunta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="365/2022">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2022. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan poliisilaitosten toimialueista annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/415">(415/2013)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

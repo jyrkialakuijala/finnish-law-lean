@@ -1,0 +1,156 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/649/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/649"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/649/ajantasa"/>
+                    <FRBRdate date="2013-08-29" name="dateIssued"/>
+                    <FRBRdate date="2013-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="649"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/649/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/649/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/649/ajantasa/2013-08-29/fin"/>
+                    <FRBRdate date="2013-08-29" name="dateIssued"/>
+                    <FRBRdate date="2013-08-29" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20130649"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2013/649/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2013/649/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2013/649/ajantasa/2013-08-29/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2013-08-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2013</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-09-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2012/688">688/2012</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>649/2013</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus biopankin tiedonannosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään biopankkilain 
+                    <ref href="/akn/fi/act/statute-consolidated/2012/688#sec_13">(688/2012) 13 §:n</ref>
+                     5 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tiedonanto rekisteröidylle</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Sen lisäksi, mitä biopankkilain 13 §:n 3 momentissa säädetään, tulee siinä tarkoitetun tiedonannon sisältää:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>selvitys siirrettävistä näytteistä ja niihin liittyvistä tiedoista; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>
+                                    tieto lääketieteellisestä tutkimuksesta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1999/488#sec_16">(488/1999) 16 §:ssä</ref>
+                                     tarkoitetun alueellisen eettisen toimikunnan puoltavasta lausunnosta tai, jos eettisen toimikunnan lausunto on ollut kielteinen, Sosiaali- ja terveysalan lupa- ja valvontaviraston tai hallinto-oikeuden siirtoa koskevasta päätöksestä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tiedonanto on päivättävä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Tiedonantoon on liitettävä biopankkilain 11 §:n 2 momentissa tarkoitettu suostumusasiakirja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Julkinen tiedonanto</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Sen lisäksi, mitä biopankkilain 13 §:n 3 momentissa säädetään, tulee sen 4 momentissa tarkoitetun julkisen tiedonannon sisältää:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1) </num>
+                            <content>
+                                <p>selvitys siirrettävistä näytteistä ja niihin liittyvistä tiedoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2) </num>
+                            <content>
+                                <p>selvitys siitä, miten henkilö voi antaa suostumuksen näytteidensä ja niihin liittyvien tietojen siirtoon, rajata suostumustaan tai kieltää siirron; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3) </num>
+                            <content>
+                                <p>tieto lääketieteellisestä tutkimuksesta annetun lain 16 §:ssä tarkoitetun alueellisen eettisen toimikunnan puoltavasta lausunnosta tai, jos eettisen toimikunnan lausunto on ollut kielteinen, Sosiaali- ja terveysalan lupa- ja valvontaviraston tai hallinto-oikeuden siirtoa koskevasta päätöksestä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Tiedonanto on päivättävä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="649/2013">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä syyskuuta 2013.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

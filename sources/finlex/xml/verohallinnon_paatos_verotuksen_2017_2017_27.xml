@@ -1,0 +1,117 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/27/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/27"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/27/ajantasa"/>
+                    <FRBRdate date="2017-01-17" name="dateIssued"/>
+                    <FRBRdate date="2017-01-18" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="27"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/27/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/27/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/27/ajantasa/2017-01-17/fin"/>
+                    <FRBRdate date="2017-01-17" name="dateIssued"/>
+                    <FRBRdate date="2017-01-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170027"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/27/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/27/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/27/ajantasa/2017-01-17/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2017-01-18" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2017-02-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1558">1558/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>27/2017</docNumber>
+                <docTitle>Verohallinnon päätös verotuksen maakohtaista raportointia koskevasta tiedonantovelvollisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on verotusmenettelystä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/1558#sec_14d">(1558/1995) 14 d §:n</ref>
+                     11 momentin, sellaisena kuin se on laissa 1489/2016, nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tietojen ilmoittaminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Raportoivan osapuolen on verotusmenettelystä annetun lain 14 e §:n mukaisesti annettava mainitussa pykälässä tarkoitetut tiedot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Verotuksen maakohtaiseen raporttiin kuuluvan osapuolen, joka sijaitsee Suomessa, on annettava verotusmenettelystä annetun lain 14 d §:n 9 momentin mukainen ilmoitus raportin antajasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tiedonantotapa</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tiedot voidaan antaa vain sähköisesti käyttäen Verohallinnon julkaisemia sähköisiä ilmoittamispalveluita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="27/2017">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä helmikuuta 2017. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Päätöstä sovelletaan ensimmäisen kerran 1 päivänä tammikuuta 2016 tai sen jälkeen alkavalta tilikaudelta annettaviin tietoihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

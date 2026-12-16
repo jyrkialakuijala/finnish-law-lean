@@ -1,0 +1,315 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/852/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/852"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/852/ajantasa"/>
+                    <FRBRdate date="1988-09-30" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="852"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/852/fin@20120532/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/852/fin@20120532"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/852/ajantasa/2012-09-27/fin"/>
+                    <FRBRdate date="1988-09-30" name="dateIssued"/>
+                    <FRBRdate date="2012-09-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20120532"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/852/fin@20120532/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/852/fin@20120532.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/852/ajantasa/2012-09-27/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Luonnonsuojelu" value="/akn/ontology/concept/statute-keyword.2485"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtion omaisuus" value="/akn/ontology/concept/statute-keyword.4256"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Soidensuojelu" value="/akn/ontology/concept/statute-keyword.5387"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1988</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1988-12-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2012/532">532/2012</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2012-10-15">15.10.2012</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1923/71">71/1923</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1988/851">851/1988</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>852/1988</docNumber>
+                <docTitle>Asetus eräistä valtion omistamille alueille perustetuista soidensuojelualueista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministerin esittelystä säädetään 23 päivänä helmikuuta 1923 annetun luonnonsuojelulain 
+                    <ref href="/akn/fi/act/statute/1923/71">(71/23) 2 §:n</ref>
+                     2 momentin sekä eräiden valtion omistamien alueiden muodostamisesta soidensuojelualueiksi 30 päivänä syyskuuta 1988 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1988/851#sec_5">(851/88) 5 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Eräiden valtion omistamien alueiden muodostamisesta soidensuojelualueiksi 30 päivänä syyskuuta 1988 annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1988/851">(851/88)</ref>
+                                 tarkoitetuilla soidensuojelualueilla on kielletty:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>ojitus, maa-ainesten ottaminen sekä maa- ja kallioperän vahingoittaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>rakennusten, teiden ja rakennelmien rakentaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>turvemailla olevan puuston hakkaaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>luonnonvaraisten selkärankaisten eläinten tappaminen, pyydystäminen ja hätyyttäminen sekä selkärangattomien eläinten pyydystäminen ja kerääminen jäljempänä säädettävin poikkeuksin; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>muut toimenpiteet, jotka saattavat muuttaa suoalueen luonnonmukaista vesitasapainoa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Ympäristöministeriö voi kieltää määrätyn ruohovartisen kasvilajin yksilöiden poimimisen ja keräämisen soidensuojelualueella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sen lisäksi, mitä edellä 1 §:ssä on säädetty, ovat Siukatanjärvien, Suikeloaavan, Joutsenaavan–Kaita-aavan, Löytöjängän–Suksenpaistama-aavan, Hyöteikönsuon, Leväsuon– Kärppäsuon, Linjasalmennevan sekä Ison-Huoppion soidensuojelualueilla kaikki metsätaloudelliset toimenpiteet metsäpuiden käpyjen ja siementen keräämistä sekä metsänjalostukseen tarvittavien kasvinosien vähäistä ottamista lukuunottamatta kiellettyjä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Muiden kuin 1 momentissa mainittujen soidensuojelualueiden kivennäismaiden metsätaloudellinen käyttö ja hoito suoritetaan 4 §:ssä mainitun hoito- ja käyttösuunnitelmassa voidaan 1 §:n säännösten estämättä sallia myös alueen käytön tai hoidon kannalta tarpeellisen tien rakentaminen soidensuojelualueelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Soidensuojelualueella on 1 §:n säännösten estämättä sallittu:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>sellaisten rakennusten, rakennelmien ja polkujen rakentaminen ja kunnossapito, jotka ovat tarpeen yleisön opastamista, tutkimustoimintaa ja luonnonharrastusta varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    metsäsätys niillä soidensuojelualueilla, jotka sijaitsevat metsästyslain 
+                                    <ref href="/akn/fi/act/statute/1962/290">(290/62) 3 §:n</ref>
+                                     2 momentissa tarkoitetuissa kunnissa ja, sen mukaan kuin järjestyssäännössä tarkemmin määrätään, myös muilla soidensuojelualueilla;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kalastus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tieteellisessä tai opetuksellisessa tarkoituksessa tapahtuva eläinten tappaminen, pyydystäminen ja kerääminen sekä kivennäisnäytteiden vähäinen ottaminen metsähallituksen luvalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>liiallisen lisääntymisen vuoksi tai muusta syystä vahingollisen kasvi- tai eläinlajin yksilöiden vähentämien ympäristöministeriön luvalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>toimenpiteet, jotka ovat tarpeen alueen luonnonmukaisen kehityksen palauttamiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>toimenpiteet alueella olevien rakennusten teiden, rakennelmien sekä sähkö- ja puhelinlinjojen kunnossapitämiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>poronhoito ja sen edellyttämät toimenpiteet;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>toimenpiteet, jotka ovat tarpeen alueen ja sen ympäristön suojelemiseksi metsäpalolta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>toimenpiteet, jotka ovat tarpeen uittoa, palovartiointia, pelastuspalvelua, valtakunnan rajojen vartiointia ja valvontaa sekä kartoitus- ja maanmittaustöitä varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>toimenpiteet jotka ovat välttämättömiä lennätin-, puhelin- tai radiotoimintaa taikka geologista tutkimusta tai malminetsintää varten edellyttäen, että siihen on saatu ympäristöministeriön lupa; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>muut toimenpiteet, jotka ovat tarpeellisia soidensuojelualueen tarkoituksenmukaisen hoidon ja käytön kannalta ja jotka ympäristöministeriö on hyväksynyt.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2v20120532" finlex:originalVersion="@20120532" finlex:originalVersionLabel="27.9.2012/532">
+                        <content>
+                            <p>Juvan kunnassa sijaitsevan Ison-Huppion soidensuojelualueelle saadaan 1 §:n säännösten estämättä rakentaa uusi 400+110 kV voimajohto nykyisen 110 kV voimajohdon tilalle. Voimajohto on rakennettava ja sitä on ylläpidettävä niin, etteivät toimenpiteet vaaranna soidensuojelualueen luontaista vesitaloutta, kasvillisuutta tai linnustoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            MetsästysL 
+                            <ref href="/akn/fi/act/statute/1962/290">290/1962</ref>
+                             on kumottu L:lla 
+                            <ref href="/akn/fi/act/statute-consolidated/1993/615">615/1993</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Soidensuojelualueen hoitoa ja käyttöä varten laaditaan tarvittaessa hoito- ja käyttösuunnitelma. Suunnitelman vahvistaa ympäristöministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Säännökset, joiden mukaan eräät toimenpiteet soidensuojelualueilla sallitaan, eivät perusta kenellekään laajempaa oikeutta kuin mitä asianomaiselle muutoin kuuluu.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Soidensuojelualuetta koskevat rauhoitussäännökset tulevat neudatettaviksi sen jälkeen, kun alueen rajojen määräämistoimitus on saatettu loppuun.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Soidensuojelualueet ovat metsähallituksen hallinnassa ja hoidossa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tarkemmat määräykset tämän asetuksen täytäntöönpanosta antaa tarvittaessa ympäristöministeriö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Ohjeet soidensuojelualueiden rajojen määräämistoimituksista antaa maanmittaushallitus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="852/1988">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä joulukuuta 1988.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20120532" name="entryIntoForce">
+                    <heading>27.9.2012/532:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä lokakuuta 2012.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

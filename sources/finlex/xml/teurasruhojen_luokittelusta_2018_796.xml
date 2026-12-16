@@ -1,0 +1,137 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/796/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/796"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/796/ajantasa"/>
+                    <FRBRdate date="2018-09-20" name="dateIssued"/>
+                    <FRBRdate date="2018-09-26" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="796"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/796/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/796/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/796/ajantasa/2018-09-20/fin"/>
+                    <FRBRdate date="2018-09-20" name="dateIssued"/>
+                    <FRBRdate date="2018-09-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20180796"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2018/796/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2018/796/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2018/796/ajantasa/2018-09-20/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2018-09-26" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2018</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2019-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2013/92">92/2013</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2012/999">999/2012</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>796/2018</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön asetus teurasruhojen luokittelusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriön päätöksen mukaisesti säädetään maataloustuotteiden markkinajärjestelystä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2012/999#sec_38">(999/2012) 38 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 207/2018:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Naudanruhojen luokittelu</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Maataloustuotteiden yhteisestä markkinajärjestelystä ja neuvoston asetusten (ETY) N:o 992/72, (ETY) N:o 234/79, (EY) N:o 1037/2001 ja (EY) N:o 1234/2007 kumoamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 1308/2013, jäljempänä 
+                                <i>markkinajärjestelyasetus</i>, liitteessä IV olevan A kohdan III kohdan 1 kohdassa tarkoitettujen luokkien E, U, R, O ja P lisäksi on kansallisesti käytössä alaluokat E+ ja E-, U+ ja U-, R+ ja R-, O+ ja O- sekä P+ ja P-.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Markkinajärjestelyasetuksen liitteessä IV olevan A kohdan III kohdan 2 kohdassa tarkoitettujen luokkien 1, 2, 3, 4 ja 5 lisäksi on kansallisesti käytössä alaluokat 1- ja 1+, 2- ja 2+, 3- ja 3+, 4- ja 4+ sekä 5- ja 5+.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Sianruhojen luokittelu</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sianruhojen luokittelussa on käytössä markkinajärjestelyasetuksen liitteessä IV olevan B kohdan II kohdassa tarkoitetut luokat S, E, U, R, O ja P. Sianruhot luokitellaan alaluokkiin lihaprosentin mukaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Lampaanruhojen luokittelu</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Lampaanruhojen luokittelussa on käytössä markkinajärjestelyasetuksen liitteessä IV olevan A kohdan III kohdan 1 kohdassa tarkoitettujen luokkien E, U, R, O ja P lisäksi on kansallisesti käytössä alaluokat E+ ja E-, U+ ja U-, R+ ja R-, O+ ja O- sekä P+ ja P-.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="796/2018">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan teurasruhojen luokittelusta annettu maa- ja metsätalousministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2013/92">(92/2013)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

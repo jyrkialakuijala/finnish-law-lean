@@ -1,0 +1,107 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/1018/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/1018"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/1018/ajantasa"/>
+                    <FRBRdate date="2019-10-16" name="dateIssued"/>
+                    <FRBRdate date="2019-10-21" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1018"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/1018/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/1018/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/1018/ajantasa/2019-10-16/fin"/>
+                    <FRBRdate date="2019-10-16" name="dateIssued"/>
+                    <FRBRdate date="2019-10-16" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20191018"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2019/1018/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2019/1018/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2019/1018/ajantasa/2019-10-16/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2019-10-21" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2019</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2019-11-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2018/11">11/2018</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1018/2019</docNumber>
+                <docTitle>Verohallinnon päätös palautusten säilyttämisestä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on veronkantolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2018/11#sec_28">(11/2018) 28 §:n</ref>
+                     2 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Palautuksen säilyttäminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Verohallinto säilyttää verovelvollisen pyynnöstä veronkantolain 7 §:ssä tarkoitetun veron palautuksen tulevien maksuvelvoitteiden suoritukseksi. Verohallinto ei säilytä muiden verojen palautuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Palautukseen oikeuttavan säilytetyn arvonlisäveron käyttäminen muiden kuin oma-aloitteisten verojen suoritukseksi</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Palautukseen oikeuttava arvonlisävero, jota verovelvollisen pyynnöstä säilytetään tulevien maksuvelvoitteiden suoritukseksi, käytetään erääntyneiden muiden kuin oma-aloitteisten verojen suoritukseksi aikaisintaan kalenterikuukauden viimeisenä päivänä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1018/2019">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä marraskuuta 2019.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

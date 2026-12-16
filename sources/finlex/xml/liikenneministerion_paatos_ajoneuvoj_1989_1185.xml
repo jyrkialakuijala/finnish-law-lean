@@ -1,0 +1,173 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/1185/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/1185"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/1185/ajantasa"/>
+                    <FRBRdate date="1989-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1185"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/1185/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/1185/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/1185/ajantasa//fin"/>
+                    <FRBRdate date="1989-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="1989-12-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19891185"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/1185/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/1185/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/1185/ajantasa//fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1989</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1990-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1967/482">482/1967</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1185/1989</docNumber>
+                <docTitle>Liikenneministeriön päätös ajoneuvojen turvavarusteista ja ruosteenestokäsittelystä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Liikenneministeriö on 14 päivänä marraskuuta 1967 annetun auto- ja moottoripyöräverolain (482/67) 25§:n nojalla päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Vakiovarusteet</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>1. Vakiovarusteita ovat:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>a)</num>
+                            <content>
+                                <p>sellaiset varusteet, jotka ajoneuvossa tulee olla, jotta se voitaisiin hyväksyä liikenteeseen; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>b)</num>
+                            <content>
+                                <p>varusteet, jotka ovat välttämättömiä ajoneuvon asianmukaisen käytön kannalta, kuten mittaristo, häikäisysuojat, puskurit, sisälokasuojat, vararengas, akku ja moottorin toiminnan kannalta tarpeelliset apulaitteet.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>2. Turvavyöhön luetaan vyön kiinnittimet, lukkolaite, vyönauha mahdollisine ohjaimineen sekä kelauslaite. Auton koriin kuuluvia vyön kiinnityspisteitä ei lueta turvavyöhön.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>3. Vararenkaan on täytettävä Skandinavian rengasvalmistajien julkaiseman STRO-normin tai sitä vastaavan muun normin kantavuusvaatimukset taikka oltava E-hyväksytty. Vararenkaan on oltava sopiva autoon asennettavaksi. Vararengas käsittää ainoastaan renkaan, mutta ei vannetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>4. Akun on oltava sähköisiltä ominaisuuksiltaan vähintään ajoneuvon valmistajan autoon tarkoittamaa akkua vastaava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Vapaaehtoiset lisävarusteet</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                1. 
+                                <i>Sisälokasuoja</i>
+                                 on joko etu- tai takaroiskesuojaan liittyvä auton korirakenteen osa tai korirakenteeseen roiskesuojan sisään kiinnitetty metallista tai muovista valmistettu erillinen varuste. Sen tulee olla siten muotoiltu ja kiinnitetty, että se estää lian ja kuran tarttumisen varsinaisen roiskesuojan sisäpintaan ja siihen liittyviin avoimiin koteloihin sekä saumoihin. Sen tulee myös saada aikaan riittävä tuuletus kosteuden poistamiseksi sisälokasuojan ja varsinaisen roiskesuojan välistä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>
+                                2. 
+                                <i>Suojapuskuri</i>
+                                 on laite, joka täyttää:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>a)</num>
+                            <content>
+                                <p>E-säännön n:o 42 vaatimukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>b)</num>
+                            <content>
+                                <p>suomalaisen standardin SFS 4114 tai sitä vastaavan kansainvälisen standardin ISO 2958-1973 vaatimukset; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>c)</num>
+                            <content>
+                                <p>Yhdysvaltojen liittovaltion asettaman turvallisuusstandardin FMVSS 215 vaatimukset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Ruosteenestokäsittely</crossHeading>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ruosteenestokäsittely on ajoneuvoasetuksen 18 k§:ssä (874/89) tarkoitettu ruosteenestokäsittely.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Erinäisiä määräyksiä</crossHeading>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>1. Epätietoisissa tapauksissa autorekisterikeskus ratkaisee, onko vapaehtoinen varuste tai ruosteenestokäsittely tämän päätöksen mukainen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>2. Tämä päätös tulee voimaan 1 päivänä tammikuuta 1990.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,283 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/919/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/919"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/919/ajantasa"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="919"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/919/fin@19910681/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/919/fin@19910681"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/919/ajantasa/1991-04-10/fin"/>
+                    <FRBRdate date="1986-01-01" name="dateIssuedGenerated"/>
+                    <FRBRdate date="1991-04-10" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19910681"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1986/919/fin@19910681/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1986/919/fin@19910681.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1986/919/ajantasa/1991-04-10/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Rangaistus" value="/akn/ontology/concept/statute-keyword.3314"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Vankeusrangaistus" value="/akn/ontology/concept/statute-keyword.4330"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1986</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1987-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1990/370">370/1990</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1987/864">864/1987</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1991/681">681/1991</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1991-10-01">1.10.1991</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1990/37">37/1990</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1987/326">326/1987</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1989/916">916/1989</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1975/447">447/1975</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>919/1986</docNumber>
+                <docTitle>Oikeusministeriön päätös vankeusrangaistuksen täytäntöönpanosta eräissä tapauksissa</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut VNa:lla vankeudesta 
+                <ref href="/akn/fi/act/statute-consolidated/2006/509">21.6.2006/509</ref>, joka on voimassa 1.10.2006 alkaen
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministeriö on vankeusrangaistuksen täytäntöönpanosta 13 päivänä kesäkuuta 1975 annetun asetuksen 
+                    <ref href="/akn/fi/act/statute-consolidated/1975/447#sec_18">(447/75) 18 §:n</ref>, sellaisena kuin se on 12 päivänä joulukuuta 1986 annetussa asetuksessa 
+                    <ref href="/akn/fi/act/statute/1986/917">(917/86)</ref>, sekä 20 §:n nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v19910681" finlex:originalVersion="@19910681" finlex:originalVersionLabel="10.4.1991/681">
+                    <num>1 §</num>
+                    <subsection eId="sec_1v19910681__subsec_1v19910681">
+                        <intro eId="sec_1v19910681__subsec_1v19910681__introv19910681">
+                            <p>Oikeusministeriön vankeinhoito-osasto huolehtii lääninhallituksen sijasta ehdottomien vankeusrangaistusten täytäntöönpanosta:</p>
+                        </intro>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_1v19910681">
+                            <num>1)</num>
+                            <content>
+                                <p>kun täytäntöönpano koskee naiselle tuomittua rangaistusta ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 31 päivän joulukuuta 1986 jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_2v19910681">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    kun täytäntöönpanotehtävät vankeusrangaistuksen täytäntöönpanosta annetun asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/1975/447">(447/75)</ref>
+                                     ja tämän päätöksen mukaan muutoin kuuluisivat:
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_av19910681">
+                            <num>a)</num>
+                            <content>
+                                <p>Hämeen lääninhallituksen suoritettaviksi ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 31 päivän maaliskuuta 1987 jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_bv19910681">
+                            <num>b)</num>
+                            <content>
+                                <p>Turun ja Porin lääninhallituksen suoritettaviksi ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 30 päivän marraskuuta 1987 jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_cv19910681">
+                            <num>c)</num>
+                            <content>
+                                <p>Uudenmaan tai Ahvenanmaan lääninhallituksen suoritettaviksi ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 31 päivän lokakuuta 1989 jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_dv19910681">
+                            <num>d)</num>
+                            <content>
+                                <p>Kymen, Mikkelin tai Pohjois-Karjalan lääninhallituksen suoritettaviksi ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 28 päivän helmikuuta 1990 jälkeen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_ev19910681">
+                            <num>e)</num>
+                            <content>
+                                <p>Kuopion, Keski-Suomen, Vaasan, Oulun tai Lapin lääninhallituksen suoritettaviksi ja rangaistus on ensimmäisen kerran tuomittu ehdottomana 30 päivän syyskuuta 1991 jälkeen; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1v19910681__subsec_1v19910681__para_3v19910681">
+                            <num>3)</num>
+                            <content>
+                                <p>kun täytäntöönpano koskee ehdonalaisen vapautensa käytösrikkomuksen perusteella menettäneen jäännösrangaistusta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>
+                                Edellä 1 §:ssä tarkoitettuun täytäntöönpanoon sovelletaan vankeusrangaistuksen täytäntöönpanosta annettua asetusta seuraavin poikkeuksin: 
+                                <ref href="#entryIntoForce_19870326">(17.3.1987/326)</ref>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1v19870326" finlex:originalVersion="@19870326" finlex:originalVersionLabel="17.3.1987/326">
+                            <num>1)</num>
+                            <content>
+                                <p>asetuksen 1 §:n 1 momentissa, 2 §:n 3 ja 4 momentissa, 3 §:n 2 ja 3 momentissa ja 4 §:n 3 momentissa tarkoitettu täytäntöönpanokirja sekä 2 §:n 2 momentissa tarkoitettu väliaikainen täytäntöönpanokirja lähetetään lääninhallituksen sijasta vankeinhoito-osastolle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>korkein oikeus lähettää asetuksen 3 §:n 4 momentissa tarkoitetun keskeytysmääräyksen sekä oikeusministeriön tietojärjestelmäyksikölle että vankeinhoito-osastolle ja vankeinhoito-osasto ilmoittaa määräyksestä 4 §:n 2 momentin mukaisesti rangaistuslaitoksen johtajalle taikka maistraatille tai nimismiehelle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>asetuksen 4 §:n 1 momentissa ja 8 a §:ssä mainitut tehtävät hoitaa vankeinhoito- osasto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4v19870326" finlex:originalVersion="@19870326" finlex:originalVersionLabel="17.3.1987/326">
+                            <num>4)</num>
+                            <content>
+                                <p>asetuksen 7 §:n 2 momentissa, 8 §:n 3 momentissa ja 14 §:n 3 momentissa tarkoitettu ilmoitus tehdään vankeinhoito-osastolle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>asetuksen 10 §:n 1 momentissa ja 11 §:n 1 momentissa tarkoitetut ilmoitukset tehdään sekä 11 §:n 1 momentissa tarkoitettu täytäntöönpanokirja toimitetaan tässä päätöksessä tarkoitetusta täytäntöönpanosta huolehtiville vankeinhoito-osaston virkamiehille osaston työjärjestyksessä määrätyllä tavalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>vankeinhoito-osasto antaa asetuksen 11 §:n 2 momentissa tarkoitetun tiedon päätöksestään suoraan tuomitulle sanotussa momentissa säädetyllä tavalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>asetuksen 13 §:ssä tarkoitetut ilmoitukset tehdään ja asiakirjat palautetaan vankeinhoito-osastolle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>vankeinhoito-osasto selvittää tuomitun oleskelupaikkakunnan ja antaa tuomittua koskevan etsintäkuulutuksen 13 §:n mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>vankeinhoito-osasto huolehtii 15 §:ssä ja 16 §:n 2 momentissa tarkoitetuista tehtävistä, jotka voidaan suorittaa automaattisen tietojenkäsittelyn avulla; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>vankeinhoito-osasto valvoo, että vankeusrangaistukseen tuomitut toimitetaan rangaistustaan suorittamaan, minkä ohella lääninhallitukset valvovat edelleen kaupunginvoutien ja nimismiesten toiminnan lainmukaisuutta ja tehokkuutta vankeusrangaistusten täytäntöönpanossa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="919/1986">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1987.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Jos 1 §:ssä tarkoitettu vankeusrangaistus on ensimmäisen kerran tuomittu ennen tämän päätöksen voimaantuloa, lääninhallitus huolehtii täytäntöönpanon loppuun saattamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19870326" name="entryIntoForce">
+                    <heading>17.3.1987/326:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä huhtikuuta 1987.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19870864" name="entryIntoForce">
+                    <heading>9.11.1987/864:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä joulukuuta 1987.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19900037" name="entryIntoForce">
+                    <heading>8.1.1990/37:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä maaliskuuta 1990.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19900370" name="entryIntoForce">
+                    <heading>27.4.1990/370:</heading>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19910681" name="entryIntoForce">
+                    <heading>10.4.1991/681:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä lokakuuta 1991.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

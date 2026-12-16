@@ -1,0 +1,223 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1995/1433/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1995/1433"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1995/1433/ajantasa"/>
+                    <FRBRdate date="1995-12-13" name="dateIssued"/>
+                    <FRBRdate date="1995-12-19" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1433"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1995/1433/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1995/1433/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1995/1433/ajantasa/1995-12-13/fin"/>
+                    <FRBRdate date="1995-12-13" name="dateIssued"/>
+                    <FRBRdate date="1995-12-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19951433"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1995/1433/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1995/1433/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1995/1433/ajantasa/1995-12-13/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1995-12-19" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1995</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1995-12-20"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 329/1999 67 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/1303">1303/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1433/1995</docNumber>
+                <docTitle>Valtioneuvoston päätös maaseudun rakennepoliittisesta ohjelmaperusteisesta tuesta metsänparannustöiden osalta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut 3.4.2000 alkaen. Ks. Maaseutuelinkeinojen rahoitusL 
+                <ref href="/akn/fi/act/statute-consolidated/1999/329#sec_67">329/1999 67 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriön esittelystä määrätään 22 päivänä joulukuuta 1994 maa- ja metsätalouden rakennepoliittisista toimenpiteistä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/1303">(1303/94)</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä päätöstä sovelletaan pantaessa täytäntöön ohjelmaa, joka koskee rakennerahastojen päämääristä ja tehokkuudesta ja niiden toiminnan yhteensovittamisesta keskenään ja Euroopan investointipankin toiminnan sekä muiden rahoitusvälineiden kanssa annetun neuvoston asetuksen (ETY) N:o 2052/88, sellaisena kuin se on muutettuna neuvoston asetuksella (ETY) N:o 2081/93, 1 artiklan 5 b kohdassa säädetyn tavoitteen 5 b toteuttamista. Lisäksi tätä päätöstä sovelletaan pantaessa täytäntöön ohjelmaa, joka koskee Suomen liittymisestä Euroopan unioniin tehtyyn sopimukseen sisältyvään liittymisasiakirjaan, jäljempänä liittymissopimus, liittyvän pöytäkirjan N:o 6 1 artiklassa sovitun tavoitteen 6 toteuttamista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Tätä päätöstä sovelletaan 1 momentissa tarkoitettuihin ohjelmiin sikäli, kuin ohjelmat koskevat metsänparannuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/1987/140">(140/87)</ref>
+                                 mukaisia metsänparannustöitä ja sikäli, kuin niiden täytäntöönpano kuuluu maa- ja metsätalousministeriön hallinnonalalle eikä asiasta ole säädetty 1 momentissa tarkoitetussa tai sen nojalla annetuissa Euroopan yhteisön (EY) säädöksissä, maa- ja metsätalouden rakennepoliittisista toimenpiteistä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/1303">(1303/94)</ref>, jäljempänä rakennepolitiikkalaki, maa- ja metsätalouden rakennepoliittisista toimenpiteistä annetussa asetuksessa 
+                                <ref href="/akn/fi/act/statute/1995/1259">(1259/95)</ref>, tai sovittu 1 momentissa tarkoitetuissa ohjelmissa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Edellä 2 momentissa tarkoitettuja metsänparannustöitä ovat myös metsänparannustöiden suunnittelu ja työnjohto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Tämän päätöksen nojalla voidaan myöntää tukea vain valtion vuotuisessa talousarviossa osoitettujen määrärahojen tai myöntövaltuuden rajoissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Ohjelmat</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Ohjelmalla tarkoitetaan tässä päätöksessä Euroopan yhteisöjen komission, jäljempänä komissio, 1 §:n 1 momentissa mainitun neuvoston asetuksen 1 artiklan 5b kohdassa ja liittymissopimuksen pöytäkirjan N:o 6 1 artiklassa mainittujen tavoitteiden toteuttamiseksi laatimaa Suomea koskevaa yhtenäistä ohjelma-asiakirjaa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Maakunnan kehittämissuunnitelmalla tarkoitetaan 1 momentissa tarkoitetun yhtenäisen ohjelma-asiakirjan mukaisen seurantakomitean kullekin alueelle hyväksymää tarkennettua kehittämissuunnitelmaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Ohjelman toteuttamisen aloittaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ohjelman toteuttaminen maa- ja metsätalousministeriön hallinnonalalla voidaan aloittaa sen jälkeen, kun komissio on tehnyt päätöksen ohjelman hyväksymisestä ja päätös on julkaistu Euroopan yhteisöjen virallisessa lehdessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Ohjelman toteuttaminen tukea myönnettäessä</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tukea ei saa myöntää vastoin 1 §:n 1 momentissa tarkoitetun ohjelman päämääriä ja toimintalinjoja tai siten, että ohjelmassa kyseiseen toimintalinjaan ohjattavaksi sovittu EY:n tukiosuus ylittyy ohjelmakaudella. Tukea myönnettäessä on otettava huomioon myös ohjelman seurantakomitean sopimat tai komission ohjelmaan hyväksymät muutokset</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Tukea myönnettäessä on 1 momentissa tarkoitettujen ohjelmien lisäksi otettava huomioon ohjelman vuotuista täytäntöönpanoa varten laaditut maakunnan kehittämissuunnitelmat siltä osin, kuin seurantakomitea on hyväksynyt ne, sekä maakunnallisissa yhteistyöryhmissä ja yritystukityöryhmässä sovitut periaatteet sen mukaan, kuin ohjelmassa on edellytetty.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Tuen hakija voi saada ohjelman, maakunnan kehittämissuunnitelman ja tiedon ohjelmaan tehdyistä muutoksista maaseutuelinkeinopiiristä tai maakunnan liitosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Tuen saajat</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tuen saajan tulee olla luonnollinen henkilö, useampi luonnollinen henkilö yhdessä tai oikeushenkilö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tuen enimmäismäärä</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tukea myönnettäessä on noudatettava, mitä tuen prosentuaalisista ja määrällisistä enimmäismääristä on ohjelmassa sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">EY:n ja Suomen valtion rahoitusosuuksien erilläänpito</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tuen myöntämisen edellytyksenä on, että kirjanpidossa ja varojen tilityksissä pidetään EY:n Euroopan maatalouden tuki- ja ohjausrahaston ohjelmaperusteinen rahoitusosuus ja vastaava Suomen valtion rahoitusosuus erillään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Tuen takaisinperiminen</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>
+                                Metsänparannustöiden osalta tuen takaisinperimiseen sovelletaan rakennepolitiikkalain 41 §:ää, ei kuitenkaan 41 §:n 2 momentin 2 ja 3 kohtia. Niiden sijasta noudatetaan metsänparannuslain 36–39 §:ää 
+                                <ref href="/akn/fi/act/statute/1992/1278">(1278/92)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Muut määräykset</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Muilta osin tuen osalta noudatetaan, mitä metsänparannuslaissa ja -asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/1987/437">(437/87)</ref>
+                                 metsänparannusvaroista säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10" finlex:entryIntoForce="true" finlex:vsId="1433/1995">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Voimaantulo ja siirtymäsäännös</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 20 päivänä joulukuuta 1995.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Tukea saa vuonna 1995 myöntää sellaisille hankkeille, jotka on aloitettu 1 päivänä tammikuuta 1995 tai sen jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

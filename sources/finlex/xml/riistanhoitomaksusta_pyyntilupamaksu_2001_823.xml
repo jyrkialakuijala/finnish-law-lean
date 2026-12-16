@@ -1,0 +1,182 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/823/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/823"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/823/ajantasa"/>
+                    <FRBRdate date="2001-09-27" name="dateIssued"/>
+                    <FRBRdate date="2001-10-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="823"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/823/fin@20080137/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/823/fin@20080137"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/823/ajantasa/2008-02-28/fin"/>
+                    <FRBRdate date="2001-09-27" name="dateIssued"/>
+                    <FRBRdate date="2008-02-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20080137"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/823/fin@20080137/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/823/fin@20080137.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/823/ajantasa/2008-02-28/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-10-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/556">556/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/616">616/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/137">137/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-08-01">1.8.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2007/491">491/2007</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2007-05-01">1.5.2007</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>823/2001</docNumber>
+                <docTitle>Valtioneuvoston asetus riistanhoitomaksusta ja pyyntilupamaksusta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministeriön esittelystä, säädetään 28 päivänä kesäkuuta 1993 riistanhoitomaksusta ja pyyntilupamaksusta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1993/616#sec_1">(616/1993) 1 §:n</ref>
+                     2 momentin ja 4 §:n 2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20080137" finlex:originalVersion="@20080137" finlex:originalVersionLabel="28.2.2008/137">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20080137__headingv20080137">Riistanhoitomaksu</heading>
+                    <subsection eId="sec_1v20080137__subsec_1v20080137">
+                        <content>
+                            <p>Riistanhoitomaksusta ja pyyntilupamaksusta annetun lain 1 §:n 1 momentissa tarkoitettu riistanhoitomaksu on 28 euroa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20070491" finlex:originalVersion="@20070491" finlex:originalVersionLabel="12.4.2007/491">
+                    <num>2 §</num>
+                    <heading eId="sec_2v20070491__headingv20070491">Pyyntilupamaksu</heading>
+                    <subsection eId="sec_2v20070491__subsec_1v20070491">
+                        <intro eId="sec_2v20070491__subsec_1v20070491__introv20070491">
+                            <p>Riistanhoitomaksusta ja pyyntilupamaksusta annetun lain 4 §:n 1 momentissa tarkoitettu pyyntilupamaksu on kustakin kaadetusta hirvieläimestä:</p>
+                        </intro>
+                        <paragraph eId="sec_2v20070491__subsec_1v20070491__para_1v20070491">
+                            <num>1)</num>
+                            <content>
+                                <p>aikuinen hirvi 120 euroa</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20070491__subsec_1v20070491__para_2v20070491">
+                            <num>2)</num>
+                            <content>
+                                <p>hirvenvasa 50 euroa</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20070491__subsec_1v20070491__para_3v20070491">
+                            <num>3)</num>
+                            <content>
+                                <p>aikuinen kuusipeura, saksanhirvi, japaninpeura, valkohäntäpeura tai metsäpeura 17 euroa</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2v20070491__subsec_1v20070491__para_4v20070491">
+                            <num>4)</num>
+                            <content>
+                                <p>kuusipeuran, saksanhirven, japaninpeuran, valkohäntäpeuran tai metsäpeuran vasa 8 euroa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="823/2001">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulosäännös</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan riistanhoitomaksusta ja pyyntilupamaksusta 20 päivänä kesäkuuta 2001 annettu valtioneuvoston asetus riistanhoitomaksusta ja pyyntilupamaksusta 
+                                <ref href="/akn/fi/act/statute/2001/556">(556/2001)</ref>. Vuonna 2001 myönnettyjen lupien nojalla kaadetuista hirvieläimistä maksetaan pyyntilupamaksut kuitenkin luvan myöntämisen ajankohtana voimassa olleiden säännösten mukaisesti. Markkamääräiset maksut muunnetaan tarvittaessa euroiksi käyttäen muuntokerrointa 5,94573.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20070491" name="entryIntoForce">
+                    <heading>12.4.2007/491:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2007.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080137" name="entryIntoForce">
+                    <heading>28.2.2008/137:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä elokuuta 2008.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

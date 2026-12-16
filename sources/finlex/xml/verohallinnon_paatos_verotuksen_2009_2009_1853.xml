@@ -1,0 +1,120 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1853/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1853"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1853/ajantasa"/>
+                    <FRBRdate date="2009-12-30" name="dateIssued"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1853"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1853/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1853/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1853/ajantasa/2009-12-30/fin"/>
+                    <FRBRdate date="2009-12-30" name="dateIssued"/>
+                    <FRBRdate date="2009-12-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20091853"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/1853/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/1853/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/1853/ajantasa/2009-12-30/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2010-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/1501">1501/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/1096">1096/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1853/2009</docNumber>
+                <docTitle>Verohallinnon päätös verotuksen toimittamatta jättämisestä arvonlisäverotuksessa</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallitus on 30 päivänä joulukuuta 1993 annetun arvonlisäverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/1993/1501#sec_178">(1501/93) 178 §:n</ref>
+                     3 momentin, sellaisena kuin se laissa 605/2009, nojalla määrännyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Verotus voidaan jättää toimittamatta, jos liian vähän maksettavaksi tai liikaa palautettavaksi ilmoitetun veron määrä on vähäinen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Verotuksen toimittamatta jättämisen edellytyksiä harkittaessa on otettava huomioon liian vähän maksettavaksi tai liika palautettavaksi ilmoitetun veron määrän suhde verovelvollisen liiketoiminnan laajuuteen samoin kuin se, ettei liiketoiminnaltaan vastaavia verovelvollisia aseteta eriarvoiseen asemaan. Harkinnassa on otettava huomioon myös verovelvollisen virheellisen menettelyn toistuvuus sekä se, onko virhe verovelvollisen liiketoiminnan kannalta keskeinen. Liian vähän maksettavaksi tai liika palautettavaksi ilmoitetun veron määrää on kuitenkin, elleivät erityiset syyt muuta vaadi pidettävä vähäisenä, kun se on pienempi kuin 600 euroa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Verotus on toimitettava, jos veron ilmoittaminen liian vähän maksettavaksi tai liikaa palautettavaksi johtuu siitä, että verovelvollinen on tahallaan tai törkeästä huolimattomuudesta laiminlyönyt tai toiminut vastoin arvonlisäverolaissa tai -asetuksessa hänelle säädettyjä velvollisuuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="1853/2009">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös tulee voimaan 1 päivänä tammikuuta 2010 ja sillä kumotaan 16 päivänä marraskuuta 2001 annettu päätös jälkiverotuksen toimittamatta jättämisestä arvonlisäverotuksessa 
+                                <ref href="/akn/fi/act/statute/2001/1096">(1096/2001)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

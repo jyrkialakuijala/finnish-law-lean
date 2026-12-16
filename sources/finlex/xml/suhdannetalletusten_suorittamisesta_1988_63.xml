@@ -1,0 +1,132 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/63/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/63"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/63/ajantasa"/>
+                    <FRBRdate date="1988-01-28" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="63"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/63/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/63/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/63/ajantasa/1988-01-28/fin"/>
+                    <FRBRdate date="1988-01-28" name="dateIssued"/>
+                    <FRBRdate date="1988-01-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19880063"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1988/63/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1988/63/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1988/63/ajantasa/1988-01-28/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1988</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1988-02-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1977/53">53/1977</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>63/1988</docNumber>
+                <docTitle>Valtioneuvoston päätös suhdannetalletusten suorittamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Valtioneuvosto on 14 päivänä tammikuuta 1977 annetun suhdannetalletuslain nojalla, sellaisena kuin se on osittain muutettuna 25 päivänä maaliskuuta 1983 annetulla lailla (295/83), valtiovarainministeriön esittelystä päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suhdannetalletuslain (295/83) 2§:ssä tarkoitetun talletusvelvollisen on suoritettava suhdannetalletuksia siten kuin suhdannetalletuslaissa säädetään ja tässä päätöksessä määrätään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Suhdannetalletuksen määrä on 10 penniä talletusvelvolliselle viimeksi toimitetussa kunnallisverotuksessa liiketulosta pannulta veroäyriltä. Helsingin, Espoon, Vantaan ja Kauniaisten kaupungissa harjoitetusta liiketoiminnasta kertyvistä veroäyreistä suhdannetalletus on kuitenkin 25 penniä veroäyriltä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Suhdannetalletusta ei ole kuitenkaan suoritettava perusvyöhykkeistä ja tukialueista 10 päivänä joulukuuta 1987 annetun valtioneuvoston päätöksen (986/87) mukaiseen ensimmäiseen perusvyöhykkeeseen kuuluvien kuntien alueella harjoitetusta liiketoiminnasta kertyneiden veroäyrien perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Jos 1 ja 2 momentin mukaan suhdannetalletuksen perusteena oleva veroäyrimäärä on pienempi kuin 200 000 äyriä, suhdannetalletusta ei määrätä suoritettavaksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Jos viimeksi toimitettua kunnallisverotusta on muutoksenhaun, jälkiverotuksen tai veronoikaisun johdosta muutettu, suhdannetalletus määrätään niiden liiketulosta pantujen veroäyrien perusteella, jotka on tällaisen toimenpiteen johdosta vahvistettu ennen 31 päivää tammikuuta 1988.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Suhdannetalletusten kantojakso alkaa 1 päivänä huhtikuuta 1988 ja päättyy 31 päivänä maaliskuuta 1989.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Suhdannetalletus kannetaan neljässä erässä. Ensimmäisen erän eräpäivä on 31 päivänä toukokuuta 1988, ja tämän jälkeen eräpäivät ovat 31 päivänä elokuuta 1988, 30 päivänä marraskuuta 1988 ja 28 päivänä helmikuuta 1989.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä helmikuuta 1988.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

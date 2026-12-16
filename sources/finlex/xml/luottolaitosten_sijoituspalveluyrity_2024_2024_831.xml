@@ -1,0 +1,471 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/831/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/831"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/831/ajantasa"/>
+                    <FRBRdate date="2024-12-18" name="dateIssued"/>
+                    <FRBRdate date="2024-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="831"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/831/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/831/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/831/ajantasa/2024-12-18/fin"/>
+                    <FRBRdate date="2024-12-18" name="dateIssued"/>
+                    <FRBRdate date="2024-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240831"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/831/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/831/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/831/ajantasa/2024-12-18/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2024-12-20" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2024</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-01-17"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/1194">1194/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2014/1284">1284/2014</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/831/fin@">
+                        <finlex:datePublished date="2025-01-16">16.1.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/sk20240831_1.pdf">831/2024</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/831/swe@">
+                        <finlex:datePublished date="2025-01-16">16.1.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20240831_1.pdf">831/2024</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2024/831/swe@">
+                        <finlex:datePublished date="2025-01-16">16.1.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20240831_1.pdf">831/2024</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>831/2024</docNumber>
+                <docTitle>Valtiovarainministeriön asetus luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusuunnitelmien laatimiseksi toimitettavista ja niihin sisällytettävistä tiedoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2014/1194#chp_2">(1194/2014) 2 luvun</ref>
+                     3 ja 4 §:n nojalla: 
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään luottolaitoksen ja sijoituspalveluyrityksen, jäljempänä 
+                                <i>laitos</i>, kriisinratkaisusuunnitelmiin sisällytettävistä tiedoista ja laitosten kriisinratkaisusuunnitelmien laatimiseksi ja ylläpitämiseksi Rahoitusvakausvirastolle toimitettavista tiedoista ja selvityksistä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kriisinratkaisusuunnitelmien laatimiseksi toimitettavat tiedot</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Rahoitusvakausvirastolla on oikeus saada laitokselta sitä koskevan kriisinratkaisusuunnitelman laatimiseksi ja ylläpitämiseksi ainakin seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>yksityiskohtainen kuvaus laitoksen organisaatiorakenteesta ja luettelo sen oikeushenkilöistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>osakkeenomistajien tunnistetiedot ja kunkin osakkeenomistajan omistusosuus sekä äänivalta yhtiössä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>jokaisen oikeushenkilön kotipaikka, toimilupa ja toimiva johto;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>selvitys laitoksen kriittisistä toiminnoista ja ydinliiketoiminta-alueista sekä kunkin oikeushenkilön näihin toimintoihin ja liiketoiminta-alueisiin liittyvät olennaiset omaisuuserät, velat ja vastuut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>yksityiskohtainen kuvaus laitoksen ja sen kaikkien oikeushenkilöiden vastuiden rakenteesta eroteltuna ainakin lyhyt- ja pitkäaikaisten velkojen ja vastuiden sekä vakuudellisten, vakuudettomien ja etusoikeusasemaltaan huonommassa asemassa olevien velkojen tyypit ja niiden määrät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>selvitys laitoksen alentamiskelpoisista veloista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>selvitys laitoksen antamista vakuuksista, niiden haltijoista sekä sijaintipaikasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>selvitys laitoksen ja sen oikeushenkilöiden taseen ulkopuolisista sitoumuksista sekä selvitys suhteessa sen kriittisiin toimintoihin ja ydinliiketoiminta-alueisiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_9">
+                            <num>9)</num>
+                            <content>
+                                <p>selvitys laitoksen käyttämistä suojausmekanismeista ja toteutetuista olennaisista suojauksista sekä selvitys oikeushenkilöittäin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>laitoksen merkittävien vastapuolten tunnistetiedot sekä selvitys suurimpien vastapuolen liiketoiminnan päättymisen vaikutuksista laitoksen rahoitustilanteeseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>selvitys järjestelmistä, joissa laitos harjoittaa merkittävässä määrin arvopaperikauppaa, sekä selvitys suhteessa laitoksen oikeushenkilöihin, kriittisiin toimintoihin ja ydinliiketoiminta-alueisiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>selvitys maksuliike- ja selvitysjärjestelmistä, joiden osapuoli laitos on, sekä selvitys suhteessa laitoksen oikeushenkilöihin, kriittisiin toimintoihin ja ydinliiketoiminta-alueisiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>yksityiskohtainen luettelo ja kuvaus johdon keskeisistä tietojärjestelmistä, laitoksen käyttämistä riskienhallinnan, kirjanpidon ja taloudellisen ja lakisääteisen raportoinnin järjestelmistä sekä viranomaisraportoinnista, ja selvitys suhteessa laitoksen oikeushenkilöihin, kriittisiin toimintoihin ja ydinliiketoiminta-alueisiin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>
+                                    tunnistetiedot 13 kohdassa lueteltujen järjestelmien omistajista ja ylläpitäjistä, järjestelmiin liittyvistä palvelusopimuksista ja mahdollisista ohjelmistoista ja järjestelmistä sekä näiden käyttöoikeuksista sekä tunnistetiedot finanssialan digitaalisesta häiriönsietokyvystä ja asetusten (EY) N:o 1060/2009, (EU) N:o 648/2012, (EU) N:o 600/2014, (EU) N:o 909/2014 ja (EU) 2016/1011 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) 2022/2554, jäljempänä 
+                                    <i>EU:n DORA-asetus</i>, 3 artiklan 23 alakohdassa tarkoitetuista kriittisistä TVT-palveluntarjoajana olevista kolmansista osapuolista;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_15">
+                            <num>15)</num>
+                            <intro eId="sec_2__subsec_1__para_15__intro">
+                                <p>tunnistetiedot ja selvitys oikeushenkilöistä ja niiden keskinäisistä kytköksistä ja riippuvuuksista, joita ovat:</p>
+                            </intro>
+                            <subparagraph eId="sec_2__subsec_1__para_15__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>yhteinen tai yhteisesti käytetty henkilöstö, tilat ja järjestelmät;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_15__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>pääoma-, rahoitus- tai maksuvalmiusjärjestelyt;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_15__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>nykyiset tai mahdolliset luottoriskit;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_15__subpara_d">
+                                <num>d)</num>
+                                <content>
+                                    <p>vastatakaussopimukset, vastavakuusjärjestelyt, ristikkäiset maksukyvyttömyysmääräykset ja tytäryhtiöiden keskinäiset nettoutussopimukset;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_2__subsec_1__para_15__subpara_e">
+                                <num>e)</num>
+                                <content>
+                                    <p>riskinsiirto- ja palvelusopimukset sekä kahden konsernin yrityksen välillä tehty sopimus, jolla siirretään kokonaan tai osittain yhden konsernin yrityksen ja kolmannen osapuolen välillä tehdystä sopimuksesta aiheutuva riski;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>kunkin oikeushenkilön valvonta- ja kriisinratkaisuviranomainen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>laitoksen kriisinratkaisuehdotuksen laadintaan tarvittavien tietojen toimittamisesta vastuussa oleva hallintoneuvoston, hallituksen tai niitä vastaavan toimielin jäsen sekä mahdolliset muut vastuuhenkilöt eri oikeushenkilöissä, kriittisissä toiminnoissa ja ydinliiketoiminta-alueilla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>kuvaus järjestelyistä, joita laitos on toteuttanut varmistaakseen, että Rahoitusvakausvirastolla on kriisinratkaisun yhteydessä kaikki tiedot, jotka se on määritellyt välttämättömiksi kriisinratkaisuvälineiden ja -valtuuksien käyttämiseksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_19">
+                            <num>19)</num>
+                            <content>
+                                <p>kaikki laitoksen ja sen oikeushenkilöiden kolmansien osapuolten kanssa tekemät sopimukset, jotka voidaan sanoa irti, kun Rahoitusvakausvirasto päättää käyttää kriisinratkaisuvälinettä, ja selvitys siitä, voivatko irtisanomisen seuraukset vaikuttaa kriisinratkaisuvälineen käyttöön;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_20">
+                            <num>20)</num>
+                            <content>
+                                <p>kuvaus mahdollisista pääomanlähteistä, joita voidaan käyttää kriisinratkaisun tukena;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_21">
+                            <num>21)</num>
+                            <content>
+                                <p>tiedot omaisuuden kiinnityksistä, likvideistä varoista, taseen ulkopuolisista toiminnoista, suojausstrategioista ja kirjanpitokäytänteistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_22">
+                            <num>22)</num>
+                            <content>
+                                <p>EU:n DORA-asetuksen IV luvun mukaisen digitaalisen häiriönsietokyvyn testauksen tulokset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Kriisinratkaisusuunnitelmaan sisällytettävät tiedot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Laitoksen kriisinratkaisusuunnitelmassa on esitettävä vaihtoehdot kriisinratkaisuvälineiden ja -valtuuksien soveltamisesta laitokseen. Kriisinratkaisusuunnitelmassa on esitettävä tarvittaessa ja mahdollisuuksien mukaan määrällisesti ilmaistuna:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiivistelmä suunnitelman keskeisistä osista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tiivistelmä laitokseen edellisten sitä koskevien kriisinratkaisutietojen toimittamisen jälkeen kohdistuneista olennaisista muutoksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kuvaus siitä, miten kriittiset toiminnot ja ydinliiketoiminta-alueet voidaan tarvittavissa määrin erotella oikeudellisesti ja taloudellisesti muista toiminnoista niiden jatkuvuuden ja digitaalisen häiriönsietokyvyn varmistamiseksi, kun laitoksella ei ole taloudellisia edellytyksiä jatkaa toimintaansa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>arvio suunnitelman jokaisen olennaisen osan toteuttamiseksi tarvittavasta ajasta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    yksityiskohtainen kuvaus luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/1194#chp_3__sec_1">(1194/2014) 3 luvun 1 §:n</ref>
+                                     mukaisesti tehdystä purkamismahdollisuuden arvioinnista;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kuvaus luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 3 luvun 4 §:n nojalla edellytettävistä toimenpiteistä, joilla puututaan mainitun luvun 1 §:n mukaisesti tehdyn arvioinnin perusteella todettuihin purkamismahdollisuuden esteisiin tai poistetaan ne;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>kuvaus prosesseista, joilla määritetään laitoksen kriittisten toimintojen, ydinliiketoiminta-alueiden ja varojen arvo ja markkinoitavuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>yksityiskohtainen kuvaus järjestelyistä, joilla varmistetaan, että luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 2 luvun 4 §:n nojalla edellytetyt tiedot ovat ajan tasalla ja Rahoitusvakausviraston käytettävissä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_9">
+                            <num>9)</num>
+                            <intro eId="sec_3__subsec_1__para_9__intro">
+                                <p>Rahoitusvakausviraston selvitys siitä, miten kriisinratkaisun vaihtoehdot voitaisiin rahoittaa olettamatta, että laitokselle myönnetään:</p>
+                            </intro>
+                            <subparagraph eId="sec_3__subsec_1__para_9__subpara_a">
+                                <num>a)</num>
+                                <content>
+                                    <p>
+                                        poikkeuksellista julkista rahoitustukea lukuun ottamatta rahoitusvakausviranomaisesta annetun lain 
+                                        <ref href="/akn/fi/act/statute-consolidated/2014/1195#chp_1__sec_2">(1195/2014) 1 luvun 2 §:n</ref>
+                                         3 momentissa tarkoitetun kriisinratkaisurahaston tai yhdenmukaisten sääntöjen ja yhdenmukaisen menettelyn vahvistamisesta luottolaitosten ja tiettyjen sijoituspalveluyritysten kriisinratkaisua varten yhteisen kriisinratkaisumekanismin ja yhteisen kriisinratkaisurahaston puitteissa sekä asetuksen (EU) N:o 1093/2010 muuttamisesta annetun Euroopan parlamentin ja neuvoston asetuksen (EU) N:o 806/2014 67 artiklassa tarkoitetun EU:n yhteisen kriisinratkaisurahaston käyttämistä;
+                                    </p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_9__subpara_b">
+                                <num>b)</num>
+                                <content>
+                                    <p>keskuspankin hätärahoituksena antamaa maksuvalmiustukea; tai</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_3__subsec_1__para_9__subpara_c">
+                                <num>c)</num>
+                                <content>
+                                    <p>keskuspankin vakuuksia, juoksuaikaa ja korkoa koskevin poikkeuksellisin ehdoin antamaa maksuvalmiustukea;</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_10">
+                            <num>10)</num>
+                            <content>
+                                <p>yksityiskohtainen kuvaus erilaisista kriisinratkaisustrategioista, joita voidaan soveltaa erilaisten skenaarioiden ja sovellettavien määräaikojen mukaisesti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_11">
+                            <num>11)</num>
+                            <content>
+                                <p>kuvaus kriittisistä keskinäisistä sidoksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_12">
+                            <num>12)</num>
+                            <content>
+                                <p>kuvaus vaihtoehdoista maksu- ja selvityspalvelujen ja muun infrastruktuurin käytön jatkuvuuden ylläpitämiseksi sekä arvio asiakkaiden positioiden siirrettävyydestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_13">
+                            <num>13)</num>
+                            <content>
+                                <p>selvitys suunnitelman vaikutuksista laitoksen työntekijöihin sekä arvio tähän liittyvistä kustannuksista, selvitys suunnitelluista menettelyistä henkilökunnan kuulemiseksi kriisinratkaisumenettelyn aikana, ottaen tarvittaessa huomioon työmarkkinaosapuolten kanssa käytävää vuoropuhelua koskevat kansalliset järjestelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_14">
+                            <num>14)</num>
+                            <content>
+                                <p>tiedotusvälineille ja yleisölle tiedottamista koskeva suunnitelma;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_15">
+                            <num>15)</num>
+                            <content>
+                                <p>laitokselle asetettu luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 8 luvussa tarkoitettu omien varojen ja hyväksyttävien velkojen vähimmäisvaatimus ja sen saavuttamiseksi luvun 11 §:n mukaisesti asetettu määräaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_16">
+                            <num>16)</num>
+                            <content>
+                                <p>tarvittaessa luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 8 luvun 7 b §:n 4 tai 6 momentissa tai 7 c §:n 1 momentissa tarkoitettu omien varojen ja hyväksyttävien velkojen vähimmäisvaatimusta täydentävän vaatimuksen määrä ja sen saavuttamiseksi asetettu määräaika;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_17">
+                            <num>17)</num>
+                            <content>
+                                <p>kuvaus toiminnoista ja järjestelmistä, jotka ovat olennaisia laitoksen operatiivisten toimintojen jatkuvan ylläpidon kannalta, mukaan lukien EU:n DORA-asetuksessa tarkoitetut verkko- ja tietojärjestelmät;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_18">
+                            <num>18)</num>
+                            <content>
+                                <p>soveltuvin osin kaikki laitoksen esittämät näkemykset kriisinratkaisusuunnitelmasta.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_19">
+                            <content>
+                                <p>
+                                    Luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusta annetun lain 2 luvun 2 §:n 3 momentissa tarkoitetuissa tilanteissa viraston on otettava huomioon 1 momentin 15 ja 16 kohdassa tarkoitettua määräaikaa asettaessaan luottolaitostoiminnasta annetun lain 
+                                    <ref href="/akn/fi/act/statute-consolidated/2014/610#chp_11__sec_6d">(610/2014) 11 luvun 6 d §:ssä</ref>
+                                     säädetty ohjeellisen lisäpääomavaatimuksen täyttämiselle asetettu määräaika.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="831/2024">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 17 päivänä tammikuuta 2025.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan luottolaitosten ja sijoituspalveluyritysten kriisinratkaisusuunnitelmien laatimiseksi toimitettavista ja niihin sisällytettävistä tiedoista annettu valtiovarainministeriön asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2014/1284">(1284/2014)</ref>. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2014/59/EU (32014L0059); EUVL L 173, 12.6.2014, s. 190</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2022/2556/EU (32022L2556); EUVL L 333, 27.12.2022, s.153</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            Esityöviitteet 
+                            <ref href="/akn/fi/act/statute-consolidated/2024/831">(831/2024)</ref>
+                             on lisätty oikaisuna.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

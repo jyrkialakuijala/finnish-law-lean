@@ -1,0 +1,138 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1270/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1270"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1270/ajantasa"/>
+                    <FRBRdate date="2002-12-19" name="dateIssued"/>
+                    <FRBRdate date="2002-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1270"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1270/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1270/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1270/ajantasa/2002-12-19/fin"/>
+                    <FRBRdate date="2002-12-19" name="dateIssued"/>
+                    <FRBRdate date="2002-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20021270"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2002/1270/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2002/1270/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2002/1270/ajantasa/2002-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2002-12-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2002</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-12-27"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kum. STM:n määräys Dnro 64/02/1999</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1962/134">134/1962</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1270/2002</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain mukaista toimintaa harjoittavan työeläkekassan toimintapääomasta ja vakuuden antamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministerin päätöksen mukaisesti säädetään 9 päivänä helmikuuta 1962 annetun lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1962/134#sec_11">(134/1962) 11 §:n</ref>
+                     7 momentin ja 11 b §:n 5 momentin nojalla, sellaisina kuin 11 §:n 7 momentti on laissa 482/2002 ja 11 b §:n 5 momentti on laissa 1043/1999, seuraavasti:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Työeläkekassan toimintapääoma</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Työeläkekassan toimintapääomaa laskettaessa velkoihin sisältyvänä vastuuvelkana käytetään lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain 9 §:n mukaan vahvistetuissa perusteissa tarkoitetun vakuutusteknisen vastuuvelan ja vakuutusriskien heilahteluihin varattavan laskennallisen osan yhteismäärää. Vakuutusriskien heilahteluihin varattava laskennallinen osa lasketaan lyhytaikaisissa työsuhteissa olevien työntekijäin eläkelain 10 §:n 3 momentin nojalla vahvistettujen perusteiden mukaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Työeläkevakuutusyhtiön vakavaraisuusrajan laskemisesta annetun asetuksen 
+                                <ref href="/akn/fi/act/statute/1999/1281">(1281/1999) 3 §:ssä</ref>
+                                 tarkoitettuna vastuuvelkana työeläkekassa käyttää vakuutusteknisen vastuuvelan ja vakuutusriskien heilahteluihin varattavan laskennallisen osan yhteismäärää.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Vakuuden antaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>
+                                Työeläkekassa saa antaa työeläkevakuutusyhtiöistä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/354#sec_25">(354/1997) 25 §:ssä</ref>
+                                 tarkoitetun vakuuden
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>omista velvoitteistaan ottamansa luoton vakuudeksi ja muutoin tavanomaisen sopimuskäytännön mukaisista velvoitteistaan, sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>työeläkekassan kanssa samaan konserniin kuuluvalle toiselle yhteisölle velvoitteista, jos takauksen tai muun vakuuden vastavakuutena on Euroopan talousalueeseen kuuluvassa valtiossa toimiluvan saaneen talletuspankin antama sitoumus, tai muu Vakuutusvalvontaviraston hyväksymä turvaava vakuus.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1270/2002">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 27 päivänä joulukuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Tällä asetuksella kumotaan sosiaali- ja terveysministeriön työeläkekassalle 31 päivänä joulukuuta 1999 antaman määräyksen (Dnro 64/02/1999).</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

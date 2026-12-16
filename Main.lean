@@ -162,6 +162,18 @@ open FinnishLaw.Decrees.SisaministerioAsetukset
 open FinnishLaw.Decrees.OpetusJaKulttuuriministerioAsetukset
 open FinnishLaw.Decrees.PuolustusministerioAsetukset
 open FinnishLaw.Decrees.ValtioneuvostoJaEduskuntaAsetukset
+open FinnishLaw.Regulations.OikeusministerioSaadokset
+open FinnishLaw.Regulations.TyoJaElinkeinoministerioSaadokset
+open FinnishLaw.Regulations.MaaJaMetsatalousministerioSaadokset
+open FinnishLaw.Regulations.SosiaaliJaTerveysministerioSaadokset
+open FinnishLaw.Regulations.ValtiovarainministerioSaadokset
+open FinnishLaw.Regulations.YmparistoministerioSaadokset
+open FinnishLaw.Regulations.LiikenneJaViestintaministerioSaadokset
+open FinnishLaw.Regulations.UlkoministerioSaadokset
+open FinnishLaw.Regulations.SisaministerioSaadokset
+open FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
+open FinnishLaw.Regulations.PuolustusministerioSaadokset
+open FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -955,7 +967,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioAsetuksetStatutes ++ ymparistoministerioAsetuksetStatutes ++
   liikenneJaViestintaministerioAsetuksetStatutes ++ ulkoministerioAsetuksetStatutes ++
   sisaministerioAsetuksetStatutes ++ opetusJaKulttuuriministerioAsetuksetStatutes ++
-  puolustusministerioAsetuksetStatutes ++ valtioneuvostoJaEduskuntaAsetuksetStatutes
+  puolustusministerioAsetuksetStatutes ++ valtioneuvostoJaEduskuntaAsetuksetStatutes ++
+  oikeusministerioSaadoksetStatutes ++ tyoJaElinkeinoministerioSaadoksetStatutes ++
+  maaJaMetsatalousministerioSaadoksetStatutes ++ sosiaaliJaTerveysministerioSaadoksetStatutes ++
+  valtiovarainministerioSaadoksetStatutes ++ ymparistoministerioSaadoksetStatutes ++
+  liikenneJaViestintaministerioSaadoksetStatutes ++ ulkoministerioSaadoksetStatutes ++
+  sisaministerioSaadoksetStatutes ++ opetusJaKulttuuriministerioSaadoksetStatutes ++
+  puolustusministerioSaadoksetStatutes ++ valtioneuvostoJaEduskuntaSaadoksetStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1303,6 +1321,20 @@ def main : IO Unit := do
   IO.println s!"145. OKM Asetukset ({opetusJaKulttuuriministerioAsetuksetStatutes.length} decrees): 7 joint-app choices ok = {jointPostBasicApplicationChoicesValid 7} | abroad school cap = {formatEuroCents (abroadFinnishSchoolTuitionCapCents false)}"
   IO.println s!"146. PLM Asetukset ({puolustusministerioAsetuksetStatutes.length} decrees): Yr-1 cadet 46% per diem = {formatEuroCents (defenceUniversityCadetAllowanceCents false (euros 50))} | ID-1 badge ok = {defenceSecurityBadgeID1Compliant 856 540}"
   IO.println s!"147. VNK Asetukset ({valtioneuvostoJaEduskuntaAsetuksetStatutes.length} decrees): 2x tree-height felling safe = {loggingFellingSafetyDistanceMet 20 40} | 40h/8h gov security training ok = {govSecurityInspectorTrainingMet 40 8}"
+
+  -- 148–159. Ring 21: 1,000-Regulation All-Ministries Expansion (3,780 Finlex Statutes Total!)
+  IO.println s!"148. OM Säädökset ({oikeusministerioSaadoksetStatutes.length} statutes): 500 € found item reward = {formatEuroCents (statutoryFindersRewardCents (euros 500))} | 6-mo assoc translation ok = {associationTranslationDeadlineMet 6}"
+  IO.println s!"149. TEM Säädökset ({tyoJaElinkeinoministerioSaadoksetStatutes.length} statutes): >30M € Tesi deal to Ministerial Committee = {tesiInvestmentRequiresMinisterialCommittee2025 (euros 30_000_001)} | 70h civic orientation ok = {multilingualCivicOrientationHoursMet 70}"
+  IO.println s!"150. MMM Säädökset ({maaJaMetsatalousministerioSaadoksetStatutes.length} statutes): +5% greenhouse grace ok = {greenhouseAreaOverdeclarationWithinGrace 1050 1000} | 15-wk forest register ok = {forestAssocVoterRegisterTimely 15}"
+  IO.println s!"151. STM Säädökset ({sosiaaliJaTerveysministerioSaadoksetStatutes.length} statutes): 400mm/300dm3s smoking room ok = {restaurantSmokingRoomCompliant 400 true 300 10} | 1.5h med-heli cap = {formatEuroCents (helicopterMedicalTransportMaxCents 2)}"
+  IO.println s!"152. VM Säädökset ({valtiovarainministerioSaadoksetStatutes.length} statutes): state-fee ext rate (+3pp) = {stateFeeExtensionRateBps 250} bps | 30y/5y service medal = {stateServiceMedalEligible 30 5}"
+  IO.println s!"153. YM Säädökset ({ymparistoministerioSaadoksetStatutes.length} statutes): 70% ARA demolition cap = {formatEuroCents (maxAravaDemolitionGrantCents (euros 100000))} | 5% student cap = {formatEuroCents (maxStudentHousingCapitalGrantCents (euros 100000))}"
+  IO.println s!"154. LVM Säädökset ({liikenneJaViestintaministerioSaadoksetStatutes.length} statutes): maritime board 5 ok = {stateMaritimeEnterpriseBoardValid 5} | 100x200mm CSC plate ok = {containerSafetyPlateCompliant 100 200 true}"
+  IO.println s!"155. UM Säädökset ({ulkoministerioSaadoksetStatutes.length} statutes): 24h neutrality warship cap = {belligerentWarshipStayLawful 24 false} | Finland–US DCA decree = {(foreignTreatyDecreeFor .finlandUSDCA2024).sdkNumber}/{(foreignTreatyDecreeFor .finlandUSDCA2024).year}"
+  IO.println s!"156. SM Säädökset ({sisaministerioSaadoksetStatutes.length} statutes): Dec 6 official flag day = {isFixedOfficialFlagDayFinland 12 6} | 2026 extinguisher sec 2 active = {portableExtinguisherDecreeSec2Active 2026}"
+  IO.println s!"157. OKM Säädökset ({opetusJaKulttuuriministerioSaadoksetStatutes.length} statutes): 2027 upper-sec unit price = {formatEuroCents upperSecondaryUnitPrice2027Cents} | 5/5/10 study circle ok = {statutoryStudyCircleEligible 5 5 10}"
+  IO.println s!"158. PLM Säädökset ({puolustusministerioSaadoksetStatutes.length} statutes): 2025 5-day confinement comp = {formatEuroCents (militaryDisciplinaryCompensation2025Cents (.confinementDays 5))}"
+  IO.println s!"159. VNK & Eduskunta Säädökset ({valtioneuvostoJaEduskuntaSaadoksetStatutes.length} statutes): EU Affairs Committee 3y/17 ok = {euAffairsCommitteeValid 3 17} | Grant Board = {authorsTranslatorsGrantBoardTotalMembers} members"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

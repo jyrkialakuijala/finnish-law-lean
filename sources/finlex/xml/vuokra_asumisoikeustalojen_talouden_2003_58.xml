@@ -1,0 +1,166 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/58/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/58"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/58/ajantasa"/>
+                    <FRBRdate date="2003-01-30" name="dateIssued"/>
+                    <FRBRdate date="2003-01-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="58"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/58/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/58/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/58/ajantasa/2003-01-30/fin"/>
+                    <FRBRdate date="2003-01-30" name="dateIssued"/>
+                    <FRBRdate date="2003-01-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20030058"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/58/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/58/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/58/ajantasa/2003-01-30/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2003-01-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2003</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-02-05"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 1030/2008 10 §</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/743">743/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/657">657/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>58/2003</docNumber>
+                <docTitle>Valtioneuvoston asetus vuokra- ja asumisoikeustalojen talouden tervehdyttämisavustuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2009 alkaen. Ks. L 
+                <ref href="/akn/fi/act/statute-consolidated/2008/1030#sec_10">1030/2008 10 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty ympäristöministeriön esittelystä, säädetään eräistä Valtion asuntorahastosta maksettavista avustuksista 30 päivänä kesäkuuta 2000 annetun lain 
+                    <ref href="/akn/fi/act/statute/2000/657">(657/2000) 3 §:n</ref>
+                     4 momentin nojalla, sellaisena kuin se on laissa 1022/2002:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Myönnettäessä eräistä Valtion asuntorahastosta maksettavista avustuksista annetun lain mukaisia talouden tervehdyttämisavustuksia vuokrataloille tai asumisoikeustaloille noudatetaan mitä tässä asetuksessa säädetään avustuksen enimmäismääristä ja myöntämisehdoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Huomattavissa taloudellisissa vaikeuksissa oleva talo</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Avustusta myönnettäessä huomattavissa taloudellisissa vaikeuksissa olevana pidetään vuokrataloa tai asumisoikeustaloa, joka ei ole voinut kahtena edellisenä vuotena vuokrilla tai käyttövastikkeilla kattaa hyväksyttäviä vuotuisia pääoma- ja hoitomenoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Avustuksen myöntämisen ehdot</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <intro eId="sec_3__subsec_1__intro">
+                            <p>Avustuksen myöntämisen ehtona on, että</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vuokratalon tai asumisoikeustalon omistaja huolehtii täysimääräisesti omasta taloudellisesta ja muusta vastuustaan talon talouden tervehdyttämiseksi pitkäjänteisellä tavalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>talolle on tehty hyväksyttävä suunnitelma talouden tervehdyttämiseksi kohtuullisessa ajassa. Tervehdyttämissuunnitelmaan tulee avustuksen lisäksi sisältyä aina omistajan toimenpiteitä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vuokratalon tai asumisoikeustalon omistaja ei saa periä omille varoille korkoa avustuksen myöntämisvuonna eikä sitä seuraavana neljänä vuotena tai tätä pidempänä 2 kohdassa tarkoitetun tervehdyttämissuunnitelman mukaisena aikana.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Avustuksen määrä</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Avustusta saa myöntää enintään määrän, mikä yhdessä muiden tervehdyttämissuunnitelmaan sisältyvien toimenpiteiden kanssa tarvitaan talouden saattamiseksi kohtuullisessa ajassa tasapainoon.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="58/2003">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 5 päivänä helmikuuta 2003.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan valtioneuvoston asetus vuokratalojen talouden tervehdyttämisavustuksista 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/743">(743/2000)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

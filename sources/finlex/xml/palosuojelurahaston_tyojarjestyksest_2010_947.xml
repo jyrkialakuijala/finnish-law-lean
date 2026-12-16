@@ -1,0 +1,282 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/947/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/947"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/947/ajantasa"/>
+                    <FRBRdate date="2010-11-09" name="dateIssued"/>
+                    <FRBRdate date="2010-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="947"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/947/fin@20210817/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/947/fin@20210817"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/947/ajantasa/2021-09-06/fin"/>
+                    <FRBRdate date="2010-11-09" name="dateIssued"/>
+                    <FRBRdate date="2021-09-06" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20210817"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2010/947/fin@20210817/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2010/947/fin@20210817.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2010/947/ajantasa/2021-09-06/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2010-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="rules-of-procedure" href="/akn/ontology/concept/statute/type-statute.rules-of-procedure" showAs="Työjärjestys"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2010</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#rules-of-procedure"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2011-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>suomenkielinen nimike on muutettu A:lla 759/2019</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/817">817/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2021-09-13">13.9.2021</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 4 ja 7 §:ää; lis. 6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2019/759">759/2019</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-07-01">1.7.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. kum 6 §; muutt: 1, 4 ja 7 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/306">306/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>947/2010</docNumber>
+                <docTitle>Sisäministeriön asetus Palosuojelurahaston työjärjestyksestä</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu A:lla 
+                <ref href="/akn/fi/act/statute/2019/759">759/2019</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sisäasiainministeriön päätöksen mukaisesti säädetään palosuojelurahastolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2003/306#sec_18">(306/2003) 18 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20190759" finlex:originalVersion="@20190759" finlex:originalVersionLabel="12.6.2019/759">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20190759__headingv20190759">Soveltamisala</heading>
+                    <subsection eId="sec_1v20190759__subsec_1v20190759">
+                        <content>
+                            <p>
+                                Sen lisäksi mitä palosuojelurahastolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/306">(306/2003)</ref>
+                                 ja palosuojelurahastosta annetussa valtioneuvoston asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/625">(625/2003)</ref>
+                                 säädetään, noudatetaan tätä työjärjestystä. Tässä työjärjestyksessä säädetään Palosuojelurahaston hallituksessa käsiteltävien asioiden valmistelusta, esittelystä ja täytäntöönpanosta sekä rahaston pääsihteerin ja muun henkilöstön tehtävistä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20190759__subsec_2v20190759">
+                        <content>
+                            <p>Sisäministeriön kirjanpitoyksikön taloussäännön määräykset koskevat soveltuvin osin Palosuojelurahastoa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20190759__subsec_3v20190759">
+                        <content>
+                            <p>Palosuojelurahaston kirjanpitotehtävät hoitaa Valtion talous- ja henkilöstöhallinnon palvelukeskus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20190759__subsec_4v20190759">
+                        <content>
+                            <p>Palosuojelurahaston asiakirjahallinnossa sovelletaan valtioneuvoston kanslian asiakirjahallinnon määräyksiä ja ohjeita. Palosuojelurahaston arkistona toimii valtioneuvoston arkisto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1v20190759__subsec_5v20190759">
+                        <content>
+                            <p>
+                                Palosuojelurahaston henkilöstöä koskeviin asioihin sovelletaan sisäministeriön työjärjestystä 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/1078">(1078/2013)</ref>, ei kuitenkaan asioissa, jotka on säädetty Palosuojelurahaston hallituksen ratkaistavaksi.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Palosuojelurahaston pääsihteerin tehtävät</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Pääsihteeri:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>johtaa Palosuojelurahaston sihteeristön toimintaa ja toimii Palosuojelurahaston henkilöstön esimiehenä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vastaa Palosuojelurahaston yleishallinnosta ja toiminnan kehittämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vastaa Palosuojelurahaston hallituksen päätösten täytäntöönpanosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>sopii kunkin henkilöstöön kuuluvan kanssa keskeisistä tulostavoitteista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>hyväksyy menon (muu kuin palosuojelurahastolaissa tarkoitettu avustus), joka on enintään hallituksen vahvistaman enimmäiseuromäärän suuruinen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Palosuojelurahaston hallitus määrää pääsihteerin sijaisen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Palosuojelurahaston muun henkilöstön tehtävät</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Palosuojelurahaston muun henkilöstön tehtävät määrätään toimenkuvissa, jotka vahvistaa Palosuojelurahaston hallitus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20210817" finlex:originalVersion="@20210817" finlex:originalVersionLabel="6.9.2021/817">
+                    <num>4 §</num>
+                    <heading eId="sec_4v20210817__headingv20210817">Asioiden esittely Palosuojelurahaston hallitukselle</heading>
+                    <subsection eId="sec_4v20210817__subsec_1v20210817">
+                        <content>
+                            <p>Palosuojelurahaston hallitus ratkaisee asiat esittelystä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v20210817__subsec_2v20210817">
+                        <content>
+                            <p>Palosuojelurahastolain 10 §:n 4 momentissa tarkoitetun asian esittelijänä voi toimia Palosuojelurahaston henkilöstöön kuuluva.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Asiakirjojen allekirjoittaminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Palosuojelurahaston hallituksen pöytäkirjan allekirjoittaa puheenjohtaja tai varapuheenjohtaja sekä pääsihteeri tai tämän sijainen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Palosuojelurahaston hallituksen päätöksestä tehdyn toimituskirjan allekirjoittaa hallituksen puheenjohtaja tai varapuheenjohtaja ja asian esittelijä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Esittelijällä on oikeus esitettyään eriävän mielipiteensä saada se merkityksi pöytäkirjaan tai sen liitteeseen. Eriävä mielipide on esittelijän allekirjoitettava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20210817" finlex:originalVersion="@20210817" finlex:originalVersionLabel="6.9.2021/817">
+                    <num>6 §</num>
+                    <heading eId="sec_6v20210817__headingv20210817">Asiatarkastus</heading>
+                    <subsection eId="sec_6v20210817__subsec_1v20210817">
+                        <content>
+                            <p>Palosuojelurahaston henkilöstöön kuuluva vastaa palosuojelurahastolain 3 luvussa säädettyjen avustusten sekä valtion virastojen ja laitosten rahoitushakemusten maksatusten asiatarkastuksesta. Lisäksi Palosuojelurahaston henkilöstöön kuuluva vastaa tuotteen, suoritteen tai palvelun laskun asiatarkastuksesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20210817__subsec_2v20210817">
+                        <content>
+                            <p>Laskun asiatarkastajana ja hyväksyjänä ei voi toimia sama henkilö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v20210817" finlex:originalVersion="@20210817" finlex:originalVersionLabel="6.9.2021/817">
+                    <num>7 §</num>
+                    <heading eId="sec_7v20210817__headingv20210817">Erinäiset säännökset</heading>
+                    <subsection eId="sec_7v20210817__subsec_1v20210817">
+                        <content>
+                            <p>Palosuojelurahaston hallituksen puheenjohtaja tai varapuheenjohtaja hyväksyy menon, joka on suurempi kuin 2 §:n 1 momentin 5 kohdassa tarkoitettu meno.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20210817__subsec_2v20210817">
+                        <content>
+                            <p>Jos hallituksen puheenjohtaja ja varapuheenjohtaja ovat esteellisiä tai estyneitä hyväksymään Palosuojelurahaston menon, sen hyväksyy sisäministeriön pelastusosaston määräämä virkamies.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7v20210817__subsec_3v20210817">
+                        <content>
+                            <p>Hallituksen puheenjohtaja tai varapuheenjohtaja voi erityisestä syystä ottaa käsiteltäväkseen 2 §:n 1 momentin 5 kohdassa tarkoitetun asian.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="947/2010">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2011.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20190759" name="entryIntoForce">
+                    <heading>12.6.2019/759:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2019.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20210817" name="entryIntoForce">
+                    <heading>6.9.2021/817:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 13 päivänä syyskuuta 2021.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

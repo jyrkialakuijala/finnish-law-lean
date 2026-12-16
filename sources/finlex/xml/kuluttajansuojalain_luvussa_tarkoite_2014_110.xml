@@ -1,0 +1,226 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/110/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/110"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/110/ajantasa"/>
+                    <FRBRdate date="2014-02-04" name="dateIssued"/>
+                    <FRBRdate date="2014-02-07" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="110"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/110/fin@20260165/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/110/fin@20260165"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/110/ajantasa/2026-03-12/fin"/>
+                    <FRBRdate date="2014-02-04" name="dateIssued"/>
+                    <FRBRdate date="2026-03-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260165"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2014/110/fin@20260165/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2014/110/fin@20260165.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2014/110/ajantasa/2026-03-12/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2014-02-07" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Kuluttajansuoja" value="/akn/ontology/concept/statute-keyword.2190"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2014</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2014-06-13"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet I ja II</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1978/38">38/1978</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2026/165">165/2026</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2026-06-19">19.6.2026</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. liite I</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/754">754/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-01-01">1.1.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. liitteitä I ja II</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>110/2014</docNumber>
+                <docTitle>
+                    Oikeusministeriön asetus 
+                    <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_6">kuluttajansuojalain 6 luvussa</ref>
+                     tarkoitetuista peruuttamislomakkeesta ja peruuttamisohjeista
+                </docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Oikeusministeriön päätöksen mukaisesti säädetään kuluttajansuojalain 
+                    <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_6__sec_9">(38/1978) 6 luvun 9 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 1211/2013:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Elinkeinonharjoittaja voi halutessaan antaa kuluttajansuojalain 
+                                <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_6__sec_9">(38/1978) 6 luvun 9 §:n</ref>
+                                 1 momentin 10–12 kohdassa tarkoitetut tiedot liitteessä I olevan peruuttamisohjeen mallin mukaisesti. Jos elinkeinonharjoittaja on toimittanut kuluttajalle ohjeen oikein täytettynä, hänen katsotaan täyttäneen mainittujen kohtien mukaiset tiedonantovelvollisuutensa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kuluttajansuojalain 6 luvun 9 §:n 3 momentissa tarkoitetun peruuttamislomakkeen on oltava liitteessä II olevan peruuttamislomakkeen mallin mukainen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="110/2014">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 13 päivänä kesäkuuta 2014.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi 2011/83/EU  (32011L0083); EUVL N:o L 304, 22.11.2011, s. 64</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading finlex:originalVersion="@20260165" finlex:originalVersionLabel="12.3.2026/165">
+                        Liite I 
+                        <ref href="#entryIntoForce_20260165">(12.3.2026/165)</ref>
+                    </heading>
+                    <content>
+                        <p>
+                            <b>TIETOJA PERUUTTAMISOIKEUDEN KÄYTÖSTÄ
+</b>
+                        </p>
+                        <p>Peruuttamisohjeen malli</p>
+                        <p>Peruuttamisoikeus</p>
+                        <p>Teillä on oikeus peruuttaa tämä sopimus 14 päivän kuluessa syytä ilmoittamatta.</p>
+                        <p>Peruuttamisen määräaika päättyy 14 päivän kuluttua [1]</p>
+                        <p>Peruuttamisoikeuden käyttämiseksi teidän on ilmoitettava meille [2] päätöksestänne peruuttaa sopimus yksiselitteisellä tavalla (esimerkiksi kirjeellä postitse tai sähköpostilla). Voitte käyttää liitteenä olevaa peruuttamislomaketta, mutta sen käyttö ei ole pakollista. [3]</p>
+                        <p>Peruuttamisen määräajan noudattamiseksi riittää, että lähetätte ilmoituksenne peruuttamisoikeuden käytöstä ennen peruuttamisajan päättymistä.</p>
+                        <p>Peruuttamisen vaikutukset</p>
+                        <p>Jos peruutatte tämän sopimuksen, palautamme teille kaikki teiltä saamamme suoritukset, myös toimituskustannukset (paitsi lisäkustannuksia siitä, että olette valinnut tarjoamastamme edullisimmasta vakiotoimitustavasta poikkeavan toimitustavan), viivytyksettä ja joka tapauksessa viimeistään 14 päivän kuluttua peruuttamisilmoituksen saatuamme. Suoritamme palautuksen sillä maksutavalla, jota olette käyttänyt alkuperäisessä liiketoimessa, ellette ole nimenomaisesti suostunut muuhun, ja joka tapauksessa siten, että teille ei aiheudu suoritusten palauttamisesta kustannuksia. [4]</p>
+                        <p>[5]</p>
+                        <p>[6]</p>
+                        <p>Lomakkeen täyttöohjeet:</p>
+                        <p>[1] Lisätkää jokin seuraavista lainausmerkein merkityistä tiedoista:</p>
+                        <p>a) kun kyseessä on palvelusopimus tai sähköisesti toimitettavaa digitaalista sisältöä koskeva sopimus: ”sopimuksen tekemisestä.”;</p>
+                        <p>b) kun kyseessä on kauppasopimus: ”siitä, kun tavara on vastaanotettu.”;</p>
+                        <p>c) kun kyseessä on kauppasopimus, jossa kuluttaja on tilannut useita tavaroita samassa tilauksessa ja erikseen toimitettuina: ”siitä, kun viimeinen tavaraerä on vastaanotettu.”;</p>
+                        <p>d) kun kyseessä on kauppasopimus, jossa tavara toimitetaan useassa erässä tai osina: ”siitä, kun viimeinen tavaraerä on vastaanotettu.”;</p>
+                        <p>e) kun kyseessä on kauppasopimus, jossa tavaroita toimitetaan säännöllisesti: ”siitä, kun ensimmäinen tavaraerä on vastaanotettu.”.</p>
+                        <p>[2] Lisätkää nimenne, maantieteellinen osoitteenne, puhelinnumeronne ja sähköpostiosoitteenne.</p>
+                        <p>[3] Jos teillä on velvollisuus tarjota toiminto, jonka avulla kuluttaja voi peruuttaa verkossa tehdyn sopimuksen, lisätkää seuraava teksti: ”Voitte käyttää peruuttamisoikeuttanne myös verkossa osoitteessa [lisätään internetosoite tai muu asianmukainen selitys siitä, missä peruuttamistoiminto on saatavilla]. Jos käytätte tätä verkkotoimintoa, lähetämme teille ilman aiheetonta viivytystä pysyvällä välineellä (esim. sähköpostitse) peruuttamisen vastaanottamista koskevan ilmoituksen, jossa mainitaan peruutuksen sisältö ja sen toimituspäivä ja -aika.” Jos tarjoatte kuluttajalle mahdollisuuden täyttää ja toimittaa sopimuksen peruuttamista koskevat tiedot sähköisesti verkkosivustollanne, lisätkää seuraava teksti: ”Voitte täyttää malliperuuttamislomakkeen ja toimittaa sen taikka muun yksiselitteisen ilmoituksen myös sähköisesti verkkosivustollamme [lisätään internetosoite]. Jos käytätte tätä vaihtoehtoa, lähetämme teille viipymättä pysyvällä välineellä (esimerkiksi sähköpostitse) vahvistuksen peruuttamisen vastaanottamisesta”.”</p>
+                        <p>[4] Kun kyseessä on kauppasopimus, jossa ette ole tarjoutunut noutamaan tavaroita takaisin peruuttamistapauksessa, lisätkää seuraava teksti: ”Voimme pidättyä maksujen palautuksesta, kunnes olemme saaneet tavaran takaisin tai kunnes olette osoittanut lähettäneenne tavaran takaisin.”</p>
+                        <p>[5] Jos kuluttaja on vastaanottanut tavaroita sopimuksen yhteydessä,</p>
+                        <p>a) lisätkää:</p>
+                        <p>– ”Noudamme tavarat takaisin.”, tai</p>
+                        <p>– ”Teidän on lähetettävä tavarat takaisin tai luovutettava ne meille tai. [lisätkää tarvittaessa sen henkilön nimi ja maantieteellinen osoite, jonka olette valtuuttanut vastaanottamaan tavarat] viivytyksettä ja viimeistään 14 päivän kuluttua peruuttamisilmoituksen tekemisestä. Määräaikaa on noudatettu, jos lähetätte tavarat takaisin ennen kyseisen 14 päivän määräajan päättymistä.”</p>
+                        <p>b) lisätkää:</p>
+                        <p>– ”Vastaamme tavaroiden palauttamiskustannuksista.”,</p>
+                        <p>– ”Teidän on vastattava tavaroiden palauttamisesta johtuvista välittömistä kustannuksista.”,</p>
+                        <p>– jos kyseessä on etämyyntisopimus ettekä ole tarjoutunut vastaamaan tavaroiden palauttamiskustannuksista eikä tavaroita voi niiden luonteen takia palauttaa tavanomaisesti postitse: ”Teidän on vastattava tavaroiden palauttamisesta johtuvista välittömistä kustannuksista, jotka ovat. euroa [lisätään määrä].”; tai jos tavaroiden palauttamiskustannuksia ei voida kohtuudella laskea etukäteen: ”Teidän on vastattava tavaroiden palauttamisesta johtuvista välittömistä kustannuksista. Kustannukset ovat arviolta enintään noin. euroa [lisätään määrä].”, tai</p>
+                        <p>– jos kyseessä on kotimyyntisopimus ja tavaroita ei niiden luonteen takia voida palauttaa tavanomaisesti postitse ja tavarat on toimitettu kuluttajan kotiin sopimuksentekohetkellä:</p>
+                        <p>”Noudamme tavarat takaisin omalla kustannuksellamme.” sekä</p>
+                        <p>c) lisätkää: ”Olette vastuussa vain sellaisesta tavaroiden arvon alentumisesta, joka on seurausta muusta kuin tavaroiden luonteen, ominaisuuksien ja toimivuuden toteamiseksi tarvittavasta käsittelystä.”</p>
+                        <p>[6] Jos sopimus koskee muuta kuin digitaalista sisältöä koskevan palvelun suorittamista, lisätkää seuraava teksti: ”Jos olette pyytänyt palvelun suorittamista ennen peruuttamisajan päättymistä, teidän on maksettava meille peruuttamisilmoituksen tekemiseen mennessä sopimuksen täyttämiseksi tehdystä suorituksesta kohtuullinen korvaus.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <heading finlex:originalVersion="@20220754" finlex:originalVersionLabel="13.7.2022/754">
+                        Liite II 
+                        <ref href="#entryIntoForce_20220754">(13.7.2022/754)</ref>
+                    </heading>
+                    <content>
+                        <p>
+                            <b>Peruuttamislomakkeen malli</b>
+                        </p>
+                        <p>(täyttäkää ja palauttakaa tämä lomake vain siinä tapauksessa, että haluatte peruuttaa sopimuksen)</p>
+                        <p>– Vastaanottaja [elinkeinonharjoittajan on lisättävä tähän nimensä, maantieteellinen osoitteensa ja sähköpostiosoitteensa]:</p>
+                        <p>– Ilmoitan/Ilmoitamme (*), että haluan/haluamme (*) peruuttaa tekemäni/tekemämme (*) sopimuksen, joka koskee seuraavien tavaroiden toimittamista (*) / seuraavan palvelun suorittamista (*):</p>
+                        <p>– Tilauspäivä (*)/Vastaanottopäivä (*)</p>
+                        <p>– Kuluttajan nimi (*) / Kuluttajien nimet (*)</p>
+                        <p>– Kuluttajan osoite (*) / Kuluttajien osoitteet (*)</p>
+                        <p>– Kuluttajan allekirjoitus (*) / Kuluttajien allekirjoitukset (*) (vain jos lomake täytetään paperimuodossa)</p>
+                        <p>– Päiväys</p>
+                        <p>(*) Tarpeeton yliviivataan.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20220754" name="entryIntoForce">
+                    <heading>13.7.2022/754:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                        <p>Euroopan parlamentin ja neuvoston direktiivi (EU) 2019/2161  (32019L2161); EUVL L 328, 18.12.2019, s. 7, Euroopan parlamentin ja neuvoston direktiivi 2011/83/EU  (32011L0083); EUVL N:o L 304, 22.11.2011, s. 64</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20260165" name="entryIntoForce">
+                    <heading>12.3.2026/165:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 19 päivänä kesäkuuta 2026.</p>
+                        <p>
+                            Oikeusministeriön asetus 
+                            <ref href="/akn/fi/act/statute-consolidated/1978/38#chp_6">kuluttajansuojalain 6 luvussa</ref>
+                             tarkoitetuista peruuttamislomakkeesta ja peruuttamisohjeista annetun oikeusministeriön asetuksen liitteen I muuttamisesta, Euroopan parlamentin ja neuvoston direktiivi (EU) 2023/2673  (32023L2673), EUVL L, 28.11.2023, Euroopan parlamentin ja neuvoston direktiivi (EU) 2019/2161  (32019L2161), EUVL L 328, 18.12.2019, s. 7, Euroopan parlamentin ja neuvoston direktiivi 2011/83/EU  (32011L0083), EUVL L 304, 22.11.2011, s. 64
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

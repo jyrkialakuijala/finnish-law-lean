@@ -1,0 +1,321 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/782/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/782"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/782/ajantasa"/>
+                    <FRBRdate date="2024-12-12" name="dateIssued"/>
+                    <FRBRdate date="2024-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="782"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/782/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/782/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/782/ajantasa/2024-12-12/fin"/>
+                    <FRBRdate date="2024-12-12" name="dateIssued"/>
+                    <FRBRdate date="2024-12-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240782"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/782/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/782/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/782/ajantasa/2024-12-12/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2024-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2024</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1558">1558/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2019/989">989/2019</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>782/2024</docNumber>
+                <docTitle>Verohallinnon päätös rakentamiseen liittyvästä tiedonantovelvollisuudesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on verotusmenettelystä annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/1558#sec_15b">(1558/1995) 15 b §:n</ref>
+                     5 momentin, 15 c §:n 3 momentin, 15 d §:n 3 momentin ja 22 §:n 5 momentin, sellaisina kuin ne ovat, 15 b §:n 5 momentti laissa 363/2013, 15 c §:n 3 momentti laeissa 363/2013 ja 1065/2016, 15 d §:n 3 momentti laissa 705/2024 sekä 22 §:n 5 momentti laissa 520/2010, nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Työmaan päätoteuttajan velvollisuus antaa työntekijöitä koskevat tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Yhteisen rakennustyömaan pääurakoitsijan, muun päätoteuttajan tai jos päätoteuttajaa ei ole, rakennuttajan, on toimitettava Verohallinnolle tiedot rakennustyömaalla työskentelevistä työntekijöistä ja itsenäisistä työnsuorittajista samoin kuin työnantajista ja vuokratyönteettäjistä, jos rakennushankkeen työmaakohtainen yhteenlaskettu kokonaisarvo ilman arvonlisäveroa ylittää 15 000 euroa. Tiedot on annettava kuukausittain viimeistään kohdekuukautta toiseksi seuraavan kuukauden viidentenä päivänä. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetun tiedonantovelvollisen on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiedonantovelvollista koskevat yksilöintitiedot sekä yhteyshenkilö yhteystietoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>työmaan sijainti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>työntekijää koskevat yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tieto, onko työntekijä työsuhteinen, vuokratyöntekijä, ammatinharjoittaja vai palkaton harjoittelija tai talkootyön tekijä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>työnantajaa koskevat yksilöintitiedot sekä työnantajan edustaja tai yhteyshenkilö yhteystietoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>vuokratyönteettäjää koskevat yksilöintitiedot.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Rakentamispalvelun tilaajan velvollisuus antaa urakkaa koskevat tiedot</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Rakentamispalvelun tilaajan on annettava Verohallinnolle tiedot niistä yrityksistä, jotka suorittavat tilaajalle arvonlisäverolaissa tarkoitettua rakentamispalvelua taikka rakennustelineiden pystytys- tai purkutyötä tai jotka vuokraavat tilaajalle työvoimaa edellä mainittuihin tarkoituksiin, jos sopimuksen yhteenlaskettu kokonaisarvo ilman arvonlisäveroa ylittää 15 000 euroa. Tiedot on annettava joko työmaakohtaisesti tai sopimuskohtaisesti. Tiedot on annettava kuukausittain siltä kuukaudelta, jonka aikana työ on aloitettu sekä niiltä kuukausilta, joilta urakoitsija laskuttaa urakkasopimuksen perusteella. Tiedot on annettava viimeistään kohdekuukautta toiseksi seuraavan kuukauden viidentenä päivänä. Tietoja palveluista, jotka kohdistuvat kiinteistöllä harjoitettavaa erityistä toimintaa palveleviin koneisiin, laitteisiin tai kalusteisiin, ei kuitenkaan ilmoiteta. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetun tiedonantovelvollisen on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiedonantovelvollista koskevat yksilöintitiedot sekä yhteyshenkilö yhteystietoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>työmaan tai sopimuksen sisältämien työmaiden yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>urakoitsijaa koskevat yksilöintitiedot sekä urakoitsijan yhteyshenkilö yhteystietoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>urakan euromäärä suorite-, lasku- tai maksuperusteisesti ilmoitusjakson aikana;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    tieto, sovelletaanko urakkaan arvonlisäverolain 
+                                    <ref href="/akn/fi/act/statute-consolidated/1993/1501#sec_8c">(1501/1993) 8 c §:ssä</ref>
+                                     tai 9 §:n 1 momentissa tarkoitettua käännettyä verovelvollisuutta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>tieto, onko kyseessä urakointi tai kunnossapitotyö vai työvoiman vuokraus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>urakan alku- ja loppupäivämäärä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitettuna sopimuksena pidetään kutakin erillistä rakentamispalvelua koskevaa tilausta, josta suoritettava vastike määräytyy erikseen. Jos tilaajalle tehty työ tai aikaansaatu työtulos kuitenkin perustuu useisiin peräkkäisiin, keskeytymättömiin tai vain lyhyin keskeytyksin jatkuviin sopimuksiin, sitä pidetään raja-arvoa laskettaessa yhtenä sopimuksena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <intro eId="sec_2__subsec_4__intro">
+                            <p>Perustettava asunto-osakeyhtiö tai kiinteistöosakeyhtiö ei anna 2 momentissa tarkoitettuja urakkaa koskevia tietoja perustajaurakoinnin osalta, jos perustajaurakointia harjoittava yhtiö antaa perustajaurakointia koskevat tiedot. Tällöin tiedot on annettava työmaakohtaisesti siltä kuukaudelta, jonka aikana työ on aloitettu sekä siltä kuukaudelta, jolloin työmaa on päättynyt. Tiedot on annettava viimeistään kohdekuukautta toiseksi seuraavan kuukauden viidentenä päivänä. Tällaisessa tapauksessa perustajaurakointia harjoittavan yhtiön on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>perustajaurakoitsijana toimivan yhtiön yksilöintitiedot sekä yhteyshenkilö yhteystietoineen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>perustettavan asunto-osakeyhtiön tai kiinteistöosakeyhtiön yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>työmaan yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tieto, että kyseessä on perustajaurakointi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>urakan alku- ja loppupäivämäärä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Rakennuttajana olevan luonnollisen henkilön tiedonantovelvollisuus </heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Rakennuttajana olevan luonnollisen henkilön, jonka lukuun rakennusta tai sen osaa rakennetaan tai korjataan, taikka maapohjaan kohdistuvaa työtä suoritetaan, on silloin, kun rakennustyö ei liity hänen harjoittamaansa yritystoimintaan, edellä 1 ja 2 §:ssä säädetyn tiedonantovelvollisuuden sijasta annettava Verohallinnolle tiedot rakentamistyön suorittaneista työntekijöistä ja yrityksistä sekä näille maksetuista palkoista ja muista vastikkeista. Tiedot on annettava ennen rakennuksen tai sen osan käyttöönottoa edeltävää loppukatselmusta. Tiedonantovelvollisuutta ei ole, jos rakentamista varten ei rakentamislain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/751">(751/2023)</ref>
+                                 mukaan ole haettava rakentamislupaa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <intro eId="sec_3__subsec_2__intro">
+                            <p>Edellä 1 momentissa tarkoitetun tiedonantovelvollisen on ilmoitettava:</p>
+                        </intro>
+                        <paragraph eId="sec_3__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tiedonantovelvollista koskevat yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kiinteistön kiinteistötunnus taikka asunto- tai kiinteistöosakeyhtiön Y-tunnus; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>rakennuskohteen sijainti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>rakentamistyön suorittaneita työntekijöitä ja yrityksiä koskevat yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tieto maksetuista suorituksista; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>työskentelyn alku- ja loppupäivämäärä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>tieto, jos rakentamistyöstä ei ole maksettu palkkoja tai muita vastikkeita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Tiedonantotapa</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tiedot voidaan antaa sähköisesti käyttäen Verohallinnon julkaisemia sähköisiä ilmoittamispalveluita tai Verohallinnon lomakkeella. Edellä 2 §:n 4 momentissa tarkoitetut tiedot voidaan antaa vain sähköisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="782/2024">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 2025. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>
+                                Päätöksellä kumotaan Verohallinnon rakentamiseen liittyvästä tiedonantovelvollisuudesta antama päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/2019/989">(989/2019)</ref>, jota sovelletaan viimeisen kerran joulukuussa 2024 annettaviin tietoihin.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

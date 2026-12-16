@@ -1,0 +1,238 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/978/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/978"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/978/ajantasa"/>
+                    <FRBRdate date="2023-10-25" name="dateIssued"/>
+                    <FRBRdate date="2023-10-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="978"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/978/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/978/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/978/ajantasa/2023-10-25/fin"/>
+                    <FRBRdate date="2023-10-25" name="dateIssued"/>
+                    <FRBRdate date="2023-10-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20230978"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2023/978/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2023/978/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2023/978/ajantasa/2023-10-25/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2023-10-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2023</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2024-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/182">182/2010</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2021/1099">1099/2021</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>978/2023</docNumber>
+                <docTitle>Verohallinnon päätös valmisteverovelvolliseksi rekisteröitymisessä ilmoitettavista tiedoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on valmisteverotuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2010/182#sec_34">(182/2010) 34 §:n</ref>, sellaisena kuin se on laissa 766/2020, nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ilmoittajan tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Rekisteröityjästä on ilmoitettava nimi, henkilö- tai Y-tunnus ja osoite.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Biopolttoöljyn valmistaja</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Nestemäisten polttoaineiden valmisteverosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/1472#sec_11a">(1472/1994) 11 a §:n</ref>
+                                 1 momentissa tarkoitetun biopolttoöljyn valmistajan on ilmoitettava toiminnan aloituspäivä, valmistettava tuote, tuotteen valmistuspaikan nimi ja osoite, tuotteen käyttötarkoitus, arvio biopolttoaineen enimmäisvalmistusmäärästä sekä siirretäänkö biopolttoöljyä Suomen ja toisen maan välillä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Sähköverkonhaltija</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Sähkön ja eräiden polttoaineiden valmisteverosta 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/1260">(1260/1996)</ref>
+                                 annetun lain 2 §:n 4 kohdassa tarkoitetun sähköverkonhaltijan on ilmoitettava sähköverkkoluvan numero.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Sähkön tuottaja ja pientuottaja</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 2 §:n 5 a kohdassa tarkoitetun sähköntuottajan ja 2 §:n 5 b kohdassa tarkoitetun pientuottajan on ilmoitettava voimalaitoksen nimi, sähkön tuotantotapa, nimellisteho, pääasialliset polttoaineet, osoite ja kiinteistötunnus tai kiinteistötunnukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Polttoturpeen käyttäjä ja pienkäyttäjä</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 15 §:n 1 momentissa tarkoitetun polttoturpeen käyttäjän ja 17 a §:ssä tarkoitetun pienkäyttäjän on ilmoitettava arvio lämmityskäyttöön käytettävän polttoturpeen käyttömäärästä. Arvio esitetään megawattitunteina kalenterivuodessa. Lisäksi on ilmoitettava polttoturpeen käyttöpaikan osoite.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Mäntyöljyn käyttäjä</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 15 §:n 2 momentissa tarkoitetun mäntyöljyn käyttäjän on ilmoitettava käyttöpaikan osoite.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Rekisteröity jakeluverkonhaltija</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 21 a §:n 1 momentissa tarkoitetun rekisteröidyn jakeluverkonhaltijan on ilmoitettava 17 a §:ssä tarkoitetun Verohallinnon rekisteriin merkittävän verottoman jakeluverkon osoite ja nimi. Jos rekisteröitäviä jakeluverkkoja on useita, tiedot on ilmoitettava kaikista jakeluverkoista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Maakaasun ja biokaasun rekisteröity käyttäjä</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Sähkön ja eräiden polttoaineiden valmisteverosta annetun lain 21 a §:n 2 momentissa tarkoitetun maakaasun ja biokaasun rekisteröidyn käyttäjän on annettava kuvaus verottomasta käytöstä. Kuvauksessa tulee olla prosessikaavio tai muu erillisessä liitteessä oleva selvitys. Lisäksi on ilmoitettava maa- ja biokaasun käyttöpaikan tai käyttöpaikkojen osoitteet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Kaatopaikanpitäjä</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Jäteverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2010/1126#sec_9">(1126/2010) 9 §:ssä</ref>
+                                 tarkoitetun kaatopaikan pitäjän on ilmoitettava ympäristöluvan numero ja jätteen kaatopaikan osoite.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Virvoitusjuomien pienvalmistaja</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>
+                                Virvoitusjuomaverosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2010/1127#sec_1">(1127/2010) 1 §:n</ref>
+                                 4 momentissa tarkoitetun virvoitusjuomien pienvalmistajan on vahvistettava rekisteritiedot vuosittain helmikuun loppuun mennessä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Juomapakkausten pienvalmistaja</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>
+                                Eräiden juomapakkausten valmisteverosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2004/1037#sec_1">(1037/2004) 1 §:n</ref>
+                                 3 momentissa tarkoitetun juomapakkausten pienvalmistajan on vahvistettava rekisteritiedot vuosittain helmikuun loppuun mennessä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Kaivostoiminnan harjoittaja</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>
+                                Kaivosmineraaliverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2023/314#sec_2">(314/2023) 2 §:ssä</ref>
+                                 tarkoitetun kaivostoiminnan harjoittajan on ilmoitettava kaivoskohtaisesti kaivoslainsäädännössä tarkoitetussa lainvoimaisessa luvassa oleva kaivosnumero, kaivoksen nimi, ja kaivoksen sijaintikunta tai sijaintikunnat.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Jos kaivos sijaitsee useamman kuin yhden kunnan alueella, kaivostoiminnan harjoittajan on lisäksi ilmoitettava tieto kaivosalueen pinta-alasta. Tieto on annettava eriteltynä kuntakohtaisesti hehtaareissa 1 desimaalin tarkkuudella. Kaivoksen alueen pinta-alassa ei huomioida kaivoslainsäädännössä tarkoitettua apualueen pinta-alaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13" finlex:entryIntoForce="true" finlex:vsId="978/2023">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Voimaantulo</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 tammikuuta 2024.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13__subsec_2">
+                        <content>
+                            <p>
+                                Päätöksellä kumotaan Verohallinnon päätös valmisteverovelvolliseksi rekisteröitymisessä ilmoitettavista tiedoista 
+                                <ref href="/akn/fi/act/statute/2021/1099">(1099/2021)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

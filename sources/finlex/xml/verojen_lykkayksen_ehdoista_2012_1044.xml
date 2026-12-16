@@ -1,0 +1,158 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1044/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1044"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1044/ajantasa"/>
+                    <FRBRdate date="2012-12-19" name="dateIssued"/>
+                    <FRBRdate date="2012-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1044"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1044/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1044/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1044/ajantasa/2012-12-19/fin"/>
+                    <FRBRdate date="2012-12-19" name="dateIssued"/>
+                    <FRBRdate date="2012-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20121044"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1044/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1044/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1044/ajantasa/2012-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2012-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2012</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/1482">1482/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/1280">1280/2003</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/1281">1281/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/1285">1285/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1044/2012</docNumber>
+                <docTitle>Valtiovarainministeriön asetus eräiden verojen lykkäyksen ehdoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön päätöksen mukaisesti säädetään autoverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/1482#sec_50">(1482/1994) 50 §:n</ref>
+                     3 momentin, ajoneuvoverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2003/1281#sec_61">(1281/2003) 61 §:n</ref>
+                     ja polttoainemaksusta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2003/1280#sec_31">(1280/2003) 31 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan myönnettäessä lykkäystä verojen, maksujen tai vastaavanlaisten suoritusten maksamiselle sen mukaan kuin erikseen säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Lykkäykselle asetettava vakuus</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Lykkäys myönnetään ehdolla, että lykätyn määrän suorittamisesta annetaan hyväksyttävä vakuus. Lykkäys voidaan kuitenkin myöntää vakuutta vaatimatta maksettavan määrän vähäisyyden, lykkäysajan lyhyyden tai muun erityisen syyn vuoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Korko</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Verolle, maksulle tai vastaavanlaiselle suoritukselle, jonka maksamiselle on myönnetty lykkäystä, peritään lykkäysajalta korkoa, joka lasketaan siten kuin veronlisäyksestä ja viivekorosta annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/1556#sec_4">(1556/1995) 4 §:ssä</ref>
+                                 viivekorosta säädetään. Erityisen painavista kohtuussyistä lykkäys voidaan kuitenkin myöntää ilman korkoa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="1044/2012">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo ja siirtymäsäännökset</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2013.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Asetusta sovelletaan lykkäykseen, joka myönnetään asetuksen voimaantulopäivänä tai sen jälkeen, kuitenkin niin, että lykkäyskorko lasketaan asetuksen voimaan tullessa voimassa olleen valtiovarainministeriön päätöksessä määrätyllä tavalla.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Lykkäyskorko lasketaan tämän asetuksen mukaisesti myös ennen asetuksen voimaantuloa myönnetylle lykkäykselle asetuksen voimaantulopäivästä lukien.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Tämän päätöksen ehtoja sovelletaan myös lykkäykseen, joka myönnetään päätöksen voimaantulopäivänä tai sen jälkeen ja johon muutoin soveltuvat aikaisemmin voimassa olleet sellaiset säännökset, joilla valtiovarainministeriölle on annettu valtuus määrätä lykkäyksen ehdoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_5">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan eräiden verojen lykkäyksen ehdoista annettu valtiovarainministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2003/1285">(1285/2003)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

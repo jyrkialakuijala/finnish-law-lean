@@ -1,0 +1,190 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/210/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/210"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/210/ajantasa"/>
+                    <FRBRdate date="1996-03-28" name="dateIssued"/>
+                    <FRBRdate date="1996-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="210"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/210/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/210/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/210/ajantasa/1996-03-28/fin"/>
+                    <FRBRdate date="1996-03-28" name="dateIssued"/>
+                    <FRBRdate date="1996-03-28" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19960210"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/210/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/210/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/210/ajantasa/1996-03-28/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1996-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1996</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1996-04-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/205">205/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>210/1996</docNumber>
+                <docTitle>Valtioneuvoston päätös asunto-osakeyhtiötalojen korkotukilainojen yleisistä ehdoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on asunto-osakeyhtiötalolainojen korkotuesta 28 päivänä maaliskuuta 1996 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1996/205#sec_7">(205/96) 7 §:n</ref>
+                     nojalla ympäristöministeriön esittelystä päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Asunto-osakeyhtiötalolainojen korkotuesta annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/205">(205/96)</ref>
+                                 tarkoitetulle korkotukilainalle maksettavasta korkotuesta ja korkotukilainan lainaehdoista noudatetaan, mitä tässä päätöksessä määrätään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Korkotuen maksaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Korkotukea maksetaan 28 prosenttia korkotukilainasta vuosittain peritystä korosta. Korko lasketaan korkotukilainan jäljellä olevasta pääomasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Maksamatta jääneen erääntyneen lyhennyksen osalta ei korkotukea suoriteta eräpäivän jälkeiseltä ajalta. Mikäli korkotukilainasta ei suoriteta korkotukea, on lainansaaja velvollinen maksamaan enintään asunto-osakeyhtiötalolainojen korkotuesta annetun lain 6 §:n mukaisesti määräytyvän koron.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Lainaehtojen kohtuullisuus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Korkotukilainaksi hyväksyttävän lainan lainaehtojen tulee olla sellaiset, että niitä voidaan vastaaviin tarkoituksiin yleisesti myönnettävien lainojen ehdot huomioon ottaen pitää kohtuullisina.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Korkotukilainaksi ei saa hyväksyä lainaa, joka on sovittu maksettavaksi kerralla takaisin laina-ajan päätyttyä. Lainan saa hyväksyä korkotukilainaksi, jos sen takaisinmaksusta on sovittu siten, että lainan pääomasta saa kahdeksannen vuoden jälkeen lainan ensimmäisen erän nostamisesta lukien olla jäljellä enintään 90 prosenttia ja viidennentoista vuoden jälkeen enintään 70 prosenttia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Valuuttamääräinen laina</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Korkotukea ei makseta valuuttamääräiselle lainalle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Korkotukilainan nostaminen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Asunto-osakeyhtiötalolaina rakentamiseen tai perusparantamiseen saadaan nostaa rakennustyön valmiusastetta vastaavina erinä tai yhtenä eränä rakennuksen tai perusparannuksen valmistuttua.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Lainan lyhennyksen ja koron eräpäivä</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Korkotukilainan takaisinmaksun ja lainan lyhennyksen eräpäivä saa olla enintään kaksi kertaa vuodessa. Lainan korko suoritetaan näinä päivinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Korkotuen hakeminen</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Korkotuki maksetaan hakemuksesta lainanmyöntäjälle tai lainanmyöntäjän valtuuttamalle yhteisölle kaksi kertaa vuodessa 6 §:ssä tarkoitettuina eräpäivinä lainanmyöntäjän valtiokonttorille esittämän laskelman perusteella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Hakemus korkotuen maksamiseksi on toimitettava valtiokonttorille hyvissä ajoin ja vähintään 14 päivää ennen eräpäivää. Ensimmäiseen hakemukseen on liitettävä jäljennös korkotukilainaa koskevasta velkakirjasta ja korkotukilainan lainanhoitosuunnitelmasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Valtiokonttori voi antaa tarkempia ohjeita korkotuen maksamista koskevasta hakemusmenettelystä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Ilmoitusvelvollisuus</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Lainanmyöntäjän on asunto-osakeyhtiötalolainojen korkotuesta annetun lain 9 §:ssä tarkoitetuissa lainan takaisinmaksu- tai rakennuksen luovutustapauksissa viipymättä ilmoitettava korkotuen maksamisen lakkaamisesta valtiokonttorille. Lainansaajan on annettava lainanmyöntäjälle tarpeelliset tiedot ilmoitusvelvollisuuden täyttämistä varten.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Valtion asuntorahaston tulee viipymättä ilmoittaa valtiokonttorille uuden lainan hyväksymisestä korkotukilainaksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="210/1996">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä huhtikuuta 1996. Päätöstä sovelletaan 1 päivänä tammikuuta 1996 tai sen jälkeen myönnettyihin lainoihin, jos rakentaminen tai perusparantaminen on aloitettu 1 päivänä tammikuuta 1996 tai sen jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

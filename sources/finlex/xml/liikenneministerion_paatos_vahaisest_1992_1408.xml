@@ -1,0 +1,133 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1408/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1408"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1408/ajantasa"/>
+                    <FRBRdate date="1992-12-18" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1408"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1408/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1408/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1408/ajantasa/1992-12-18/fin"/>
+                    <FRBRdate date="1992-12-18" name="dateIssued"/>
+                    <FRBRdate date="1992-12-18" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19921408"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1408/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1408/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1408/ajantasa/1992-12-18/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1992</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1993-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/560">560/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/307">307/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1408/1992</docNumber>
+                <docTitle>Liikenneministeriön päätös vähäisestä kaapelilähetystoiminnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Liikenneministeriö on antanut kaapelilähetystoiminnasta 13 päivänä maaliskuuta 1987 annetun lain (307/87) 1 §:n 2 momentin 6 kohdan nojalla seuraavan päätöksen:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Kaapelilähetystoiminnasta annetun lain 1 §:n 2 momentin 6 kohdan mukaista lain soveltamisen kannalta vähäistä toimintaa, johon sanottua lakia ei sovelleta, on:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kaapelilähetystoiminta, jota harjoittaa omistamassaan rakennuksessa tai omistamissaan rakennuksissa asunto- tai kiinteistöosakeyhtiö, jos toiminnan tarkoituksena ei ole voiton tuottaminen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kaapelilähetystoiminta televerkossa, johon on liitetty enintään 200 kotitaloutta tai vastaavan kokonaisuuden muodostavaa yksikköä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>muukin kaapelilähetystoiminta, jossa liike- tai muun sellaisen toiminnan harjoittaja lähettää tähän toimintaansa liittyviä tiedotuksia ja ilmoituksia omiin toimipisteisiinsä, milloin lähetykset ovat yksinomaan toiminnan harjoittajan palveluksessa olevien henkilöiden vastaanotettavissa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Liikenneministeriö voi hakemuksesta yksittäistapauksissa päättää, onko muutakin vähäistä kaapelilähetystoimintaa pidettävä kaapelilähetystoiminnasta annetun lain 1 §:n 2 momentin 6 kohdassa tarkoitettuna toimintana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tässä päätöksessä tarkoitetun kaapelilähetystoiminnan harjoittaja on velvollinen ilmoittamaan Telehallintokeskukselle toiminnan aloittamisesta samoin kuin antamaan muitakin tilasto- ja muita tietoja toiminnastaan liikenneministeriön antamien ohjeiden mukaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Se, joka harjoittaa tässä päätöksessä tarkoitettua toimintaa päätöksen voimaan tullessa, on velvollinen ilmoittamaan siitä Telehallintokeskukselle kahden kuukauden kuluessa sanotusta ajankohdasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <content>
+                    <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 1993.</p>
+                    <p>Tällä päätöksellä kumotaan liikenneministeriön 17 päivänä kesäkuuta 1987 antama päätös vähäisestä kaapelilähetystoiminnasta (560/87) siihen myöhemmin tehtyine muutoksineen.</p>
+                </content>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,172 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/964/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/964"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/964/ajantasa"/>
+                    <FRBRdate date="2006-11-03" name="dateIssued"/>
+                    <FRBRdate date="2006-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="964"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/964/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/964/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/964/ajantasa/2006-11-03/fin"/>
+                    <FRBRdate date="2006-11-03" name="dateIssued"/>
+                    <FRBRdate date="2006-11-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20060964"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2006/964/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2006/964/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2006/964/ajantasa/2006-11-03/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2006-11-14" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2006</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2007-06-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 549/2016 120 §</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1976/693">693/1976</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>964/2006</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus ravintolan ja muun ravitsemisliikkeen tupakointitilasta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 15.8.2016 alkaen. Ks. TupakkaL 
+                <ref href="/akn/fi/act/statute-consolidated/2016/549#sec_120">549/2016 120 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Sosiaali- ja terveysministeriön päätöksen mukaisesti</p>
+                <p>
+                    <i>säädetään</i>
+                     toimenpiteistä tupakoinnin vähentämiseksi 13 päivänä elokuuta 1976 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1976/693#sec_13d">(693/1976) 13 d §:n</ref>
+                     4 momentin nojalla, sellaisena kuin se on laissa 700/2006:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Tupakointitilan rakenne</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tupakointitilan tulee olla rakenteeltaan tiivis.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tupakointitilan oven yläosan ja katon etäisyyden tulee olla vähintään 400 millimetriä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Kulku tupakointitilaan tulee järjestää siten, että tupakansavu ei leviä tilan ulkopuolelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Ilmanvaihto</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tupakointitilassa tulee aina olla alipaine. Tupakointitilan tuloilma on johdettava ympäröivästä huonetilasta oven tai siirtoilman virtauslaitteen kautta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Tupakointitilan poistoilmavirran tulee olla vähintään 30 kuutiodesimetriä sekunnissa lattian neliömetriä kohden, oviaukossa kuitenkin vähintään 180 kuutiodesimetriä sekunnissa oviaukon neliömetriä kohden. Siirtoilman virtauslaite tulee sijoittaa siten, että ilma poistuu tehokkaasti tupakointitilan kaikista osista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Poistoilma on kanavoitava erilliskanavalla rakennuksen vesikaton yläpuolelle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Valvonta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tupakointitilaa tulee voida valvoa tilan ulkopuolelta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Tupakointitila tai poistoilmakanava on varustettava kiinteällä mittalaitteella, josta tilan poistoilmavirta voidaan tarkastaa ulkopuolelta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Tupakointitilan ilmanvaihto tulee tarkastaa säännöllisesti, ja havainnoista tulee pitää kirjaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Huolto</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tupakointitilan käyttöä ja huoltoa varten on laadittava suunnitelma. Suunnitelmasta tulee käydä ilmi suunnitteluarvot, tarkastettavat ja huollettavat kohteet sekä niiden huoltoväli. Suunnitelma on liitettävä tupakointitilan omavalvontasuunnitelmaan ja kiinteistön käyttö- ja huolto-ohjeeseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="964/2006">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Voimaantulo</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä kesäkuuta 2007.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Mitä 2 §:n 3 momentissa säädetään, ei sovelleta ravintolaan, joka on rakennettu ennen tämän asetuksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

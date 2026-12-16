@@ -1,0 +1,344 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/184/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/184"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/184/ajantasa"/>
+                    <FRBRdate date="1994-03-01" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="184"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/184/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/184/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/184/ajantasa/1994-03-01/fin"/>
+                    <FRBRdate date="1994-03-01" name="dateIssued"/>
+                    <FRBRdate date="1994-03-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19940184"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/184/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/184/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/184/ajantasa/1994-03-01/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1994</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-03-09"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1-2</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/234">234/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>184/1994</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön päätös haitallisista aineista ja eliöistä rehuissa</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriö on 26 päivänä helmikuuta 1993 annetun rehulain 
+                    <ref href="/akn/fi/act/statute/1993/234">(234/93)</ref>
+                     nojalla päättänyt seuraavaa:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös koskee haitallisten aineiden ja eliöiden enimmäispitoisuuksia sekä hygieniavaatimuksia rehulain 
+                                <ref href="/akn/fi/act/statute/1993/234">(234/93) 2 §:ssä</ref>
+                                 tarkoitetuissa rehuvalmisteissa.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tämä päätös koskee myös maatiloilla käytettäviä ja valmistettavia rehuvalmisteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Sallitut enimmäispitoisuudet</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Maahantuotavissa, markkinoitavissa ja markkinointia varten valmistettavissa rehuvalmisteissa ei saa esiintyä haitallisia aineita tai eliöitä enempää kuin tämän päätöksen 
+                                <i>liitteessä 1</i>
+                                 on määrätty.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Rehuvalmisteiden hygieniavaatimukset</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Rehuvalmisteiden hygienian tulee täyttää tämän päätöksen 
+                                <i>liitteessä 2</i>
+                                 määrätyt vähimmäisvaatimukset.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="184/1994">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 9 päivänä maaliskuuta 1994.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>ETA-sopimuksen liite 1: neuvoston kirektiivi 74/63/ETY, komission direktiivi 76/14/ETY, komission direktiivi 76/934/ETY, komission direktiivi 78/523/ETY, neuvoston direktiivi 80/502/ETY, komission direktiivi 83/381/ETY, komission direktiivi 86/299/ETY, neuvoston direktiivi 86/354/ETY, komission direktiivi 87/238/ETY, neuvoston direktiivi 87/519/ETY, neuvoston direktiivi 90/667/ETY, komission direktiivi 91/126/ETY, neuvoston direktiivi 91/132/ETY, komission direktiivi 92/63/ETY ja neuvoston direktiivi 92/88/ETY</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>Liite 1, Haitallisten aineiden sallitut enimmäispitoisuudet rehuissa PDF-tiedostona</p>
+                        <p>Liite 1</p>
+                        <p>HAITALLISTEN AINEIDEN SALLITUT ENIMMÄISPITOISUUDET REHUISSA</p>
+                        <p>A. RASKASMETALLIT JA MUUT EPÄORGAANISET AINEET</p>
+                        <p>		Sallittu enimmäis-</p>
+                        <p>Aine/Tuote 	Rehu 	pitoisuus rehussa mg/kg (12 %:n kosteudelle laskettuna)</p>
+                        <p>Arseeni (As) 	Rehut 	2</p>
+                        <p>	paitsi: viherjauhot, sinimailas- ja apilajauho kuivattu juurikasleike ja kuivattu sokerijuurikasmelassi 	4</p>
+                        <p>	kaloista ja muista merieläimistä saadut fosfaatit ja rehut 	10</p>
+                        <p> 	Täysrehut 	2</p>
+                        <p>	Täydennysrehut 	4</p>
+                        <p>	paitsi: kivennäisrehut 	12</p>
+                        <p>	Rehufosfaatit 	20</p>
+                        <p>Elohopea (Hg) 	Rehut 	0.1</p>
+                        <p>	paitsi: kaloista ja muista merieläimistä valmistetut rehut 	0.5</p>
+                        <p>	Täysrehut 	0.1</p>
+                        <p>	Lemmikkieläimille tarkoitetut rehut 	0.4</p>
+                        <p>	Täydennysrehut (paitsi kissojen ja koirien) 	0.2</p>
+                        <p>Fluori (F) 	Rehut 	150</p>
+                        <p>	paitsi: eläinkunnasta peräisin olevat 	500</p>
+                        <p>	fosfaatit 	2000</p>
+                        <p>	Täysrehut 	150</p>
+                        <p>	paitsi: nautakarjan, lampaiden ja vuohien täysrehut</p>
+                        <p>- maidossa 	30</p>
+                        <p>	- muissa tuotteissa 	50</p>
+                        <p>	täysrehut sioille 	100</p>
+                        <p>	täysrehut siipikarjalle 	350</p>
+                        <p>	täysrehut kananpojille 	250</p>
+                        <p>	Kivennäisrehuseokset naudoille, lampailleja vuohille 	2000(1)</p>
+                        <p>	Muut täydennysrehut 	125(2)</p>
+                        <p>Sellaisenaan eläinten ruokintaan käytettäessä, enintään 1500 mg/kg</p>
+                        <p>(1) Fluorin sallittu enimmäispitoisuus on 1.25% fosforin pitoisuudesta.</p>
+                        <p>(2) Fluoripitoisuus rehun fosfaattipitoisuuden prosenttiyksikköä kohti.</p>
+                        <p>Kadmium (Cd) 	Kasviperäiset rehut	1</p>
+                        <p>	Eläinperäiset rehut</p>
+                        <p>(lemmikkieläinten rehuja lukuunottamatta)	2</p>
+                        <p>	Rehufosfaatit	10(3)</p>
+                        <p>	Nautakarjan, lampaiden ja vuohien täysrehut</p>
+                        <p>(paitsi nuoret eläimet)	1</p>
+                        <p>	Muut täysrehut (paitsi lemmikkieläinten</p>
+                        <p>	täysrehut)	0.5</p>
+                        <p>	Kivennäisrehut, kivennäisrehuseokset	5(4)</p>
+                        <p>	Muut nautakarjan, lampaiden</p>
+                        <p>ja vuohien tiivisteet	0.5</p>
+                        <p>Lyijy (Pb)	Rehut	10</p>
+                        <p>	paitsi:</p>
+                        <p>viherrehut	40</p>
+                        <p>	fosfaatit	30</p>
+                        <p>	rehuhiivat	5</p>
+                        <p>	Täysrehut	5</p>
+                        <p>	Täydennysrehut	10</p>
+                        <p>	paitsi:</p>
+                        <p>kivennäisrehut	30</p>
+                        <p>Nitriitti (NO2)	Kalajauho(natriumnitriittinä) 	60</p>
+                        <p>	Täysrehut(natriumnitriittinä)	15</p>
+                        <p>	paitsi:</p>
+                        <p>muille lemmikkieläimille kuin linnuille ja</p>
+                        <p>akvaariokaloille tarkoitetut rehut	200</p>
+                        <p>B. TORJUNTA-AINEJÄÄMÄT</p>
+                        <p>
+                            <i>Klooripestisidit</i>
+                        </p>
+                        <p>Aldriini ja dieldriini	Kaikki rehut	0.01</p>
+                        <p>(erikseen tai yh-teensä	paitsi:</p>
+                        <p>rasvat ja öljyt	0.2</p>
+                        <p>dieldriiniksi lasket-</p>
+                        <p>tuna)</p>
+                        <p>DDT (DDT:n, 	Kaikki rehut	0.05</p>
+                        <p>DDD:n ja	paitsi:</p>
+                        <p>DDE:n summa	rasvat ja öljyt	0.5</p>
+                        <p>DDT:ksilaskettuna)</p>
+                        <p>Endosulfaani (|ga - 	Kaikki rehut	0.1</p>
+                        <p>ja |gb- isomeerien sekä endosulfaatin-summa endosulfaa-niksi laskettuna)	paitsi:</p>
+                        <p>maissi</p>
+                        <p>öljykasvien siemenet</p>
+                        <p>kalojen täysrehut	0.2 0.5 0.005</p>
+                        <p>(3) Kadmiumin enimmäispitoisuus on 0.50 mg yhtä fosforipitoisuuden prosenttiyksikköä kohti.</p>
+                        <p>(4) Kadmiumin enimmäispitoisuus on 0.75 mg yhtä fosforipitoisuuden prosenttiyksikköä kohti.</p>
+                        <p>Endriini (endriinin	Kaikki rehut	0.01</p>
+                        <p>ja deltaketoen-	paitsi:</p>
+                        <p>driinin summa	rasvat ja öljyt	0.05</p>
+                        <p>endriiniksi las-</p>
+                        <p>kettuna)</p>
+                        <p>Heksakloori- 	Kaikki rehut 	0.02</p>
+                        <p>sykloheksaanin 	paitsi:</p>
+                        <p>(=HCH) |ga-isomeeri 	rasvat ja öljyt 	0.2</p>
+                        <p>HCH:n |gb-isomeeri 	Täysrehut 	0.01</p>
+                        <p>	paitsi:</p>
+                        <p>	lypsykarjan rehut 	0.005</p>
+                        <p>	Rehut 	0.01</p>
+                        <p>	paitsi:</p>
+                        <p>	rasvat ja öljyt 	0.1</p>
+                        <p>HCH:n æ-isomeeri 	Kaikki rehut 	0.2</p>
+                        <p>(lindaani) 	paitsi:</p>
+                        <p>rasvat ja öljyt 	2.0</p>
+                        <p>Heksaklooribent-	Kaikki rehut	0.01</p>
+                        <p>seeni (=HCB) 	paitsi:</p>
+                        <p>	rasvat ja öljyt 	0.2</p>
+                        <p>Heptaklori (hepta-klorin ja hepta-	Kaikki rehut 	0.01</p>
+                        <p>kloriepoksindin	paitsi:</p>
+                        <p>summa heptaklo-	rasvat ja öljyt	0.2</p>
+                        <p>ridiksi laskettuna)</p>
+                        <p>Kamfeklori (toksa-	Kaikki rehut	0.1</p>
+                        <p>feeni)</p>
+                        <p>Klordaani	Kaikki rehut	0.02</p>
+                        <p>(klordaanin cis-ja	paitsi:</p>
+                        <p>trans-isomeeriensekä oksiklor-	rasvat ja öljyt	0.05</p>
+                        <p>daanin summa</p>
+                        <p>klordaaniksi las-</p>
+                        <p>kettuna)</p>
+                        <p>Metoksiklori	Kaikki rehut	0.5</p>
+                        <p>C. TUOTTEET</p>
+                        <p>Syaanivety	Rehut	50</p>
+                        <p>	paitsi:</p>
+                        <p>	pellavansiemen	250</p>
+                        <p>	pellavansiemenkakku tai -jauho	350</p>
+                        <p>	maniokkituotteet ja mantelikakut	100</p>
+                        <p>	Täysrehut	50</p>
+                        <p>	paitsi:</p>
+                        <p>	täysrehut kananpojille	10</p>
+                        <p>Teobromiini	Täysrehut	300</p>
+                        <p>	paitsi:</p>
+                        <p>	täysrehut täysikasvuiselle nautakarjalle	700</p>
+                        <p>Vinyylitio-oksat-	Täysrehut siipikarjalle	1000</p>
+                        <p>solidoni	paitsi:</p>
+                        <p>	täysrehut muniville kanoille	500</p>
+                        <p>Gossypoli (vapaa)	Rehut	20</p>
+                        <p>	paitsi:</p>
+                        <p>	puuvillakakku ja -jauho	1200</p>
+                        <p>	Täysrehut	20</p>
+                        <p>	paitsi:</p>
+                        <p>	täysrehut naudoille, lampaille ja vuohille	500</p>
+                        <p>	täysrehut siipikarjalle (paitsi muniville kanoille)</p>
+                        <p>	ja vasikoille	100</p>
+                        <p>	täysrehut kaneille ja sioille (paitsi porsaille)	60</p>
+                        <p>Haihtuva sinappi-	Rehut	100</p>
+                        <p>öljy (arvot allyyli-isotiosyanaattina)	paitsi:</p>
+                        <p>rypsi- ja rapsikakku(allyyli-isotiosyanaatti) 	4000</p>
+                        <p>	täysrehut  (allyyli-isotiosyanaatti)	150</p>
+                        <p>	paitsi:</p>
+                        <p>	täysrehut naudoille, lampaille ja vuohille</p>
+                        <p>	(paitsi nuoret eläimet) (allyyli-isotiosyanaatti) 	1000</p>
+                        <p>	täysrehut sioille (paitsi porsaille) ja</p>
+                        <p>	siipikarjalle   (allyyli-isotiosyanaatti) 	500</p>
+                        <p>Risiinikasvi	Kaikki rehut	10</p>
+                        <p>(Ricinus Communis L.)</p>
+                        <p>(arvot risiinikasvin</p>
+                        <p>kuorina)</p>
+                        <p>Crotalaria L. spp.	Kaikki rehut	100</p>
+                        <p>Rikkaruohojen sie-	Kaikki rehut	3000</p>
+                        <p>menet ja hedel-</p>
+                        <p>mät, jotka sisäl-</p>
+                        <p>tävät alkaloideja,</p>
+                        <p>glukosideja tai muita</p>
+                        <p>myrkyllisiä aineita,</p>
+                        <p>yksinään tai yhdessä, joista mainitaan</p>
+                        <p>a) Myrkkyraiheinä - Lolium temulentum L.	1000</p>
+                        <p>b) Pellavaraiheinä - Lolium remotum Schrank	1000</p>
+                        <p>c) Hulluruoho - Datura stramonium L.	1000</p>
+                        <p>D. KASVIPERÄISET EPÄPUHTAUDET</p>
+                        <p>Seuraavat siemenet ja niiden prosessituotteet: Kaikki rehut</p>
+                        <p>Aprikoosi - Prunus armeniaca L.Näiden kasvien siemeniä</p>
+                        <p>Karvasmanteli - Prunus dulcis (Mill.)ja niiden prosessointi-</p>
+                        <p>D.A.Webb var. amara (DC.) Focke (=Prunustuotteita saa esiintyä</p>
+                        <p>amygdalus Batsch var amara (DC.) Focke)rehuissa vain jäännök-</p>
+                        <p>Mustasinappi - Brassica nigra (L.) Kochsinä, joita ei voida</p>
+                        <p>Kitupellava - Camelina sativa (L.) Crantzmäärittää kvantitatii-</p>
+                        <p>Croton tiglium L.visesti Kiinalainen keltasinappi - Brassica juncea (L.) Czern. ja Coss. ssp. juncea var. lutea Batalin. Etiopian sinappi - Brassica carinata A.Braun Intian sinappi - Brassica juncea (L.) Czern. ja Coss ssp. integrifolia (West.) Thell Mowrah, Bassia, Madhuca - Madhuca longifolia (L.) Macbr. (=Bassia longifolia L. = Illipe malabrorum Eng.) Madhuca indica Gmelin [= Bassia latifolia Roxb. = Illipe latifolia (Roxb.) F. Mueller] Purhgera - Jatropha curcas L. Sareptan sinappi - Brassica juncea (L.) Czern ja Coss. ssp. juncea Kuorimaton pyökinpähkinä - Fagus Silvatica L.</p>
+                        <p>TorajyväKaikki rehut, jotka</p>
+                        <p>(Claviceps purpurea)sisältävät jauhamatonta</p>
+                        <p>viljaa	1000</p>
+                        <p>Aflatoksiini B1	Rehut	0.05</p>
+                        <p>	paitsi:</p>
+                        <p>	Maapähkinä, kopra, palmuydin,</p>
+                        <p>	puuvillansiemen, babassu, maissi ja</p>
+                        <p>	niiden valmistuksessa</p>
+                        <p>	syntyvät tuotteet	0.02</p>
+                        <p>	Täysrehut naudoille, lampaille ja vuohille</p>
+                        <p>	(paitsi lypsykarja, vasi kat ja karitsat)	0.05</p>
+                        <p>	Täysrehut sioille ja siipikarjalle</p>
+                        <p>	(paitsi nuoret eläimet)	0.02</p>
+                        <p>	Muut täysrehut	0.01</p>
+                        <p>	Lypsykarjan täydennysrehut	0.03</p>
+                        <p>	Nautakarjan, lampaiden ja vuohientäydennysrehut (paitsi lypsylehmien, vasikoidenja karitsoiden tiivisteet)	0.5</p>
+                        <p>	Sikojen ja siipikarjan täysrehut (paitsi nuoreteläimet)	0.03</p>
+                        <p>	Muut täydennysrehut	0.005</p>
+                        <p>Liite 2</p>
+                        <p>REHUVALMISTEIDEN HYGIENIAVAATIMUKSET</p>
+                        <p>Markkinoitavassa rehuvalmisteessa ei saa olla rehun hygienistä laatua huonontavia tai tauteja aiheuttavia mikrobeja sellaisia määriä, että niistä aiheutuu vaaraa eläinten tai ihmisten terveydelle.</p>
+                        <p>Eläinperäiset rehuvalmisteet</p>
+                        <p>Suuririskisestä eläinperäisestä jätteestä tehdyt rehuvalmisteet eivät saa prosessoinnin jälkeen tehtaan varastosta otetuissa näytteissä sisältää tauteja aiheuttavia lämpöresistenttien bakteerien itiöitä (1 gramma tuotetta ei saa sisältää Clostridium perfringensi'stä). Rehutarkoitukseen käytettävässä eläinalkuperää olevassa rehuvalmisteessa ei saa esiintyä Salmonellaa tai Enterobacteriaceae-suvun bakteereita enempää kuin seuraavasti:</p>
+                        <p>1) Salmonellaa ei saa esiintyä 25 g:ssa näytettä kun: n = 5, c = 0, m = 0, M = 0,</p>
+                        <p>2) Enterobacteriaceae-suvun bakteereita korkeintaan: n = 5, c = 2, m = 10, M = 300 per gramma rehua joissa</p>
+                        <p>n = näytteen muodostavien osanäytteiden lukumäärä;</p>
+                        <p>m = bakteerimäärän raja-arvo; tulosta pidetään hyväksyttävänä, mikäli bakteerimäärä kaikissa osanäytteissä on enintään m;</p>
+                        <p>M = bakteerien enimmäismäärä; tulosta on pidettävä epätyydyttävänä, mikäli bakteerien lukumäärä yhdessä tai useammassa osanäytteessä on vähintään M;</p>
+                        <p>c = osanäytteiden lukumäärä, joissa bakteerien lukumäärät voivat olla m:n ja M:n välillä ja näytettä silti pidetään hyväksyttävänä, mikäli muiden osanäytteiden bakteerimäärät ovat enintään = m.</p>
+                        <p>Muut rehuvalmisteet</p>
+                        <p>Edellisen lisäksi muissakaan kuin eläinperää olevissa valmisteissa ei saa esiintyä Salmonellaa.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

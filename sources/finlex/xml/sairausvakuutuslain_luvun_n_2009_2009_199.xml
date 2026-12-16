@@ -1,0 +1,139 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/199/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/199"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/199/ajantasa"/>
+                    <FRBRdate date="2009-03-26" name="dateIssued"/>
+                    <FRBRdate date="2009-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="199"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/199/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/199/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/199/ajantasa/2009-03-26/fin"/>
+                    <FRBRdate date="2009-03-26" name="dateIssued"/>
+                    <FRBRdate date="2009-03-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20090199"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2009/199/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2009/199/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2009/199/ajantasa/2009-03-26/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2009-04-01" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2009</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2009-04-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/1224">1224/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2005/1109">1109/2005</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>199/2009</docNumber>
+                <docTitle>Valtioneuvoston asetus sairausvakuutuslain 5 luvun 9 §:n 5 momentissa tarkoitetusta omavastuuosuuden perimistä koskevasta poikkeuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty sosiaali- ja terveysministeriön esittelystä, säädetään 21 päivänä joulukuuta 2004 annetun sairausvakuutuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2004/1224#chp_5__sec_9">(1224/2004) 5 luvun 9 §:n</ref>
+                     5 momentin nojalla, sellaisena kuin se on laissa 802/2008:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Sairausvakuutuslain 5 luvun 5 §:n 2 momentin 2 kohdan ja 5 luvun 8 §:n 1 momentin mukaista korvausta laskettaessa lääkekohtainen omavastuuosuus peritään poikkeuksellisesti jäljempänä mainittujen sairauden pitkäaikaisessa hoidossa käytettävien lääkkeiden ostoja korvattaessa kolmen kuukauden hoitoaikaa vastaavasta määrästä, vaikka lääke on hankittu sanotun kolmen kuukauden aikana useana osaostona.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>
+                                <i>Lääke</i>
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <content>
+                                <p>Klotsapiini</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <content>
+                                <p>Peritoneaalidialyysiliuokset</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <content>
+                                <p>Lääkkeellinen happi</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Sairausvakuutuslain 5 luvun 5 §:n 2 momentin 2 kohdan ja 5 luvun 8 §:n 1 momentin mukaista korvausta laskettaessa lääkekohtainen omavastuuosuus peritään poikkeuksellisesti kolmen kuukauden hoitoaikaa vastaavasta määrästä, vaikka lääkkeet on hankittu sanotun kolmen kuukauden aikana useana osaostona, jos kyse on annosjakelusta, joka on toteutettu sairausvakuutuslain 5 luvun 10 §:n 1 momentin 2 ja 3 kohdan sekä 2 momentin periaatteita soveltaen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="199/2009">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2009. Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan 22 päivänä joulukuuta 2005 annettu valtioneuvoston asetus sairausvakuutuslain 5 luvun 9 §:n 4 momentissa tarkoitetusta omavastuuosuuden perimistä koskevasta poikkeuksesta 
+                                <ref href="/akn/fi/act/statute-consolidated/2005/1109">(1109/2005)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

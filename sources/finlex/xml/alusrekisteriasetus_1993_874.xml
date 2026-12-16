@@ -1,0 +1,191 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/874/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/874"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/874/ajantasa"/>
+                    <FRBRdate date="1993-10-15" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="874"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/874/fin@19940960/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/874/fin@19940960"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/874/ajantasa/1994-11-04/fin"/>
+                    <FRBRdate date="1993-10-15" name="dateIssued"/>
+                    <FRBRdate date="1994-11-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19940960"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/874/fin@19940960/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/874/fin@19940960.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/874/ajantasa/1994-11-04/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1993-11-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1927/212">212/1927</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1994/960">960/1994</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1994-12-01">1.12.1994</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 4 §:n</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/512">512/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>874/1993</docNumber>
+                <docTitle>Alusrekisteriasetus</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenneministerin esittelystä säädetään 11 päivänä kesäkuuta 1993 annetun alusrekisterilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1993/512#sec_45">(512/93) 45 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Alusrekisteriin ja alusrakennusrekisteriin merkittävälle alukselle annetaan rekisterinumero, josta on käytävä ilmi, onko alus merkitty merenkulkuhallituksen vai Ahvenanmaan lääninhallituksen pitämään alusrekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Mitä tässä asetuksessa säädetään alusrekisteristä, sovelletaan vastaavasti alusrakennusrekisteriin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Rekisteriviranomainen pitää alusrekisteriasioista erillistä diaariota, johon tehdään merkintä myös siitä, milloin ja millä tavalla asianomaiselle on annettu tieto alusrekisterilain 
+                                <ref href="/akn/fi/act/statute-consolidated/1993/512#sec_37">(512/93) 37 §:ssä</ref>
+                                 tarkoitetusta rekisteriviranomaisen ratkaisusta.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Alusrekisterin, alusrakennusrekisterin ja diaarion pitämisessä saadaan käyttää automaattista tietojenkäsittelyä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Alusrekisteriasiassa kertyneistä asiakirjoista muodostetaan asiakirjavihko, johon otetaan ratkaisun perusteena käytetyt asiakirjat sekä tarvittaessa päätöksen perustelut. Asiakirjavihkoon otetaan tieto asianomaisen lausumasta ja muusta asiassa esitetystä selvityksestä. Asian käsittelyn siirtämisestä sekä päätöksestä, jota ei merkitä alusrekisteriin, otetaan myös tieto asiakirjavihkoon.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Asiakirjavihkot arkistoidaan aluksen rekisterinumeron mukaisessa järjestyksessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v19940960" finlex:originalVersion="@19940960" finlex:originalVersionLabel="4.11.1994/960">
+                    <num>4 §</num>
+                    <content>
+                        <p>
+                            4 § on kumottu A:lla 
+                            <ref href="#entryIntoForce_19940960">4.11.1994/960</ref>.
+                        </p>
+                    </content>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Suomen ulkomaanedustuston on toimitettava asianomaiselle rekisteriviranomaiselle jäljennös alukselle antamastaan väliaikaisesta kansallisuustodistuksesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Aluksen rekisteröinti- ja kirjaamisasioissa käytettäviä hakemuslomakkeita on yleisön saatavilla merenkulkuhallituksessa ja sen piiri- ja aluetoimipaikoissa sekä Ahvenanmaan lääninhallituksessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Liikenneministeriö voi antaa yksityiskohtaisia määräyksiä rekisterinpidosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="874/1993">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 1993.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan alusrekisterilain täytäntöönpanosta 29 päivänä heinäkuuta 1927 annettu asetus 
+                                <ref href="/akn/fi/act/statute/1927/212">(212/27)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19940960" name="entryIntoForce">
+                    <heading>4.11.1994/960:</heading>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

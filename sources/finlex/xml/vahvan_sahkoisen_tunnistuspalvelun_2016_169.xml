@@ -1,0 +1,246 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/169/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/169"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/169/ajantasa"/>
+                    <FRBRdate date="2016-03-10" name="dateIssued"/>
+                    <FRBRdate date="2016-03-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="169"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/169/fin@20181212/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/169/fin@20181212"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/169/ajantasa/2018-12-19/fin"/>
+                    <FRBRdate date="2016-03-10" name="dateIssued"/>
+                    <FRBRdate date="2018-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20181212"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2016/169/fin@20181212/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2016/169/fin@20181212.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2016/169/ajantasa/2018-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2016-03-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Sähköinen asiointi" value="/akn/ontology/concept/statute-keyword.3430"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Sähköinen allekirjoitus" value="/akn/ontology/concept/statute-keyword.5311"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2016</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-03-18"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. L 412/2019 voimaantulosäännös</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2018/1212">1212/2018</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2019-01-01">1.1.2019</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/617">617/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>169/2016</docNumber>
+                <docTitle>Valtioneuvoston asetus vahvan sähköisen tunnistuspalvelun tarjoajien luottamusverkostosta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on jätetty voimaan. Ks. L 
+                <ref href="/akn/fi/act/statute/2019/412">412/2019</ref>
+                 voimaantulosäännös.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2009/617#sec_12a">(617/2009) 12 a §:n</ref>
+                     5 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 § </num>
+                    <heading eId="sec_1__heading">Luottamusverkoston tekniset rajapinnat</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>
+                                Vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2009/617">(617/2009)</ref>, jäljempänä 
+                                <i>tunnistuslaki</i>, 12 a §:n 2 momentissa tarkoitettuja teknisiä rajapintoja ovat:
+                            </p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tunnistusvälineen tarjoajien välinen rajapinta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tunnistusvälineen tarjoajan ja tunnistusvälityspalvelun tarjoajan välinen rajapinta;   </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tunnistusvälityspalvelun tarjoajan ja tunnistuspalveluun luottavan osapuolen välinen rajapinta. </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Luottamusverkostoon kuuluvat tunnistuspalvelun tarjoajat voivat sopia tunnistuslain 12 a §:n 3 momentissa tarkoitetun tunnistetiedon veloituksen välittämiseen tarvittavasta tai muusta luottamusverkoston toiminnassa tarpeellisesta rajapinnasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Luottamusverkostoon kuuluvan tunnistuspalvelun tarjoajan on tarjottava 1 momentin 1 ja 2 kohdassa tarkoitetuissa rajapinnoissa kummassakin vähintään yhtä yleisesti käytetyn standardin mukaista teknistä rajapintaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Luottamusverkoston hallinnolliset vastuut</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Luottamusverkostoon kuuluva tunnistuspalvelun tarjoaja vastaa luottamusverkostossa omalta osaltaan: </p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tunnistetietojen välittämisestä luottamusverkostoon kuuluvien tunnistuspalveluiden välillä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tarjoamastaan 1 §:n 1 momentissa tarkoitetusta teknisestä rajapinnasta, rajapinnan toimivuudesta ja sen saatavilla olosta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tarjoamansa 1 §:n 1 momentissa tarkoitetun teknisen rajapinnan hyödyntämiseen liittyvän dokumentaation yhteiskäytöstä muiden luottamusverkostoon kuuluvien tunnistuspalvelun tarjoajien kanssa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>ilman aiheetonta viivästystä tapahtuvasta tiedottamisesta muille luottamusverkostoon kuuluville tunnistuspalvelun tarjoajille häiriöistä tai tietoturvauhkista, jotka vaikuttavat näiden palveluihin, sekä häiriötilanteiden selvittämisestä luottamusverkostossa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>luottamusverkostoon liittyvien 3 §:n 1 momentissa tarkoitettujen sopimusten laatimisesta ja ylläpidosta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Luottamusverkostoon kuuluva tunnistuspalvelun tarjoaja vastaa tunnistusvälineensä ja tunnistusvälityspalvelun:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tarjonnasta sekä palvelun käyttö- ja muista ehdoista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tuottamisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>laadusta ja tietoturvallisuudesta; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>käytöstä ja kehittämisestä sekä näistä aiheutuvista kustannuksista;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>hinnoittelusta omille asiakkailleen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20181212" finlex:originalVersion="@20181212" finlex:originalVersionLabel="19.12.2018/1212">
+                    <num>3 §</num>
+                    <heading eId="sec_3v20181212__headingv20181212">Luottamusverkoston hallinnolliset käytännöt</heading>
+                    <subsection eId="sec_3v20181212__subsec_1v20181212">
+                        <content>
+                            <p>Luottamusverkostoon kuuluva tunnistuspalvelun tarjoaja neuvottelee ja sopii tunnistuslain 12 a §:n 2 ja 4 momentissa säädetyn yhteistyövelvoitteen mukaisesti luottamusverkoston toteuttamiseksi välttämättömistä seikoista toisten tunnistuspalvelun tarjoajien kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3v20181212__subsec_2v20181212">
+                        <content>
+                            <p>Liikenne- ja viestintävirasto voi asettaa luottamusverkoston yhteistoimintaryhmän, jossa voivat olla edustettuina luottamusverkoston jäsenet ja viranomaiset, jotka ohjaavat ja valvovat luottamusverkoston toimintaa, sekä muut toimijat, joiden osallistuminen katsotaan tarkoituksenmukaiseksi. Luottamusverkoston yhteistoimintaryhmän tehtävänä on valmistella luottamusverkoston toimintaan liittyviä ohjeita ja sopimusmalleja, vaihtaa tietoa luottamusverkoston toimintaan liittyvistä kysymyksistä ja seurata toimialan kehitystä, joka vaikuttaa luottamusverkoston toimintaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="169/2016">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 18 päivänä maaliskuuta 2016. Asetusta sovelletaan ensimmäisen kerran 1 päivänä toukokuuta 2017.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20181212" name="entryIntoForce">
+                    <heading>19.12.2018/1212:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2019.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

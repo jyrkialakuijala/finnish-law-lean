@@ -1,0 +1,170 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1966/612/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1966/612"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1966/612/ajantasa"/>
+                    <FRBRdate date="1966-12-09" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="612"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1966/612/fin@19840270/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1966/612/fin@19840270"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1966/612/ajantasa/2100-01-01/fin"/>
+                    <FRBRdate date="1966-12-09" name="dateIssued"/>
+                    <FRBRdate date="1984-03-30" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19840270"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1966/612/fin@19840270/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1966/612/fin@19840270.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1966/612/ajantasa/2100-01-01/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Eläke" value="/akn/ontology/concept/statute-keyword.1298"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtion eläke" value="/akn/ontology/concept/statute-keyword.4227"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1966</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1984/270">270/1984</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1978/132">132/1978</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1966/281">281/1966</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>612/1966</docNumber>
+                <docTitle>Asetus valtion eläkelain voimaanpanolain täytäntöönpanosta ja soveltamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministeriön toimialaan kuuluvia asioita käsittelemään määrätyn ministerin esittelystä säädetään 29 päivänä toukokuuta 1966 annetun valtion eläkelain voimaanpanolain 
+                    <ref href="/akn/fi/act/statute-consolidated/1966/281#sec_8">(281/66) 8 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtion eläkelain voimaanpanolain 4 §:ssä tarkoitettu ilmoitus on tehtävä eläkettä haettaessa valtiokonttorille tai, jos ilmoitus tehdään ennen eläkehakemusta, sille viranomaiselle tai laitokselle joka pitää asianomaista henkilöä koskevaa nimikirjaa tai työkirjaa. ilmoituksesta viranomaiselle tai laitokselle on tehtävä merkintä nimikirjaan tai työkirjaan ja annettava ilmoitun tekijälle todistus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Valtion eläkelain voimaanpanolain 5 §:n 2 momentissa tarkoitetusta ajasta luetaan eläkeajaksi:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    Vähintään 4 kuukautta yhdenjaksoisesti jatkuneet ajanjaksot kunnan, kuntien yhtymän, kuntien keskusjärjestön taikka evankelisluterilaisen kirkon tai seurakunnan tahi ortodoksisen kirkkokunnan tai sen seurakunnan päätoimisessa virka- tai työ suhteessa tai valtion viran tai toimen haltijain neuvotteluoikeudesta 22 päivänä tammikuuta 1943 annetun lain 
+                                    <ref href="/akn/fi/act/statute/1943/82">(82/43)</ref>
+                                     mukaan neuvottelukelpoisen järjestön päätoimisessa palveluksessa sekä valtion yliopiston, korkeakoulun, oppi- tai kasvatuslaitoksen päätoimisen viran haltijalle yksityisen yliopiston, korkeakoulun tai valtion avustusta nauttivan oppi- tai kasvatuslaitoksen päätoimisessa tehtävässä.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>Vähintään 4 kuukautta yhdenjaksoisesti jatkuneet ajanjaksot siltä osin, kuin ne yhteenlaskettuina ylittävät neljä vuotta, virka- tai työsuhteessa muuhun kuin 1 kohdassa mainittuun uskonnolliseen yhdyskuntaan, yksityisen yliopiston, korkeakoulun tai kansakoulun taikka valtion avustusta nauttivan yksitsen oppi- tai kasvatuslaiton virassa, lääkärinä, eläinlääkärinä, sairaanhoitajana, terveyssisarena, kätilönä, mielisairaanhoitajana, proviisorina tai farmaseuttina yhtiön, yhteisön tai yksityisen laitoksen palveluksessa, valtion avustusta nauttivan maataloudellisen tai kotitaloudellisen järjestön, metsänhoitolautakunnan, keskusmetsäseuran, keskuskauppakamarin, kauppakamarin, tieteellisen tai taiteellisen järjestön tahi laitoksen tai yhdysliikkeessä valtionrautateiden kanssa olevan kunnallisen tai yksityiset rautatien palveluksessa, jos palvelus on ollut päätoimista ja samankaltaista kuin se valtion eläkelain mukaista eläkettä varten hyväksi luettava palvelus, johon edunsaaja sen jälkeen ensiksi on tullut.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>Vähintään 4 kuukautta yhdenjaksoisesti jatkuneet ajanjaksot Maatalousseurojen Keskusliitolle ja maanviljelys- ja talousseuroille asutuslainsäädännössä annetun toimivallan käyttämistä varten muodostetuissa toimielimissä näiden järjestöjen päätoimeksi katsottava palveluksessa, sekä valtion haltuun otetun puhelinlaitoksen kunnallisen tai yksityisen rautatien tai yksityisen oppilaitoksen taikka ennen edellä tarkoitetun oppilaitoksen palvelukseen tuloa, muun valtionapua nauttivan yksityisen oppilaitoksen päätoimeksi katsottavassa palveluksessa sekä Suomen Tuberkuloosin Vastustamisyhdistys r.y:n palveluksessa päätoiminnassa tehtävässä Salpausselän lastenparantolassa ennen tammikuun 1 päivää 1952.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>Enintään 5 vuotta siitä ajasta, minkä merenrannikolla palveleva luotsivanhin, luotsi, luotsioppilas tai luotsikutterin hoitaja, jolla on aliperämiehenkirja tai muu vähintään sen arvoinen pätevyyskirja, on vähintään 4 kuukautta yhdenjaksoisesti jatkuneina ajanjaksoina palvellut Suomessa alusrekisteriin merkityssä kauppa-aluksessa.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>Enintään 10 vuotta siitä ajasta, minkä sellainen muu kuin 4 kohdassa tarkoitettu merenkulkulaitoksen viran tai toimen haltija, jonka virkaan tai toimeen kelpoisuusehtona on aliperämiehenkirja tai alikonemestarinkirja tahi toisen luokan radiosähköttäjän pätevyystodistus taikka vastaava näitä ylempi pätevyyskirja, tai sellainen diplomimerikapteenin- tai merikapteeninkirjan omaava ammattikasvatushallituksen kauppa- ja merenkulkuopetuksen osaston ja merenkulkuoppilaitoksen viran tai toimen haltija, jonka virkaan tai toimeen kelpoisuusehtona on merikapteenin tutkinto joko yksin tai muun tutkinnon ohella, on aliperämiehenkirjan tai alikonemestarinkirjan tahi toisen luokan radiosähköttä jän pätevyystodistuksen taikka vastaavan näitä ylemmän pätevyyskirjan haltijana vähintään 4 kuukautta yhdenjaksoisesti jatkuneina ajanjaksoina palvellut Suomessa alusrekisteriin merkityssä kauppa-aluksessa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2v19780132" finlex:originalVersion="@19780132" finlex:originalVersionLabel="17.2.1978/132">
+                        <content>
+                            <p>Valtiokonttori voi erityisistä syistä oikeuttaa edunsaajan laskemaan hyväkseen eläkeaikana muunkin kuin 1 momentin 1–5 kohdassa mainitun, ennen valtion eläkelain voimaantuloa kuluneen palvelusajan, kuitenkin enintään kahdeksan vuotta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3v19840270" finlex:originalVersion="@19840270" finlex:originalVersionLabel="30.3.1984/270">
+                        <content>
+                            <p>Valtiokonttorin 2 momentissa tarkoitetussa asiassa antamaan päätökseen ei saa hakea muutosta valittamalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Hakemus valtion eläkelain voimaanpanolain 7 §:n 3 momentissa tarkoitetun eläkeasian uudelleen käsittelemisestä on toimitettava valtiokonttorille. Hakemuksessa on ilmoitettava asiaa koskevan päätöksen päiväys ja eläkkeen numero, ja siihen on liitettävä valtiokonttorin vaatima kulloinkin tarpeelliseksi katsottava selvitys.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19780132" name="entryIntoForce">
+                    <heading>17.2.1978/132:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 1978.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19840270" name="entryIntoForce">
+                    <heading>30.3.1984/270:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä huhtikuuta 1984.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

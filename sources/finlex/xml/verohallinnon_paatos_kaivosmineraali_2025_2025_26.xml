@@ -1,0 +1,204 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/26/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/26"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/26/ajantasa"/>
+                    <FRBRdate date="2025-01-23" name="dateIssued"/>
+                    <FRBRdate date="2025-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="26"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/26/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/26/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/26/ajantasa/2025-01-23/fin"/>
+                    <FRBRdate date="2025-01-23" name="dateIssued"/>
+                    <FRBRdate date="2025-01-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250026"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2025/26/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2025/26/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/26/ajantasa/2025-01-23/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2025-01-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2025</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2025-01-23"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2023/314">314/2023</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>26/2025</docNumber>
+                <docTitle>Verohallinnon päätös kaivosmineraalien verotusarvoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on kaivosmineraaliverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/2023/314#sec_4">(314/2023) 4 §:n</ref>
+                     3 momentin nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Verotusarvot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Kaivosmineraalien verotusarvot ajalle 1.1.–31.12.2025 ovat:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top">
+                                        <p>Kaivosmineraali / yksikkö</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top">
+                                        <p>euroa</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Hopea (Ag) / kilogramma</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>840,16</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Koboltti (Co) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>24 328,30</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Kromi (Cr) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>3 483,63</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Kulta (Au) / kilogramma</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>70 974,03</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Kupari (Cu) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>8 454,50</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Litium (Li) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>30 407,99</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Nikkeli (Ni) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>15 538,70</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Palladium (Pd) / kilogramma</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>29 211,25</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Platina (Pt) / kilogramma</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>28 391,03</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Sinkki (Zn) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>2 569,22</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-1 valign-top width-50">
+                                        <p>Lyijy (Pb) / tonni</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-1 valign-top width-50">
+                                        <p>1 913,43</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left colsep-1 rowsep-0 valign-top width-50">
+                                        <p>Uraani (U) / kilogramma</p>
+                                    </td>
+                                    <td class="align-left colsep-0 rowsep-0 valign-top width-50">
+                                        <p>175,70</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="26/2025">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Voimaantulo ja soveltaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 23 päivänä tammikuuta 2025. Päätöstä sovelletaan kalenterivuoden 2025 verokauteen.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

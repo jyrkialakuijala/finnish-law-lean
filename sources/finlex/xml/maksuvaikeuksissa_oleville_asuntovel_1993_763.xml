@@ -1,0 +1,394 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/763/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/763"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/763/ajantasa"/>
+                    <FRBRdate date="1993-08-19" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="763"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/763/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/763/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/763/ajantasa/1993-08-19/fin"/>
+                    <FRBRdate date="1993-08-19" name="dateIssued"/>
+                    <FRBRdate date="1993-08-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19930763"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/763/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/763/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/763/ajantasa/1993-08-19/fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1993-08-25"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/621">621/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>763/1993</docNumber>
+                <docTitle>Valtioneuvoston päätös maksuvaikeuksissa oleville asuntovelallisille myönnettävän korkotuen perusteista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Valtioneuvosto on maksuvaikeuksissa oleville asuntovelallisille myönnettävästä korkotuesta 28 päivänä kesäkuuta 1993 annetun lain (621/93) 2 §:n 3 momentin nojalla ympäristöministeriön esittelystä päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading>Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Maksuvaikeuksissa olevien asuntovelallisten asuntolainojen korkotukilainoiksi hyväksymisessä noudatetaan tässä päätöksessä määrättyjä perusteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading>Asuntolaina</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Asuntolainaksi katsotaan asunnon hankinnan rahoittamiseksi myönnetty laina sekä laina, jonka vakuutena on velallisruokakunnan omana asuntona käyttämä asunto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Asunnon hankinnalla tarkoitetaan omaan vakituiseen asumiskäyttöön tarkoitetun omakotitalon tai asunto-osakeyhtiöasunnon vastikkeellista saantoa tai omakotitalon rakentamista sekä saannon yhteydessä tapahtuvaa asunnon korjaamista ja kunnostusta. Asunnon hankinnan katsotaan tapahtuneen, jos velallisruokakuntaan kuuluva omistaa tai on omistanut vähintään puolet omakotitalosta tai asunto-osakeyhtiöasunnon hallintaan oikeuttavista osakkeista. Asunnon korjaus tai kunnostus katsotaan tapahtuneeksi saannon yhteydessä, jos laina tähän tarkoitukseen on otettu vuoden kuluessa saannosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading>Ruokakunta</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Korkotuen tarve arvioidaan ruokakunnan taloudellisen tilanteen perusteella. Velallisruokakuntaan kuuluviksi katsotaan samassa asunnossa pysyvästi asuvat henkilöt. Jos jotkut asunnossa asuvista hallitsevat osaa asunnosta erillisen vuokrasopimuksen tai sitä vastaavan hallintasopimuksen perusteella taikka jos heidät on hoitosopimuksella sairauden tai vamman tai muun syyn perusteella sijoitettu ruokakunnan hoidettavaksi, heidät katsotaan eri ruokakunnaksi. Samassa asunnossa asuvat aviopuolisot, avioliitonomaisissa olosuhteissa avioliittoa solmimatta jatkuvasti yhteistaloudessa elävät henkilöt sekä keskenään suoraan etenevässä tai takenevassa polvessa olevat sukulaiset sekä alaikäiset sisarukset katsotaan kuitenkin aina samaksi ruokakunnaksi. Edellä tarkoitettuihin sukulaisiin rinnastetaan myös otto- ja kasvattilapset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading>Korkomenojen kohtuuttomuus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Ruokakunnan korkomenojen kohtuuttomuutta arvioitaessa verrataan korkomenoja ruokakunnan 
+                                <i>jäännöstuloihin.</i>
+                                 Jäännöstuloilla tarkoitetaan tuloja, jotka jäävät jäljelle kun 5 §:n mukaan huomioon otettavista tuloista vähennetään verot sekä 6 §:n 1 momentin mukaan määräytyvät elantomenoihin luettavat laskennalliset 
+                                <i>perusmenot</i>
+                                 ja 6 §:n 2 momentin mukaan määräytyvät muut menot. Korkomenot katsotaan kohtuuttomiksi, jos ne ylittävät jäännöstulot.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading>Tulot</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tuloina otetaan huomioon ruokakunnan jäsenten pysyväisluontoiset kuukausitulot.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <intro eId="sec_5__subsec_2__intro">
+                            <p>Tuloina ei kuitenkaan oteta huomioon:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vähäisiksi katsottavia avustuksia tai muita vähäisiä tuloja, milloin niiden yhteismäärä ei ylitä 400 markkaa kuukaudessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>asumistukilain (408/75) ja eläkkeensaajien asumistukilain (519/78) mukaista asumistukea sekä korkeakouluopiskelijoiden opintotuesta annetun lain (111/92) tai opintotukilain (28/72) mukaista asumislisää;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>lapsilisälain (796/92) mukaista lapsilisää; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>kansaneläkelain (347/56) mukaista hoitotukea, vammaistukilain (124/88) mukaista vammaistukea eikä lapsen hoitotuesta annetun lain (444/69) mukaista lapsen hoitotukea.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading>Menot</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ruokakunnan tuloista vähennetään perusmenoina seuraavat ruokakunnan henkilöluvun mukaiset markkamäärät:</p>
+                            <table>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>Henkilöluku</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>mk/kk</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>1</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>2 700</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>2</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>4 400</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>3</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>5 900</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>4</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>7 200</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>5</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>8 500</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>6</p>
+                                    </td>
+                                    <td class="colsep-1 rowsep-1">
+                                        <p>9 600</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Yli kuuden hengen ruokakunnissa lisätään kutakin seuraavaa henkilöä kohden markkamäärään 1 000 markkaa. Todistettu raskaus otetaan huomioon ruokakunnan henkilöluvussa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <intro eId="sec_6__subsec_3__intro">
+                            <p>Ruokakunnan tuloista vähennetään muina kuukausittaisina menoina:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_3__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>lasten päivähoitomaksut ruokakunnan esittämän selvityksen perusteella;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>lasten elatusavut, joita suoritetaan tuomioistuimen päätöksen tai asianmukaisen kirjallisen sopimuksen perusteella; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_3__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>muiden yksityistalouteen liittyvien lainojen kuin 2 §:ssä tarkoitetun asuntolainan korkomenot, enintään kuitenkin 1 000 markkaa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading>Korkotukilainan suuruus</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos korkotuen tarve on pienempi kuin koko asuntolainalle maksettava tuki, lasketaan korkotukilainan määrä seuraavan kaavan mukaisesti:</p>
+                            <table>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0" colspan="2">
+                                        <p>R/100 x K-12 x I</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0" colspan="2">
+                                        <p>----------------</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0" colspan="2">
+                                        <p>5/100</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0" colspan="2">
+                                        <p>jossa R = asuntolainan vuotuinen korkoprosentti</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0" colspan="2">
+                                        <p> ennen korkotukea</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0">
+                                        <p/>
+                                    </td>
+                                    <td class="colsep-0 rowsep-0">
+                                        <p>K = jäljellä oleva asuntolainan kokonaispääoma</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="colsep-0 rowsep-0">
+                                        <p/>
+                                    </td>
+                                    <td class="colsep-0 rowsep-0">
+                                        <p>I = jäännöstulot.</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Jos lainalle maksetaan korkohyvitystä oman asunnon hankintaan myönnettävien lainojen korkotuesta annetun lain (639/82) nojalla, asuntolainan korkona otetaan huomioon velallisen maksettavaksi jäävä osuus korosta. Samoin menetellään, jos korkohyvitystä maksetaan lainalle muista kuin valtion varoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Korkohyvitystä maksetaan enintään 900 000 markan suuruiselle lainalle tai lainan osuudelle. Korkohyvitystä ei makseta, jos korkotukilainan määrä on vähemmän kuin 150 000 markkaa. Milloin lainoja on useita, enimmäis- ja vähimmäissuuruus koskee lainojen yhteismäärää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading>Koronmaksukyvyn puute</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Korkohyvitystä ei makseta, jos velallisen ei ruokakuntansa tulojen riittämättömyyden takia korkotuen avullakaan arvioida suoriutuvan maksettavakseen jäävistä lainan koroista. Korkohyvitystä ei siten makseta, jos ruokakunnalle jäisi perusmenoihinsa, kun otetaan huomioon korkohyvityksen jälkeen maksettavaksi jäävä osuus koroista, vähemmän kuin 40 prosenttia 6 §:n 1 momentissa mainituista perusmenojen laskennallisista markkamääristä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading>Varallisuus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Korkohyvitystä ei makseta, jos ruokakunnalla on muuta huomattavaa varallisuutta kuin omaa käyttöä varten hankittu asunto ja oman elinkeinon harjoittamiseen tarvittavaa välttämätöntä omaisuutta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <intro eId="sec_9__subsec_2__intro">
+                            <p>Ruokakuntaan kuuluvien henkilöiden yhteenlasketun muun kuin 1 momentissa tarkoitetun varallisuuden määrä ei saa ylittää</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>150 000 markkaa vähintään kuuden henkilön ruokakunnalla;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>125 000 markkaa 2-5 henkilön ruokakunnalla; eikä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>75 000 markkaa yhden henkilön ruokakunnalla.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Varallisuuden määrä arvioidaan viimeksi toimitetun verotuksen perusteella. Jos varallisuudessa on viimeksi toimitetun verotuksen jälkeen tapahtunut muutoksia, velallisen on esitettävä selvitys varallisuuden arvosta siltä osin kuin muutos on tapahtunut. Velallisen on esitettävä selvitys myös verottoman varallisuutensa arvosta. Varallisuuserät otetaan huomioon niiden hankintaa varten otetut velat varallisuuserän arvosta vähentäen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading>Vakuusvelka</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Korkohyvitystä ei makseta velasta, jonka vakuudeksi velallisruokakunnan omana asuntona käyttämä asunto on annettu 15 päivänä heinäkuuta 1993 tai sen jälkeen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading>Hyväksymisjärjestys</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Hyväksyttäessä lainoja korkotuen piiriin etusijalla ovat hakijat, joilla 4 §:ssä tarkoitetun jäännöstulon ja 7 §:ssä tarkoitettujen velallisen maksettavien asuntolainakorkojen suhde on pienin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Korkotuen piiriin hyväksyminen voidaan suorittaa lainan myöntäjittäin keskitetysti tai hajautetusti lainan myöntäjän eri toimipaikoissa. Jos hyväksyminen suoritetaan hajautetusti, hakijat asetetaan 1 momentissa tarkoitettuun etusijajärjestykseen toimipaikoittain.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading>Voimaantulo</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 25 päivänä elokuuta 1993.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

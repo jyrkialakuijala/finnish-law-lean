@@ -1,0 +1,125 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/341/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/341"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/341/ajantasa"/>
+                    <FRBRdate date="1990-04-05" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="341"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/341/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/341/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/341/ajantasa/1990-04-05/fin"/>
+                    <FRBRdate date="1990-04-05" name="dateIssued"/>
+                    <FRBRdate date="1990-04-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19900341"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1990/341/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1990/341/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1990/341/ajantasa/1990-04-05/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1990</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1990-06-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kum. OPMp kirjastoalan opistoasteen koulutusta vastaavista kelpoisuuksista 27.3.1986</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1986/256">256/1986</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>341/1990</docNumber>
+                <docTitle>Opetusministeriön päätös eräistä kirjastohenkilökunnan kelpoisuusehdoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Opetusministeriö on 21 päivänä maaliskuuta 1986 annetun kirjastolain (256/86) 8§:n 1 momentin nojalla päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Kirjastoalan opistoasteen tutkintoon rinnastetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vuosina 1976-1985 järjestetty ammattikasvatushallituksen hyväksymä kirjastoalan keskiasteen siirtymäkauden koulutus, jonka osasuorituksia on voitu hyväksyä vuoden 1985 jälkeenkin;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>keskikoulun tai peruskoulun oppimäärä ja opetusministeriön hyväksymä kirjasto- ja kirjallisuuskurssi sekä vähintään kolmen vuoden työskentely kirjastoalan ammatillisissa tehtävissä, mikäli työskentely on alkanut ennen vuotta 1982; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>ammattikasvatushallituksen vahvistama kirjastovirkailijan oppisopimuskoulutus.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kirjastoalan opistoasteen tutkinto katsotaan olevan myös sillä, joka muun, vähintään opistoasteen tutkinnon lisäksi on suorittanut kauppaopiston kirjastolinjan kirjastoaineiden oppimäärän.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 § </num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ulkomailla suoritetun kirjastoalan tutkinnon rinnastamisesta kirjastoalan opistoasteen tutkintoon opetusministeriö päättää tarvittaessa erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä kesäkuuta 1990 ja sillä kumotaan 27 päivänä maaliskuuta 1986 annettu opetusministeriön päätös kirjastoalan opistoasteen koulutusta vastaavista kelpoisuuksista.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

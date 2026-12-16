@@ -1,0 +1,193 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1090/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1090"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1090/ajantasa"/>
+                    <FRBRdate date="2012-12-20" name="dateIssued"/>
+                    <FRBRdate date="2012-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1090"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1090/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1090/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1090/ajantasa/2012-12-20/fin"/>
+                    <FRBRdate date="2012-12-20" name="dateIssued"/>
+                    <FRBRdate date="2012-12-20" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20121090"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2012/1090/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2012/1090/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2012/1090/ajantasa/2012-12-20/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2012-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2012</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2013-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/1558">1558/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/769">769/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1090/2012</docNumber>
+                <docTitle>Verohallinnon päätös yhteisökoron laskemisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on verotusmenettelystä 18 päivänä joulukuuta 1995 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/1558#sec_48">(1558/1995) 48 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 520/2010, määrännyt yhteisökoron laskemisesta seuraavaa:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Korkoaika</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Korkoaikoja laskettaessa katsotaan täydessä kuukaudessa olevan 30 päivää ja vuodessa 360 päivää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Verovuoden verot ja hyväksiluettavat ennakot</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Yhteisökorkoa laskettaessa verovuoden verojen yhteismäärään luetaan verotettavan tulon perusteella määräytyvä tulovero ja yhteisön yleisradiovero.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Yhteisökorkoa laskettaessa hyväksiluettavia ennakoita ovat tilikauden ennakkoverot ja yhteisöltä toimitetut ennakonpidätykset sekä ennakon täydennysmaksu siten kuin verotusmenettelystä annetun lain 35 §:ssä säädetään. Jos ennakkoja tai ennakon täydennysmaksua on maksettu tilikauden päättymisen jälkeen, ne otetaan yhteisökorkoa laskettaessa huomioon siten kuin verotusmenettelystä annetun lain 41 §:n 2 momentissa säädetään.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>
+                                Yhteisön aikaisempien vuosien käyttämättömät hyvitykset luetaan hyväksi samalla tavalla kuin yhteisöltä toimitettu ennakonpidätys, ei kuitenkaan yhtiöveron hyvityksestä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1988/1232#sec_5">(1232/1988) 5 §:n</ref>
+                                 2 momentissa säädettyä määrää suurempana. Ulkomaisen veron hyvitykset luetaan hyväksi siten kuin laissa kansainvälisen kaksinkertaisen verotuksen poistamisesta 
+                                <ref href="/akn/fi/act/statute-consolidated/1995/1552">(1552/1995)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Useita tilikausia samana vuonna</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Jos yhteisöllä päättyy samana kalenterivuonna useampia kuin yksi tilikausi, yhteisökorko lasketaan verotusmenettelystä annetun lain 41 §:n 3 momentissa tarkoitetulla tavalla kultakin tilikaudelta erikseen kuitenkin siten, ettei samalta ajalta tule määrättäväksi sekä maksettavaa yhteisökorkoa että palautettavaa yhteisökorkoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Laskenta-ajanjaksot</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Jos yhteisöllä päättyy samana kalenterivuonna useita tilikausia, yhteisökorko lasketaan erikseen ensinnä päättyvän tilikauden verojen ja hyväksiluettavien ennakoiden erotukselle toisen tilikauden veroilmoituksen viimeiseen antopäivään asti. Edellä mainittua päivää seuraavasta päivästä aina kolmannen tilikauden veroilmoituksen viimeiseen antamispäivään asti yhteisökorko lasketaan näiden kahden tilikauden verojen yhteismäärän ja hyväksiluettavien ennakoiden erotukselle. Viimeisenä päättyvän tilikauden veroilmoituksen viimeistä antopäivää seuraavasta päivästä lähtien yhteisökorko lasketaan kaikkien tilikausien muodostaman yhteisen verovuoden verojen ja hyväksiluettavien ennakoiden erotukselle verotusmenettelystä annetun lain 41 §:n 1 momentissa säädettyyn päivään saakka.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Omistussuhteiden muutoksen vaikutus tappioiden vähentämiseen</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>
+                                Jos yhteisön omistussuhteissa tapahtuu jonakin samana kalenterivuonna päättyvänä tilikautena tuloverolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/1535#sec_122">(1535/1992) 122 §:ssä</ref>
+                                 tarkoitettu muutos, joka estää aikaisempien vuosien tappioiden vähentämisen, yhteisökorko lasketaan jokaiselle laskenta-ajanjaksolle verotettavan tulon perusteella, josta tappioita ei ole vähennetty.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Omistussuhteiden muutoksen vaikutus käyttämättömiin hyvityksiin</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Jos yhteisön omistussuhteissa tapahtuu jonakin samana kalenterivuonna päättyvänä tilikautena yhtiöveron hyvityksestä annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/1988/1232#sec_5a">(1232/1988) 5 a §:n</ref>
+                                 1 momentissa tarkoitettu omistajanvaihdos, joka estää aikaisempien vuosien käyttämättömien hyvitysten vähentämisen verovuoden tuloveroista, yhteisökorko lasketaan kullekin laskenta-ajanjaksolle erotukselle, jossa käyttämättömiä hyvityksiä ei ole otettu huomioon.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Yritysmuodon muutos</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Jos yritystä verovuoden aikana tapahtuneen tuloverolain 24 §:ssä tarkoitetun yritysmuodon muutoksen johdosta verotetaan koko verovuodelta yhteisönä, yhteisökorko lasketaan sen tilikauden veroilmoituksen viimeistä antopäivää seuraavasta päivästä, jona yritysmuodon muutos yhteisöksi tuli voimaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Laskentaperusteen enimmäismäärä</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Yhteisökorkoa lasketaan kuitenkin enintään samana kalenterivuonna päättyvien tilikausien verojen yhteismäärälle.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9" finlex:entryIntoForce="true" finlex:vsId="1090/2012">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Voimaantulo</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös tulee voimaan 1 päivänä tammikuuta 2013. Tällä päätöksellä kumotaan Verohallituksen 22 lokakuuta 1996 antama päätös yhteisökoron laskemisesta 
+                                <ref href="/akn/fi/act/statute/1996/769">(769/1996)</ref>. Päätöksen määräyksiä sovelletaan ensimmäisen kerran vuodelta 2013 toimitettavassa verotuksessa. Verovuotta 2013 edeltäneisiin vuosiin sovelletaan aikaisemmin voimassa olleita säännöksiä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

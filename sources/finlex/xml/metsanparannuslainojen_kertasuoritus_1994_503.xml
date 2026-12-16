@@ -1,0 +1,130 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/503/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/503"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/503/ajantasa"/>
+                    <FRBRdate date="1994-06-15" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="503"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/503/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/503/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/503/ajantasa/1994-06-15/fin"/>
+                    <FRBRdate date="1994-06-15" name="dateIssued"/>
+                    <FRBRdate date="1994-06-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19940503"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1994/503/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1994/503/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1994/503/ajantasa/1994-06-15/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1994</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-08-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/140">140/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>503/1994</docNumber>
+                <docTitle>Valtioneuvoston päätös metsänparannuslainojen kertasuoritusten alennusperusteista ja kannosta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on 13 päivänä helmikuuta 1987 annetun metsänparannuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1987/140#sec_17">(140/87) 17 §:n</ref>
+                     4 momentin, sellaisena kuin se on 11 päivänä joulukuuta 1992 annetussa laissa 
+                    <ref href="/akn/fi/act/statute/1992/1278">(1278/92)</ref>, nojalla maa- ja metsätalousministeriön esittelystä päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Jos metsänparannuslainan maksuvelvollinen säännönmukaisen vuotuismaksun lisäksi suorittaa ennen seuraavan vuotuismaksun maksuunpanoa koko jäljelle jääneen lainapääoman takaisin valtiolle, voidaan nopeutettuna takaisinmaksettavan lainapääoman määrä alentaa siten, että se kertamaksuna suoritettaessa vastaa jäljellä olevien säännönmukaisten vuotuismaksujen seitsemän prosentin mukaan laskettua nykyarvoa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Metsänparannuslainojen perintää hoitavan viranomaisen tulee pyydettäessä toimittaa maksuvelvolliselle erillinen maksulippu vapaaehtoista kertamaksua varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Metsänparannuslainan kertamaksun tapahduttua merkitään metsänparannuslaina kokonaisuudessaan takaisinmaksetuksi. Kertamaksun jälkeen jäljelle jäävä osa lainapääomasta merkitään tileistä poistoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>
+                                Kertamaksun maksuunpanossa, kannossa ja tilittämisessä noudatetaan muutoin soveltuvin osin mitä valtion rahasaamisten maksuunpanosta, kannosta ja tilittämisestä annetussa asetuksessa 
+                                <ref href="/akn/fi/act/statute-consolidated/1967/559">(559/67)</ref>
+                                 tai muualla säädetään tai määrätään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5" finlex:entryIntoForce="true" finlex:vsId="503/1994">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä elokuuta 1994.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>Liitteet 1–8 puuttuu, ks. Säädöskokoelma 503/1994.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,383 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1942/747/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1942/747"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1942/747/ajantasa"/>
+                    <FRBRdate date="1942-09-11" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="747"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1942/747/fin@20171019/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1942/747/fin@20171019"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1942/747/ajantasa/2017-12-19/fin"/>
+                    <FRBRdate date="1942-09-11" name="dateIssued"/>
+                    <FRBRdate date="2017-12-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20171019"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1942/747/fin@20171019/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1942/747/fin@20171019.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1942/747/ajantasa/2017-12-19/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Suomen Leijonan ritarikunta" value="/akn/ontology/concept/statute-keyword.5709"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ritarikunta" value="/akn/ontology/concept/statute-keyword.5710"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1942</finlex:documentYear>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1943/983">983/1943</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1957/269">269/1957</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2017/1019">1019/2017</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2018-01-01">1.1.2018</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/134">134/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-05-01">1.5.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 14 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2016/334">334/2016</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2016-05-16">16.5.2016</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 18 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1967/484">484/1967</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>747/1942</docNumber>
+                <docTitle>Asetus Suomen Leijonan ritarikunnan perustamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Pääministerin esittelystä perustetaan Suomen Leijonan ritarikunta ja vahvistetaan sille seuraava ohjesääntö:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suomen Leijonan ritarikunnan kunniamerkkejä annetaan tunnustukseksi huomattavista sekä siviili- että sotilaallisista ansioista. Niitä voidaan antaa myös ulkomaalaisille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Ritarikunnan suurmestarina on tasavallan presidentti, joka yksin on oikeutettu antamaan sen kunniamerkkejä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v19430983" finlex:originalVersion="@19430983" finlex:originalVersionLabel="10.12.1943/983">
+                    <num>3 §</num>
+                    <subsection eId="sec_3v19430983__subsec_1v19430983">
+                        <intro eId="sec_3v19430983__subsec_1v19430983__introv19430983">
+                            <p>Suomen Leijonan ritarikunnassa on seuraavat luokat:</p>
+                        </intro>
+                        <paragraph eId="sec_3v19430983__subsec_1v19430983__para_1v19430983">
+                            <content>
+                                <p>Suurristin komentajat,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v19430983__subsec_1v19430983__para_2v19430983">
+                            <content>
+                                <p>1 luokan komentajat,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v19430983__subsec_1v19430983__para_3v19430983">
+                            <content>
+                                <p>Komentajat,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v19430983__subsec_1v19430983__para_4v19430983">
+                            <content>
+                                <p>1 luokan ritarit ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v19430983__subsec_1v19430983__para_5v19430983">
+                            <content>
+                                <p>Ritarit.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_3v19430983__subsec_2v19430983">
+                        <content>
+                            <p>Lisäksi on perustettu Suomen Leijonan ritarikunnan  Pro Finlandia-mitali, joka voidaan antaa vain taiteilijoille ja kirjailijoille, sekä Suomen Leijonan ritarikunnan ansioristi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4v19430983" finlex:originalVersion="@19430983" finlex:originalVersionLabel="10.12.1943/983">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v19430983__subsec_1v19430983">
+                        <content>
+                            <p>Tunnustukseksi sodanaikaisista sotilaallisista ansioista voidaan ritarikunnan kunniamerkki, Pro Finlandia-mitalia lukuunottamatta, antaa miekkoineen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4v19430983__subsec_2v19670484" finlex:originalVersion="@19670484" finlex:originalVersionLabel="17.11.1967/484">
+                        <content>
+                            <p>I luokan ritarin ja ritarin kunniamerkki voidaan antaa nauhaan kiinnitettävine solkineen, jonka laadun ja muodon suurmestari määrää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Suurristin komentajan kunniamerkkinä on ritarikuntaristi ja rintatähti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v19570269" finlex:originalVersion="@19570269" finlex:originalVersionLabel="17.7.1957/269">
+                        <content>
+                            <p>Ritarikuntaristi on kultakehykseen valettu valkoinen emaljiristi, jonka sekä korkeus että leveys on 54 mm. Keskustassa on kultainen leijona kultakehykseen valetulla punaemaljisella kohopyöriöllä. Ristiä kannetaan 110 mm levyisessä, oikean olan yli vasemmalle kupeelle kulkevassa tummanpunaisessa ritarikuntanauhassa, joka kuitenkin naisille on 56 mm levyinen. Hengelliseen säätyyn kuuluvat komentajat kantavat ristiä 110 mm levyisessä, kummankin olan yli kulkevassa ritarikuntanauhassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_3">
+                        <content>
+                            <p>Rintatähti, jota kannetaan rinnan vasemmalla puolella, on hopeinen viisikärkinen ritarikuntatähti, jossa etäisyys keskipisteestä kärkiin on 44 mm. Keskustassa on kultainen leijona kultakehykseen valetulla punaemaljisella kohopyöriöllä. Tähden kärkien välisissä kulmissa on kolme kultaista sädettä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>1 luokan komentajan kunniamerkkinä on niinikään ritarikuntaristi ja rintatähti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Ritarikuntaristiä, joka muuten on samanlainen kuin suurristin komentajan paitsi että sen korkeus ja leveys on 49 mm, kannetaan 52 mm levyisessä kauluksen ympäri kulkevassa ritarikuntanauhassa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Rintatähteä, joka muuten on samanlainen kuin suurristini komentajan paitsi että etäisyys keskipisteestä kärkiin on 41 mm ja että kärkien väliset kulmat, joissa ei ole kultaisia säteitä, ovat syvemmät kuin suurristissä, kannetaan niinikään rinnan vasemmalla puolella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Komentajan kunniamerkkinä on samanlainen ritarikuntaristi kuin 1 luokan komentajalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>1 luokan ritarin kunniamerkkinä on rinnan vasemmalla puolella 32 mm levyisessä ritarikuntanauhassa kannettava ritarikuntaristi, joka on samanlainen kuin korkeampiin luokkiin kuuluvilla, mutta jonka korkeus ja leveys on 40 mm. Nauhaan kiinnitetään samanvärinen pyöreä ruusuke, jonka halkaisija on 27 mm.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Ritarin kunniamerkkinä on samanlainen ritarikuntaristi, joka on yhtä suuri kuin 1 luokan ritarin, mutta valettu hopeaan ja jonka nauhaan ei kiinnitetä ruusuketta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9av19430983" finlex:originalVersion="@19430983" finlex:originalVersionLabel="10.12.1943/983">
+                    <num>9 a §</num>
+                    <subsection eId="sec_9av19430983__subsec_1v19430983">
+                        <content>
+                            <p>Suomen Leijonan ritarikunnan Pro Finlandia-mitali on kullattu hopeamitali, jonka halkaisija on 30 mm; sen etupuoli vastaa ritarikuntaristin keskusosaa ja sen kääntöpuolella on sanat "Pro Finlandia" ja laakeriseppelkoriste, joitten muodostaman kehyksen sisään kaiverretaan mitalin saajan nimi. Mitalia kannetaan samoin kuin ritarimerkkiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Suomen Leijonan ritarikunnan ansioristi on ritarimerkin suuruinen ja sen tavoin kannettava hopearisti. Keskustassa on ritarikuntaristiin kuuluva emaljinen kohopyöriö kultaisine leijonineen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11v19670484" finlex:originalVersion="@19670484" finlex:originalVersionLabel="17.11.1967/484">
+                    <num>11 §</num>
+                    <subsection eId="sec_11v19670484__subsec_1v19670484">
+                        <content>
+                            <p>Korkeamman luokan kunniamerkin saanut ei käytä alempaa, jollei tätä ole annettu miekkoineen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11v19670484__subsec_2v19670484">
+                        <content>
+                            <p>1 momentin määräys ei koske Pro Finlandia-mitalia, solkineen annettua ritarimerkkiä eikä ansioristiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12v19430983" finlex:originalVersion="@19430983" finlex:originalVersionLabel="10.12.1943/983">
+                    <num>12 §</num>
+                    <subsection eId="sec_12v19430983__subsec_1v19430983">
+                        <content>
+                            <p>Suomen Leijonan ritarikunnan kunniamerkkiä kannetaan Suomen Valkoisen Ruusun ritarikunnan vastaavan luokan kunniamerkin jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12v19430983__subsec_2v19430983">
+                        <content>
+                            <p>Pro Finlandia-mitalin kantamisesta määrätään erikseen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Ritarikunnan asioita hoitaa Suomen Valkoisen Ruusun ritarikunnan hallitus, jota tästä lähtien sanotaan Suomen Valkoisen Ruusun ja Suomen Leijonan ritarikunnan hallitukseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14v20171019" finlex:originalVersion="@20171019" finlex:originalVersionLabel="19.12.2017/1019">
+                    <num>14 §</num>
+                    <subsection eId="sec_14v20171019__subsec_1v20171019">
+                        <content>
+                            <p>Kunniamerkin saaneelle annetaan siihen kuuluva kunniakirja, josta kaikkien kotimaisten komentajain, ritarien ja ansioristin saajien on suoritettava ritarikunnan hallituksen vahvistama lunastus, mikäli kunniamerkkiä ei ole annettu miekkoineen. Lunastusta ei peritä mitalin saajilta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14v20171019__subsec_2v20171019">
+                        <content>
+                            <p>Ulkomaalaiselle annetaan kunniamerkki kunniakirjoineen lunastuksetta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14v20171019__subsec_3v20171019">
+                        <content>
+                            <p>Ritarikunnan hallitus vahvistaa muut perusteet, joilla lunastuksesta suorittamisesta vapautetaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Ritarikunnan  hallitukseen kuuluu suurmestarin lisäksi ritarikunnan kansleri ja varakansleri sekä ainakin neljä jäsentä, jotka kaikki suurmestari nimittää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Milloin suurmestari ei itse halua sitä tehdä, toimii ritarikunnan hallituksen kokouksessa puheenjohtajana kansleri tai hänen estyneenä ollessaan varakansleri.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Ritarikunnan hallitus kokoontuu suurmestarin tai kanslerin kutsusta ja vahvistaa toimintaansa varten tarpeelliset määräykset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18v20160334" finlex:originalVersion="@20160334" finlex:originalVersionLabel="29.4.2016/334">
+                    <num>18 §</num>
+                    <subsection eId="sec_18v20160334__subsec_1v20160334">
+                        <content>
+                            <p>Ritarikunnalla on rahastonhoitaja ja kaksi sihteeriä, jotka kaikki suurmestari nimittää. Lisäksi ritarikunnalla on hallituksen päättämä määrä kansliahenkilöstöä. Ritarikunnan hallitus vahvistaa heidän toimintaansa varten tarpeelliset tarkemmat ohjeet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Suurmestari voi julistaa annetun kunniamerkin menetetyksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20">
+                    <num>20 §</num>
+                    <subsection eId="sec_20__subsec_1">
+                        <content>
+                            <p>Ritarikunnan sinetissä on kuvattuna sen arvomerkit.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <subsection eId="sec_21__subsec_1">
+                        <content>
+                            <p>Ritarikunnan juhlapäivä on joulukuun 6 päivä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19430983" name="entryIntoForce">
+                    <heading>10.12.1943/983:</heading>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19570269" name="entryIntoForce">
+                    <heading>17.7.1957/269:</heading>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_19670484" name="entryIntoForce">
+                    <heading>17.11.1967/484:</heading>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20080134" name="entryIntoForce">
+                    <heading>29.2.2008/134:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2008.</p>
+                        <p>Asetuksen voimaan tullessa palauttamatta olevaa kunniamerkkiä ei tarvitse palauttaa.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20160334" name="entryIntoForce">
+                    <heading>29.4.2016/334:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 16 päivänä toukokuuta 2016.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20171019" name="entryIntoForce">
+                    <heading>19.12.2017/1019:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2018.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

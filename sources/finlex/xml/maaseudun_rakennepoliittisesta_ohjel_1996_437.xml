@@ -1,0 +1,704 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/437/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/437"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/437/ajantasa"/>
+                    <FRBRdate date="1996-06-19" name="dateIssued"/>
+                    <FRBRdate date="1996-06-26" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="437"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/437/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/437/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/437/ajantasa/1996-06-19/fin"/>
+                    <FRBRdate date="1996-06-19" name="dateIssued"/>
+                    <FRBRdate date="1996-06-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19960437"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1996/437/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1996/437/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1996/437/ajantasa/1996-06-19/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1996-06-26" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1996</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1996-06-26"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/1303">1303/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>437/1996</docNumber>
+                <docTitle>Valtioneuvoston päätös maaseudun rakennepoliittisesta ohjelmaperusteisesta tuesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut. Ks. Maaseutuelinkeinojen rahoitusL 
+                <ref href="/akn/fi/act/statute-consolidated/1999/329">329/1999</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on maa- ja metsätalousministeriön esittelystä maa- ja metsätalouden rakennepoliittisista toimenpiteistä 22 päivänä joulukuuta 1994 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/1303">(1303/94)</ref>
+                     nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleistä</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä päätöstä sovelletaan pantaessa täytäntöön ohjelmaa, joka koskee rakennerahastojen päämääristä ja tehokkuudesta ja niiden toiminnan yhteensovittamisesta keskenään ja Euroopan investointipankin toiminnan sekä muiden rahoitusvälineiden kanssa annetun neuvoston asetuksen (ETY) N:o 2052/88, sellaisena kuin se on muutettuna neuvoston asetuksella (ETY) N:o 2081/93, 1 artiklan 5 b kohdassa säädetyn tavoitteen (tavoite 5 b) toteuttamista. Lisäksi tätä päätöstä sovelletaan pantaessa täytäntöön ohjelmaa, joka koskee Suomen liittymisestä Euroopan unioniin tehtyyn sopimukseen sisältyvään liittymisasiakirjaan, jäljempänä liittymissopimus, liittyvän pöytäkirjan N:o 6 1 artiklassa sovitun tavoitteen (tavoite 6) toteuttamista. Tätä päätöstä ei kuitenkaan sovelleta tavoitetta 6 koskevaan ohjelmaan siltä osin, kun siihen sisältyy toimenpiteitä, jotka liittyvät neuvoston asetuksen (ETY) N:o 2081/93 1 artiklan 5 a kohdassa tarkoitetun tavoitteen toteuttamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Tätä päätöstä sovelletaan 1 momentissa tarkoitettuihin ohjelmiin sikäli, kuin niiden täytäntöönpano kuuluu maa- ja metsätalousministeriön hallinnonalalle, ja rahoitukseen osallistuu Euroopan maatalouden ohjaus- ja tukirahasto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Tuen myöntövaltuus</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämän päätöksen nojalla voidaan myöntää tukea vain valtion vuotuisessa talousarviossa tai maatilatalouden kehittämisrahaston vuotuisessa käyttösuunnitelmassa osoitettujen määrärahojen tai myöntövaltuuden rajoissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Ohjelmat</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ohjelmalla tarkoitetaan tässä päätöksessä Euroopan yhteisöjen komission, jäljempänä komissio, 1 §:n 1 momentin mukaisten tavoitteiden toteuttamiseksi hyväksymää Suomea koskevaa yhtenäistä ohjelma-asiakirjaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Kehittämishanke</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Kehittämishankkeella tarkoitetaan määräaikaista, ohjelman mukaista kehittämistoimintaa, josta on laadittu suunnitelma, ja johon osallistuu yksi tai useampi tämän päätöksen mukaisista tuen saajista. Kehittämishankkeeseen ja siitä laadittuun suunnitelmaan voi sisältyä myös investointeja sekä yrityskohtaista kehittämistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Ohjelman toteuttaminen tukea myönnettäessä</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Tuen myöntämisen tulee tapahtua ohjelmassa sovituin ja seurantakomitean tarkentamien menettelytapojen mukaisesti. Tukea myönnettäessä on otettava huomioon myös ohjelman seurantakomitean hyväksymät muutokset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Tukea myönnettäessä on 1 momentissa tarkoitettujen ohjelmien lisäksi otettava huomioon myös maakunnallisessa yhteistyöryhmässä ja yritystukityöryhmässä sovitut periaatteet sen mukaan, kuin ohjelmassa on edellytetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Tuen ehdot</crossHeading>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Tuen saajat</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tuen saajan tulee olla luonnollinen henkilö, useampi luonnollinen henkilö yhdessä tai yksityis- tai julkisoikeudellinen yhteisö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tukikelpoiset yksityis- ja julkisoikeudelliset yhteisöt</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Tukea voidaan myöntää kehittämishankkeen toteuttamiseen 6 §:ssä sanotulle yksityis- tai julkisoikeudelliselle yhteisölle, jos</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuettava toiminta liittyy olennaisesti tuen saajan tehtäviin tai toiminta-ajatukseen, sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yhteisöllä katsotaan olevan riittävät edellytykset tuettavan kehittämishankkeen toteuttamiseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Tukikelpoiset yrittäjät ja yritykset</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <intro eId="sec_8__subsec_1__intro">
+                            <p>Yrityskohtaisiin investointeihin sekä kehittämiseen voidaan myöntää tukea sellaiselle 6 §:ssä tarkoitetulle tuen saajalle, joka on:</p>
+                        </intro>
+                        <paragraph eId="sec_8__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>maatalouden harjoittaja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>metsätalouden harjoittaja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>maataloutta harjoittava yritys;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>maatilalla tai maatilalta käsin toimiva yrittäjä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>maatilalla tai maatilalta käsin toimiva yritys, joka työllistää yrittäjän ja hänen perheenjäsentensä lisäksi muita henkilöitä, alkutuotanto mukaan luettuna, enintään kolmea vuosityöpaikkaa vastaavasti; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_8__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>muu yrittäjä tai yritys, joka 1–5 kohdissa tarkoitettujen yrittäjien tai yritysten kanssa muodostaa osan palvelujen tai tuotteiden jalostus-, jakelu- tai myyntiketjua, ja joka työllistää enintään viittä vuosityöpaikkaa vastaavasti. Ketjun enemmistön tulee muodostua 1–5 kohdissa tarkoitetuista yrittäjistä tai yrityksistä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Tuen myöntämisen edellytyksenä on, että yrittäjällä tai yrityksellä katsotaan olevan riittävät edellytykset tuettavan kehittämishankkeen toteuttamiseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>
+                                Maataloudella tarkoitetaan 1 momentin 1 ja 3 kohdassa maatiloille myönnettävästä investointituesta 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/53">(53/96)</ref>
+                                 annetun valtioneuvoston päätöksen 3 §:n 2 momentissa sanottua tuotantoa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Tuettavat toimenpiteet</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Tuettavan kehittämishankkeen tulee kohdistua ohjelmassa tarkoitetulle alueelle.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>Tavoitetta 6 koskevaan ohjelmaan sisältyvien investointien tulee täyttää vähintään yksi neuvoston asetuksen (ETY) N:o 4256/88 5 artiklassa, sellaisena kuin mainittu asetus on muutettuna neuvoston asetuksella (ETY) N:o 2085/93, säädetyistä ehdoista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Tukea ei saa myöntää sellaisiin kehittämishankkeisiin, jotka ovat ristiriidassa 1 §:n 1 momentissa mainitun neuvoston asetuksen 1 artiklan 5 a kohdassa tarkoitetun tavoitteen toteuttamiseksi Suomessa täytäntöönpantavien rakennepolitiikkalakiin sisältyvien toimenpiteiden päämäärien kanssa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_4">
+                        <content>
+                            <p>Tukea ei saa myöntää yhteisön eikä yrityksen toimintatukena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_5">
+                        <content>
+                            <p>
+                                Tukea ei myöskään saa myöntää käyttöomaisuushankinnoille tai käyttöomaisuuden muutostöihin, jotka kuuluvat maaseutuelinkeinolain 
+                                <ref href="/akn/fi/act/statute-consolidated/1990/1295#sec_4">(1295/90) 4 §:n</ref>
+                                 2 kohdan maatilatalouteen kuuluvaan varsinaiseen maatalouteen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Tuen myöntämistä koskevat edellytykset</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Tuen myöntämisen edellytyksenä on, että tuen saaja osallistuu muiden tämän päätöksen 7 tai 8 §:ssä mainittujen tuen saajien kanssa 4 §:n mukaiseen kehittämishankkeeseen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Kehittämishankkeella tulee olla vastuullinen toteuttaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Yksittäisen yrittäjän tai yrityksen tukemisen edellytyksenä on lisäksi, että samaan kehittämishankkeeseen osallistuu useampi kuin yksi yrittäjä tai yritys.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Kehittämishankkeen toteuttamisen on kokonaisuutena edistettävä yritystoimintaa alueella tai parannettava kehittämishankkeeseen osallistuvien yrittäjien ja yritysten toimintaedellytyksiä, vaikka yksittäinen tuensaaja toimisikin voittoa tuottamatta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_5">
+                        <content>
+                            <p>Yritystoiminnan investointeihin liittyvän tuen maksamisen edellytyksenä on lisäksi, että investointi on toteutettu myös muiden viranomaisten kuin tuen myöntäjän asettamien rajoitusten ja lupaehtojen mukaisesti ja niiden täyttämisestä on annettu selvitys.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Vakuusvelvollisuus</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Tuen saajan ollessa muu kuin julkisoikeudellinen yhteisö, tulee sen antaa riittävä vakuus siltä varalta, että tuen saajalta takaisin perittävä tuki voidaan palauttaa Euroopan yhteisöille hankkeen toteuttamatta jäämisen, virheellisen toteuttamisen tai 28 §:ssä mainitun muun syyn vuoksi. Vakuuden haltijana tulee olla tuen myöntänyt viranomainen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Kirjanpitovelvollisuus</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>
+                                Tuki myönnetään ehdolla, että tuen saaja pitää tämän päätöksen mukaisesta tuettavasta toiminnastaan erillistä kirjanpitoa. Erillistä kirjanpitovelvollisuutta ei kuitenkaan ole, jos tuettava toiminta liittyy yrityksen tai yhteisön toimintaan ja sen toteuttaminen ja rahoituksen tilinpito on mahdollista esittää yhtiön tai yhteisön kirjanpidossa omalla tilillään siten, että sen valvominen on vaikeudetta mahdollista. Tuen saajan on säilytettävä kaikki tuettavan toiminnan toteuttamiseen liittyvät kuitit niin, että niiden valvominen on vaikeuksitta mahdollista. Kirjanpito ja siihen liittyvä aineisto on säilytettävä siten, kuin kirjanpitolain 25 §:ssä 
+                                <ref href="/akn/fi/act/statute/1978/644">(644/78)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Kehittämishankkeen tuettavat toimenpiteet</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tukea voidaan myöntää kehittämishankkeen suunnittelu- ja selvitystyöhön sekä asiantuntija-apuun, koulutukseen, investointeihin ja muuhun sen toteuttamiseen liittyvään työhön.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Kehittämishankkeen hyväksyttävät kustannukset</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <intro eId="sec_14__subsec_1__intro">
+                            <p>Myönnettäessä tukea kehittämishankkeeseen voidaan korvattaviksi kustannuksiksi hyväksyä seuraavat kustannukset:</p>
+                        </intro>
+                        <paragraph eId="sec_14__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>selvitys- ja suunnittelutyötä varten palkatun työntekijän tai asiantuntijan kohtuulliset palkka- tai palkkiokustannukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>sellaiset ylimääräiset toimintamenot, jotka ovat aiheutuneet yhteisön käyttö- tai vaihto-omaisuuden käyttämisestä selvitys- ja suunnittelutyön tekemiseen tai kehittämishankkeen toteuttamiseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>koulutuksen järjestämisestä aiheutuneet materiaalikustannukset sekä tilavuokrat;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>koulutuksen järjestäjän kohtuulliset palkka- tai palkkiokustannukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>asiantuntijan kohtuulliset palkka- tai palkkiokustannukset; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_14__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>kehittämishankkeen toteuttamista varten palkatun henkilöstön kohtuulliset palkka- tai palkkiokustannukset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Tuen enimmäismäärä</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Tuen enimmäismäärinä edellä 14 §:ssä sanotuista hyväksyttävistä kustannuksista selvitys- ja suunnittelutyön, koulutuksen sekä asiantuntija-avun osalta noudatetaan niitä enimmäismääriä, jotka on sovittu 3 §:ssä tarkoitetussa ohjelmassa. Arvioitaessa selvitys- ja suunnittelutyön tuen enimmäismäärää on lisäksi noudatettava niitä ohjeita, joita Euroopan yhteisöjen komissio on valtion tuesta tutkimus- ja kehittämistyöhön antanut.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_15__subsec_2">
+                        <content>
+                            <p>Teknisenä apuna voidaan tukea myöntää enintään 100 prosenttia hyväksyttävistä kustannuksista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Kehittämishankkeeseen sisältyvien investointien hyväksyttävät kustannukset</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <intro eId="sec_16__subsec_1__intro">
+                            <p>Kehittämishankkeeseen liittyvät ja sen toteuttamiseksi tarpeelliset käyttöomaisuushankinnat ja niiden muutos- ja parannustyöt, jotka eivät liity yritystoimintaan voidaan hyväksyä seuraavasti:</p>
+                        </intro>
+                        <paragraph eId="sec_16__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>rakennusten rakentaminen, laajentaminen ja perusparannukset; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_16__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>pienimuotoinen laitteiden ja koneiden hankinta sekä niiden korjaustyöt.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Tukea ei myönnetä maanhankintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_3">
+                        <content>
+                            <p>Tukea kiinteistön tai sen osan hankintaan voidaan kuitenkin myöntää, mikäli hankitulla alueella oleva rakennus muodostaa valtaosan kiinteistön arvosta ja on tarpeen tämän päätöksen mukaisen kehittämishankkeen toteuttamiseksi ja tuen saaja esittää siihen erityisen päteviä perusteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Kehittämishankkeen investointituen enimmäismäärä</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Edellä 16 §:ssä tarkoitettuihin investointeihin voidaan tukea myöntää enintään 35 prosenttia 16 §:ssä sanotuista hyväksyttävistä kustannuksista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Yritystoiminnan investointien hyväksyttävät kustannukset</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <intro eId="sec_18__subsec_1__intro">
+                            <p>Tukea voidaan myöntää myös tämän päätöksen 8 §:ssä tarkoitetun yrittäjän tai yrityksen yritystoiminnassa tarpeellisiin käyttöomaisuushankintoihin ja käyttöomaisuuden muutos- ja parannustöihin, joista korvattaviksi kustannuksiksi hyväksytään seuraavat kustannukset:</p>
+                        </intro>
+                        <paragraph eId="sec_18__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>tuotanto- ja myyntirakennusten rakentaminen, laajentaminen ja perusparannukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>varastorakennusten laajentaminen, rakentaminen ja perusparannukset; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_18__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>tuotannossa ja valmistuksessa käytettävien koneiden hankinta sekä merkittävät korjaustyöt.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_2">
+                        <content>
+                            <p>Tukea ei myönnetä maanhankintaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_18__subsec_3">
+                        <content>
+                            <p>Tukea kiinteistön tai sen osan hankintaan voidaan kuitenkin myöntää, mikäli hankitulla alueella oleva rakennus muodostaa valtaosan kiinteistön arvosta ja on tarpeen tämän päätöksen mukaisessa yritystoiminnassa ja tuen saaja esittää siihen erityisen päteviä perusteita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Yritystoiminnan investointituen enimmäismäärä</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>
+                                Myönnettäessä tukea käyttöomaisuushankintoihin ja käyttöomaisuuden muutostöihin on noudatettava, mitä investointituen enimmäismäärästä yritystuesta annetun lain 
+                                <ref href="/akn/fi/act/statute/1993/1136">(1136/93) 8 §:ssä</ref>
+                                 säädetään ja mitä yritystuesta annetussa valtioneuvoston päätöksessä 
+                                <ref href="/akn/fi/act/statute-consolidated/1993/1689">(1689/93)</ref>
+                                 muutettuna yritystuesta annetulla valtioneuvoston päätöksessä 
+                                <ref href="/akn/fi/act/statute/1995/32">(32/95)</ref>
+                                 säädetään. Lisäksi on noudatettava, mitä kauppa- ja teollisuusministeriö on antamassaan päätöksessä (25/401/95) pienyritystuen osalta määrännyt.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <content>
+                            <p>
+                                Mikäli hankkeen tuki kohdistuu 8 §:n 1 momentin 1–5 kohtien mukaiselle maatilayritykselle tai -yrittäjälle, investointituen enimmäismääränä pidetään kuitenkin yritystuesta annetun valtioneuvoston päätöksen 
+                                <ref href="/akn/fi/act/statute/1995/32">(32/95) 5 §:n</ref>
+                                 I tukialueen enimmäistukimäärää.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20">
+                    <num>20 §</num>
+                    <heading eId="sec_20__heading">Yritystoiminnan kehittäminen</heading>
+                    <subsection eId="sec_20__subsec_1">
+                        <content>
+                            <p>Kehittämishankkeeseen liittyvään yksittäisen yrityksen kehittämiseen voidaan myöntää tukea sellaista suunnittelu- ja selvitystyötä, koulutusta sekä asiantuntija-apua varten, jonka avulla kehitetään yrityksen johtamista tai yrityksen tuotteita, tuotantomenetelmiä sekä markkinointia, taikka selvitetään aloittavan tai suunnitteilla olevan yrityksen toimintaedellytyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <heading eId="sec_21__heading">Yritystoiminnan kehittämiseen hyväksyttävät kustannukset</heading>
+                    <subsection eId="sec_21__subsec_1">
+                        <intro eId="sec_21__subsec_1__intro">
+                            <p>Myönnettäessä tukea yritystoiminnan kehittämiseen voidaan korvattaviksi kustannuksiksi hyväksyä selvitys- ja suunnittelutyön osalta seuraavat kustannukset:</p>
+                        </intro>
+                        <paragraph eId="sec_21__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>sellaiset ylimääräiset toimintamenot, jotka ovat aiheutuneet yrityksen käyttö- ja vaihto-omaisuuden käyttämisestä selvitys- ja suunnittelutyön tekemisessä; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_21__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>suunnittelu- ja selvitystyötä varten palkatun työntekijän tai asiantuntijan kohtuulliset palkka- tai palkkiokustannukset.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_2">
+                        <content>
+                            <p>Koulutuksessa korvattaviksi kustannuksiksi hyväksytään yrityksen henkilökunnan tai yrittäjän koulutukseen osallistumisesta aiheutuneet kohtuulliset kustannukset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_21__subsec_3">
+                        <content>
+                            <p>Asiantuntija-avun käyttämisessä korvattaviksi kustannuksiksi hyväksytään asiantuntijan kohtuulliset palkka- tai palkkiokustannukset.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_22">
+                    <num>22 §</num>
+                    <heading eId="sec_22__heading">Yritystoiminnan kehittämisen tuen enimmäismäärä</heading>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Tuen enimmäismäärinä hyväksyttävistä kustannuksista noudatetaan suunnittelu- ja selvitystyön, koulutuksen sekä asiantuntija-avun osalta niitä enimmäismääriä, jotka 3 §:ssä sanotuissa ohjelmissa on sovittu. Lisäksi on noudatettava niitä ohjeita, joita Euroopan yhteisöjen komissio on valtion tuesta tutkimus- ja kehittämistyöhön antanut.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_22__subsec_2">
+                        <content>
+                            <p>Mikäli tuki kohdistuu 8 §:n 1 momentin 6 kohdan mukaiselle tuen saajalle, tätä päätöstä sovellettaessa kehittämistuen enimmäismääränä pidetään kuitenkin kauppa- ja teollisuusministeriön päätöksen (25/401/95) mukaisia kehittämistuen enimmäismääriä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_23">
+                    <num>23 §</num>
+                    <heading eId="sec_23__heading">Vähämerkityksinen tuki</heading>
+                    <subsection eId="sec_23__subsec_1">
+                        <content>
+                            <p>Myönnettäessä tukea tämän päätöksen 8 §:n 6 kohdassa sanotuille yrityksille, joiden toiminta ei kohdistu EY:n perustamissopimuksen liitteessä II sanottuihin tuotteisiin, tulee tuen enimmäismääränä noudattaa komission tiedonantoa vähämerkityksisestä tuesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Tuen hakeminen, myöntäminen ja maksaminen</crossHeading>
+                <section eId="sec_24">
+                    <num>24 §</num>
+                    <heading eId="sec_24__heading">Hakeminen</heading>
+                    <subsection eId="sec_24__subsec_1">
+                        <content>
+                            <p>Tukea on haettava maa- ja metsätalousministeriön vahvistamalla lomakkeella ja siihen on liitettävä maa- ja metsätalousministeriön määräämät selvitykset. Hakemus on jätettävä sille maaseutuelinkeinopiirille, jonka alueella kehittämishanke on tarkoitus pääosin toteuttaa. Maaseutuelinkeinopiiri voi tarvittaessa pyytää asiassa lisäselvityksiä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_24__subsec_2">
+                        <content>
+                            <p>Tukea on haettava ennen kehittämishankkeen aloittamista. Erityisistä syistä tukea voidaan myöntää myös sellaiseen kehittämishankkeeseen, joka on aloitettu ennen hakemuksen jättämistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_25">
+                    <num>25 §</num>
+                    <heading eId="sec_25__heading">Tuen myöntäminen</heading>
+                    <subsection eId="sec_25__subsec_1">
+                        <content>
+                            <p>Maaseutuelinkeinopiiri myöntää tuen avustuksina.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_25__subsec_2">
+                        <content>
+                            <p>Tuen myöntämistä koskevassa päätöksessä on mainittava ainakin hyväksyttävät kustannukset, tuen kokonaismäärä, tuen myöntämisen ehdot, maksatuksen ajoittuminen, maksatusmenettely sekä tuen takaisinperintää koskevat ehdot. Hylkäävä päätös on perusteltava.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_26">
+                    <num>26 §</num>
+                    <heading eId="sec_26__heading">Tuen maksatus</heading>
+                    <subsection eId="sec_26__subsec_1">
+                        <content>
+                            <p>Kehittämishankkeeseen myönnetty tuki maksetaan osoitettujen kustannusten mukaan vuosittain enintään kolmessa erässä mahdollinen ennakko mukaan lukien. Ennakkona voidaan maksaa enintään 50 prosenttia avustuksesta. Toinen erä voidaan maksaa vasta, kun ensimmäistä erää vastaava osuus hankkeesta on toteutettu, ja selonteko varojen käytöstä on toimitettu maaseutuelinkeinopiirille. Viimeinen erä maksetaan tuen saajan toimitettua toiminnastaan ja varojen käytöstä selvityksen tukipäätöksen ehtojen mukaisesti.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_2">
+                        <content>
+                            <p>Tuki, joka on myönnetty 16 ja 18 §:n mukaiseen investointiin maksetaan hyväksyttävien tositteiden perusteella enintään kahdessa erässä sen jälkeen, kun investointi on toteutettu ja selvitys varojen käytöstä tukipäätöksen ehtojen mukaisesti on toimitettu maaseutuelinkeinopiirille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_3">
+                        <content>
+                            <p>Rakennusinvestointiin myönnetty tuki maksetaan kuitenkin mahdollinen ennakko mukaan lukien enintään neljässä erässä. Ennakkona voidaan maksaa enintään 20 prosenttia hyväksyttävistä kustannuksista. Toisen ja kolmannen erän maksamisen edellytyksenä on, että rakennuksen valmiusaste vastaa edellisen maksun osuutta tuesta. Viimeinen erä maksetaan kuitenkin vasta rakennuksen valmistuttua kokonaan. Rakennusaikaisessa valvonnassa noudatetaan, mitä rakennepolitiikkalain 35 §:ssä säädetään. Valmiusasteesta on esitettävä todistus. Todistuksen antaa maaseutuelinkeinopiirin tukipäätöksessä edellyttämä viranomainen tai muu maaseutuelinkeinopiirin hyväksymä tarkastaja. Valmiusasteen tarkastuksen kustannuksista vastaa tuen saaja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_4">
+                        <content>
+                            <p>Tuen maksamista on pyydettävä viimeistään neljän kuukauden kuluessa kehittämishankkeen toteuttamiselle asetetun ajan päättymisestä. Tukea voidaan maksaa enintään kaksi vuotta ohjelman voimassaoloajan päättymisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_5">
+                        <content>
+                            <p>Tukea ei saa maksaa siten, että ohjelmassa kyseiseen toimintalinjaan ohjattavaksi sovittu EY:n tukiosuus ylittyy ohjelmakaudella.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Tuen valvonta ja takaisin periminen</crossHeading>
+                <section eId="sec_27">
+                    <num>27 §</num>
+                    <heading eId="sec_27__heading">Tuen käyttö ja valvonta</heading>
+                    <subsection eId="sec_27__subsec_1">
+                        <content>
+                            <p>Tuen käytön tulee perustua maaseutuelinkeinopiirin hyväksymään kehittämishankkeesta laadittuun suunnitelmaan. Tuen saajan tulee toimittaa selvitys tuen käytöstä maaseutuelinkeinopiirille vuosittain maaliskuun 31 päivään tai syyskuun 30 päivään mennessä. Ensimmäinen selvitys on toimitettava noudattaen sitä määräpäivää, joka ensiksi seuraa puolen vuoden kuluttua tuen myöntämisestä. Jos tuen saaja ei toimita vaadittuja tietoja, tuen maksatus voidaan keskeyttää kesken suunnitelman toteutusta. Tuen saajan on lisäksi toimitettava maaseutuelinkeinopiirille loppuselvitys kolmen kuukauden kuluessa kehittämishankkeen toteutumisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_28">
+                    <num>28 §</num>
+                    <heading eId="sec_28__heading">Tuen takaisin periminen</heading>
+                    <subsection eId="sec_28__subsec_1">
+                        <intro eId="sec_28__subsec_1__intro">
+                            <p>Sen lisäksi, mitä tuen takaisin perimisestä säädetään rakennepolitiikkalain 41 §:ssä, tuki voidaan määrätä kokonaan tai osaksi heti takaisin maksettavaksi valtiolle, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_28__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>kehittämishanketta ei ole toteutettu asetetussa määräajassa tai hyväksyttyä suunnitelmaa noudattaen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>tuen saaja on tuen maksamista seuraavien viiden vuoden aikana ilman pakottavaa syytä lopettanut tuen myöntämisen perusteena olevan toimintansa tai olennaisesti supistanut sitä tai ilman maaseutuelinkeinopiirin suostumusta luovuttanut tuen kohteena olevaa käyttöomaisuutta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kehittämishankkeen toteutus on olennaisesti poikennut hyväksytystä suunnitelmasta eikä poikkeamiseen ole haettu etukäteen tukea myöntäneen viranomaisen hyväksymistä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>tuen saaja kieltäytyy antamasta tuen käyttöön liittyviä tietoja tai tili- ja muita asiakirjoja EY:n määräämille tarkastajille, maa- ja metsätalousministeriön tai sen alaisen viranomaisen tarkastajille, tai avustamasta tarpeellisessa määrin heitä rakennepolitiikkalain 34–38 § mukaisten tarkastusten ja valvonnan suorittamisessa; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>tuen saaja on laiminlyönyt kirjanpidon pitämisen tai tositteiden säilyttämisen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_29">
+                    <num>29 §</num>
+                    <heading eId="sec_29__heading">Takaisin perittävälle tuelle maksettava korko</heading>
+                    <subsection eId="sec_29__subsec_1">
+                        <content>
+                            <p>
+                                Takaisin perittävälle tuen määrälle on maksettava korkoa siten, kuin valtionavustuksia koskeviksi yleismääräyksiksi annetun valtioneuvoston päätöksen 
+                                <ref href="/akn/fi/act/statute/1995/1122">(1122/95) 31 §:ssä</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_30">
+                    <num>30 §</num>
+                    <heading eId="sec_30__heading">Viivästyskorko</heading>
+                    <subsection eId="sec_30__subsec_1">
+                        <content>
+                            <p>
+                                Mikäli takaisin maksettavaksi määrättyä tukea tai sen osaa ei makseta määräajassa, takaisin maksettavaksi määrätylle pääomalle peritään 
+                                <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">korkolain 4 §:n</ref>
+                                 3 momentissa tarkoitetun korkokannan mukaista viivästyskorkoa kunkin erän erääntymisestä lukien.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_31">
+                    <num>31 §</num>
+                    <heading eId="sec_31__heading">Soveltamisohjeet</heading>
+                    <subsection eId="sec_31__subsec_1">
+                        <content>
+                            <p>Maa- ja metsätalousministeriö antaa tarvittaessa tarkemmat määräykset menettelystä tätä päätöstä täytäntöönpantaessa ja sovellettaessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_32" finlex:entryIntoForce="true" finlex:vsId="437/1996">
+                    <num>32 §</num>
+                    <heading eId="sec_32__heading">Voimaantulo- ja siirtymäsäännökset</heading>
+                    <subsection eId="sec_32__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 26 päivänä kesäkuuta 1996.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_32__subsec_2">
+                        <content>
+                            <p>Tämän päätöksen mukaista tukea saa myöntää vuonna 1996 niitä kehittämishankkeita varten, joille on myönnetty kansallista tukiosuutta koskevaa ennakkorahoitusta, edellyttäen, että tässä päätöksessä tarkoitetut tuen myöntämisen ehdot täyttyvät ja tulevat koskemaan myös ennakkorahoitusosuutta. Tukea saa vuonna 1996 myöntää myös sellaisille kehittämishankkeille, jotka on aloitettu 1 päivänä tammikuuta 1995 tai sen jälkeen ennen hakemuksen vireilletuloa. Tukea ei viimeksi mainitussa tapauksessa kuitenkaan myönnetä, jos kehittämishanke on suoritettu loppuun jo ennen hakemuksen jättämistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

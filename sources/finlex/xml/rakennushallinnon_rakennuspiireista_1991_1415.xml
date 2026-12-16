@@ -1,0 +1,195 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/1415/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/1415"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/1415/ajantasa"/>
+                    <FRBRdate date="1991-12-04" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1415"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/1415/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/1415/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/1415/ajantasa/1991-12-04/fin"/>
+                    <FRBRdate date="1991-12-04" name="dateIssued"/>
+                    <FRBRdate date="1991-12-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19911415"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1991/1415/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1991/1415/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1991/1415/ajantasa/1991-12-04/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1991</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1992-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1991/1369">1369/1991</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1986/466">466/1986</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1415/1991</docNumber>
+                <docTitle>Valtioneuvoston päätös rakennushallinnon rakennuspiireistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvosto on valtiovarainministeriön esittelystä rakennushallinnosta 21 päivänä marraskuuta 1991 annetun asetuksen 
+                    <ref href="/akn/fi/act/statute/1991/1369">(1369/91) 2 §:n</ref>
+                     nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Valtion rakennushallinnon paikallisia tehtäviä varten maa jaetaan kymmeneen rakennuspiiriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <intro eId="sec_1__subsec_2__intro">
+                            <p>Rakennuspiirien alueet ja niiden hallintopaikat ovat seuraavat:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_2__para_1">
+                            <content>
+                                <p>
+                                    <i>Helsingin rakennuspiiri</i>
+                                     käsittää Helsingin kaupungin hallintopaikkanaan Helsingin kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_2">
+                            <content>
+                                <p>
+                                    <i>Uudenmaan rakennuspiiri</i>
+                                     käsittää Uudenmaan läänin lukuunottamatta Helsingin kaupunkia hallintopaikkanaan Espoon kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_3">
+                            <content>
+                                <p>
+                                    <i>Turun rakennuspiiri</i>
+                                     käsittää Turun ja Porin läänin sekä Ahvenanmaan läänin hallintopaikkanaan Turun kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_4">
+                            <content>
+                                <p>
+                                    <i>Hämeen rakennuspiiri</i>
+                                     käsittää Hämeen läänin hallintopaikkanaan Hämeenlinnan kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_5">
+                            <content>
+                                <p>
+                                    <i>Kymen ja Mikkelin rakennuspiiri</i>
+                                     käsittää Kymen läänin ja Mikkelin läänin hallintopaikkanaan Kouvolan kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_6">
+                            <content>
+                                <p>
+                                    <i>Kuopion ja Pohjois-Karjalan rakennuspiiri</i>
+                                     käsittää Kuopion läänin ja Pohjois-Karjalan läänin hallintopaikkanaan Kuopion kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_7">
+                            <content>
+                                <p>
+                                    <i>Keski-Suomen rakennuspiiri</i>
+                                     käsittää Keski-Suomen läänin hallintopaikkanaan Jyväskylän kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_8">
+                            <content>
+                                <p>
+                                    <i>Vaasan rakennuspiiri</i>
+                                     käsittää Vaasan läänin hallintopaikkanaan Vaasan kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_9">
+                            <content>
+                                <p>
+                                    <i>Oulun rakennuspiiri</i>
+                                     käsittää Oulun läänin hallintopaikkanaan Oulun kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_2__para_10">
+                            <content>
+                                <p>
+                                    <i>Lapin rakennuspiiri</i>
+                                     käsittää Lapin läänin hallintopaikkanaan Rovaniemen kaupunki.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Helsingin rakennuspiiri on kaksikielinen. Asukkaiden enemmistö on suomenkielinen.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1415/1991">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>
+                                Tämä päätös tulee voimaan 1 päivänä tammikuuta 1992 ja sillä kumotaan rakennushallinnon rakennuspiireistä 11 päivänä kesäkuuta 1986 annettu valtioneuvoston päätös 
+                                <ref href="/akn/fi/act/statute/1986/466">(466/86)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

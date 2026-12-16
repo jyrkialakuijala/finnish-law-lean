@@ -1,0 +1,682 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/478/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/478"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/478/ajantasa"/>
+                    <FRBRdate date="1997-05-21" name="dateIssued"/>
+                    <FRBRdate date="1997-05-30" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="478"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/478/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/478/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/478/ajantasa/1997-05-21/fin"/>
+                    <FRBRdate date="1997-05-21" name="dateIssued"/>
+                    <FRBRdate date="1997-05-21" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19970478"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1997/478/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1997/478/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1997/478/ajantasa/1997-05-21/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1997-05-30" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1997</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1997-06-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 393/2003</finlex:noteEditorial>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1996/503">503/1996</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1997/396">396/1997</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>478/1997</docNumber>
+                <docTitle>Liikenneministeriön päätös telepalveluiden toimitusehtojen yleisistä perusteista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut 25.7.2003 alkaen. Ks. ViestintämarkkinaL 
+                <ref href="/akn/fi/act/statute-consolidated/2003/393">393/2003</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenneministeriö on 30 päivänä huhtikuuta 1997 annetun telemarkkinalain 
+                    <ref href="/akn/fi/act/statute-consolidated/1997/396#sec_15">(396/1997) 15 §:n</ref>
+                     2 momentin nojalla vahvistanut seuraavat telepalveluiden toimitusehtojen yleiset perusteet:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Yleiset määräykset</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä päätöstä sovelletaan telepalveluiden toimitusehtoihin. Päätöstä sovelletaan soveltuvin osin myös erityistä sopimusta tekemättä liittymästä käytettävissä olevien telepalveluiden toimitusehtoihin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Päätöksellä saatetaan voimaan eräät avoimen verkon tarjoamisen (ONP) soveltamisesta pientaajuuspuheviestitykseen annetun Euroopan parlamentin ja neuvoston direktiivin (95/62/EY) säännökset.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>
+                                Kuluttajan ja elinkeinonharjoittajan välisestä suhteesta on lisäksi voimassa, mitä kuluttajansuojalaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1978/38">(38/1978)</ref>
+                                 säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Määritelmiä</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Tässä päätöksessä tarkoitetaan</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>
+                                    <i>käyttäjällä</i>
+                                     luonnollista tai oikeushenkilöä, joka on tehnyt teleyrityksen kanssa sopimuksen liittymästä tai telepalveluiden käytöstä, ja soveltuvin osin luonnollista ja oikeushenkilöä, joka käyttää telepalveluita, mukaan lukien teleyritys, joka käyttää hankkimiaan telepalveluita harjoittaessaan teletoimintaa;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    <i>liittymällä</i>
+                                     televerkon rajapintaa, jossa käyttäjä pääsee yleiseen televerkkoon ja jossa määritellään tekniset rajapintaeritelmät ja johon voidaan liittää telepäätelaitteita suoraan tai rakennuksen tai kiinteistön sisäisen televerkon (sisäjohtoverkko) välityksellä, sekä palvelua, joka toiminnallisesti vastaa liittymää;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>
+                                    <i>telepalvelulla</i>
+                                     yleiseen teletoimintaan kuuluvaa palvelua, jonka tarjoaminen koostuu kokonaan tai osittain viestien siirrosta tai reitityksestä televerkossa mukaan lukien liittymän toimittaminen;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>
+                                    <i>liittymäsopimuksella</i>
+                                     teleyrityksen ja käyttäjän välistä sopimusta liittymän ja soveltuvin osin telepalvelun toimittamisesta ja käytöstä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>
+                                    <i>toimitusehdoilla</i>
+                                     teleyrityksen vahvistamia yleisiä telepalvelun tarjontaehtoja, jotka sisällytetään liittymäsopimukseen tai joita teleyritys noudattaa tarjotessaan telepalveluita toisen teleyrityksen toimittaman liittymän kautta;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>
+                                    <i>ministeriöllä</i>
+                                     asianomaista ministeriötä;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>
+                                    <i>telemaksulla</i>
+                                     teleyrityksen käyttäjältä telepalvelusta perimää maksua, kuten kertamaksua, puhelumaksua, perusmaksua, johtomaksua, verkkokorvausta tai kiinteän johdon vuokraa; sekä
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>
+                                    <i>perusmaksulla</i>
+                                     säännölliseltä ajalta perittävää telemaksua, jonka määrä ei riipu harjoitetun televiestinnän määrästä.
+                                </p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>
+                                Teletoiminnan, yleisen teletoiminnan, televerkon, yleisen televerkon, teleyrityksen, telepäätelaitteen ja televiestinnän määritelmät sisältyvät telemarkkinalain 
+                                <ref href="/akn/fi/act/statute-consolidated/1997/396#sec_4">(396/1997) 4 §:ään</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Toimitusehdot</crossHeading>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Toimitusehtojen vahvistaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Teleyrityksellä tulee olla yleiset toimitusehdot tarjoamiansa telepalveluita varten. Toimitusehdot voivat poiketa tästä päätöksestä, ei kuitenkaan kotitalouskäyttäjän vahingoksi. Toimitusehtojen tulee olla kirjalliset ja niiden tulee olla kaikkien saatavilla maksutta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Toimitusehdoista tulee käydä ilmi käyttäjän ja teleyrityksen oikeudet ja velvollisuudet.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Ennen kuin teleyritys ottaa käyttöön kotitalouksille tarkoitetut toimitusehdot, sen on pyydettävä niistä kuluttaja-asiamiehen lausunto. Toimitusehdot on toimitettava ministeriölle tiedoksi viimeistään kaksi viikkoa ennen niiden voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Liittymäsopimus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Liittymäsopimus on tehtävä kirjallisesti. Liittymäsopimuksen ehdot voivat poiketa toimitusehdoista, ei kuitenkaan kotitalouskäyttäjän vahingoksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Käyttäjälle tulee antaa maksutta kaikki käyttäjän solmimaan liittymäsopimukseen sisältyvien telepalveluiden toimitusehdot liittymäsopimusta tehtäessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Teleyrityksellä on oikeus kieltäytyä tekemästä liittymäsopimusta, jos käyttäjä jonkin teleyrityksen liittymää hyväksi käyttäen on tahallisesti aiheuttanut viimeisen vuoden aikana toteen näytetyllä tavalla vakavaa teknistä häiriötä yleiselle televerkolle tai muille käyttäjille tai jos käyttäjällä on jonkin teleyrityksen liittymän tai telepalvelun käytöstä aiheutuneita maksamattomia laskuja, joita ei ole riitautettu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Liittymän toimitusaika</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Jos liittymän toimittamisen tai sen siirtämisen ajankohdasta ei ole muuta sovittu, teleyrityksen on toimitettava ja siirrettävä liittymä kohtuullisessa ajassa tilauksesta. Teleyrityksen on ilmoitettava tilaajalle liittymän toimitusaika.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Toimitusehtojen sisältö</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Toimitusehdoissa on mainittava, että:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>telepäätelaitteet eivät kuulu teleliittymään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>
+                                    käyttäjällä on telemarkkina-asetuksen 
+                                    <ref href="/akn/fi/act/statute-consolidated/1997/424#sec_1">(424/1997) 1 §:n</ref>
+                                     nojalla velvollisuus pitää telepäätelaitteet toimintakuntoisina;
+                                </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>teleyrityksellä on 9 §:n mukainen hyvitysvelvollisuus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>teleyritys voi toimitusehdoissa esitetyissä tapauksissa vaatia telemaksuista kohtuullista vakuutta ja ennakkomaksuja; sekä että</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>teleyritys voi 10–14 §:ssä tarkoitetuissa tapauksissa rajoittaa liittymän käyttöä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <intro eId="sec_6__subsec_2__intro">
+                            <p>Lisäksi toimitusehdoissa on mainittava:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>miten telemaksut määrätään ja miten maksujen muutoksista tiedotetaan käyttäjälle;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>miten telelaskusta voidaan tehdä muistutus ja mitkä ovat käyttäjän oikeussuojakeinot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>mitkä ovat käyttäjän oikeudet maksujen muuttuessa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>miten maksamattomat laskut peritään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>miten käyttäjä saa tietoja laskunsa muodostumisesta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>milloin teleyrityksellä on oikeus sulkea tai irtisanoa liittymä tai purkaa liittymäsopimus, ja että muun maksun kuin telemaksun laiminlyömisestä ei voi olla tällaista seurausta;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>miten toimitusehtojen muutokset sitovat aikaisempien toimitusehtojen mukaisesti liittymäsopimuksen tehnyttä käyttäjää; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_2__para_8">
+                            <num>8)</num>
+                            <content>
+                                <p>mitkä ovat käyttäjän irtisanomisehdot ja irtisanomismenettely.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Kielletyt toimitusehdot</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <intro eId="sec_7__subsec_1__intro">
+                            <p>Toimitusehdoissa ei voida rajoittaa:</p>
+                        </intro>
+                        <paragraph eId="sec_7__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>käyttäjän oikeutta liittää televerkkoon ja käyttää hyväksyttyjä, toimintakuntoisia telepäätelaitteita sekä säännösten ja määräysten mukaista sisäjohtoverkkoa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>käyttäjän oikeutta 9 §:n mukaiseen hyvitykseen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>teleyrityksen velvollisuutta huolehtia liittymän kunnossapidosta nopeasti ja tehokkaasti;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>teleyrityksen velvollisuutta korvata välittömät vahingot, jotka ovat johtuneet teleyrityksen henkilöstön tuottamuksesta; eikä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_7__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>teleyrityksen velvollisuutta vaatia, että televerkkoon liitetään vain hyväksyttyjä ja toimintakuntoisia telepäätelaitteita.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Liittymän käytön estyminen</crossHeading>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Televerkon kunnossapito</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Teleyritys voi pidättää toimitusehdoissa oikeuden tilapäisesti sulkea liittymä televerkon rakennus- ja kunnossapitotöiden vuoksi, milloin se on työn onnistumisen vuoksi välttämätöntä. Keskeytys tulee toimeenpanna käyttäjälle mahdollisimman vähän haittaa aiheuttavalla tavalla ja siitä tulee tiedottaa etukäteen, jos se on kohtuullisin toimenpitein mahdollista ottaen huomioon keskeytyksen kesto ja ajankohta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Teleyrityksen on hyvitettävä käyttäjälle 1 momentissa mainitusta syystä johtuva, yli 48 tuntia kestänyt liittymän käytön estyminen 9 §:ssä tarkoitetulla tavalla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <heading eId="sec_9__heading">Hyvitysvelvollisuus</heading>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Jos liittymää ei voida käyttää yleisen televerkon rakennus- tai kunnossapitotyön taikka televerkossa olevan vian vuoksi kalenterikuukaudessa yli 48 tunnin aikana, liittymän toimittaneen teleyrityksen tulee hyvittää käyttäjälle tämän pyynnöstä liittymän perusmaksu yhden kuukauden ajalta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <intro eId="sec_9__subsec_2__intro">
+                            <p>Hyvitysvelvollisuutta ei kuitenkaan ole, jos vika on aiheutunut:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_2__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>luonnonilmiöstä tai muusta ylivoimaisesta syystä, jos teleyritys lisäksi osoittaa, ettei se ole kohtuullisin toimenpitein kyennyt korjaamaan vikaa 48 tunnin kuluessa tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_2__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>käyttäjän tai muun liittymää tai telepalvelua käyttäneen henkilön tuottamuksesta.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_3">
+                        <content>
+                            <p>Teleyrityksellä ei ole hyvitysvelvollisuutta, milloin liittymän käyttö on estynyt telepäätelaitteessa tai sisäjohtoverkossa olevan vian vuoksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Liittymän sulkeminen ja sen käytön rajoittaminen</crossHeading>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <heading eId="sec_10__heading">Telemaksujen laiminlyönti</heading>
+                    <subsection eId="sec_10__subsec_1">
+                        <intro eId="sec_10__subsec_1__intro">
+                            <p>Teleyrityksellä on oikeus sulkea toimittamansa liittymä tai rajoittaa sen käyttöä, jos käyttäjä ei ole maksanut erääntynyttä telemaksua. Sulkemisoikeutta ei kuitenkaan ole, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_10__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>käyttäjä maksaa erääntyneen laskun kahden viikon kuluessa maksukehotuksen lähettämisestä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>erääntyneet telemaksut eivät ole yli 300 markkaa; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_10__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>käyttäjä tekee muistutuksen telelaskusta ennen eräpäivää ja maksaa riidattoman osan laskusta määräajassa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Jos jälleenmyynnin harjoittaja laiminlyö suorittaa käyttäjältä perimänsä liittymän käytöstä aiheutuvat telemaksut teleyritykselle, teleyritykselle on oikeus sulkea liittymä, jos teleyritys antaa käyttäjälle kirjallisen ennakkovaroituksen liittymän sulkemisesta vähintään kaksi viikkoa ennen liittymän sulkemista sekä tarjoaa käyttäjälle mahdollisuuden jatkaa televiestintäänsä katkotta liittymän sulkemisesta huolimatta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Jos kotitalouskäyttäjä osoittaa maksun laiminlyönnin johtuvan käyttäjän sairaudesta, työttömyydestä tai muusta siihen verrattavasta hänestä riippumattomasta syystä, liittymää ei saa sulkea, jos telemaksu maksetaan yhden kuukauden kuluessa maksukehotuksen lähettämisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Teleyrityksen, jonka liittymää toinen teleyritys käyttää telepalveluita tarjotessaan tai joka perii telemaksuja toisen teleyrityksen lukuun, tulee tämän pyynnöstä estää liittymän käyttö kyseisen teleyrityksen telepalveluihin, jos käyttäjä on laiminlyönyt telemaksujen suorittamisen, eikä pyynnön esittänyt teleyritys voi itse estää telepalvelunsa käyttöä. Jos vain pyynnön esittäneen teleyrityksen telepalvelun käytön estäminen aiheuttaa teleyritykselle kohtuuttomat kustannukset, sillä on oikeus estää liittymän käyttö kaikkiin muihinkin vastaaviin telepalveluihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <heading eId="sec_11__heading">Muun maksun laiminlyönti</heading>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Jos käyttäjä kehotuksesta huolimatta laiminlyö telelaskun yhteydessä muusta kuin telepalvelusta laskutetun maksun suorittamisen, teleyrityksellä on oikeus kahden viikon kuluttua maksukehotuksen lähettämisestä estää toimittamansa liittymän käyttö muihin kuin telepalveluihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <heading eId="sec_12__heading">Muut syyt</heading>
+                    <subsection eId="sec_12__subsec_1">
+                        <intro eId="sec_12__subsec_1__intro">
+                            <p>Teleyrityksellä on oikeus sulkea toimittamansa liittymä tai rajoittaa sen käyttöä, jos käyttäjä:</p>
+                        </intro>
+                        <paragraph eId="sec_12__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>on asetettu konkurssiin tai viranomainen on todennut hänet muutoin maksukyvyttömäksi;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>ylittää teleyrityksen kanssa sovitun luottorajan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kirjallisesta kehotuksesta huolimatta ei noudata toimitusehtoja tai telemarkkinalain 16 §:n 1 momentin tai telemarkkina-asetuksen 1 §:n mukaisia velvollisuuksiaan; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_12__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>on toteen näytetyllä tavalla aiheuttanut häiriötä joko televerkolle tai muille käyttäjille liittymää hyväksi käyttäen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Jos käyttäjä, poliisi, vakuutusyhtiö tai toinen teleyritys on ilmoittanut teleyritykselle, että matkaviestintään käytetty telepäätelaite taikka sitä käytettäessä tarvittava kortti on varastettu tai kadonnut, teleyritys voi sulkea liittymän tai estää telepäätelaitteen käytön televiestintään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <heading eId="sec_13__heading">Liittymän avaaminen</heading>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Teleyrityksen on käyttäjän pyynnöstä avattava sulkemansa liittymä tai luovuttava sen käytön estämisestä, kun liittymän sulkemisen tai sen käytön estämisen perustetta ei enää ole ja kun käyttäjällä ei ole enää kyseisen liittymän käytöstä aiheutuneita maksamattomia telemaksuja teleyritykselle. Teleyrityksellä on oikeus periä kohtuullinen maksu liittymän avaamisesta ja sen käytön estämisen lopettamisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <heading eId="sec_14__heading">Eston toteuttaminen</heading>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Teleyritys on käyttäjän pyynnöstä velvollinen korvauksetta estämään liittymän käytön muuhun kuin telepalveluun, jos esto on teknisesti helposti toteutettavissa. Jos esto myöhemmin käyttäjän pyynnöstä poistetaan, teleyritys saa periä toimenpiteestä hinnastonsa mukaisen maksun.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_14__subsec_2">
+                        <content>
+                            <p>Telehallintokeskus määrää estojen luokituksesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Liittymäsopimuksen päättyminen</crossHeading>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <heading eId="sec_15__heading">Liittymäsopimuksen purkaminen</heading>
+                    <subsection eId="sec_15__subsec_1">
+                        <intro eId="sec_15__subsec_1__intro">
+                            <p>Teleyrityksellä on oikeus purkaa liittymäsopimus, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_15__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>liittymä on ollut suljettuna vähintään kuukauden eikä käyttäjä kuukauden kuluessa kirjallisesta kehotuksesta täytä telemarkkinalain 16 §:n mukaisia velvollisuuksiaan;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>käyttäjä on konkurssissa tai on vastaavalla tavalla muutoin todettu kyvyttömäksi vastaamaan hänelle toimitusehtojen mukaan kuuluvista velvollisuuksista eikä kotitalouskäyttäjä maksa toimitusehtojen mukaista ennakkomaksua tai aseta hyväksyttävää vakuutta; tai</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_15__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>viranomainen on todennut, että käyttäjä on syyllistynyt tahalliseen televiestinnän estämiseen tai häiritsemiseen.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <heading eId="sec_16__heading">Purkamis- ja irtisanomismenettely</heading>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Teleyrityksen on purettava liittymäsopimus kirjallisesti. Käyttäjä voi irtisanoa liittymäsopimuksen suullisesti. Teleyrityksen tulee viipymättä lähettää irtisanomisesta käyttäjälle kirjallinen vahvistus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_16__subsec_2">
+                        <content>
+                            <p>Käyttäjällä on oikeus irtisanoa liittymäsopimuksensa päättymään vähintään kahden viikon kuluttua irtisanomisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_6">Erinäiset määräykset</crossHeading>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <heading eId="sec_17__heading">Telelaskun erittely</heading>
+                    <subsection eId="sec_17__subsec_1">
+                        <intro eId="sec_17__subsec_1__intro">
+                            <p>Teleyrityksen on maksutta ja, milloin lasku on yli 150 markkaa, ilman pyyntöä eriteltävä liittymän käytöstä aiheutuva lasku. Laskusta on vaikeudetta käytävä ilmi ainakin seuraavista suoritteista laskutettavat erät:</p>
+                        </intro>
+                        <paragraph eId="sec_17__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>paikallispuhelut ja jäljempänä 2–4 kohdissa tarkoitetuista puheluista perityt verkkokorvaukset;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_17__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>kaukopuhelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_17__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kansainväliset puhelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_17__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>matkaviestimiin otetut puhelut;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_17__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>perusmaksut; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_17__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>muut kuin telepalvelut.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_2">
+                        <content>
+                            <p>Edellä 1 momentin 1–4 kohdissa tarkoitetut erät on edelleen eriteltävä telepalvelun tuottaneiden teleyritysten mukaan.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_3">
+                        <content>
+                            <p>Eritellyssä laskussa ei saa näkyä soittajalle ilmaisia puheluita.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_17__subsec_4">
+                        <content>
+                            <p>Käyttäjällä on oikeus pyynnöstä saada erittelemätön lasku.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <heading eId="sec_18__heading">Numeroinnin muutoksista tiedottaminen</heading>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Teleyritysten tulee tehokkaasti ja hyvissä ajoin tiedottaa käyttäjille numerointimuutoksista. Tilaajalle on ilmoitettava tilaajanumeron muutoksesta viimeistään kuusi kuukautta ennen muutoksen voimaantuloa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19" finlex:entryIntoForce="true" finlex:vsId="478/1997">
+                    <num>19 §</num>
+                    <heading eId="sec_19__heading">Voimaantulo</heading>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä kesäkuuta 1997. Tämän päätöksen voimaan tullessa voimassa olevat teleliittymien toimitusehdot on muutettava tämän päätöksen mukaisiksi 1 päivään tammikuuta 1998 mennessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_19__subsec_2">
+                        <content>
+                            <p>
+                                Tällä päätöksellä kumotaan teleliittymien toimitusehdoista 26 päivänä kesäkuuta 1996 annettu liikenneministeriön päätös 
+                                <ref href="/akn/fi/act/statute-consolidated/1996/503">(503/1996)</ref>
+                                 siihen myöhemmin tehtyine muutoksineen.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Parlamentin ja neuvoston direktiivi 95/62/EY; EYVL N:o L 321, 30.12.1995, s. 6</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

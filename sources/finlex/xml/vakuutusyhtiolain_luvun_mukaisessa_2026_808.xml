@@ -1,0 +1,228 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/808/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/808"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/808/ajantasa"/>
+                    <FRBRdate date="2026-09-03" name="dateIssued"/>
+                    <FRBRdate date="2026-09-08" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="808"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/808/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/808/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/808/ajantasa/2026-09-03/fin"/>
+                    <FRBRdate date="2026-09-03" name="dateIssued"/>
+                    <FRBRdate date="2026-09-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260808"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/808/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/808/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/808/ajantasa/2026-09-03/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2026-09-08" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2026</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2027-01-30"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2008/521">521/2008</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>808/2026</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus vakuutusyhtiölain 10 luvun mukaisessa vakavaraisuuslaskennassa käytettävän volatiliteettikorjauksen laskemisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään vakuutusyhtiölain 
+                    <ref href="/akn/fi/act/statute-consolidated/2008/521#chp_10__sec_15">(521/2008) 10 luvun 15 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 600/2026:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Volatiliteettikorjauksen laskeminen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Riskittömien korkojen volatiliteettikorjauksen määrä lasketaan kunkin valuutan osalta kaavalla VAcu= 85 % • CSSRcu • RCScu, jossa VAcu on valuutan cu volatiliteettikorjaus, CSSRcu on vakuutus- tai jälleenvakuutusyrityksen valuutan cu luottomarginaalin herkkyyssuhde ja RCScu on valuutan cu riskikorjattu marginaali.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>
+                                Korjausta VAcu sovelletaan ainoastaan niihin korkokäyrän asiaankuuluviin riskittömiin korkoihin, joita ei johdeta ekstrapoloimalla vakuutusyhtiölain 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/521#chp_10__sec_7">(521/2008) 10 luvun 7 §:n</ref>
+                                 mukaisesti. Jos asiaankuuluvien riskittömien korkojen ekstrapoloidussa osassa otetaan huomioon tiedot muista rahoitusvälineistä kuin joukkovelkakirjalainoista vakuutusyhtiölain 10 luvun 7 §:n 3–6 momentin mukaisesti, VAcu:ta sovelletaan myös kyseisistä rahoitusvälineistä johdettuihin riskittömiin korkoihin. Asiaankuuluvan riskittömän korkokäyrän ekstrapolointi perustuu näihin korjattuihin riskittömiin korkoihin.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3">
+                        <content>
+                            <p>Luottomarginaalin herkkyyssuhde CSSRcu ei voi olla negatiivinen eikä suurempi kuin yksi. Arvo on pienempi kuin yksi, jos vakuutus- tai jälleenvakuutusyrityksen tietyn valuutan määräisten omaisuuserien herkkyys luottomarginaalien muutoksille on pienempi kuin tämän yrityksen kyseisen valuutan määräisen vakuutusteknisen vastuuvelan herkkyys korkojen muutoksille.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_4">
+                        <content>
+                            <p>Riskikorjattu marginaalin RCScu laskemisesta säädetään 2 §:ssä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Riskikorjatun marginaalin laskeminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Kunkin valuutan osalta asiaankuuluvan riskittömän korkokäyrän volatiliteettikorjaus perustuu marginaaliin sen koron, joka voitaisiin saada kyseisen valuutan velkainstrumentteihin tehdyistä sijoituksista koostuvasta viitesalkusta, ja kyseisen valuutan asiaankuuluvan riskittömän peruskorkokäyrän korkojen välillä. Valuutan velkainstrumentteihin tehdyistä sijoituksista koostuvan viitesalkun on oltava edustava niiden kyseisen valuutan määräisten omaisuuserien osalta, joihin vakuutusyhtiö sijoittaa kyseisen valuutan määräisten vakuutus- ja jälleenvakuutusvelvoitteiden parhaan estimaatin kattamiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Volatiliteettikorjauksen perustana oleva marginaali lasketaan kunkin valuutan ja kunkin maan osalta valtion joukkovelkakirjalainojen keskimääräisen valuuttamarginaalin ja muiden joukkovelkakirjalainojen kuin valtion joukkovelkakirjalainojen, lainojen ja arvopaperistamisten keskimääräisen valuuttamarginaalin arvopainotettuna summana. Laskennassa käytettävät arvopainot lasketaan kyseisen valuutan tai maan osalta viitesijoitussalkkuun sisällytettyjen valtion joukkovelkakirjalainojen arvon ja kaikkien kyseiseen viitesalkkuun sisällytettyjen omaisuuserien arvon välisenä suhteena ja kyseisen valuutan tai maan viitesijoitussalkkuun sisällytettyjen muiden kuin valtion joukkovelkakirjalainojen, lainojen ja arvopaperistamisten ja kaikkien kyseiseen viitesalkkuun sisällytettyjen omaisuuserien arvon välisenä suhteena.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Riskikorjattu marginaali lasketaan erotuksena ensimmäisessä momentissa tarkoitetun marginaalin ja kyseisen marginaalin sen osuuden välillä, joka perustuu realistiseen arvioon omaisuuseriin liittyvästä odotetusta tappiosta, odottamattomasta luottoriskistä tai muusta riskistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <intro eId="sec_2__subsec_4__intro">
+                            <p>Riskikorjatun marginaalin osuus, joka perustuu realistiseen arvioon odotetusta tappiosta taikka odottamattomasta luottoriskistä taikka muusta riskistä, lasketaan prosenttiosuutena marginaaleista. Kyseisen prosenttiosuuden on pienennyttävä marginaalien kasvaessa, ja sen on oltava erilainen ainakin seuraavissa kolmessa tapauksessa:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_4__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>marginaalit eivät ole suuremmat kuin niiden pitkän aikavälin keskiarvo;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>marginaalit ovat suuremmat kuin niiden pitkän aikavälin keskiarvo, mutta eivät yli kaksi kertaa suuremmat kuin niiden pitkän aikavälin keskiarvo; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_4__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>marginaalit ovat yli kaksi kertaa suuremmat kuin niiden pitkän aikavälin keskiarvo.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_5">
+                        <content>
+                            <p>Riskikorjaus ei saa koskaan olla suurempi kuin asianmukainen prosenttiosuus marginaalien pitkän aikavälin keskiarvosta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Makrotason volatiliteettikorjaus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Euron osalta volatiliteettikorjausta korotetaan makrotason volatiliteettikorjauksella. Makrotason volatiliteettikorjaus Eurolle lasketaan kaavalla VAEuro, macro= 85 % • CSSREuroâmax(RCSco – 1,3 • RCSEuro; 0)•ωco, jossa VAEuro, macro on maan co makrotason volatiliteettikorjaus, CSSREuro on vakuutusyhtiön luottomarginaalin herkkyyssuhde euron osalta, RCSco on maan co riskikorjattu marginaali, RCSEuro on euron riskikorjattu marginaali ja ωco on maan co maakohtainen korjauskerroin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Luottomarginaalin herkkyyssuhde euron osalta CSSREuro lasketaan kuin 1 §:n mukainen vakuutusyhtiön luottomarginaalin herkkyyssuhde euron osalta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Maan co riskikorjattu marginaali RCSco lasketaan samalla tavalla kuin 1 §:n mukainen riskikorjattu marginaali euron osalta, mutta sen perustana käytetään viitesalkkua, joka on edustava niiden omaisuuserien osalta, joihin vakuutusyhtiöt sijoittavat kattaakseen kyseisen maan vakuutusmarkkinoilla myytyjen euromääräisten tuotteiden vakuutus- ja jälleenvakuutusvelvoitteiden parhaan estimaatin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Euron riskikorjattu marginaali RCSEuro lasketaan kuin 1 §:n mukainen euron riskikorjattu marginaali.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_5">
+                        <content>
+                            <p>Maakohtainen korjauskerroin ωco lasketaan kaavalla ωco= max(min(((RCSco* - 0,6 %)/0,3 %); 1); 0), jossa RCSco* on 1 momentissa tarkoitettu maan co riskikorjattu marginaali kerrottuna velkainstrumentteihin tehtyjen sijoitusten prosenttiosuudella suhteessa maassa co toimiluvan saaneiden vakuutusyhtiöiden varojen kokonaismäärään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Riskikorjatun marginaalin yhtiökohtainen korjaus</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <intro eId="sec_4__subsec_1__intro">
+                            <p>Vakuutusyhtiö voi Finanssivalvonnan ennalta antamalla luvalla käyttää valuutan riskikorjattuun marginaaliin yhtiökohtaista korjausta, jos:</p>
+                        </intro>
+                        <paragraph eId="sec_4__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>riskikorjattu marginaali on ylittänyt yhtiön velkainstrumentteihin tekemistä sijoituksista koostuvan salkun perusteella lasketun riskikorjatun marginaalin neljän raportointipäivää edeltäneen neljännesvuosittaisen raportointikauden aikana; ja</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_4__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>yrityksen asiaankuuluviin omaisuuseriin liittyvät tiedot, jotka yritys ilmoittaa 25 luvun 3 §:n mukaisesti, ovat riittävän laadukkaita, jotta kyseinen korjaus voidaan laskea luotettavasti ja vakaasti.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Yhtiökohtaisen korjauksen suuruus vastaa yhtiön velkainstrumentteihin tehdyistä sijoituksista koostuvan salkun perusteella lasketun riskikorjatun marginaalin sekä kyseisen valuutan viitesalkun perusteella lasketun riskikorjatun marginaalin välistä suhdetta. Korjauksen suuruus ei kuitenkaan saa olla suurempi kuin 105 prosenttia. Yhtiön velkainstrumentteihin tehdyistä sijoituksista koostuvaan salkkuun perustuva riskikorjattu marginaali on laskettava samalla tavalla kuin kyseisen valuutan viitesalkkuun perustuva riskikorjattu marginaali, mutta käyttäen yhtiön kyseisen valuutan velkainstrumentteihin tehdyistä sijoituksista koostuvan salkun asiaankuuluvien alaluokkien painotuksia ja keskimääräistä duraatiota koskevia yhtiökohtaisia tietoja.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Jos vakuutusyhtiö käyttää yhtiökohtaista korjausta riskikorjattuun marginaaliin, volatiliteettikorjausta ei saa korottaa 3 §:ssä tarkoitetulla makrotason volatiliteettikorjauksella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_4">
+                        <content>
+                            <p>Vakuutusyhtiön on välittömästi lopetettava riskikorjatun marginaalin yhtiökohtaisen korjauksen käyttäminen, jos se kasvattaa jonkin valuutan kahden peräkkäisen neljännesvuosittaisen raportointikauden riskikorjattua marginaalia.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <heading>Voimaantulo ja soveltaminen</heading>
+                <content>
+                    <p finlex:vsId="808/2026">Tämä asetus tulee voimaan 30 päivänä tammikuuta 2027.</p>
+                </content>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

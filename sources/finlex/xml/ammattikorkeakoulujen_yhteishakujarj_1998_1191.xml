@@ -1,0 +1,217 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/1191/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/1191"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/1191/ajantasa"/>
+                    <FRBRdate date="1998-12-30" name="dateIssued"/>
+                    <FRBRdate date="1998-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1191"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/1191/fin@20020575/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/1191/fin@20020575"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/1191/ajantasa/2002-07-04/fin"/>
+                    <FRBRdate date="1998-12-30" name="dateIssued"/>
+                    <FRBRdate date="2002-07-04" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20020575"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1998/1191/fin@20020575/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1998/1191/fin@20020575.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1998/1191/ajantasa/2002-07-04/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1998-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Ammattikorkeakoulu" value="/akn/ontology/concept/statute-keyword.1099"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1998</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1999-01-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2002/575">575/2002</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-07-15">15.7.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 5 ja 6 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/255">255/1995</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1998/1058">1058/1998</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1995/257">257/1995</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1191/1998</docNumber>
+                <docTitle>Asetus ammattikorkeakoulujen yhteishakujärjestelmästä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Opetusministerin esittelystä säädetään ammattikorkeakouluopinnoista 3 päivänä maaliskuuta 1995 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1995/255#sec_15">(255/1995) 15 §:n</ref>
+                     2 momentin sekä opiskelijavalintarekisteristä ja ylioppilastutkintorekisteristä 18 päivänä joulukuuta 1998 annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/1998/1058#sec_11">(1058/1998) 11 §:n</ref>
+                     nojalla, sellaisena kuin niistä edellinen on laissa 1060/1998:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Soveltamisala</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tätä asetusta sovelletaan ammattikorkeakoulujen opiskelijavalinnan järjestämisessä otettaessa opiskelijoita ammattikorkeakoulututkintoon johtaviin opintoihin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kuuluminen yhteishakuun</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Ammattikorkeakoulujen opiskelijavalinta suoritetaan yhteishaun avulla lukuun ottamatta vieraskielistä koulutusta ja aikuiskoulutusta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Yhteishaun tarkoitus</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Ammattikorkeakoulujen yhteishakujärjestelmä on keskitetty tietojärjestelmä, jonka avulla huolehditaan tarjolla olevasta koulutuksesta tiedottamisesta, hakeudutaan koulutukseen ja välitetään opiskelijaksi ottamisessa tarvittavat tiedot ammattikorkeakouluille. Lisäksi järjestelmällä tuetaan valitsematta jääneiden hakeutumista muuhun koulutukseen sekä tuotetaan tietoa hakijoista ja koulutukseen otetuista koulutusjärjestelmän toiminnan seurantaa ja arviointia varten.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Yhteishaun aikataulu</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Opetusministeriö määrää yhteishaun aikataulun ottaen huomioon, mitä vain yhden korkeakoulututkintoon johtavan opiskelupaikan vastaanottamisesta samana lukuvuonna säädetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Yhteishaun järjestämisvastuu</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Opetushallitus vastaa yhteishaun valtakunnallisesta toteutuksesta, koulutukseen hakeutumiseen ja valintaan liittyvän valtakunnallisen tiedotuksen järjestämisestä sekä antaa ohjeet alueellisesta toteutuksesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2v20020575" finlex:originalVersion="@20020575" finlex:originalVersionLabel="4.7.2002/575">
+                        <content>
+                            <p>Yhteishaun alueellisesta toteutuksesta vastaavat ammattikorkeakoulut. Ammattikorkeakoulut huolehtivat hakemusten vastaanottamisesta, käsittelystä ja säilyttämisestä, hakemiseen ja valintaan liittyvästä yleisestä tiedotuksesta sekä muista yhteishaun käytännön järjestelyistä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Yhteishakurekisteri</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Ammattikorkeakoulujen yhteishakurekisteri muodostetaan yhteishaun toteuttamista varten automaattisen tietojenkäsittelyn avulla. Rekisteriin talletetaan valinnassa tarvittavat tiedot ammattikorkeakouluista ja niihin pyrkijöistä sen mukaan kuin opetusministeriö tarvittaessa tarkemmin määrää.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2v20020575" finlex:originalVersion="@20020575" finlex:originalVersionLabel="4.7.2002/575">
+                        <content>
+                            <p>Opetushallitus vastaa yhteishakurekisterin kokoamisesta ja pitämisestä. Ammattikorkeakoulut huolehtivat hakijaa koskevien tietojen tallentamisesta yhteishakurekisteriin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <heading eId="sec_7__heading">Tarkemmat määräykset</heading>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tarkempia määräyksiä tämän asetuksen täytäntöönpanosta antaa tarvittaessa opetusministeriö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8" finlex:entryIntoForce="true" finlex:vsId="1191/1998">
+                    <num>8 §</num>
+                    <heading eId="sec_8__heading">Voimaantulo</heading>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 1999.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan ammattikorkeakoulujen yhteishakujärjestelmästä 3 päivänä maaliskuuta 1995 annettu asetus 
+                                <ref href="/akn/fi/act/statute/1995/257">(257/1995)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_3">
+                        <content>
+                            <p>
+                                Tätä asetusta sovelletaan ensimmäisen kerran otettaessa opiskelijoita 1 päivänä elokuuta 1999 alkavalle lukuvuodelle. Tätä asetusta sovelletaan myös otettaessa opiskelijoita nuorisoasteen koulutuksen ja ammattikorkeakoulujen kokeiluista annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1991/391">(391/1991)</ref>
+                                 tarkoitettuihin väliaikaisiin ammattikorkeakouluihin kuuluvissa ammatillisissa oppilaitoksissa järjestettäviin ammattikorkeakoulututkintoon johtaviin opintoihin.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_4">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20020575" name="entryIntoForce">
+                    <heading>4.7.2002/575:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä heinäkuuta 2002.</p>
+                        <p>Tätä asetusta sovelletaan ensimmäisen kerran ammattikorkeakoulujen yhteishakuun lukuvuonna 2003–2004 alkavaa koulutusta varten.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,259 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/211/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/211"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/211/ajantasa"/>
+                    <FRBRdate date="1992-03-06" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="211"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/211/fin@20200281/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/211/fin@20200281"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/211/ajantasa/2020-04-23/fin"/>
+                    <FRBRdate date="1992-03-06" name="dateIssued"/>
+                    <FRBRdate date="2020-04-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200281"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/211/fin@20200281/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/211/fin@20200281.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/211/ajantasa/2020-04-23/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maksu" value="/akn/ontology/concept/statute-keyword.2627"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Maksuperuste" value="/akn/ontology/concept/statute-keyword.2629"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtion maksuperustelaki" value="/akn/ontology/concept/statute-keyword.4252"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1992</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1992-04-01"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1995/818">818/1995</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1995-07-01">1.7.1995</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2020/281">281/2020</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2020-04-24">24.4.2020</finlex:dateEntryIntoForce>
+                            <finlex:dateInForceEnd date="2020-08-31">31.8.2020</finlex:dateInForceEnd>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>lis. 5 a §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2013/698">698/2013</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2013-11-01">1.11.2013</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1, 3 ja 5 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/1254">1254/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-01-01">1.1.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/150">150/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2013/698/fin@">
+                        <finlex:ref href="corrigenda/sk20130698_1.pdf">698/2013</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2013/698/swe@">
+                        <finlex:ref href="corrigenda/fs20130698_1.pdf">698/2013</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2013/698/swe@">
+                        <finlex:ref href="corrigenda/fs20130698_1.pdf">698/2013</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>211/1992</docNumber>
+                <docTitle>Valtion maksuperusteasetus</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtiovarainministerin esittelystä säädetään 21 päivänä helmikuuta 1992 annetun valtion maksuperustelain 
+                    <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_12">(150/92) 12 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Suoritteen omakustannusarvo</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suoritteen omakustannusarvoon eli suoritteen tuottamisesta aiheutuneisiin kokonaiskustannuksiin luetaan suoritteen tuottamisesta aiheutuvien erilliskustannusten lisäksi suoritteen tuottamisen aiheuttama osuus hallinto-, toimitila- ja pääomakustannuksista sekä muista valtion viranomaisen yhteiskustannuksista. Mikäli suoritteen tuottamiseen osallistuu myös muita valtion viranomaisia, luetaan myös näille aiheutuvat edellä mainitut kustannukset suoritteen tuottamisesta aiheutuviin kokonaiskustannuksiin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20130698" finlex:originalVersion="@20130698" finlex:originalVersionLabel="26.9.2013/698">
+                        <content>
+                            <p>Suoritteen omakustannusarvon laskemisesta ja maksullisen toiminnan kustannusvastaavuuslaskelman laatimisesta voi valtiokonttori antaa tarkempia ohjeita ja määräyksiä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Julkisoikeudellisten suoritteiden maksujen perintä</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Maksut on perittävä suoritteen tilauksen yhteydessä, suoritetta luovutettaessa tai välittömästi suoritteen tuottamisen jälkeen tapahtuvana laskutuksena.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Maksu on suoritettava 14 päivän kuluessa siitä, kun lasku on toimitettu suoritteen tilaajalle tai suoritteen vastaanottajalle. Postitse lähetetty lasku katsotaan toimitetuksi tilaajalle tai vastaanottajalle seitsemäntenä päivänä sen jälkeen, kun lasku on annettu postin kuljetettavaksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Kun kysymyksessä on maksun periminen ulkomailta, tulee maksu vaatia suoritettavaksi olosuhteet huomioon ottaen mahdollisimman pian laskun toimittamisen jälkeen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3v20130698" finlex:originalVersion="@20130698" finlex:originalVersionLabel="26.9.2013/698">
+                        <content>
+                            <p>
+                                Jollei valtiolle perittävää maksua suoriteta viimeistään eräpäivänä, on viranomaisen ryhdyttävä tarpeellisiin toimenpiteisiin maksun saamiseksi. Maksamattomalle määrälle peritään vuotuista viivästyskorkoa sen määräisenä kuin 
+                                <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_4">korkolain 4 §:ssä</ref>
+                                 säädetään ja noudattaen mitä viivästyskoron perimisestä korkolaissa muuten säädetään. Viivästyskoron sijasta viranomainen voi periä 10 euron suuruisen viivästysmaksun, jos viivästyskoron määrä jää tätä pienemmäksi.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Valtion viranomaisen on maksun perinnässä otettava huomioon perimisestä valtiolle aiheutuvat kustannukset ja perimisen todennäköinen onnistuminen. Viranomainen voi tarvittaessa valtion kokonaisetu huomioon ottaen luopua vähäisen maksun perimisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1v20130698" finlex:originalVersion="@20130698" finlex:originalVersionLabel="26.9.2013/698">
+                        <content>
+                            <p>
+                                Viranomainen voi myöntää maksuaikaa. Maksuaikaa ei yleensä tule myöntää yli vuodeksi. Maksuajasta ja sen ehdoista on sovittava kirjallisesti. Maksuajalta peritään vuotuista 
+                                <ref href="/akn/fi/act/statute-consolidated/1982/633#sec_12">korkolain 12 §:ssä</ref>
+                                 tarkoitetun viitekoron mukaista korkoa lisättynä kolmella prosenttiyksiköllä.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Viranomainen voi edellyttää maksun suorittamista osittain tai kokonaan ennakkoon taikka vaatia vakuutta. Vakuus voidaan edellyttää myös silloin, kun viranomainen antaa maksuaikaa. Vakuudeksi saadaan pääsääntöisesti hyväksyä vain rahatalletus taikka raha- tai vakuutuslaitoksen antama omavelkainen takaus.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Erinäisiä säännöksiä</crossHeading>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>
+                                Sen lisäksi mitä valtion maksuperustelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1992/150#sec_11">(150/92) 11 §:n</ref>
+                                 2 momentissa säädetään, noudatetaan lain 7 §:ssä tarkoitettujen suoritteiden saatavien perinnässä korkolakia 
+                                <ref href="/akn/fi/act/statute-consolidated/1982/633">(633/82)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7" finlex:entryIntoForce="true" finlex:vsId="211/1992">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 1992.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19950818" name="entryIntoForce">
+                    <heading>24.5.1995/818:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 1995.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa annettuun sitoumukseen koron maksamisesta maksuajalta sovelletaan tämän asetuksen voimaan tullessa olleita säännöksiä.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20011254" name="entryIntoForce">
+                    <heading>12.12.2001/1254:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20130698" name="entryIntoForce">
+                    <heading>26.9.2013/698:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä marraskuuta 2013.</p>
+                        <p>Ennen tämän asetuksen voimaantuloa annetun sitoumuksen koron maksamisesta maksuajalta sovelletaan tämän asetuksen voimaantullessa olleita säännöksiä.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                            1 ja 2 momentin 
+                            <ref href="/akn/fi/act/statute/2013/698">(698/2013)</ref>
+                             sanamuotoa on oikaistu.
+                        </block>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20200281" name="entryIntoForce">
+                    <heading>23.4.2020/281:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 24 päivänä huhtikuuta 2020 ja on voimassa 31 päivään elokuuta 2020.</p>
+                        <p>Asetusta sovelletaan erääntymättömiin julkisoikeudellisiin maksuihin, joita koskeva maksuaikapyyntö on tullut vireille asetuksen voimassaoloaikana.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

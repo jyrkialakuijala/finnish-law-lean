@@ -1,0 +1,237 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1978/911/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1978/911"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1978/911/ajantasa"/>
+                    <FRBRdate date="1978-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="911"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1978/911/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1978/911/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1978/911/ajantasa/2100-01-01/fin"/>
+                    <FRBRdate date="2100-01-01" name="dateConsolidated"/>
+                    <FRBRdate date="1978-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19780911"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1978/911/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1978/911/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1978/911/ajantasa/2100-01-01/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Valtionyhtiö" value="/akn/ontology/concept/statute-keyword.4312"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1978</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1958/469">469/1958</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>911/1978</docNumber>
+                <docTitle>Valtioneuvoston päätös valtionyhtiöiden neuvottelukunnasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvosto on kauppa- ja teollisuusministeriön esittelystä päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tuotannollista toimintaa harjoittavia valtionenemmistöisiä osakeyhtiöitä koskevissa kysymyksissä neuvoa-antavana elimenä toimii kauppa- ja teollisuusministeriön yhteydessä valtionyhtiöiden neuvottelukunta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Valtionenemmistöisellä osakeyhtiöllä tarkoitetaan tässä päätöksessä osakeyhtiötä, jonka osakkeista valtio omistaa enemmän kuin puolet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <intro eId="sec_2__subsec_1__intro">
+                            <p>Neuvottelukunnan tehtävänä on:</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vuosittain kesäkuun loppuun mennessä käsitellä kauppa- ja teollisuusministeriössä laadittavat yhteenvedot valtionyhtiöiden keskipitkän aikavälin käsittävistä investointi- ja rahoitussuunnitelmista sekä joulukuun loppuun mennessä yhteenvedot seuraavan vuoden tulos- ja rauhoitussuunnitelmista,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>toimia neuvottelevana elimenä valtion tuotannollista yrittäjätoimintaa koskevissa teollisuuspoliittisissa kysymyksissä,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>kehittää yhdenmukaisuutta ja yhteistoimintaa valtion tuotannollisessa yrittäjätoiminnassa sekä yhtenäisyyttä valtionyhtiöiden toimintamuodoissa,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>edistää valtion yhtiöiden keskinäistä tiedotuspalvelua ja pyrkiä ylläpitämään luottamuksellisia suhteita yhtiöiden välillä sekä mahdollisten erimielisyyksien ilmetessä toimia niiden sovinnolliseksi selvittämiseksi, sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>myötävaikuttaa tarkoituksenmukaisen yhtenäisyyden aikaansaamiseksi valtiolle osakkeenomistajana kuuluvassa yhtiöiden toiminnan valvonnassa.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Valtioneuvosto tai kauppa- ja teollisuusministeriö voi harkintansa mukaan antaa neuvottelukunnalle muitakin sen suoritettavaksi soveltuvia tehtäviä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Valtionyhtiöiden neuvottelukunnan muodostavat kauppa- ja teollisuusministeri, kauppa- ja teollisuusministeriön kansliapäällikkö ja teollisuusosaston osastopäällikkö sekä 1 §:ssä tarkoitettujen osakeyhtiöiden hallintoneuvostojen ja johtokuntien puheenjohtajat sekä toimitusjohtajat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnan puheenjohtajana toimii kauppa- ja teollisuusministeri ja varapuheenjohtajana kauppa- ja teollisuusministeriön kansliapäällikkö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Neuvottelukunnan sihteerinä toimii kauppa- ja teollisuusministeriön valtionyhtiöiden toimiston toimistopäällikkö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_4">
+                        <content>
+                            <p>Neuvottelukunta voi ottaa itselleen pysyviä asiantuntijoita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnan ja sen työvaliokunnan käsiteltävät asiat voidaan valmistella kauppa- ja teollisuusministeriössä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Neuvottelukunta kokoontuu puheenjohtajan tai hänen estyneenä ollessaan varapuheenjohtajan kutsusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Kokouskutsu on lähetettävä kullekin jäsenelle kirjallisesti vähintään 10 päivää ennen kokousta. Kutsussa on ilmoitettava käsiteltävät asiat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnan kokouksessa on pidettävä pöytäkirjaa, johon merkitään läsnäolijat sekä käsitellyissä asioissa tehdyt päätökset. Jäsen, joka ei ole päätökseen yhtynyt, on oikeutettu merkityttämään pöytäkirjaan eriävän mielipiteensä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Neuvottelukunnan pöytäkirjat ja muut asiakirjat allekirjoittaa puheenjohtaja ja varmentaa sihteeri.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa käsiteltävien asioiden valmistelua varten on neuvottelukunnalla työvaliokunta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_2">
+                        <content>
+                            <p>Työvaliokunnan puheenjohtajana toimii neuvottelukunnan puheenjohtaja. Muina jäseninä ovat kauppa- ja teollisuusministeriön kansliapäällikkö, teollisuusosaston osastopäällikkö sekä neuvottelukunnan kahdeksi vuodeksi kerrallaan valitsemat neljä hallintoneuvoston puheenjohtajaa ynnä neljä johtokunnan puheenjohtajaa tai toimitusjohtajaa. Kunkin näistä kahdeksasta valitusta jäsenestä tulee olla eri yhtiöistä. Työvaliokunnan sihteerinä toimii neuvottelukunnan sihteeri.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Neuvottelukunta voi myös päättää, että sille kuuluvan asian tai asiaryhmän käsittelee ja päättää neuvottelukunnan puolesta työvaliokunta. Milloin asia koskee tiettyä yhtiötä, on tämän yhtiön neuvottelukuntaan kuuluvalle edustajalle varattava tilaisuus tulla kuulluksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_7__subsec_4">
+                        <content>
+                            <p>Kokoonkutsumiseen, päätösvaltaan ja asian ratkaisuun nähden noudatetaan samoja säännöksiä kuin neuvottelukunnasta on määrätty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnan jäsenille ei suoriteta palkkioita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Neuvottelukunnassa on muutoin voimassa, mitä valtion komiteoista on määrätty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>
+                                Tällä päätöksellä kumotaan 20 päivänä marraskuuta 1958 annettu valtioneuvoston päätös, joka sisältää valtion yhtiöiden neuvottelukunnan ohjesäännön 
+                                <ref href="/akn/fi/act/statute/1958/469">(469/58)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

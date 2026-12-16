@@ -163,6 +163,18 @@ import FinnishLaw.Decrees.SisaministerioAsetukset
 import FinnishLaw.Decrees.OpetusJaKulttuuriministerioAsetukset
 import FinnishLaw.Decrees.PuolustusministerioAsetukset
 import FinnishLaw.Decrees.ValtioneuvostoJaEduskuntaAsetukset
+import FinnishLaw.Regulations.OikeusministerioSaadokset
+import FinnishLaw.Regulations.TyoJaElinkeinoministerioSaadokset
+import FinnishLaw.Regulations.MaaJaMetsatalousministerioSaadokset
+import FinnishLaw.Regulations.SosiaaliJaTerveysministerioSaadokset
+import FinnishLaw.Regulations.ValtiovarainministerioSaadokset
+import FinnishLaw.Regulations.YmparistoministerioSaadokset
+import FinnishLaw.Regulations.LiikenneJaViestintaministerioSaadokset
+import FinnishLaw.Regulations.UlkoministerioSaadokset
+import FinnishLaw.Regulations.SisaministerioSaadokset
+import FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
+import FinnishLaw.Regulations.PuolustusministerioSaadokset
+import FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -246,6 +258,18 @@ open FinnishLaw.Decrees.SisaministerioAsetukset
 open FinnishLaw.Decrees.OpetusJaKulttuuriministerioAsetukset
 open FinnishLaw.Decrees.PuolustusministerioAsetukset
 open FinnishLaw.Decrees.ValtioneuvostoJaEduskuntaAsetukset
+open FinnishLaw.Regulations.OikeusministerioSaadokset
+open FinnishLaw.Regulations.TyoJaElinkeinoministerioSaadokset
+open FinnishLaw.Regulations.MaaJaMetsatalousministerioSaadokset
+open FinnishLaw.Regulations.SosiaaliJaTerveysministerioSaadokset
+open FinnishLaw.Regulations.ValtiovarainministerioSaadokset
+open FinnishLaw.Regulations.YmparistoministerioSaadokset
+open FinnishLaw.Regulations.LiikenneJaViestintaministerioSaadokset
+open FinnishLaw.Regulations.UlkoministerioSaadokset
+open FinnishLaw.Regulations.SisaministerioSaadokset
+open FinnishLaw.Regulations.OpetusJaKulttuuriministerioSaadokset
+open FinnishLaw.Regulations.PuolustusministerioSaadokset
+open FinnishLaw.Regulations.ValtioneuvostoJaEduskuntaSaadokset
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -1983,5 +2007,119 @@ theorem case149_decree_expansion_total_is_1000 :
       okm_asetukset_rules_and_registry.1,
       (plm_asetukset_rules_and_registry 0).1,
       vnk_asetukset_rules_and_registry.1]
+
+/-! ## Cases 150–162: 1,000-Regulation All-Ministries Expansion (3,780 Finlex Statutes Total!) -/
+
+theorem case150_justice_regulations :
+    statutoryFindersRewardCents (euros 20) = euros 4 ∧
+    statutoryFindersRewardCents (euros 500) = euros 50 ∧
+    criminalSanctionsBoardValid 3 12 = true ∧
+    associationTranslationDeadlineMet 6 = true ∧
+    prisonerTransportContractValid 30 3 = true := by
+  decide
+
+theorem case151_economic_affairs_regulations :
+    tesiInvestmentRequiresMinisterialCommittee2025 (euros 30_000_001) = true ∧
+    multilingualCivicOrientationHoursMet 70 = true ∧
+    designFilingIllustrationCompliant 3 210 297 = true ∧
+    conformityBoardValid 3 20 = true := by
+  decide
+
+theorem case152_agriculture_and_forestry_regulations :
+    greenhouseAreaOverdeclarationWithinGrace 1050 1000 = true ∧
+    horticulturalStorageOverdeclarationWithinGrace 1100 1000 = true ∧
+    fisherySubsidisedLoanTimely 6 = true ∧
+    forestAssocVoterRegisterTimely 15 = true ∧
+    nurseryTradeStartNoticeTimely 1 = true := by
+  decide
+
+theorem case153_social_affairs_and_health_regulations :
+    restaurantSmokingRoomCompliant 400 true 300 10 = true ∧
+    specialVehicleRateCentsPerKm .car = 33 ∧
+    helicopterMedicalTransportMaxCents 2 = euros 1893 ∧
+    socialAppealBoardChairLeaveRequiresGov 3 = true := by
+  decide
+
+theorem case154_finance_regulations :
+    stateFeePaymentWindowDays = 14 ∧
+    stateFeeExtensionRateBps 250 = 550 ∧
+    stateLoanMeetsMinimum (euros 1700) = true ∧
+    stateLoanRecallAdditionalInterestBps 400 = 1200 ∧
+    stateServiceMedalEligible 30 5 = true ∧
+    tvl57DonationDesignationTermValid 5 = true := by
+  decide
+
+theorem case155_environment_regulations :
+    maxAravaDemolitionGrantCents (euros 100000) = euros 70000 ∧
+    maxStudentHousingCapitalGrantCents (euros 100000) = euros 5000 ∧
+    homelessnessHousingBaseGrantCapCents = euros 8500 ∧
+    marineEnvironmentBoardValid 3 13 = true := by
+  decide
+
+theorem case156_transport_and_comms_regulations :
+    stateMaritimeEnterpriseBoardValid 5 = true ∧
+    containerSafetyPlateCompliant 100 200 true = true ∧
+    containerSafetyPlateCompliant 99 200 true = false := by
+  decide
+
+theorem case157_foreign_affairs_regulations :
+    belligerentWarshipStayLawful 24 false = true ∧
+    belligerentWarshipStayLawful 25 false = false ∧
+    belligerentWarshipRepairLawful true false = true ∧
+    (foreignTreatyDecreeFor .finlandUSDCA2024).sdkNumber = "514" := by
+  decide
+
+theorem case158_interior_regulations :
+    isFixedOfficialFlagDayFinland 2 28 = true ∧
+    isFixedOfficialFlagDayFinland 12 6 = true ∧
+    portableExtinguisherDecreeSec2Active 2026 = true := by
+  decide
+
+theorem case159_education_and_culture_regulations :
+    upperSecondaryUnitPrice2027Cents = 926904 ∧
+    basicArtEduUnitPrice2027Cents = 9915 ∧
+    statutoryStudyCircleEligible 5 5 10 = true ∧
+    exhibitionIndemnityApplicationTimely 3 = true ∧
+    basicArtAssessmentReevalTimely 2 = true ∧
+    academyOfFinlandHasQuorum2025 true 8 4 = true := by
+  decide
+
+theorem case160_defence_regulations_2025 :
+    militaryDisciplinaryCompensation2025Cents .warning = euros 30 ∧
+    militaryDisciplinaryCompensation2025Cents (.extraDuty 2) = euros 60 ∧
+    militaryDisciplinaryCompensation2025Cents (.confinementDays 5) = euros 250 := by
+  decide
+
+theorem case161_pmo_and_parliament_regulations :
+    euAffairsCommitteeValid 3 17 = true ∧
+    authorsTranslatorsGrantBoardTotalMembers = 9 ∧
+    authorsTranslatorsGrantBoardTermYears = 3 := by
+  decide
+
+theorem case162_regulations_expansion_total_is_1000 :
+    oikeusministerioSaadoksetStatutes.length +
+    tyoJaElinkeinoministerioSaadoksetStatutes.length +
+    maaJaMetsatalousministerioSaadoksetStatutes.length +
+    sosiaaliJaTerveysministerioSaadoksetStatutes.length +
+    valtiovarainministerioSaadoksetStatutes.length +
+    ymparistoministerioSaadoksetStatutes.length +
+    liikenneJaViestintaministerioSaadoksetStatutes.length +
+    ulkoministerioSaadoksetStatutes.length +
+    sisaministerioSaadoksetStatutes.length +
+    opetusJaKulttuuriministerioSaadoksetStatutes.length +
+    puolustusministerioSaadoksetStatutes.length +
+    valtioneuvostoJaEduskuntaSaadoksetStatutes.length = 1000 := by
+  rw [(oikeusministerio_saadokset_rules_and_registry 0).1,
+      tem_saadokset_rules_and_registry.1,
+      mmm_saadokset_rules_and_registry.1,
+      (stm_saadokset_rules_and_registry 0).1,
+      (vm_saadokset_rules_and_registry 0).1,
+      (ym_saadokset_rules_and_registry 0).1,
+      lvm_saadokset_rules_and_registry.1,
+      um_saadokset_rules_and_registry.1,
+      sm_saadokset_rules_and_registry.1,
+      okm_saadokset_rules_and_registry.1,
+      (plm_saadokset_rules_and_registry 0).1,
+      vnk_saadokset_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

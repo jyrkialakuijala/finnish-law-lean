@@ -1,0 +1,448 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1983/344/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1983/344"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1983/344/ajantasa"/>
+                    <FRBRdate date="1983-03-30" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="344"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1983/344/fin@19951199/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1983/344/fin@19951199"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1983/344/ajantasa/2100-01-01/fin"/>
+                    <FRBRdate date="1983-03-30" name="dateIssued"/>
+                    <FRBRdate date="1995-10-25" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19951199"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1983/344/fin@19951199/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1983/344/fin@19951199.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1983/344/ajantasa/2100-01-01/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Öljylämmityslaitteisto" value="/akn/ontology/concept/statute-keyword.1014"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Tarkastus" value="/akn/ontology/concept/statute-keyword.3765"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-economic-affairs-and-employment" href="/akn/ontology/organization/fi.ministry-of-economic-affairs-and-employment" showAs="Työ- ja elinkeinoministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1983</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-economic-affairs-and-employment"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1983-07-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>jätetty voimaan, ks. A 855/2012 52 § ja A 685/2015 54 §</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1995/1199">1199/1995</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1995-11-01">1.11.1995</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1976/921">921/1976</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1983/276">276/1983</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>344/1983</docNumber>
+                <docTitle>Kauppa- ja teollisuusministeriön päätös maanalaisten öljysäiliöiden määräaikaistarkastuksista</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on jätetty edelleen voimaan. Ks. A 
+                <ref href="/akn/fi/act/statute/2012/855">855/2012 52 §</ref>
+                 ja A 
+                <ref href="/akn/fi/act/statute-consolidated/2015/685#sec_54">685/2015 54 §</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Kauppa- ja teollisuusministeriö on öljylämmityslaitteistoista 18 päivänä maaliskuuta 1983 annetun asetuksen 
+                    <ref href="/akn/fi/act/statute/1983/276">(276/83) 22 §:n</ref>
+                     1 ja 2 momentin ja 23 §:n 2 momentin nojalla sekä palavista nesteistä 19 päivänä marraskuuta 1976 annetun asetuksen 
+                    <ref href="/akn/fi/act/statute/1976/921">(921/76) 68 §:n</ref>
+                     2 momentin ja 68 a §:n 4 momentin nojalla, sellaisena kuin viimeksi mainittu momentti on 18 päivänä maaliskuuta 1983 annetussa asetuksessa 
+                    <ref href="/akn/fi/act/statute/1983/277">(277/83)</ref>, päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <chapter eId="chp_1">
+                    <num>1 luku</num>
+                    <heading eId="chp_1__heading">Yleistä</heading>
+                    <section eId="chp_1__sec_1">
+                        <num>1 §</num>
+                        <subsection eId="chp_1__sec_1__subsec_1">
+                            <content>
+                                <p>Kunnan öljyvahinkojen torjuntasuunnitelmassa esitetyillä tärkeillä pohjavesialueilla olevien maanalaisten poltto- ja dieselöljysäiliöiden määräaikaistarkastuksista määrätään tässä päätöksessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_2">
+                        <num>2 §</num>
+                        <subsection eId="chp_1__sec_2__subsec_1">
+                            <intro eId="chp_1__sec_2__subsec_1__intro">
+                                <p>Tämä päätös ei koske:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>kaksoisvaippasäiliöitä tai niihin verrattavia säiliöitä, joissa on vuodonilmaisujärjestelmä;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>suoja-altaassa olevia maanalaisia säiliöitä, joissa on hälyttävä vuodonilmaisujärjestelmä; eikä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_2__subsec_1__para_3v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                                <content>
+                                    <p>
+                                        <i>
+                                            3 kohta on kumottu P:llä 
+                                            <ref href="#entryIntoForce_19951199">25.10.1995/1199</ref>.
+                                        </i>
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_1__sec_3">
+                        <num>3 §</num>
+                        <subsection eId="chp_1__sec_3__subsec_1">
+                            <intro eId="chp_1__sec_3__subsec_1__intro">
+                                <p>Tässä päätöksessä tarkoitetaan:</p>
+                            </intro>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>
+                                        <i>säiliön tarkastuksella</i>
+                                         niitä toimenpiteitä, joita tämän päätöksen määräykset edellyttävät säiliön kunnon toteamiseksi;
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>
+                                        <i>tarkastuskalustolla</i>
+                                         säiliön tarkastuksessa tarvittavia laitteita ja varusteita; sekä
+                                    </p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_1__sec_3__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>
+                                        <i>suoja-altaalla</i>
+                                         maanalaisen säiliön alapuolella olevaa kaukaloa, joka on yhdistetty öljynerotuskaivoon.
+                                    </p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_1__sec_3__subsec_2">
+                            <content>
+                                <p>
+                                    Muut tässä päätöksessä tarkoitetut laitteet ja käsitteet on määritelty rakennusten lämmittämiseen käytettävistä öljylämmityslaitoksista annetussa kauppa- ja teollisuusministeriön päätöksessä 
+                                    <ref href="/akn/fi/act/statute/1973/918">(918/73)</ref>
+                                     ja palavista nesteistä annetun asetuksen soveltamisesta annetussa kauppa- ja teollisuusministeriön päätöksessä 
+                                    <ref href="/akn/fi/act/statute/1976/922">(922/76)</ref>.
+                                </p>
+                            </content>
+                        </subsection>
+                        <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                            <content>
+                                <p>
+                                    KTMp 
+                                    <ref href="/akn/fi/act/statute/1973/918">918/1973</ref>
+                                     on kumottu KTMp:llä öljylämmityslaitteistoista 
+                                    <ref href="/akn/fi/act/statute-consolidated/1985/314">314/1985</ref>
+                                     ja KTMp 
+                                    <ref href="/akn/fi/act/statute/1976/922">922/1976</ref>
+                                     KTMp:llä palavista nesteistä 
+                                    <ref href="/akn/fi/act/statute-consolidated/1985/313">313/1985</ref>.
+                                </p>
+                            </content>
+                        </hcontainer>
+                    </section>
+                    <section eId="chp_1__sec_4v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                        <num>4 §</num>
+                        <content>
+                            <p>
+                                4 § on kumottu P:llä 
+                                <ref href="#entryIntoForce_19951199">25.10.1995/1199</ref>.
+                            </p>
+                        </content>
+                    </section>
+                </chapter>
+                <chapter eId="chp_2">
+                    <num>2 luku</num>
+                    <heading eId="chp_2__heading">Säiliön tarkastus</heading>
+                    <section eId="chp_2__sec_5v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                        <num>5 §</num>
+                        <subsection eId="chp_2__sec_5v19951199__subsec_1v19951199">
+                            <content>
+                                <p>Määräaikaistarkastuksesta tulee laatia pöytäkirja. Pöytäkirja on annettava säiliön omistajalle tai haltijalle, minkä lisäksi siitä on 14 päivän kuluessa tarkastuksesta toimitettava jäljennös sen kunnan palopäällikölle, missä säiliö sijaitsee.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_5v19951199__subsec_2v19951199">
+                            <content>
+                                <p>Pöytäkirjassa on mainittava tarkastuksen tehnyt henkilö, ja öljylämmityslaitteistoista annetun asetuksen 31 §:ssä tarkoitetun vastaavan henkilön on varmennettava se.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_6">
+                        <num>6 §</num>
+                        <subsection eId="chp_2__sec_6__subsec_1">
+                            <content>
+                                <p>Metallisäiliöt on tarkastettava sisäpuolelta. Ennen tarkastuksen aloittamista tulee säiliön olla huolellisesti puhdistettu.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_6__subsec_2v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                            <content>
+                                <p>Tarkastukseen kuuluu syöpymien paikan määritys, syöpymien syvyyksien mittaaminen ja tarkastuspöytäkirjaan merkitseminen sekä ulkopuolisten vaurioiden selvittäminen.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_7">
+                        <num>7 §</num>
+                        <subsection eId="chp_2__sec_7__subsec_1v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                            <content>
+                                <p>Muut kuin metalliset säiliöt on tarkastettava yli- tai alipainekokeella taikka muulla vastaavalla tavalla. Painekokeessa käytettävän ylipaineen on oltava 0,2 – 0,3 bar (20 – 30 kPa) ja alipaineen (0,015 – 0,02 bar).</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_2">
+                            <content>
+                                <p>Säiliö katsotaan tiiviiksi, jos koepaine lämpötilan tasaantumisen jälkeen seuraavan 15 minuutin aikana ei muutu paineenalaisessa säiliössä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_7__subsec_3">
+                            <content>
+                                <p>Painekokeen tulokset on merkittävä tarkastuspöytäkirjaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_2__sec_8">
+                        <num>8 §</num>
+                        <subsection eId="chp_2__sec_8__subsec_1v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                            <content>
+                                <p>Säiliön tarkastuksen yhteydessä on säiliöön kuuluvalle paluuputkistolle tehtävä painekoe 0,2 – 0,3 bar (20 – 30 kPa) ylipaineella.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_2">
+                            <content>
+                                <p>Paluuputkisto katsotaan tiiviiksi, jos koepaine lämpötilan tasaantumisen jälkeen seuraavan 15 minuutin aikana ei laske paineenalaisessa putkistossa.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_2__sec_8__subsec_3">
+                            <content>
+                                <p>Painekokeen tulokset on merkittävä tarkastuspöytäkirjaan.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+                <chapter eId="chp_3">
+                    <num>3 luku</num>
+                    <heading eId="chp_3__heading">Säiliöluokat, tarkastusajat ja käyttörajoitukset</heading>
+                    <section eId="chp_3__sec_9">
+                        <num>9 §</num>
+                        <subsection eId="chp_3__sec_9__subsec_1">
+                            <intro eId="chp_3__sec_9__subsec_1__intro">
+                                <p>Säiliöt jaetaan niiden kunnon perusteella seuraaviin luokkiin:</p>
+                            </intro>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>luokka A: metalliset säiliöt, joiden levypaksuudesta on jäljellä säiliön sisäpuolelta mitattuna syvimmän syöpymän kohdalla vähintään 3 mm, sekä muut kuin metalliset säiliöt, jotka painekokeen perusteella todetaan tiiviiksi;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>luokka B: metalliset säiliöt, joiden levypaksuudesta on jäljellä säiliön sisäpuolelta mitattuna syvimmän syöpymän kohdalla vähintään 1,5 mm, mutta vähemmän kuin 3 mm;</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_3">
+                                <num>3)</num>
+                                <content>
+                                    <p>luokka C: metalliset säiliöt, joiden levypaksuudesta on jäljellä säiliön sisäpuolelta mitattuna syvimmän syöpymän kohdalla vähemmän kuin 1,5 mm tai joiden seinälevy muuttaa muotoaan, kun sitä sisäpuolelta koputellaan 0,5 kg painoisella pallopäävasaralla; sekä</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_3__sec_9__subsec_1__para_4">
+                                <num>4)</num>
+                                <content>
+                                    <p>luokka D: säiliöt, joissa on läpisyöpymiä tai halkeamia taikka jotka vuotavat tiiviyskokeessa.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_10">
+                        <num>10 §</num>
+                        <subsection eId="chp_3__sec_10__subsec_1">
+                            <content>
+                                <p>Säiliö on määräaikaistarkastettava ensimmäisen kerran 10 vuoden kuluessa säiliön käyttöönotosta.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_2">
+                            <content>
+                                <p>A-luokan metallisäiliö on tarkastettava uudelleen viiden vuoden ja muu kuin metallisäiliö, joka tarkastuksen perusteella kuuluu luokkaan A, 10 vuoden väliajoin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_3">
+                            <content>
+                                <p>B-luokan säiliö on tarkastettava uudelleen kahden vuoden väliajoin.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_4">
+                            <content>
+                                <p>C-luokan säiliö on poistettava käytöstä kuuden kuukauden kuluessa tarkastuksen suorittamisesta, jollei palopäällikkö erityisistä syistä määrää säiliön poistettavaksi käytöstä edellä mainittua lyhyemmässä ajassa tai salli sen käytön tätä pidemmän ajan.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_10__subsec_5">
+                            <content>
+                                <p>D-luokan säiliö on välittömästi poistettava käytöstä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_11">
+                        <num>11 §</num>
+                        <subsection eId="chp_3__sec_11__subsec_1v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                            <content>
+                                <p>
+                                    <i>
+                                        1 momentti on kumottu P:llä 
+                                        <ref href="#entryIntoForce_19951199">25.10.1995/1199</ref>.
+                                    </i>
+                                </p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_2">
+                            <content>
+                                <p>Hitsaamalla korjattu B-, C- tai D-luokan säiliö kuuluu korjauksen jälkeen luokkaan B. Tällainen säiliö voidaan seuraavan määräaikaistarkastuksen perusteella siirtää luokkaan A edellyttäen, että hitsatun kohdan ultraäänitarkastuksessa ei havaita ulkopuolisia eikä sisäpuolisia syöpymiä.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_3__sec_11__subsec_3v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                            <content>
+                                <p>Päätöksen muulla tavoin korjatun, korroosiosuojatun tai pinnoitetun säiliön kuulumisen A- tai B-luokkaan tekee turvatekniikan keskus, joka myös päättää tällaisiin säiliöihin mahdollisesti sovellettavista muista kuin 10 §:n mukaisista tarkastusväliajoista.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_3__sec_12v19951199" finlex:originalVersion="@19951199" finlex:originalVersionLabel="25.10.1995/1199">
+                        <num>12 §</num>
+                        <content>
+                            <p>
+                                12 § on kumottu P:llä 
+                                <ref href="#entryIntoForce_19951199">25.10.1995/1199</ref>.
+                            </p>
+                        </content>
+                    </section>
+                </chapter>
+                <chapter eId="chp_4" finlex:entryIntoForce="true" finlex:vsId="344/1983">
+                    <num>4 luku</num>
+                    <heading eId="chp_4__heading">Voimaantulo</heading>
+                    <section eId="chp_4__sec_13">
+                        <num>13 §</num>
+                        <subsection eId="chp_4__sec_13__subsec_1">
+                            <content>
+                                <p>Tämä päätös tulee voimaan 1 päivänä heinäkuuta 1983.</p>
+                            </content>
+                        </subsection>
+                        <subsection eId="chp_4__sec_13__subsec_2">
+                            <content>
+                                <p>Ennen tämän päätöksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_14">
+                        <num>14 §</num>
+                        <subsection eId="chp_4__sec_14__subsec_1">
+                            <intro eId="chp_4__sec_14__subsec_1__intro">
+                                <p>Päätöksen voimaantulon jälkeen suoritetaan säiliöiden ensimmäiset määräaikaistarkastukset 10 §:stä poiketen seuraavasti:</p>
+                            </intro>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_1">
+                                <num>1)</num>
+                                <content>
+                                    <p>vuoden 1969 aikana tai sen jälkeen, mutta ennen vuotta 1975 käyttöönotetut säiliöt on tarkastettava ensimmäisen kerran vuoden 1985 loppuun mennessä; ja</p>
+                                </content>
+                            </paragraph>
+                            <paragraph eId="chp_4__sec_14__subsec_1__para_2">
+                                <num>2)</num>
+                                <content>
+                                    <p>ennen vuotta 1969 käyttöönotetut säiliöt sekä säiliöt, joiden käyttöönottamisaikaa ei voida osoittaa, on tarkastettava ensimmäisen kerran vuoden 1984 loppuun mennessä.</p>
+                                </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection eId="chp_4__sec_14__subsec_2">
+                            <content>
+                                <p>Metalliset säiliöt, joissa ei ole kulkuaukkoa, on poistettava käytöstä vuoden 1984 loppuun mennessä.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_15">
+                        <num>15 §</num>
+                        <subsection eId="chp_4__sec_15__subsec_1">
+                            <content>
+                                <p>Jos kunnan öljyvahinkojen torjuntasuunnitelmaan otetaan uusia tärkeitä pohjavesialueita tämän päätöksen voimaantulon jälkeen, on tällaisella alueella oleva maanalainen öljysäiliö tarkastettava vuoden kuluessa kysymyksessä olevan torjuntasuunnitelman muutoksen vahvistamisesta taikka 10 vuoden kuluessa säiliön käyttöön otosta sen mukaan kumpi näin laskettavista määräajoista on myöhempi.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                    <section eId="chp_4__sec_16">
+                        <num>16 §</num>
+                        <subsection eId="chp_4__sec_16__subsec_1">
+                            <content>
+                                <p>Kunnan palopäälliköllä on oikeus hyväksyä enintään kolme vuotta ennen tämän päätöksen voimaantuloa tehty säiliön tarkastus, jos tarkastuksen on suorittanut hyväksytty liike tai laitos ja tarkastuksesta esitetään 5 §:ssä tarkoitettua tarkastuspöytäkirjaa vastaava pöytäkirja tai muu hyväksyttävä selvitys.</p>
+                            </content>
+                        </subsection>
+                    </section>
+                </chapter>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19951199" name="entryIntoForce">
+                    <heading>25.10.1995/1199:</heading>
+                    <content>
+                        <p>Tämä päätös tulee voimaan 1 päivänä marraskuuta 1995.</p>
+                        <p>
+                            Maanalaisten öljysäiliöiden määräaikaistarkastuksista annetun kauppa- ja teollisuusministeriön päätöksen 
+                            <ref href="/akn/fi/act/statute-consolidated/1983/344#sec_2">(344/83) 2 §:n</ref>
+                             3 kohdassa tarkoitetut tarkastamattomat säiliöt tulee tarkastaa tämän päätöksen mukaisesti viimeistään 31 päivänä joulukuuta 1997.
+                        </p>
+                        <p>Edellä 1 momentissa mainitun kauppa- ja teollisuusministeriön päätöksen 11 §:n 3 momentin nojalla tehdyt päätökset ovat edelleen voimassa.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

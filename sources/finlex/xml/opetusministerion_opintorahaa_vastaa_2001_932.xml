@@ -1,0 +1,129 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/932/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/932"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/932/ajantasa"/>
+                    <FRBRdate date="2001-10-26" name="dateIssued"/>
+                    <FRBRdate date="2001-11-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="932"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/932/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/932/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/932/ajantasa/2001-10-26/fin"/>
+                    <FRBRdate date="2001-10-26" name="dateIssued"/>
+                    <FRBRdate date="2001-10-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20010932"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2001/932/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2001/932/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2001/932/ajantasa/2001-10-26/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2001-11-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-education-and-culture" href="/akn/ontology/organization/fi.ministry-of-education-and-culture" showAs="Opetus- ja kulttuuriministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2001</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-education-and-culture"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2002-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/634">634/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/65">65/1994</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>932/2001</docNumber>
+                <docTitle>Opetusministeriön asetus opintorahaa vastaavan taloudellisen tuen huomioon ottamisesta opintorahaa myönnettäessä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Opetusministeriön päätöksen mukaisesti säädetään 21 päivänä tammikuuta 1994 annetun opintotukilain 
+                    <ref href="/akn/fi/act/statute-consolidated/1994/65#sec_20">(65/1994) 20 §:n</ref>
+                     nojalla, sellaisena kuin se on laissa 41/2000:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Opiskelusta saatava palkka</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Opintorahaa ei myönnetä opiskelijalle, jonka opiskelusta tai tutkintoon pakollisena kuuluvasta ja opintotukilain 
+                                <ref href="/akn/fi/act/statute-consolidated/1994/65">(65/1994)</ref>
+                                 perusteella päätoimiseksi katsottavasta sekä opintojen edistymisen yleiset edellytykset täyttävästä työharjoittelusta taikka työssäoppimisjaksolta saama keskimääräinen palkka on vähintään 505 euroa kuukaudessa.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Toimeentulon turvaamiseen tarkoitettu apuraha tai päiväraha</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Opintorahaa ei myönnetä opiskelijalle, jonka oppilaitokselta saaman toimeentulon turvaamiseen tarkoitetun apurahan, opinnoista maksettavan päivärahan taikka muun vastaavan taloudellisen etuuden määrä kuukaudessa ylittää asianomaiseen koulutukseen myönnettävän korkeimman opintorahan määrän.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="932/2001">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2002.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan opintorahaa vastaavan taloudellisen tuen huomioon ottamisesta opintorahaa myönnettäessä 28 päivänä kesäkuuta 2000 annettu opetusministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2000/634">(634/2000)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

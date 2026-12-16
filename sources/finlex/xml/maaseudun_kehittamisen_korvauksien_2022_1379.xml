@@ -1,0 +1,929 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1379/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1379"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1379/ajantasa"/>
+                    <FRBRdate date="2022-12-29" name="dateIssued"/>
+                    <FRBRdate date="2022-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1379"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1379/fin@20240719/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1379/fin@20240719"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1379/ajantasa/2024-12-05/fin"/>
+                    <FRBRdate date="2022-12-29" name="dateIssued"/>
+                    <FRBRdate date="2024-12-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20240719"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/1379/fin@20240719/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/1379/fin@20240719.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/1379/ajantasa/2024-12-05/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2022-12-31" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2023-01-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1 ja 2</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/1333">1333/2022</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/1332">1332/2022</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2001/1559">1559/2001</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2024/719">719/2024</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-01-01">1.1.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. liite 1 ja liite 2</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2015/5">5/2015</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1379/2022</docNumber>
+                <docTitle>Valtioneuvoston asetus eräiden maaseudun kehittämisen korvauksien, suorien viljelijätukien ja maa- ja puutarhatalouden kansallisten tukien korvaus- ja tukialueista ja niiden saaristoksi luettavista osa-alueista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään eräistä maaseudun kehittämisen korvauksista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2022/1333#sec_3">(1333/2022) 3 §:n</ref>
+                     5 momentin, Euroopan unionin suorista viljelijätuista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2022/1332">(1332/2022)</ref>
+                     ja maa- ja puutarhatalouden kansallisista tuista annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2001/1559#sec_7">(1559/2001) 7 §:n</ref>
+                     1 ja 3 momentin nojalla, sellaisena kuin niistä on maa- ja puutarhatalouden kansallisista tuista annetun lain 7 §:n 3 momentti on laissa 1357/2014:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tässä asetuksessa säädetään Euroopan unionin suorista viljelijätuista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/1332">(1332/2022)</ref>
+                                 10, 13 ja 15–17 §:ssä, eräistä maaseudun kehittämisen korvauksista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2022/1333#sec_3">(1333/2022) 3 §:ssä</ref>
+                                 ja maa- ja puutarhatalouden kansallisista tuista annetun lain 
+                                <ref href="/akn/fi/act/statute-consolidated/2001/1559#sec_7">(1559/2001) 7 §:n</ref>
+                                 1 ja 3 momentissa tarkoitetuista korvaus- ja tukialueista ja tukialueiden saaristoksi luettavista osa-alueista. Asetusta sovelletaan, jollei mainittujen lakien nojalla säädetyissä eri tukimuotoja koskevissa valtioneuvoston asetuksissa toisin säädetä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Maa- ja puutarhatalouden kansallisista tuista annetussa laissa tarkoitettujen tukien ja Euroopan unionin suorista viljelijätuista annetussa laissa tarkoitettujen tukien tukialueina käytetään liitteen 1 aluejaon mukaisesti tukialueita AB ja C.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Maa- ja puutarhatalouden kansallisista tuista annetussa laissa säädettyjä tukimuotoja ja Euroopan unionin suorista viljelijätuista annetun lain 15 §:ssä tarkoitettua emolehmä-, lypsylehmä-, sonni- ja teurashiehopalkkiota sekä 16 §:ssä tarkoitettua uuhi- ja kuttupalkkiota sekä teuraskaritsa- ja teuraskilipalkkiota toimeenpantaessa saaristoalueeksi luetaan liitteessä 2 mainitut kunnat ja kuntien osa-alueet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="1379/2022">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan maatalouden tukien tukialueista ja niiden saaristoksi luettavista osa-alueista annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2015/5">(5/2015)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <heading finlex:originalVersion="@20240719" finlex:originalVersionLabel="5.12.2024/719">
+                        Liite 1 
+                        <ref href="#entryIntoForce_20240719">(5.12.2024/719)</ref>
+                    </heading>
+                    <content>
+                        <p>TUKIALUEET</p>
+                        <p>Tukialue AB</p>
+                        <p>
+                            Akaa, Asikkala, Askola, Aura, Brändö, Eckerö, Espoo, Eura, Eurajoki, Finström, Forssa, Föglö, Geta, Hamina, Hammarland, Hanko, Harjavalta, Hartola, Hattula, Hausjärvi, Heinola, Helsinki, Hollola, Huittinen, Humppila, Hyvinkää, Hämeenkyrö, Hämeenlinna, Iitti, Ikaalinen, Imatra, Inkoo, Janakkala, Jokioinen, Jomala, Juupajoki, Jämijärvi, Jämsä¹), Järvenpää, Kaarina, Kangasala, Kankaanpää²), Karkkila, Kauniainen, Kemiönsaari, Kerava, Kirkkonummi, Kokemäki, Koski, Kotka, Kouvola, Kuhmoinen, Kumlinge, Kustavi, Kärkölä, Kökar, Lahti, Laitila, Lapinjärvi, Lappeenranta, Lemi, Lemland, Lempäälä, Lieto, Lohja, Loimaa, Loppi, Loviisa, Lumparland, Luumäki, Maarianhamina, Marttila, Masku, Miehikkälä, Mynämäki, Myrskylä, Mäntsälä, Mäntyharju³), Naantali, Nakkila, Nokia, Nousiainen, Nurmijärvi, Orimattila, Oripää, Orivesi, Padasjoki, Paimio, Parainen, Pirkkala, Pomarkku, Pori, Pornainen, Porvoo, Punkalaidun, Pukkila, Pyhtää, Pyhäranta, Pälkäne, Pöytyä, Raasepori, Raisio, Rauma, Riihimäki, Rusko, Salo, Saltvik, Sastamala, Sauvo, Sipoo, Siuntio, Somero, Sottunga, Sund, Sysmä, Säkylä, Taivassalo, Tammela, Tampere, Turku, Tuusula, Ulvila, Urjala, Uusikaupunki, Valkeakoski, Vantaa, Vehmaa, Vesilahti, Vihti, Virolahti, Vårdö, Ylöjärvi
+                            <sup>4</sup>), Ypäjä.
+                        </p>
+                        <p>Tukialueet C</p>
+                        <p>
+                            <i>Alue C1</i>
+                        </p>
+                        <p>
+                            Enonkoski, Hankasalmi, Heinävesi, Ilmajoki, Isokyrö, Joensuu
+                            <sup>5</sup>), Joroinen, Juva, Jyväskylä, Jämsä
+                            <sup>6)</sup>, Kaskinen, Kauhajoki, Kauhava
+                            <sup>7</sup>), Kitee, Korsnäs, Kristiinankaupunki, Kuopio
+                            <sup>8</sup>), Kuortane, Kurikka, Laihia, Lapua, Laukaa, Leppävirta, Liperi, Maalahti, Mikkeli, Mustasaari
+                            <sup>9</sup>), Muurame, Mänttä-Vilppula, Närpiö, Outokumpu, Parikkala, Pieksämäki, Puumala, Rantasalmi, Rautjärvi, Ruokolahti, Ruovesi, Rääkkylä, Savitaipale, Savonlinna, Seinäjoki
+                            <sup>10</sup>), Siilinjärvi, Sulkava, Suonenjoki, Taipalsaari, Teuva, Tuusniemi, Uusikaarlepyy, Vaasa, Varkaus ja Vöyri
+                            <sup>11</sup>).
+                        </p>
+                        <p>
+                            <i>Alue C2</i>
+                        </p>
+                        <p>
+                            Alajärvi, Alavieska, Alavus, Evijärvi, Haapajärvi, Haapavesi, Halsua, Hirvensalmi, Iisalmi, Isojoki, Joutsa, Kaavi, Kalajoki, Kankaanpää
+                            <sup>12)</sup>, Kangasniemi, Kannonkoski, Kannus, Karijoki, Karstula, Karvia, Kaustinen, Keitele, Kempele, Keuruu, Kihniö, Kinnula, Kiuruvesi, Kivijärvi, Kokkola, Konnevesi, Kontiolahti, Kruunupyy, Kyyjärvi, Kärsämäki, Lapinlahti, Lappajärvi, Lestijärvi, Liminka, Luhanka, Lumijoki, Luoto, Merijärvi, Merikarvia, Muhos, Multia, Nivala, Oulainen, Parkano, Pedersören kunta, Perho, Petäjävesi, Pielavesi, Pietarsaari, Pihtipudas, Polvijärvi, Pyhäjoki, Pyhäjärvi, Pyhäntä, Raahe, Rautalampi, Reisjärvi, Saarijärvi, Sievi, Siikainen, Siikajoki, Siikalatva, Soini, Sonkajärvi, Tervo, Tohmajärvi, Toholampi, Toivakka, Tyrnävä, Uurainen, Vesanto, Veteli, Vieremä, Viitasaari, Vimpeli, Virrat, Ylivieska, Ylöjärvi
+                            <sup>13</sup>), Ähtäri ja Äänekoski.
+                        </p>
+                        <p>
+                            <i>Alue C2 pohjoinen</i>
+                        </p>
+                        <p>Ilomantsi, Juuka, Kajaani, Lieksa, Nurmes, Paltamo, Rautavaara, Ristijärvi, Sotkamo ja Vaala.</p>
+                        <p>
+                            <i>Alue C3</i>
+                        </p>
+                        <p>P1</p>
+                        <p>
+                            Oulu
+                            <sup>14)</sup>
+                             ja Utajärvi.
+                        </p>
+                        <p>P2</p>
+                        <p>Hailuoto, Hyrynsalmi, Ii, Kemi, Keminmaa, Kuhmo, Simo, Tervola ja Tornio.</p>
+                        <p>P3</p>
+                        <p>Kemijärvi, Pello, Pudasjärvi, Puolanka, Ranua, Rovaniemi, Suomussalmi, Taivalkoski ja Ylitornio.</p>
+                        <p>P4</p>
+                        <p>Kuusamo ja Posio.</p>
+                        <p>Alue C4</p>
+                        <p>P4</p>
+                        <p>
+                            Kittilä
+                            <sup>15)</sup>, Kolari, Pelkosenniemi, Salla, Savukoski ja Sodankylä
+                            <sup>16)</sup>.
+                        </p>
+                        <p>P5</p>
+                        <p>Enontekiö, Inari, Muonio ja Utsjoki.</p>
+                        <p>
+                            <sup>1</sup>) Lukuun ottamatta entisten Jämsänkosken ja Kuoreveden kuntien alueita, jotka kuuluvat osa-alueeseen C1.
+                        </p>
+                        <p>
+                            <sup>2</sup>) Lukuun ottamatta entisen Honkajoen kunnan aluetta, joka kuuluu osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>3</sup>) Lukuun ottamatta entisen Pertunmaan kunnan aluetta, joka kuuluu osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>4</sup>) Lukuun ottamatta entisen Kurun kunnan aluetta, joka kuuluu osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>5</sup>) Lukuun ottamatta entisen Pyhäselän kunnan aluetta, joka kuuluu osa-alueeseen C2 ja entisten Enon, Kiihtelysvaaran ja Tuupovaaran kuntien alueita, jotka kuuluvat osa-alueeseen C2 pohjoinen.
+                        </p>
+                        <p>
+                            <sup>6</sup>) Ainoastaan entisten Jämsänkosken ja Kuoreveden kuntien alueet.
+                        </p>
+                        <p>
+                            <sup>7</sup>) Lukuun ottamatta entisen Kortesjärven kunnan aluetta, joka kuuluu osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>8</sup>) Lukuun ottamatta entisten Juankosken, Karttulan ja Nilsiän kunnan alueita, jotka kuuluvat osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>9</sup>) Lukuun ottamatta Björköbytä ja Raippaluotoa, jotka kuuluvat osa-alueeseen C2 pohjoinen.
+                        </p>
+                        <p>
+                            <sup>10</sup>) Lukuun ottamatta entisen Peräseinäjoen kunnan aluetta, joka kuuluu osa-alueeseen C2.
+                        </p>
+                        <p>
+                            <sup>11</sup>) Lukuun ottamatta mantereen ulkopuolisia alueita, jotka kuuluvat osa-alueeseen C2 pohjoinen lukuun ottamatta entisen Oravaisten kunnan aluetta.
+                        </p>
+                        <p>
+                            <sup>12</sup>) Ainoastaan entisen Honkajoen kunnan alue.
+                        </p>
+                        <p>
+                            <sup>13</sup>) Ainoastaan entisen Kurun kunnan alue.
+                        </p>
+                        <p>
+                            <sup>14</sup>) Lukuun ottamatta entisen Oulunsalon kunnan aluetta, joka kuuluu osa-alueeseen C2 ja entisen Yli-Iin kunnan aluetta, joka kuuluu osa-alueeseen C3 P2.
+                        </p>
+                        <p>
+                            <sup>15</sup>) Lukuun ottamatta Keimiötunturilta Tepastoon, teiden 956 ja 9562 risteykseen ja siitä edelleen Hukkakeron kautta Kittilän ja Sodankylän kuntien rajaan kulkevan rajaviivan pohjoispuoleista aluetta, joka kuuluu osa-alueeseen C4 P5. Rajaviivalla sijaitsevien yhden tai useamman rekisteriyksikön, joka kuuluu samaan toiminnallisesti ja taloudellisesti itsenäisen maatilan tunnusmerkeistä annetun valtioneuvoston asetuksen 
+                            <ref href="/akn/fi/act/statute-consolidated/2007/213">(213/2007)</ref>
+                             tarkoittamaan toiminnallisesti ja taloudellisesti itsenäiseen maatilaan sekä Tepaston kylässä Alatalo 1:44 nimisen kiinteistörekisteriin merkityn rekisteriyksikön talouskeskukset ja peltoalueiden peruslohkot kuuluvat kokonaan P5-alueeseen.
+                        </p>
+                        <p>
+                            <sup>16</sup>) Lukuun ottamatta Savukosken rajalta Pihtijoelta, Siltaharjun valtatie E75 sillan kautta Kittilän kunnan rajalle kulkevan rajaviivan pohjoispuolista aluetta, joka kuuluu osa-alueeseen C4 P5. Rajaviivalla sijaitsevan yhden tai useamman kiinteistörekisteriin merkityn rekisteriyksikön, joka kuuluu samaan toiminnallisesti ja taloudellisesti itsenäisen maatilan tunnusmerkeistä annetussa valtioneuvoston asetuksessa tarkoitettuun toiminnallisesti ja taloudellisesti itsenäiseen maatilaan, talouskeskukset ja peltoalueiden peruslohkot kuuluvat kokonaan P5-alueeseen.
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="attachment_2" name="attachment">
+                    <heading finlex:originalVersion="@20240719" finlex:originalVersionLabel="5.12.2024/719">
+                        Liite 2 
+                        <ref href="#entryIntoForce_20240719">(5.12.2024/719)</ref>
+                    </heading>
+                    <content>
+                        <p>Tukialueen AB saaristoalueet</p>
+                        <table>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>
+                                        <i>Ulkosaaristo</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Brändö, Föglö, Kumlinge, Kökar, Sottunga ja Vårdö sekä alla mainituista kunnista seuraavat alueet:</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Hammarland</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Appelö ja Torsholm</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Inkoo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Lövö, Orslandet, Storramsjö ja Älgsjölandet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kaarina</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Jauhosaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kemiönsaari</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>entinen Hiittisten kunta</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kustavi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Lypyrtti ja Vartsala</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Lemland</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Askö, Björkö, Gloskär, Gåsö, Kuggholmen, Stackskär ja Stora Stegskär</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Loviisa</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Byön, Killingö, Käldö, Sondarö ja Våtskär</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Masku</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Matalluoto</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Naantali</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Aasla, Ampuminmaa, Auva, Häviluoto, Iso-Kuusinen, Iso-Maisaari, Kaarnitta, Kaita, Koivusaari, Korvenmaa, Kramppi, Kruunumaa, Kuivanen, Lapilan saari, Liettinen, Pakinainen, Pyytti, Pähkinäistenmaa, Ruotsalainen, Sakoluoto, Samsaari, Taipalus, Tammiluoto, Tammisluoto, Vähä-Kaita ja Vähä-Maisaari sekä entinen Velkuan kunta lukuun ottamatta Teersalon aluetta</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Parainen</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Attu, Björkholm, Heisala, Jermo, Kuggö, Mielisholm, Sorpo ja Tammo sekä entisten Houtskarin, Iniön, Korppoon ja Nauvon kuntien alueet</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Porvoo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Pikku-Pellinki, Suur-Pellinki ja Sundö</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Raasepori</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Björkholm, Brändö, Danskog, Elgö, Halstö, Koö, Långö, Prästön, Skärlandet ja Ängholm</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Salo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Angelansaari, Luotsisaari, Pettu, Vartsalansaari sekä Kemiönsaari-nimisestä saaresta Salon kuntaan kuuluva osa</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Sauvo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Österö</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Taivassalo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Keräsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Turku</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kulho</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Uusikaupunki</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Niittyluoto, Vasikkamaa ja Ytterin saaret</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>
+                                        <i>Sisäsaaristo</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Alla mainituista kunnista seuraavat alueet:</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Hartola</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kotisalo, Nautsalo sekä Urrionsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Hämeenlinna</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Salpasalon saari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Jämijärvi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Palo-, Maja- ja Lehtisaari sekä Uimaluoto</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Jämsä</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Taivas-, Kukkaro-, Kaijan- ja Karhusalon saaret sekä Mustasaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kangasala</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ihonsaari ja Vänninsalo</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kouvola</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kinansaari ja Salonsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kuhmoinen</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Musta- ja Haukkasalon saaret</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Lappeenranta</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Mietin- ja Kilpiänsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Orivesi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Rekisaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Padasjoki</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hinttolan saari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Sysmä</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Salonsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p/>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>
+                                        <i>Manner-Ahvenanmaa</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Eckerö, Finström, Geta, Jomala, Lumparland, Maarianhamina, Saltvik ja Sund sekä Hammarlandin ja Lemlandin kunnista ne osat kuntaa, jotka eivät kuulu ulkosaaristoalueeseen.</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>
+                                        <i>Tukialueiden C saaristoalueet</i>
+                                    </p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Alla mainituista kunnista seuraavat alueet:</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Enonkoski</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ihamaniemi</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Hankasalmi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Paanalan ja Tuomarin saaret</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Heinävesi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hentulan- ja Viitasaari sekä Luutsalon saari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Hirvensalmi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Mielevän-, Puukon- ja Pääskynsaari, Saari-Kuitusen ja Säkkisalon saaret</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Joroinen</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kostonsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Joutsa</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Jout-, Konna-, Lampo- ja Pantilansaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Jyväskylä</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Jänissaari, Kilvensalo ja Rutaniemi</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kangasniemi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Iso Mökärän ja Rämiäisen saaret</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kannonkoski</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Selkäsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Keuruu</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hulpio-, Korpisen- ja Palosaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kitee</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Suitsansaari ja Suursaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kiuruvesi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Lapin- ja Tuusansaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kivijärvi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Vietsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kontiolahti</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Teerisaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Kuopio</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hietasalon, Kallinsalon, Keinolan, Kerssin, Kortelan, Laivon-, Papin-, Pelto- ja Pieni-Vinkin saaret, Säyneen-, Viita- ja Vaajasalon saaret sekä Vinkinsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Lapinlahti</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Musta- ja Viitasaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Leppävirta</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hietasaari, Tervassalon saari, Timonsalo ja Vilponsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Liperi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Karjalan-, Karhun-, Kuus-, Lapin-, Matin-, Pesolan-, Rauan- ja Suursaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Luhanka</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Onkisalo</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Maalahti</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>entisen Bergön kunnan alue</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Mikkeli</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Harapansalo, Kaijatsaari, Kaita, Paajalansaari, Papinsaari ja Salosaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Mustasaari</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Björköby ja Raippaluoto</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Mänttä-Vilppula</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Teerisaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Mäntyharju</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Pujon saari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Pielavesi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kaitamo ja Peltosaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Polvijärvi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ruopansaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Puumala</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Heinäsensaari, Kurjensalo, Konninsalo, Lieviskä, Liimattala, Lintusalo, Niinisaari, Partalansaari, Rokansaari ja Viitasaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Rantasalmi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hevossalo, Kuokansaari ja Pikontaipaleen tila</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Rautalampi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Hämeen- ja Joutsenniemi sekä Vilosensaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Ruovesi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Jaakonsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Saarijärvi</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Elosaari ja Iisalonsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Savonlinna</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ahvion-, Kesamon-, Kokko-, Kokon-, Kongon-, Laukan-, Liiston-, Muhan-, Pesolan-, Pietolan-, Pöllän-, Rito-, Tuohi- ja Välisaari, Hevos- ja Vehkasalon saaret, Kiviapaja sekä Mikkolanniemi</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Sulkava</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Vekaransalmen takainen alue</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Suonenjoki</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ärjänsaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Taipalsaari</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kyläniemi, Iso- ja Pieni Jänkäsalo</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Tervo</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Pulkkilansaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Varkaus</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Ruotimo</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Vesanto</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Pängätsalo</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Vieremä</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Vitikkasaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Virrat</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Haapo-, Oikon- ja Sinisaari</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Vöyri</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>mantereen ulkopuoliset alueet lukuun ottamatta entisen Oravaisten kunnan aluetta</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-31">
+                                    <p>Äänekoski</p>
+                                </td>
+                                <td class="align-left colsep-0 rowsep-0 valign-top width-69">
+                                    <p>Kytän- ja Hautsalon saaret</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20240719" name="entryIntoForce">
+                    <heading>5.12.2024/719:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,171 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/311/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/311"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/311/ajantasa"/>
+                    <FRBRdate date="2024-06-11" name="dateIssued"/>
+                    <FRBRdate date="2024-06-13" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="311"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/311/fin@20250393/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/311/fin@20250393"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/311/ajantasa/2025-06-26/fin"/>
+                    <FRBRdate date="2024-06-11" name="dateIssued"/>
+                    <FRBRdate date="2025-06-26" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250393"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2024/311/fin@20250393/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2024/311/fin@20250393.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/311/ajantasa/2025-06-26/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2024-06-13" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-environment" href="/akn/ontology/organization/fi.ministry-of-the-environment" showAs="Ympäristöministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2024</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-environment"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2024-06-13"/>
+                    <finlex:noteEditorial>julkaisupäivänä</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1–4</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/393">393/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-07-01">1.7.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 § sekä 2 §:ää sekä liitteet 1–4</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1999/132">132/1999</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:corrigenda>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2025/393/swe@">
+                        <finlex:datePublished date="2025-07-04">4.7.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs20250393_1.pdf">393/2025</finlex:ref>
+                    </finlex:corrigendum>
+                    <finlex:corrigendum href="/akn/fi/act/statute/2025/393/swe@">
+                        <finlex:datePublished date="2025-07-04">4.7.2025</finlex:datePublished>
+                        <finlex:ref href="corrigenda/fs_20250393_1.pdf">393/2025</finlex:ref>
+                    </finlex:corrigendum>
+                </finlex:corrigenda>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>311/2024</docNumber>
+                <docTitle>Ympäristöministeriön asetus maakunta-, yleis- ja asemakaavojen kaavamääräysten ja kaavakohteiden esitystavasta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Ympäristöministeriön päätöksen mukaisesti säädetään maankäyttö- ja rakennuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1999/132#sec_29">(132/1999) 29, 40 ja 55 §:n</ref>
+                     nojalla, sellaisina kuin ne ovat laissa 432/2023:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v20250393" finlex:originalVersion="@20250393" finlex:originalVersionLabel="26.6.2025/393">
+                    <num>1 §</num>
+                    <heading eId="sec_1v20250393__headingv20250393">Kaavamääräysten koneluettava sisältö</heading>
+                    <subsection eId="sec_1v20250393__subsec_1v20250393">
+                        <content>
+                            <p>
+                                Alueidenkäyttölain 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/132">(132/1999)</ref>
+                                 nojalla laadittavissa maakunta-, yleis- ja asemakaavoissa käytettävät kaavamääräyskoodit on lueteltu liitteissä 1–3.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Kaavamääräysten ja kaavakohteiden vakiomuotoinen esitystapa</heading>
+                    <subsection eId="sec_2__subsec_1v20250393" finlex:originalVersion="@20250393" finlex:originalVersionLabel="26.6.2025/393">
+                        <content>
+                            <p>Kaavassa noudatettava vakiomuotoinen kaavamääräyksen ja kaavakohteen esitystapa sekä kaavamääräyksen otsikointi on esitetty liitteessä 4.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Liitteen 4 mukaisten kaavamääräyksien tietosisältöä saadaan täsmentää sanallisella määräyksellä, kaavamääräykseen liittyvään kirjaintunnukseen saadaan lisätä numeroindeksi ja kirjaintunnus saadaan muodostaa liitteessä 4 esitettyjen kirjaintunnusten yhdistelmänä. Kaavamääräyksen otsikolle saadaan antaa liitteen 4 mukaisista otsikoista poikkeavia sanamuotoja, jos kaavamääräyksen tietosisältö on laajempi kuin liitteen 4 mukaisen kaavamääräyksen otsikko.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="311/2024">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 11 kesäkuuta 2024.</p>
+                        </content>
+                    </subsection>
+                    <hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                        <content>
+                            <p>Asetus tuli voimaan julkaisupäivänä 13.6.2024.</p>
+                        </content>
+                    </hcontainer>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Tällä asetuksella kumotaan maankäyttö- ja rakennuslain mukaisissa kaavoissa käytettävistä merkinnöistä annettu ympäristöministeriön asetus (Suomen rakentamismääräyskokoelma A5).</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_3">
+                        <content>
+                            <p>Kunta ja maakunnan liitto saavat yksittäisen kaavan tai tonttijaon laatimisen yhteydessä soveltaa 2 momentissa mainittua asetusta vuoden 2028 loppuun, jos ne laativat kaavaa tai tonttijakoa noudattaen niitä maankäyttö- ja rakennuslain säännöksiä, jotka olivat voimassa 31 päivään joulukuuta 2023.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/8310.pdf">Liitteet 1-4: YMa maakunta-, yleis- ja asemakaavojen kaavamääräysten ja kaavakohteiden esitystavasta</a>
+                            <ref href="#entryIntoForce_20250393">(26.6.2025/393)</ref>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20250393" name="entryIntoForce">
+                    <heading>26.6.2025/393:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä heinäkuuta 2025.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

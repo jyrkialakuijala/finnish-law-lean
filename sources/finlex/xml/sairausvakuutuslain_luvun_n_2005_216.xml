@@ -1,0 +1,788 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/216/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/216"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/216/ajantasa"/>
+                    <FRBRdate date="2005-04-08" name="dateIssued"/>
+                    <FRBRdate date="2005-04-14" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="216"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/216/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/216/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/216/ajantasa/2005-04-08/fin"/>
+                    <FRBRdate date="2005-04-08" name="dateIssued"/>
+                    <FRBRdate date="2005-04-08" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20050216"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2005/216/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2005/216/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2005/216/ajantasa/2005-04-08/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2005-04-14" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-social-affairs-and-health" href="/akn/ontology/organization/fi.ministry-of-social-affairs-and-health" showAs="Sosiaali- ja terveysministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2005</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-social-affairs-and-health"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2005-05-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 885/2005</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/1224">1224/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2004/1349">1349/2004</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>216/2005</docNumber>
+                <docTitle>Sosiaali- ja terveysministeriön asetus sairausvakuutuslain 5 luvun 1 §:n 2 momentissa tarkoitettujen lääketieteellisin perustein välttämättömien, ilman lääkemääräystä myytävien lääkevalmisteiden korvaamisesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä asetus on kumoutunut 1.1.2006 alkaen. Ks. L 
+                <ref href="/akn/fi/act/statute/2005/885">885/2005</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Sosiaali- ja terveysministeriön päätöksen mukaisesti säädetään 21 päivänä joulukuuta 2004 annetun sairausvakuutuslain 
+                    <ref href="/akn/fi/act/statute-consolidated/2004/1224#chp_5__sec_1">(1224/2004) 5 luvun 1 §:n</ref>
+                     2 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Sairaanhoitona korvataan seuraavat lääketieteellisin perustein vaikeaksi ja pitkäaikaiseksi arvioitavan sairauden hoitoon käytettävät lääkärin määräämät ilman lääkemääräystä myytävät lääkkeet, joista sairausvakuutuslain mukaan korvataan 100 tai 75 prosenttia säädetyn kiinteän omavastuun ylittävältä osalta, sen mukaan kuin sairausvakuutuslain 
+                                <ref href="/akn/fi/act/statute-consolidated/2004/1224#chp_5__sec_6">(1224/2004) 5 luvun 6 §:n</ref>
+                                 3 momentin nojalla annetussa valtioneuvoston asetuksessa säädetään:
+                            </p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Aineenvaihduntahäiriöidenhoitoon käytettävät lääkkeet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) kaliumkloridi</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) natriumkloridi</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) sinkki</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Entsyymivalmisteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Combizym tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Combizym comp tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Creon enterokaps</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Pancrease enterokaps</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Insuliinit</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Actrapid injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Humulin NPH injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Humulin Regular injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Humutard injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Protaphan injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Kaliumvalmisteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Durekal depottabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Kalinorm depottabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Kalisol oraaliliuos</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Kalsiumvalmisteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Calcichew purutabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Calcium-Sandoz poretabl, jauhe</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Kalcidon purutabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Kalcipos tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Mega-Calcium poretabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>6) Phos-Ex tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Vitamiinit</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Betolvex tabl</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Seuraavat lääkevalmisteet korvataan sairausvakuutuslain 5 luvun 4 §:n mukaisesti:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Ulkustaudin hoitoon tarkoitetut lääkkeet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Antepsin oraalisusp 600 ml, 120 x 5 ml</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Antepsin 1 g tabl 60, 120</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Laksatiivit</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Agiocur rakeet</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Duphalac jauhe, oraaliliuos</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Lactulos ratiopharm oraaliliuos</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Lalax jauhe</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Levolac oraaliliuos</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>6) Vi-Siblin rakeet</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>7) Vi-Siblin-S rakeet</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Insuliinit</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Actrapid injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Humulin NPH injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Humulin Regular injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Humutard injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Protaphan injekt</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Plasman korvikkeet ja perfuusioliuokset</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Natrosteril inf</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Ihon sienitautien lääkkeet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Lamisil emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Lamisil Dermgel geeli</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Medizol emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Pimafucin emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Pimafucort emulsiovoide, voide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Pehmentävät ja suojaavat aineet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Calmuril emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Fenuril emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Ihonhoitoon käytettävät kortikosteroidit (pienin korvattava pakkauskoko 30 g tai 30 ml)</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Apocort emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Hydrocortison emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Hydrocortison liuos päänahkaan</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Hydrocortison Essex emulsiovoide, voide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Hydrocortison-ratiopharm 1 % emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>6) Nutracort emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>7) Sibicort emulsiovoide</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Lääkesiteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Zipzoc voidesukka</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Hengityselinten sairauksien lääkkeet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Beconase nenäsumute</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Glinor nenäsumute</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Silmätautien lääkkeet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Artelac silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Celluvisc silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Glinor silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Isopto Plain silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>5) Lecrolyn silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>6) Liquifilm tears silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>7) Lomudal silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>8) Oculac silmätipat</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>9) Oftagel silmägeeli</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>10) Viscotears silmägeeli</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Muut lääkevalmisteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Guarem rakeet</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Muut tekniset valmisteet</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Aquasteril injektio/infuusioneste</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Vitamiinit</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Betolvex tabl</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Seuraavista valmisteista suoritetaan korvausta lääkärin reseptiin tekemän diagnoosimerkinnän perusteella seuraavissa sairauksissa ja hoitoa vaativissa tiloissa:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Rasvaliukoisten vitamiinien imeytymishäiriöt (esim. K90.3); ja Keskosten puutostilat</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Equiday E kaps</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Ido-E tabl</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_3">
+                        <content>
+                            <p>Seuraavista valmisteista suoritetaan korvausta lääkärin reseptiin tekemän merkinnän perusteella sairauden vaatiessa seuraavanlaista hoitoa:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Pitkäaikainen pääasiassa parenteraalinen ravitsemus; ja</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Neurobion forte tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Neurovitan tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Pitkäaikainen pääasiassa letkuruokinta</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Polybion forte tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Trineurin tabl</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_4">
+                        <content>
+                            <p>Seuraavista valmisteista suoritetaan korvausta kliinisen alan erikoislääkärin tutkimukseen perustuvan lääkärinlausunnon B tai muun vastaavan selvityksen perusteella seuraavissa sairauksissa ja hoitoa vaativissa tiloissa:</p>
+                            <table>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Selvät aliravitsemustilat (esim. E41); ja</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>1) Neurobion forte tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p>Vaikeat krooniset suoliston, maksan tai munuaisten sairaudet (K50, K51, K52, K70, K72, K73, K74, N18)</p>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>2) Neurovitan tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>3) Polybion forte tabl</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="align-left valign-top width-50">
+                                        <p/>
+                                    </td>
+                                    <td class="align-left valign-top width-50">
+                                        <p>4) Trineurin tabl</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Edellä 1 ja 2 §:ssä tarkoitettujen lääkkeiden lisäksi korvataan näihin rinnastettavat apteekissa valmistetut lääkkeet sekä happi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="216/2005">
+                    <num>4 § </num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä toukokuuta 2005.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan sairausvakuutuslain 5 luvun 1 §:n 2 momentissa tarkoitettujen lääketieteellisin perustein välttämättömien, ilman lääkemääräystä myytävien lääkevalmisteiden korvaamisesta 30 päivänä joulukuuta 2004 annettu sosiaali- ja terveysministeriön asetus 
+                                <ref href="/akn/fi/act/statute/2004/1349">(1349/2004)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_3">
+                        <content>
+                            <p>Ennen tämän asetuksen voimaantuloa voidaan ryhtyä sen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

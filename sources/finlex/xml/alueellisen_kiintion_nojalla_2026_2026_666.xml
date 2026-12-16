@@ -1,0 +1,112 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/666/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/666"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/666/ajantasa"/>
+                    <FRBRdate date="2026-07-03" name="dateIssued"/>
+                    <FRBRdate date="2026-07-06" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="666"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/666/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/666/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/666/ajantasa/2026-07-03/fin"/>
+                    <FRBRdate date="2026-07-03" name="dateIssued"/>
+                    <FRBRdate date="2026-07-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20260666"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2026/666/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2026/666/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2026/666/ajantasa/2026-07-03/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2026-07-06" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2026</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2026-07-07"/>
+                    <finlex:dateInForceEnd date="2027-07-31"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/615">615/1993</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>666/2026</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön asetus alueellisen kiintiön nojalla sallittavasta karhun metsästyksestä metsästysvuonna 2026–2027</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Maa- ja metsätalousministeriön päätöksen mukaisesti säädetään metsästyslain 
+                    <ref href="/akn/fi/act/statute-consolidated/1993/615#sec_41">(615/1993) 41 §:n</ref>
+                     5 momentin ja 41 a §:n 4 momentin nojalla, sellaisina kuin ne ovat laissa 1292/2025:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Asetuksen tavoite</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Poronhoitoalueella karhun kiintiömetsästyksellä tavoitteena on, että karhujen aiheuttamat porovahingot pysyvät kohtuullisella tasolla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Poronhoitoaluetta koskeva kiintiö</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Metsästyslain 41 a §:n 4 momentissa tarkoitetun alueellisen kiintiön perusteella saaliiksi saatujen karhujen määrä saa olla metsästyslaissa säädetyistä poikkeusluvista annetun valtioneuvoston asetuksen 
+                                <ref href="/akn/fi/act/statute-consolidated/2013/452#sec_8">(452/2013) 8 §:n</ref>
+                                 2 momentissa tarkoitetulla itäisellä poronhoitoalueella enintään 70 yksilöä ja läntisellä poronhoitoalueella enintään 15 yksilöä.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="666/2026">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 7 päivänä heinäkuuta 2026 ja on voimassa 31 päivään heinäkuuta 2027.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

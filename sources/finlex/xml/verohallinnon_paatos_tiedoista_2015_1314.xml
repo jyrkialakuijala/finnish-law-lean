@@ -1,0 +1,161 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1314/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1314"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1314/ajantasa"/>
+                    <FRBRdate date="2015-11-09" name="dateIssued"/>
+                    <FRBRdate date="2015-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1314"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1314/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1314/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1314/ajantasa/2015-11-09/fin"/>
+                    <FRBRdate date="2015-11-09" name="dateIssued"/>
+                    <FRBRdate date="2015-11-09" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20151314"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1314/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1314/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1314/ajantasa/2015-11-09/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2015-11-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-finance" href="/akn/ontology/organization/fi.ministry-of-finance" showAs="Valtiovarainministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2015</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-finance"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2010/132">132/2010</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1940/378">378/1940</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1314/2015</docNumber>
+                <docTitle>Verohallinnon päätös tiedoista, jotka vakuutusyhtiön tai muun etuuden maksajan on ilmoitettava perintö- ja lahjaverotusta varten</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Verohallinto on perintö- ja lahjaverolain 
+                    <ref href="/akn/fi/act/statute-consolidated/1940/378#sec_28a">(378/1940) 28 a §:n</ref>, sellaisena kuin se on laissa 523/2010, nojalla päättänyt:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Ilmoitettavat tiedot</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <intro eId="sec_1__subsec_1__intro">
+                            <p>Sen lisäksi, mitä perintö- ja lahjaverolaissa säädetään, on vakuutusyhtiön tai muun etuuden maksajan ilmoitettava perintö- ja lahjaverotusta varten seuraavat tiedot:</p>
+                        </intro>
+                        <paragraph eId="sec_1__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>vakuutuksen antajan yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>vakuutuksen numero tai muu tunnus;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vakuutuksenottajan tai vainajan yksilöintitiedot; </p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_4">
+                            <num>4)</num>
+                            <content>
+                                <p>edunsaajan yksilöintitiedot;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_5">
+                            <num>5)</num>
+                            <content>
+                                <p>maksetun korvauksen pääoma sekä maksun eräpäivä tai kuolemantapauksen johdosta maksetun korvauksen määrä ja maksupäivä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_6">
+                            <num>6)</num>
+                            <content>
+                                <p>vapaaehtoiseen yksilölliseen eläkevakuutukseen liittyvän kuolemanvaravakuutuksen perusteella maksettu korvaus eriteltynä eläkevakuutuksen säästösumman määrään ja säästösumman ylittävään määrään;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_1__subsec_1__para_7">
+                            <num>7)</num>
+                            <content>
+                                <p>jos vakuutuskorvaus on kokonaan tai osittain maksettu panttioikeuden haltijalle, ilmoitetaan maksunsaajan yksilöintitiedot sekä maksettu määrä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Miten ja milloin tiedot ilmoitetaan</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tiedonantovelvollisen on annettava 1 §:ssä tarkoitetut tiedot sähköistä tiedonsiirtomenetelmää käyttäen kuukausittain etuuden maksukuukautta seuraavan kuukauden loppuun mennessä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="1314/2015">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä tammikuuta 2016. </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>
+                                Päätöksellä kumotaan Verohallituksen 23.2.2010 antama päätös tiedoista, jotka vakuutusyhtiön tai muun etuuden maksajan on ilmoitettava perintö- ja lahjaverotusta varten 
+                                <ref href="/akn/fi/act/statute/2010/132">(132/2010)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

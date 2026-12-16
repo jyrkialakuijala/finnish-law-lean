@@ -1,0 +1,181 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/163/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/163"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/163/ajantasa"/>
+                    <FRBRdate date="2003-02-27" name="dateIssued"/>
+                    <FRBRdate date="2003-02-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="163"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/163/fin@20140211/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/163/fin@20140211"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/163/ajantasa/2014-03-13/fin"/>
+                    <FRBRdate date="2003-02-27" name="dateIssued"/>
+                    <FRBRdate date="2014-03-13" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20140211"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2003/163/fin@20140211/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2003/163/fin@20140211.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2003/163/ajantasa/2014-03-13/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="2003-02-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Metsä" value="/akn/ontology/concept/statute-keyword.2700"/>
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Yhteismetsä" value="/akn/ontology/concept/statute-keyword.4571"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2003</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2003-03-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2003/109">109/2003</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2008/69">69/2008</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2008-02-15">15.2.2008</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2014/211">211/2014</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2014-04-01">1.4.2014</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>163/2003</docNumber>
+                <docTitle>Valtioneuvoston asetus yhteismetsistä</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti, joka on tehty maa- ja metsätalousministeriön esittelystä, säädetään 14 päivänä helmikuuta 2003 annetun yhteismetsälain 
+                    <ref href="/akn/fi/act/statute-consolidated/2003/109#sec_20">(109/2003) 20 ja 52 §:n</ref>
+                     nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Osakaskunnan ensimmäinen kokous</heading>
+                    <subsection eId="sec_1__subsec_1v20140211" finlex:originalVersion="@20140211" finlex:originalVersionLabel="13.3.2014/211">
+                        <content>
+                            <p>Maanmittauslaitoksen on viivytyksettä ilmoitettava toimivaltaiselle Suomen metsäkeskuksen alueyksikölle yhteismetsän merkitsemisestä kiinteistörekisteriin. Suomen metsäkeskuksen alueyksikön tulee kutsua yhteismetsän osakkaat ensimmäiseen kokoukseen kolmen kuukauden kuluessa siitä, kun yhteismetsä on merkitty kiinteistörekisteriin.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2v20080069" finlex:originalVersion="@20080069" finlex:originalVersionLabel="31.1.2008/69">
+                        <content>
+                            <p>Edellä 1 momentissa tarkoitetusta kokouksesta on ilmoitettava osakkaille osakaskunnan kustannuksella viimeistään 14 päivää ennen kokousta lähetetyllä kirjeellä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_3v20140211" finlex:originalVersion="@20140211" finlex:originalVersionLabel="13.3.2014/211">
+                        <content>
+                            <p>
+                                Kun Suomen metsäkeskuksen alueyksikkö on vahvistanut yhteisaluelain 
+                                <ref href="/akn/fi/act/statute-consolidated/1989/758#sec_16">(758/1989) 16 §:n</ref>
+                                 3 momentissa tarkoitetun päätöksen yhteisen alueen käyttötarkoituksen muuttamisesta yhteismetsäksi, sen on viipymättä ilmoitettava siitä Maanmittauslaitokselle. Edellä 1 momentissa tarkoitettu aika kokouksen koolle kutsumiseksi lasketaan tällöin siitä, kun vahvistamista koskeva Suomen metsäkeskuksen alueyksikön päätös on tullut lainvoimaiseksi. Muutoin kokoukseen sovelletaan, mitä 2 momentissa säädetään.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Hoitokunnan valitseminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Yhteismetsän osakkaiden ensimmäisessä kokouksessa valitaan hoitokunta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <content>
+                            <p>Hoitokunnan on huolehdittava siitä, että osakaskunnalle laaditaan viivytyksettä ohjesääntö ja metsäsuunnitelma. Hoitokunnan tulee lisäksi ryhtyä muihin tarpeellisiin toimenpiteisiin osakaskunnan toiminnan aloittamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Pöytäkirja</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Osakaskunnan ja hoitokunnan kokouksesta on laadittava pöytäkirja. Pöytäkirjan allekirjoittaa puheenjohtaja ja varmentaa pöytäkirjanpitäjä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Hoitokunnan jäsenellä on oikeus saada eriävä mielipiteensä merkityksi hoitokunnan pöytäkirjaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4" finlex:entryIntoForce="true" finlex:vsId="163/2003">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Voimaantulo</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 1 päivänä maaliskuuta 2003.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_4__subsec_2">
+                        <content>
+                            <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20080069" name="entryIntoForce">
+                    <heading>31.1.2008/69:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 15 päivänä helmikuuta 2008.</p>
+                        <p>Ennen asetuksen voimaantuloa voidaan ryhtyä asetuksen täytäntöönpanon edellyttämiin toimenpiteisiin.</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20140211" name="entryIntoForce">
+                    <heading>13.3.2014/211:</heading>
+                    <content>
+                        <p>Tämä asetus tulee voimaan 1 päivänä huhtikuuta 2014.</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

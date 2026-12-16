@@ -1,0 +1,531 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1480/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1480"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1480/ajantasa"/>
+                    <FRBRdate date="2015-12-04" name="dateIssued"/>
+                    <FRBRdate date="2015-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1480"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1480/fin@20250078/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1480/fin@20250078"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1480/ajantasa/2025-03-12/fin"/>
+                    <FRBRdate date="2015-12-04" name="dateIssued"/>
+                    <FRBRdate date="2025-01-01" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20250078"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2015/1480/fin@20250078/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2015/1480/fin@20250078.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2015/1480/ajantasa/2025-03-12/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2015-12-16" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <classification source="#organization_fi.finlex">
+                <keyword dictionary="/akn/ontology/concept/statute-keyword" showAs="Eduskunnan kanslia" value="/akn/ontology/concept/statute-keyword.1258"/>
+            </classification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.parliament" href="/akn/ontology/organization/fi.parliament" showAs="Eduskunta"/>
+                <TLCConcept eId="official-regulation" href="/akn/ontology/concept/statute/type-statute.official-regulation" showAs="Johtosääntö"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2015</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.parliament"/>
+                <finlex:typeStatute refersTo="#official-regulation"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2016-01-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/320">320/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2025/78">78/2025</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2025-04-01">1.4.2025</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 12 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2021/1209">1209/2021</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2022-01-01">1.1.2022</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 6, 8 12, 13 ja 20 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1480/2015</docNumber>
+                <docTitle>Eduskunnan kanslian ohjesääntö</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Eduskunnan kanslian tehtävä</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Eduskunnan kanslian tehtävänä on luoda eduskunnalle edellytykset suorittaa sille valtioelimenä kuuluvat tehtävät.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Suhde muihin säännöksiin</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Eduskunnan kanslian organisaatiosta, toiminnan järjestämisestä, virkamiesten tehtävistä sekä asioiden valmistelusta ja ratkaisemisesta säädetään tämän ohjesäännön lisäksi eduskunnan työjärjestyksessä 
+                                <ref href="/akn/fi/act/statute-consolidated/2000/40">(40/2000)</ref>
+                                 ja eduskunnan virkamiehistä annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/1197">(1197/2003)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Eduskunnan kanslian organisaatio ja osastojen tehtävät</crossHeading>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Eduskunnan kanslian päällikkönä on eduskunnan pääsihteeri. Pääsihteerin eduskunnan toimintaan liittyvistä tehtävistä säädetään eduskunnan työjärjestyksen 75 §:ssä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Eduskunnan kanslian osastoja ovat keskuskanslia, valiokuntasihteeristö, hallinto- ja palveluosasto, kansainvälinen osasto, tieto- ja viestintäosasto ja turvallisuusosasto.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Keskuskanslian tehtävänä on valmistella täysistunnot ja puhemiesneuvoston kokoukset, hoitaa täysistunnon tukipalvelut ja edustajan valtiopäivätoimiin liittyvät palvelut sekä huolehtia valtiopäiväasiakirjojen tuotannosta ja julkaisemisesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Valiokuntasihteeristön tehtävänä on suunnitella ja järjestää valiokuntien työtä, vastata valiokuntien mietintöjen, lausuntojen ja muiden päätösten oikeudellisesta ja sisällöllisestä valmistelusta sekä huolehtia valiokuntien työhön liittyvistä muista palveluista ja avustavista tehtävistä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <content>
+                            <p>Valiokuntien sihteerien tehtävistä määrätään puhemiesneuvoston vahvistamissa valiokuntien yleisohjeissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20211209" finlex:originalVersion="@20211209" finlex:originalVersionLabel="20.12.2021/1209">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v20211209__subsec_1v20211209">
+                        <content>
+                            <p>Hallinto- ja palveluosaston tehtävänä on valmistella kansliatoimikunnan kokoukset, huolehtia kanslian toiminta- ja taloussuunnitelmien valmistelusta, hoitaa kanslian henkilöstöhallintoa, taloushallintoa, kiinteistö- ja toimitilahallintoa ja tietohallintoa sekä huolehtia työsuojelusta ja työterveyshuollosta sekä työhyvinvoinnin kehittämisestä ja muista työnantajavelvoitteista. Hallinto- ja palveluosasto tuottaa lisäksi ne hallinnolliset tukipalvelut, joita ei ole erikseen määrätty muille toimintayksiköille.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7">
+                    <num>7  §</num>
+                    <subsection eId="sec_7__subsec_3">
+                        <content>
+                            <p>Kansainvälisen osaston tehtävänä on antaa asiantuntijatukea puhemiehistölle ja eduskunnan kansainvälisille valtuuskunnille. Lisäksi osasto tukee eduskunnan kahdenvälistä parlamentaarista yhteistyötä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_8v20211209" finlex:originalVersion="@20211209" finlex:originalVersionLabel="20.12.2021/1209">
+                    <num>8 §</num>
+                    <subsection eId="sec_8v20211209__subsec_1v20211209">
+                        <content>
+                            <p>Tieto- ja viestintäosaston tehtävänä on hoitaa eduskunnan viestintä- ja tietotukipalveluita.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <content>
+                            <p>Turvallisuusosaston tehtävänä on hoitaa eduskunnan turvallisuuteen kuuluvat asiat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_9__subsec_2">
+                        <content>
+                            <p>
+                                Turvallisuusosaston toimivaltuuksista säädetään turvatoimista eduskunnassa annetussa laissa 
+                                <ref href="/akn/fi/act/statute-consolidated/2008/364">(364/2008)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Osastojen toimistot ja toiminnot</crossHeading>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Keskuskansliassa on istuntoyksikkö, pöytäkirjatoimisto, ruotsin kielen toimisto ja asiakirjatoimisto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Istuntoyksikön tehtävänä on huolehtia täysistuntojen ja puhemiesneuvoston kokousten valmistelusta ja tukipalveluista sekä edustajien valtiopäivätoimiin liittyvistä palveluista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_3">
+                        <content>
+                            <p>Pöytäkirjatoimiston tehtävänä on laatia täysistuntojen pöytäkirjat.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_4">
+                        <content>
+                            <p>Ruotsin kielen toimiston tehtävänä on laatia valtiopäiväasiakirjoja ruotsin kielellä ja ruotsinkielisiä valtiopäiväasiakirjoja suomen kielellä sekä järjestää tulkkaus.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_5">
+                        <content>
+                            <p>Asiakirjatoimiston tehtävänä on huolehtia valtiopäiväasiakirjojen tuotannosta ja julkaisemisesta sekä valtiopäiväasioiden asianhallinnasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Euroopan unionin toimielinten kanssa tapahtuvaa eduskunnan suhteiden hoitamista varten on valiokuntasihteeristössä EU-sihteeristö.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1v20250078" finlex:originalVersion="@20250078" finlex:originalVersionLabel="12.3.2025/78">
+                        <content>
+                            <p>Hallinto- ja palveluosastossa on hallintojohtajan esikuntatoiminnot, palvelukeskus, kiinteistötoimisto ja tietohallintotoimisto.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_2">
+                        <content>
+                            <p>Hallintojohtajan esikuntatoimintojen tehtävänä on huolehtia kansliatoimikunnan ja hallinto- ja palveluosaston päätöksenteon tarvitsemista tukipalveluista sekä henkilöstö- ja taloussuunnittelusta, raportoinnista ja työnantajavelvoitteista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_3v20211209" finlex:originalVersion="@20211209" finlex:originalVersionLabel="20.12.2021/1209">
+                        <content>
+                            <p>Palvelukeskuksen tehtävänä on tuottaa kokouspalvelut, logistiikkapalvelut, henkilöstöpalvelut ja hankintapalvelut.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_4">
+                        <content>
+                            <p>Kiinteistötoimisto huolehtii toimitiloista sekä kalusteista ja irtaimesta kansallisomaisuudesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_5">
+                        <content>
+                            <p>Tietohallintotoimisto huolehtii tieto- ja viestintätekniikasta, tietojärjestelmistä ja tietoturvasta sekä tietohallinnon kehittämisestä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_12__subsec_6v20250078" finlex:originalVersion="@20250078" finlex:originalVersionLabel="12.3.2025/78">
+                        <content>
+                            <p>
+                                <i>
+                                    6 momentti on kumottu L:lla 
+                                    <ref href="#entryIntoForce_20250078">12.3.2025/78</ref>.
+                                </i>
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_13v20211209" finlex:originalVersion="@20211209" finlex:originalVersionLabel="20.12.2021/1209">
+                    <num>13 §</num>
+                    <subsection eId="sec_13v20211209__subsec_1v20211209">
+                        <content>
+                            <p>Tieto- ja viestintäosastossa on viestintäyksikkö ja tietotukiyksikkö.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20211209__subsec_2v20211209">
+                        <content>
+                            <p>Viestintäyksikkö huolehtii ajankohtaisviestinnästä ja mediapalvelusta sekä verkkopalveluista, kansalaispalveluista ja työyhteisöviestinnästä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20211209__subsec_3v20211209">
+                        <content>
+                            <p>Tietotukiyksikkö huolehtii selvitys-, analyysi-, laskelma- ja tiedonhakupalveluista sekä vastaa seurantapalveluista, verkkotietopalveluista, kirjastopalveluista, eduskunnan keskusarkistosta ja hallinnollisten asioiden asianhallinnasta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_13v20211209__subsec_4v20211209">
+                        <content>
+                            <p>Eduskunnan kirjasto toimii julkisena oikeudellista, yhteiskunnallista ja eduskuntatietoa jakavana kirjastona.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Johtoryhmä</crossHeading>
+                <section eId="sec_14">
+                    <num>14 §</num>
+                    <subsection eId="sec_14__subsec_1">
+                        <content>
+                            <p>Eduskunnan kanslian johtoryhmä käsittelee valmistavasti ja sovittaa yhteen kanslian toimintaa koskevia asioita. Johtoryhmään kuuluvat puheenjohtajana eduskunnan pääsihteeri ja jäseninä osastojen päälliköt sekä henkilöstön edustajat. Tarkastuspäällikkö osallistuu johtoryhmän kokouksiin.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_6">Virkamiesten tehtävät</crossHeading>
+                <section eId="sec_15">
+                    <num>15 §</num>
+                    <subsection eId="sec_15__subsec_1">
+                        <content>
+                            <p>Pääsihteeri johtaa ja valvoo kanslian toimintaa kansliatoimikunnan alaisuudessa sekä huolehtii kanslian toimintavarmuudesta ja kanslian tehtävien tarkoituksenmukaisesta ja tuloksellisesta hoitamisesta. Pääsihteeri valvoo kansliaa koskevien lainsäädäntö- ja muiden tärkeimpien asioiden valmistelua. Pääsihteeri esittelee kansliatoimikunnalle ehdotuksia kanslian toiminnan kehittämiseksi sekä sen määräämät kanslian keskeiset nimitysasiat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_16">
+                    <num>16 §</num>
+                    <subsection eId="sec_16__subsec_1">
+                        <content>
+                            <p>Apulaispääsihteeri avustaa pääsihteeriä tämän tehtävien hoitamisessa, johtaa valiokuntasihteeristön toimintaa, huolehtii valiokuntien toiminnan yleisestä suunnittelusta, ohjauksesta ja seurannasta sekä eduskunnan lainsäädäntötyön teknisestä tasosta ja kehittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_17">
+                    <num>17 §</num>
+                    <subsection eId="sec_17__subsec_1">
+                        <content>
+                            <p>Lainsäädäntöjohtaja johtaa keskuskanslian toimintaa sekä toimii eduskunnan notaarina ja puhemiesneuvoston sihteerinä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_18">
+                    <num>18 §</num>
+                    <subsection eId="sec_18__subsec_1">
+                        <content>
+                            <p>Hallintojohtaja johtaa hallinto- ja palveluosastoa ja toimii esittelijänä kansliatoimikunnassa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_19">
+                    <num>19 §</num>
+                    <subsection eId="sec_19__subsec_1">
+                        <content>
+                            <p>Kansainvälisen osaston johtaja johtaa kansainvälistä osastoa, huolehtii kansainvälisten parlamentaaristen toimielinten toiminnan yleisestä suunnittelusta ja ohjauksesta sekä antaa asiantuntijatukea kansainvälisissä asioissa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_20v20211209" finlex:originalVersion="@20211209" finlex:originalVersionLabel="20.12.2021/1209">
+                    <num>20 §</num>
+                    <subsection eId="sec_20v20211209__subsec_1v20211209">
+                        <content>
+                            <p>Tieto- ja viestintäjohtaja johtaa tieto- ja viestintäosastoa sekä huolehtii eduskunnan viestinnän ja tietotuen toteuttamisesta ja kehittämisestä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_21">
+                    <num>21 §</num>
+                    <subsection eId="sec_21__subsec_1">
+                        <content>
+                            <p>Turvallisuusjohtaja johtaa turvallisuusosastoa sekä huolehtii eduskunnan turvallisuudesta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_22">
+                    <num>22 §</num>
+                    <subsection eId="sec_22__subsec_1">
+                        <content>
+                            <p>Kanslian esimiesten tehtävänä on johtaa, valvoa, kehittää ja suunnitella vastuualueensa toimintaa ja huolehtia henkilöstön osaamisen, työturvallisuuden ja työhyvinvoinnin kehittämisestä sekä asianmukaisista työskentelyolosuhteista. Esimies vastaa toiminnan tehokkuudesta, taloudellisuudesta ja tarkoituksenmukaisuudesta vastuualueellaan kanslian yhteisten linjausten mukaisesti.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_7">Sisäinen tarkastus</crossHeading>
+                <section eId="sec_23">
+                    <num>23 §</num>
+                    <subsection eId="sec_23__subsec_1">
+                        <content>
+                            <p>Eduskunnan sisäinen tarkastus tuottaa ylimmälle johdolle tietoa eduskunnan kanslian riskienhallinnan, sisäisen valvonnan sekä johtamisen ja hallinnon riittävyydestä, luotettavuudesta ja toimivuudesta. Sisäisen tarkastuksen kohteena voivat olla eduskunnan kanslian kaikki toiminnot ja toimintayksiköt.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_23__subsec_2">
+                        <content>
+                            <p>Sisäistä tarkastusta johtaa tarkastuspäällikkö, joka toimii eduskunnan puhemiehen alaisuudessa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_8">Virkamiehen sijainen</crossHeading>
+                <section eId="sec_24">
+                    <num>24 §</num>
+                    <subsection eId="sec_24__subsec_1">
+                        <content>
+                            <p>Pääsihteerin sijaisesta säädetään eduskunnan työjärjestyksen 75 §:ssä. Osastopäällikön sijaisen määrää eduskunnan pääsihteeri. Muiden virkamiesten osalta sijaisen määrää asianomainen esimies.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_9">Asioiden käsittely</crossHeading>
+                <section eId="sec_25">
+                    <num>25 §</num>
+                    <subsection eId="sec_25__subsec_1">
+                        <content>
+                            <p>Eduskunnan kanslian virkamies ratkaisee esittelystä ne päätösvaltaansa kuuluvat asiat, joista niin on säädetty tai kansliatoimikunta määrännyt.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_26">
+                    <num>26 §</num>
+                    <subsection eId="sec_26__subsec_1">
+                        <content>
+                            <p>Kansliatoimikunta voi omasta aloitteestaan tai pääsihteerin esityksestä yksittäistapauksessa ottaa käsiteltäväkseen muuten virkamiehen ratkaistaviin kuuluvan asian.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_2">
+                        <content>
+                            <p>Pääsihteeri voi yksittäistapauksessa ottaa ratkaistavakseen muulle eduskunnan kanslian virkamiehelle kuuluvan asian sekä ratkaista virkamiesten välisen toimivaltakysymyksen.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_26__subsec_3">
+                        <content>
+                            <p>Vähintään kahden osaston toimialaa koskeva asia käsitellään siinä osastossa, jonka toimialaan asia pääasiallisesti kuuluu. Asian valmistelun tulee tapahtua yhteistyössä toisten osastojen kanssa, ja asiasta on hyvissä ajoin neuvoteltava osastojen kesken. Epäselvässä tapauksessa pääsihteeri määrää, missä osastossa asia on käsiteltävä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_27">
+                    <num>27 §</num>
+                    <subsection eId="sec_27__subsec_1">
+                        <content>
+                            <p>
+                                Asianosainen, joka on tyytymätön eduskunnan kanslian virkamiehen päätökseen, voi vaatia päätökseen oikaisua kansliatoimikunnalta. Oikaisuvaatimusmenettelystä säädetään hallintolain 
+                                <ref href="/akn/fi/act/statute-consolidated/2003/434#chp_7a">(434/2003) 7 a luvussa</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_10">Erinäiset säännökset</crossHeading>
+                <section eId="sec_28">
+                    <num>28 §</num>
+                    <subsection eId="sec_28__subsec_1">
+                        <intro eId="sec_28__subsec_1__intro">
+                            <p>Kelpoisuusehtona vaaditaan:</p>
+                        </intro>
+                        <paragraph eId="sec_28__subsec_1__para_1">
+                            <num>1)</num>
+                            <content>
+                                <p>pääsihteeriltä, apulaispääsihteeriltä ja lainsäädäntöjohtajalta ylempi oikeustieteellinen korkeakoulututkinto, hyvä perehtyneisyys lainvalmistelutyöhön, eduskuntatyön hyvä tuntemus sekä hyvä johtamistaito;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_2">
+                            <num>2)</num>
+                            <content>
+                                <p>hallintojohtajalta, tieto- ja viestintäjohtajalta, kansainvälisen osaston johtajalta sekä turvallisuusjohtajalta soveltuva ylempi korkeakoulututkinto, hyvä perehtyneisyys virkaan kuuluviin tehtäviin sekä hyvä johtamistaito; sekä</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_28__subsec_1__para_3">
+                            <num>3)</num>
+                            <content>
+                                <p>vaativissa esimies- ja asiantuntijaviroissa soveltuva ylempi korkeakoulututkinto sekä hyvä perehtyneisyys virkaan kuuluviin tehtäviin.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_28__subsec_2">
+                        <content>
+                            <p>Kelpoisuusehtona muilta kuin 1 momentissa mainituilta eduskunnan kanslian virkamiehiltä vaaditaan virkaan tai tehtävään soveltuva koulutus ja se, että asianomainen on osoittanut, että hänellä on viran tai tehtävän menestyksellisen hoitamisen edellyttämä taito ja kyky.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_29">
+                    <num>29 §</num>
+                    <subsection eId="sec_29__subsec_1">
+                        <content>
+                            <p>Työnantajan ja henkilöstön yhteistoiminta toteutetaan siten kuin siitä virka- ja työehtosopimuksella sovitaan.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_30">
+                    <num>30 §</num>
+                    <subsection eId="sec_30__subsec_1">
+                        <content>
+                            <p>Osastojen sekä virkamiesten tehtävistä määrätään tarvittaessa tarkemmin kansliatoimikunnan ja asianomaisten esimiesten päätöksillä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_30__subsec_2">
+                        <content>
+                            <p>Eduskunnan kanslian virkamies on velvollinen esimiestensä määräyksestä suorittamaan muitakin kuin hänelle tehtävänkuvauksen mukaan kuuluvia tehtäviä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_31" finlex:entryIntoForce="true" finlex:vsId="1480/2015">
+                    <num>31 §</num>
+                    <subsection eId="sec_31__subsec_1">
+                        <content>
+                            <p>Tämä ohjesääntö tulee voimaan 1 päivänä tammikuuta 2016.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_31__subsec_2">
+                        <content>
+                            <p>
+                                Tällä ohjesäännöllä kumotaan eduskunnan kanslian ohjesääntö 
+                                <ref href="/akn/fi/act/statute-consolidated/1987/320">(320/1987)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_31__subsec_3">
+                        <content>
+                            <p>Ohjesäännön 28 §:n säännökset kelpoisuusehdoista eivät koske virkamiestä siinä virassa, toimessa tai tehtävässä, jossa hän ohjesäännön voimaan tullessa on tai johon hänet tätä ennen on nimitetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>PNE 1/2015</p>
+                        <p>PeVM 6/2015</p>
+                        <p>
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EK+22/2015">EK 22/2015</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_20211209" name="entryIntoForce">
+                    <heading>20.12.2021/1209:</heading>
+                    <content>
+                        <p>Tämä eduskunnan päätös tulee voimaan 1 päivänä tammikuuta 2022.</p>
+                        <p>PNE 3/2021 vp, PeVM 15/2021 vp, EK 49/2021 vp</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20250078" name="entryIntoForce">
+                    <heading>12.3.2025/78:</heading>
+                    <content>
+                        <p>Tämä eduskunnan päätös tulee voimaan 1 päivänä huhtikuuta 2025.</p>
+                        <p>
+                            PNE 2/2024, HaVM 4/2025, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EK+9/2025">EK 9/2025</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

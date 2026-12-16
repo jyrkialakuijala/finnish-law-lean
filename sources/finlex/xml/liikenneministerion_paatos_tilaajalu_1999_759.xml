@@ -1,0 +1,159 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/759/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/759"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/759/ajantasa"/>
+                    <FRBRdate date="1999-06-15" name="dateIssued"/>
+                    <FRBRdate date="1999-06-28" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="759"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/759/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/759/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/759/ajantasa/1999-06-15/fin"/>
+                    <FRBRdate date="1999-06-15" name="dateIssued"/>
+                    <FRBRdate date="1999-06-15" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19990759"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/759/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/759/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/759/ajantasa/1999-06-15/fin/xml"/>
+                    <FRBRdate date="2026-10-16" name="dateProduced"/>
+                    <FRBRdate date="1999-06-28" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-transport-and-communications" href="/akn/ontology/organization/fi.ministry-of-transport-and-communications" showAs="Liikenne- ja viestintäministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1999</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-transport-and-communications"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1999-07-01"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut, ks. L 393/2003</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1997/396">396/1997</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>759/1999</docNumber>
+                <docTitle>Liikenneministeriön päätös tilaajaluettelotietojen luovuttamisesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Tämä päätös on kumoutunut 25.7.2003 alkaen. Ks. ViestintämarkkinaL 
+                <ref href="/akn/fi/act/statute-consolidated/2003/393">393/2003</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Liikenneministeriö on päättänyt 30 päivänä huhtikuuta 1997 annetun telemarkkinalain 
+                    <ref href="/akn/fi/act/statute-consolidated/1997/396#sec_8">(396/1997) 8 §:n</ref>
+                     3 momentin nojalla, sellaisena kuin se on laissa 566/1999:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Käyttäjätiedot tilaajaluettelossa</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Teleyrityksen velvollisuus huolehtia siitä, että käyttäjät saavat tunnistamisen kannalta välttämättömät tietonsa telemarkkinalain 8 §:n 2 momentin 8 kohdassa tarkoitettuihin luetteloihin, koskee ainoastaan sellaisia käyttäjiä, jotka ovat tehneet liittymäsopimuksen teleyrityksen kanssa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Luovutusvelvollisuuden laajuus</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>
+                                Telemarkkinalain 8 §:n 2 momentin 9 kohdassa tarkoitettu teleyritykselle asetettu tietojenluovutusvelvollisuus koskee kaikkia teleyrityksellä olevia tietoja, jotka teleyrityksen kanssa liittymäsopimuksen tehnyt käyttäjä on ilmoittanut tilaajaluettelossa julkaistaviksi. Luovutusvelvollisuuden alaisena tietona ei ole pidettävä valokuvaa, tavaramerkkilaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1964/7">(7/1964)</ref>
+                                 tarkoitettua tavaramerkkiä tai muuta vastaavaa kuvallista tunnusta, tekstin asettelua, korostusta tai tiedon muuta erityistä esittämistapaa. 
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Käyttäjää koskevien tietojen luovuttaminen</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Teleyrityksen on luovutettava pyydetyt yksittäistä käyttäjää koskevat tiedot. Teleyritys ei saa luovuttaa vain osaa yksittäistä luonnollista henkilöä koskevista tiedoista. Teleyrityksen on kuitenkin luovutettava yksittäisiä luonnollista henkilöä koskevia tietoja, jos niitä pyydetään teleyrityksen aikaisemmin luovuttamien tietojen päivittämiseksi.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_3__subsec_2">
+                        <content>
+                            <p>Pyydetyt tiedot on luovutettava niistä käyttäjistä, joista niitä pyydetään.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <heading eId="sec_4__heading">Teleyrityksen oikeus kieltäytyä luovuttamasta tietoja</heading>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Teleyrityksen ei tarvitse luovuttaa tietoja, jos tietojen luovuttaminen käyttökelpoisessa muodossa on teknisistä syistä huomattavan vaikeaa tai aiheuttaa kohtuuttomia kustannuksia.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <heading eId="sec_5__heading">Luovutettujen tietojen käsittely</heading>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>
+                                Tilaajaluettelossa julkaistavien tietojen käsittelystä tilaajaluetteloiden tarjoamisessa säädetään yksityisyyden suojasta televiestinnässä ja teletoiminnan tietoturvasta annetun lain 19 ja 20 §:ssä 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/565">(565/1999)</ref>. Henkilötietojen käsittelystä yleisesti säädetään henkilötietolaissa 
+                                <ref href="/akn/fi/act/statute-consolidated/1999/523">(523/1999)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6" finlex:entryIntoForce="true" finlex:vsId="759/1999">
+                    <num>6 §</num>
+                    <heading eId="sec_6__heading">Voimaantulo</heading>
+                    <subsection eId="sec_6__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä heinäkuuta 1999.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Parlamentin ja neuvoston direktiivi 98/10/EY; EYVL N:o L 101, 26.2.1998, s. 24</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

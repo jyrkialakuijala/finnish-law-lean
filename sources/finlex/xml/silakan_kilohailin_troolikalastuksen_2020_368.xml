@@ -1,0 +1,112 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/368/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/368"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/368/ajantasa"/>
+                    <FRBRdate date="2020-05-14" name="dateIssued"/>
+                    <FRBRdate date="2020-05-15" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="368"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/368/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/368/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/368/ajantasa/2020-05-14/fin"/>
+                    <FRBRdate date="2020-05-14" name="dateIssued"/>
+                    <FRBRdate date="2020-05-14" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200368"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/368/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/368/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/368/ajantasa/2020-05-14/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2020-05-15" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-05-22"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2016/1048">1048/2016</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>368/2020</docNumber>
+                <docTitle>Valtioneuvoston asetus silakan ja kilohailin troolikalastuksen rajoittamisesta yhden kalastusmatkan aikana yhteen silakan kiintiöalueeseen</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>
+                    Valtioneuvoston päätöksen mukaisesti säädetään Europan unionin yhteisen kalastuspolitiikan kansallisesta täytäntöönpanosta annetun lain 
+                    <ref href="/akn/fi/act/statute-consolidated/2016/1048#sec_8">(1048/2016) 8 §:n</ref>
+                     1 momentin nojalla:
+                </p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <heading eId="sec_1__heading">Troolikalastuksen rajoittaminen yhteen silakan kiintiöalueeseen</heading>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Suomessa rekisteröidyt kalastusalukset saavat kalastaa yhden kalastusmatkan aikana troolipyydyksellä silakkaa tai kilohailia ainoastaan Pohjanlahden silakan kiintiöalueella (ICES osa-alueet 30 ja 31) tai Suomenlahden ja Itämeren pääaltaan silakan kiintiöalueella (ICES osa-alueet 25–27, 28.2, 29 ja 32).</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Yhtenä kalastusmatkana pidetään keskeytymätöntä ajanjaksoa, jonka aikana kalastusalus on poissa satamasta.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <heading eId="sec_2__heading">Aiemmin pyydettyä saalista mukanaan pitävien kalastusalusten troolikalastuksen rajoittaminen</heading>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Jos kalastusaluksessa ennen kalastusmatkan alkamista on silakka- tai kilohailisaalista, se voi uudella kalastusmatkalla kalastaa troolipyydyksellä silakkaa tai kilohailia vain sillä silakan kiintiöalueella, josta kalastusaluksessa jo oleva silakka- tai kilohailisaalis on pyydetty.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3" finlex:entryIntoForce="true" finlex:vsId="368/2020">
+                    <num>3 §</num>
+                    <heading eId="sec_3__heading">Voimaantulo</heading>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 22 päivänä toukokuuta 2020.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

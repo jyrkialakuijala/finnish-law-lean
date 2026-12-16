@@ -1,0 +1,407 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/215/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/215"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/215/ajantasa"/>
+                    <FRBRdate date="1989-03-02" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="215"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/215/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/215/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/215/ajantasa/1989-03-02/fin"/>
+                    <FRBRdate date="1989-03-02" name="dateIssued"/>
+                    <FRBRdate date="1989-03-02" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19890215"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1989/215/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1989/215/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1989/215/ajantasa/1989-03-02/fin/xml"/>
+                    <FRBRdate date="2026-05-20" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1989</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1989-04-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1988/899">899/1988</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>215/1989</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön päätös siipikarjanlihan tarkastuksesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Maa- ja metsätalousministeriö on 28 päivänä lokakuuta 1988 siipikarjanlihan tarkastuksesta annetun asetuksen (899/88) 20§:n nojalla päättänyt:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <crossHeading eId="crossHeading">Soveltamisala</crossHeading>
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>Tämä päätös koskee siipikarjanlihan tarkastuksesta annetun asetuksen 2§:ssä tarkoitetun siipikarjanlihan tarkastusta ja siitä johtuvia teurastusrajoituksia ja lihan arvostelua sekä tässä päätöksessä tarkoitettujen näytteiden tutkimista ja ehdollisesti hyväksytyn lihan käsittelyä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_1__subsec_2">
+                        <content>
+                            <p>Mitä tässä päätöksessä on määrätty broilereista koskee myös broileremoja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_2">Tarkastus elävänä (ante mortem tarkastus)</crossHeading>
+                <section eId="sec_2">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Siipikarjan terveydentila on hyväksytyssä siipikarjateurastamossa tarkastettava ennen teurastusta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_2__subsec_2">
+                        <intro eId="sec_2__subsec_2__intro">
+                            <p>Tällöin tarkastetaan, ettei</p>
+                        </intro>
+                        <paragraph eId="sec_2__subsec_2__para_1">
+                            <num>1.</num>
+                            <content>
+                                <p>siipikarjassa esiinny oireita sellaisesta sairaudesta, joka voi tarttua ihmisiin tai eläimiin,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_2">
+                            <num>2.</num>
+                            <content>
+                                <p>siipikarjassa esiinny oireita sellaisesta sairaudesta tai tartunnasta, jonka perusteella siipikarjasta saatava liha ei ole elintarvikkeeksi kelvollista,</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_2__subsec_2__para_3">
+                            <num>3.</num>
+                            <content>
+                                <p>itsestään kuolleita eläimiä oteta teurastettaviksi.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_3">
+                    <num>3 §</num>
+                    <subsection eId="sec_3__subsec_1">
+                        <content>
+                            <p>Jos broilerin liha aiotaan toimittaa kulutukseen pakastamattomana tuoreena, on ihmiselle tartuntaa aiheuttavien mikrobien varalta suoritettavassa näytteenotossa ja tutkimuksessa noudatettava, mitä maa- ja metsätalousministeriön eläinlääkintöosasto eläintautilain (55/80) nojalla määrää.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_3">Teurastusrajoitukset</crossHeading>
+                <section eId="sec_4">
+                    <num>4 §</num>
+                    <subsection eId="sec_4__subsec_1">
+                        <content>
+                            <p>Todettaessa 2§:n 1 ja 2 kohdissa tarkoitettuja sairauksia tai tartuntoja tai ellei 3§:ssä tarkoitettua tutkimusta ole suoritettu, on hyväksytyssä teurastamossa kyseinen kasvatuserä teurastettava erillään muun teurastuksen jälkeen. Kasvatuserällä tarkoitetaan samassa huonetilassa tai tarhassa yhtäaikaa kasvatettuja samaan ikäryhmään ja lajiin kuuluvia lintuja.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_4">Lihantarkastus teurastamossa tai teurastuspaikassa (post mortem tarkastus)</crossHeading>
+                <section eId="sec_5">
+                    <num>5 §</num>
+                    <subsection eId="sec_5__subsec_1">
+                        <content>
+                            <p>Ruho, elimet ja suolisto on tarkastettava teurastuksen yhteydessä.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_5__subsec_2">
+                        <intro eId="sec_5__subsec_2__intro">
+                            <p>Lihantarkastus käsittää:</p>
+                        </intro>
+                        <paragraph eId="sec_5__subsec_2__para_1">
+                            <num>1.</num>
+                            <content>
+                                <p>ruhon, elinten ja suoliston silmämääräisen tarkastuksen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_2">
+                            <num>2.</num>
+                            <content>
+                                <p>tarvittaessa ruhon tai elinten tunnustelun tai viiltämisen;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_3">
+                            <num>3.</num>
+                            <content>
+                                <p>tarvittaessa näytteenoton laboratoriotutkimuksia varten;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_5__subsec_2__para_4">
+                            <num>4.</num>
+                            <content>
+                                <p>ruhon ja elintarvikkeeksi tarkoitettujen elinten yksityiskohtaisen tarkastuksen, jolla selvitetään sitä, kuinka huolellisesti teurastus on suoritettu.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_6">
+                    <num>6 §</num>
+                    <subsection eId="sec_6__subsec_1">
+                        <intro eId="sec_6__subsec_1__intro">
+                            <p>Broilereista otetaan 5§:n 3 kohdassa tarkoitetut näytteet mikrobiologiseen tutkimukseen seuraavasti:</p>
+                        </intro>
+                        <paragraph eId="sec_6__subsec_1__para_1">
+                            <num>1.</num>
+                            <content>
+                                <p>näytteet otetaan teurastuslinjalta suoliston ja elinten irroittamisen yhteydessä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_2">
+                            <num>2.</num>
+                            <content>
+                                <p>näytteeksi otetaan linnun maksa;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_6__subsec_1__para_3">
+                            <num>3.</num>
+                            <content>
+                                <p>samaan kasvatuserään kuuluvista broilereista, jotka teurastetaan teurastamossa saman työpäivän aikana (jäljempänä teurastuserä), otetaan näytteet seuraavasti: alle 5 000 eläimen teurastuserästä otetaan 20 näytettä, 5 000-10 000 eläimen teurastuserästä 30 näytettä ja yli 10 000 eläimen teurastuserästä 40 näytettä. Jos teurastuspaikassa teurastetaan samaan kasvatuserään kuuluvia broilereita useampana päivänä, voidaan näytteet ottaa yhdestä teurastuserästä.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_2">
+                        <content>
+                            <p>Jos on syytä epäillä, että siipikarjanlihassa esiintyy ihmisille tartuntaa aiheuttavia mikrobeja, voidaan näytteitä ottaa myös muista linnuista kuin broilereista.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6__subsec_3">
+                        <content>
+                            <p>Näytteenotto ja tutkimus ei ole välttämätöntä, mikäli 3 §:ssä tarkoitetut näytteet on otettu ja tutkittu eikä myöskään silloin, kun liha tai sitä sisältävät valmisteet kuumennetaan ennen laitoksesta lähettämistä vähintään +70 °C lämpötilaan. Kuumennettavaa lihaa on ennen kuumentamista tai lihavalmisteisiin käyttöä käsiteltävä kuten ehdollisesti hyväksyttyä lihaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_5">Tarkastus lihantarkastamossa</crossHeading>
+                <section eId="sec_7">
+                    <num>7 §</num>
+                    <subsection eId="sec_7__subsec_1">
+                        <content>
+                            <p>Lihantarkastuksen tapahtuessa lihantarkastamossa on tarkastettavaksi otettavan ruhon oltava kokonainen. Linnun sydämen, maksan, pernan ja munuaisten on oltava kokonaisina saatavilla ja siten merkittyinä tai järjestettyinä, että varmasti tiedetään, mihin ruhoon ne kuuluvat.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_6">Tarkastuksen ja näytteenoton suorittajat</crossHeading>
+                <section eId="sec_8">
+                    <num>8 §</num>
+                    <subsection eId="sec_8__subsec_1">
+                        <content>
+                            <p>Siipikarjateurastamossa ottaa 6§:ssä tarkoitetut näytteet sekä suorittaa 2 ja 5§:ssä tarkoitetut tarkastukset tarkastusavustaja tai tarkastuseläinlääkäri.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_8__subsec_2">
+                        <content>
+                            <p>Jos lihantarkastamo tarkastaa siipikarjanlihaa teurastuspaikassa, tarkastusapulainen tai tarkastuseläinlääkäri valvoo 5§:ssä tarkoitetun tarkastuksen suorittamista sekä ottaa 6§:ssä tarkoitetut näytteet.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_7">Lihan arvostelu</crossHeading>
+                <section eId="sec_9">
+                    <num>9 §</num>
+                    <subsection eId="sec_9__subsec_1">
+                        <intro eId="sec_9__subsec_1__intro">
+                            <p>1. Ruho elimineen hylätään, kun todetaan:</p>
+                        </intro>
+                        <paragraph eId="sec_9__subsec_1__para_1">
+                            <intro eId="sec_9__subsec_1__para_1__intro">
+                                <p>1.1. itsestään kuollut eläin</p>
+                            </intro>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_1">
+                                <num>1.</num>
+                                <content>
+                                    <p>2. yleisinfektio, verenmyrkytys</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_2">
+                                <num>1.</num>
+                                <content>
+                                    <p>3. ornitoosi, toksoplasmoosi, aspergilloosi</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_3">
+                                <num>1.</num>
+                                <content>
+                                    <p>4. tuberkuloosi</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_4">
+                                <num>1.</num>
+                                <content>
+                                    <p>5. keltatauti</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_5">
+                                <num>1.</num>
+                                <content>
+                                    <p>6. kasvaimia</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_6">
+                                <num>1.</num>
+                                <content>
+                                    <p>7. vesipöhö, vesivatsaisuus</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_7">
+                                <num>1.</num>
+                                <content>
+                                    <p>8. voimakas laihtuminen</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_8">
+                                <num>1.</num>
+                                <content>
+                                    <p>9. epänormaali haju, väri, maku tai konsistenssi</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_9">
+                                <num>1.</num>
+                                <content>
+                                    <p>10. vieraita aineita yli asetetun raja-arvon</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_10">
+                                <num>1.</num>
+                                <content>
+                                    <p>11. tulehdusmuutoksia, joita ei voida poistaa</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_11">
+                                <num>1.</num>
+                                <content>
+                                    <p>12. paha teurastusvirhe kuten verenlaskun epäonnistuminen tai huomattava likaantuminen</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_1__subpara_12">
+                                <num>1.</num>
+                                <content>
+                                    <p>13. muu vastaavanlainen syy, joka tekee ruhon ja elimet elintarvikkeeksi kelpaamattomaksi.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_2">
+                            <num>2.</num>
+                            <content>
+                                <p>Muuttuneet osat hylätään, kun todetaan paikallisia muutoksia, jotka eivät vaikuta ruhoon jäljelle jäävän lihan laatuun.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_3">
+                            <num>3.</num>
+                            <content>
+                                <p>Aina hylätään pää, veri, henkitorvi, keuhkot, ruokatorvi, kupu, suolisto, sappirakko, bursa ja munivien lintujen munan aiheet sekä muut elintarvikkeeksi soveltumattomat osat.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_4">
+                            <num>4.</num>
+                            <content>
+                                <p>Todettaessa ihmiselle tartuntaa aiheuttavia mikrobeja 3 §:ssä tarkoitetuista näytteistä hyväksytään teurastuserä sen jälkeen, kun se on tehty vaarattomaksi joko kuumennuskäsittelyllä tai muulla hyväksyttävällä tavalla.</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_9__subsec_1__para_5">
+                            <intro eId="sec_9__subsec_1__para_5__intro">
+                                <p>5. Todettaessa ihmiselle tartuntaa aiheuttavia mikrobeja 6 §:ssä tarkoitetuista näytteistä arvostellaan liha seuraavasti:</p>
+                            </intro>
+                            <subparagraph eId="sec_9__subsec_1__para_5__subpara_1">
+                                <num>5.</num>
+                                <content>
+                                    <p>1. todettaessa Salmonella typhimurium -bakteereita määrästä riippumatta tai todettaessa muita salmonellasukuun kuuluvia bakteereita enemmässä kuin 5 %:ssa tutkituista ruhoista hyväksytään teurastuserä sen jälkeen, kun se on tehty vaarattomaksi joko kuumennuskäsittelyllä tai muulla hyväksyttävällä tavalla;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_5__subpara_2">
+                                <num>5.</num>
+                                <content>
+                                    <p>2. todettaessa muita salmonellasukuun kuuluvia bakteereita vähemmässä kuin 5 %:ssa tutkituista ruhoista hyväksytään teurastuserä;</p>
+                                </content>
+                            </subparagraph>
+                            <subparagraph eId="sec_9__subsec_1__para_5__subpara_3">
+                                <num>5.</num>
+                                <content>
+                                    <p>3. todettaessa muita maa- ja metsätalousministeriön eläinlääkintöosaston tutkittavaksi määräämiä mikrobeja arvostellaan liha kuten maa- ja metsätalousministeriön eläinlääkintöosasto tarkemmin määrää.</p>
+                                </content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_8">Näytteiden tutkiminen</crossHeading>
+                <section eId="sec_10">
+                    <num>10 §</num>
+                    <subsection eId="sec_10__subsec_1">
+                        <content>
+                            <p>Näytteet voidaan tutkia valtion eläinlääketieteellisessä laitoksessa, elintarvikelainsäädännössä tarkoitetussa kunnallisessa elintarviketutkimuslaitoksessa, teurastamon laboratoriossa tai muussa maa- ja metsätalousministeriön eläinlääkintöosaston hyväksymässä laboratoriossa.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_10__subsec_2">
+                        <content>
+                            <p>Salmonellabakteereita todettaessa on bakteerikanta lähetettävä valtion eläinlääketieteelliseen laitokseen diagnoosin varmistamiseksi.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_9">Ehdollisesti hyväksytyn lihan käsittely</crossHeading>
+                <section eId="sec_11">
+                    <num>11 §</num>
+                    <subsection eId="sec_11__subsec_1">
+                        <content>
+                            <p>Ehdollisesti hyväksytty liha on pidettävä erillään ilman ehtoja hyväksytystä lihasta niin, ettei ole vaaraa näiden sekaantumisesta.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_11__subsec_2">
+                        <content>
+                            <p>Siipikarjanlihan tarkastuksesta annetun asetuksen 15§:n 2 momentissa tarkoitettu ehdollisesti hyväksytty kuumennuskäsittelyyn määrätty liha on merkittävä selvästi sanalla "kuumennettava". Merkintä on tehtävä pakkauksen kokoon nähden riittävän suurilla kirjaimilla.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_10">Tarkempien ohjeiden antaminen</crossHeading>
+                <section eId="sec_12">
+                    <num>12 §</num>
+                    <subsection eId="sec_12__subsec_1">
+                        <content>
+                            <p>Maa- ja metsätalousministeriö antaa tarvittaessa tarkempia ohjeita tämän päätöksen täytäntöönpanosta sekä hyväksyy tarvittaessa päätöksen noudattamisen valvonnassa käytettävät menetelmät.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <crossHeading eId="crossHeading_11">Voimaantulo</crossHeading>
+                <section eId="sec_13">
+                    <num>13 §</num>
+                    <subsection eId="sec_13__subsec_1">
+                        <content>
+                            <p>Tämä päätös tulee voimaan 1 päivänä huhtikuuta 1989</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>
