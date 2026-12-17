@@ -1,0 +1,71 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/820/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/820"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/820/ajantasa"/>
+                    <FRBRdate date="1993-09-17" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="820"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/820/fin@19950262/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/820/fin@19950262"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/820/ajantasa/1993-09-17/fin"/>
+                    <FRBRdate date="1993-09-17" name="dateIssued"/>
+                    <FRBRdate date="1995-03-03" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19950262"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/820/fin@19950262/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/820/fin@19950262.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/820/ajantasa/1993-09-17/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1993-09-22"/>
+                </finlex:inForce>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1995/262">262/1995</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1995-03-08">8.3.1995</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>820/1993</docNumber>
+                <docTitle>Asetus laivoissa sijaitsevien INMARSATin maa-asemien käytöstä aluemerellä ja satamissa tehdyn kansainvälisen sopimuksen voimaansaattamisesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

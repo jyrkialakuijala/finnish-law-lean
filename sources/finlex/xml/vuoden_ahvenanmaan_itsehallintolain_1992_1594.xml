@@ -1,0 +1,105 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1594/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1594"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1594/ajantasa"/>
+                    <FRBRdate date="1992-12-30" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="1594"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1594/fin@20100809/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1594/fin@20100809"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1594/ajantasa/1992-12-30/fin"/>
+                    <FRBRdate date="1992-12-30" name="dateIssued"/>
+                    <FRBRdate date="2010-09-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20100809"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1992/1594/fin@20100809/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1992/1594/fin@20100809.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1992/1594/ajantasa/1992-12-30/fin/xml"/>
+                    <FRBRdate date="2026-09-28" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1992</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1991/1144">1144/1991</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2010/809">809/2010</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2010-10-01">1.10.2010</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 1 §:ää</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2005/548">548/2005</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2005-08-01">1.8.2005</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 1 §:n 4 kohta</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2006/346">346/2006</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2006-05-15">15.5.2006</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 1 §:n 2 kohta</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2000/900">900/2000</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2000-12-01">1.12.2000</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>kum. 1 §:n 3 kohta</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1995/1622">1622/1995</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="1996-01-01">1.1.1996</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>L sos. ja terv.alan koul., kum. 1 §:n 6 kohdan</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>1594/1992</docNumber>
+                <docTitle>Asetus eräiden vuoden 1951 Ahvenanmaan itsehallintolain nojalla annettujen sopimusasetusten voimassaolon pidentämisestä</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

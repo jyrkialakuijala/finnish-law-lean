@@ -211,6 +211,18 @@ import FinnishLaw.Corpus.SisaministerioKokoelma
 import FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
 import FinnishLaw.Corpus.PuolustusministerioKokoelma
 import FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
+import FinnishLaw.StatuteBook.OikeusministerioLakikirja
+import FinnishLaw.StatuteBook.TyoJaElinkeinoministerioLakikirja
+import FinnishLaw.StatuteBook.MaaJaMetsatalousministerioLakikirja
+import FinnishLaw.StatuteBook.SosiaaliJaTerveysministerioLakikirja
+import FinnishLaw.StatuteBook.ValtiovarainministerioLakikirja
+import FinnishLaw.StatuteBook.YmparistoministerioLakikirja
+import FinnishLaw.StatuteBook.LiikenneJaViestintaministerioLakikirja
+import FinnishLaw.StatuteBook.UlkoministerioLakikirja
+import FinnishLaw.StatuteBook.SisaministerioLakikirja
+import FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
+import FinnishLaw.StatuteBook.PuolustusministerioLakikirja
+import FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -342,6 +354,18 @@ open FinnishLaw.Corpus.SisaministerioKokoelma
 open FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
 open FinnishLaw.Corpus.PuolustusministerioKokoelma
 open FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
+open FinnishLaw.StatuteBook.OikeusministerioLakikirja
+open FinnishLaw.StatuteBook.TyoJaElinkeinoministerioLakikirja
+open FinnishLaw.StatuteBook.MaaJaMetsatalousministerioLakikirja
+open FinnishLaw.StatuteBook.SosiaaliJaTerveysministerioLakikirja
+open FinnishLaw.StatuteBook.ValtiovarainministerioLakikirja
+open FinnishLaw.StatuteBook.YmparistoministerioLakikirja
+open FinnishLaw.StatuteBook.LiikenneJaViestintaministerioLakikirja
+open FinnishLaw.StatuteBook.UlkoministerioLakikirja
+open FinnishLaw.StatuteBook.SisaministerioLakikirja
+open FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
+open FinnishLaw.StatuteBook.PuolustusministerioLakikirja
+open FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2504,5 +2528,105 @@ theorem case201_corpus_expansion_total_is_2000 :
       okm_kokoelma_rules_and_registry.1,
       plm_kokoelma_rules_and_registry.1,
       vnk_kokoelma_rules_and_registry.1]
+
+/-! ## Cases 202–214: 2,000-Statute Classic Statute-Book Expansion (9,780 Finlex Statutes Total!) -/
+
+theorem case202_justice_statutebook_kastelholm_and_travel :
+    isJusticeLakikirjaInForceOn .kastelholmTransferAland1995 { year := 1996, month := 1, day := 1 } = true ∧
+    isJusticeLakikirjaInForceOn .bankruptcyNotifications1994 { year := 1994, month := 12, day := 1 } = true ∧
+    isJusticeLakikirjaInForceOn .packageTravelInfo1994 { year := 1995, month := 7, day := 1 } = true := by
+  decide
+
+theorem case203_tem_statutebook_eu_accession_and_metrology :
+    isTEMLakikirjaInForceOn .euAccessionStateAid1994 { year := 1995, month := 1, day := 1 } = true ∧
+    isTEMLakikirjaInForceOn .euAccessionStateAid1994 { year := 1994, month := 12, day := 31 } = false ∧
+    isTEMLakikirjaInForceOn .metrologyStandards1994 { year := 1994, month := 11, day := 20 } = true := by
+  decide
+
+theorem case204_mmm_statutebook_structural_and_milk :
+    isMMMLakikirjaInForceOn .agriStructuralMeasures1995 { year := 1995, month := 11, day := 15 } = true ∧
+    isMMMLakikirjaInForceOn .milkQuotas1994 { year := 1994, month := 3, day := 1 } = true ∧
+    isMMMLakikirjaInForceOn .agriMarketOrg1994 { year := 1994, month := 4, day := 27 } = true := by
+  decide
+
+theorem case205_stm_statutebook_medical_devices_and_relief :
+    isSTMLakikirjaInForceOn .farmersReliefDecree1995 { year := 1996, month := 1, day := 1 } = true ∧
+    isSTMLakikirjaInForceOn .medicalDevicesDecree1994 { year := 1995, month := 1, day := 1 } = true ∧
+    isSTMLakikirjaInForceOn .pensionAllowanceAct1994 { year := 1995, month := 1, day := 1 } = true := by
+  decide
+
+theorem case206_vm_statutebook_tax_scale_and_customs :
+    isVMLakikirjaInForceOn .taxScale1996Act { year := 1996, month := 1, day := 1 } = true ∧
+    isVMLakikirjaInForceOn .temporaryCustoms1994Act { year := 1995, month := 1, day := 1 } = true ∧
+    isVMLakikirjaInForceOn .vehicleTax1994Act { year := 1994, month := 6, day := 1 } = true := by
+  decide
+
+theorem case207_ym_statutebook_water_and_mortgage_aid :
+    isYMLakikirjaInForceOn .waterSupplyAid1995 { year := 1995, month := 3, day := 1 } = true ∧
+    isYMLakikirjaInForceOn .distressedMortgageSubsidy1993 { year := 1993, month := 8, day := 25 } = true ∧
+    isYMLakikirjaInForceOn .housingBoardTransfer1993 { year := 1993, month := 9, day := 1 } = true := by
+  decide
+
+theorem case208_lvm_statutebook_eu_transport_and_registry :
+    isLVMLakikirjaInForceOn .euAccessionTransport1994 { year := 1995, month := 1, day := 1 } = true ∧
+    isLVMLakikirjaInForceOn .roadSafetyMedal1992 { year := 1992, month := 6, day := 1 } = true ∧
+    isLVMLakikirjaInForceOn .vehicleRegCentre1991 { year := 1991, month := 1, day := 15 } = true := by
+  decide
+
+theorem case209_um_statutebook_territorial_waters_and_tax :
+    isUMLakikirjaInForceOn .territorialWatersApp1995 { year := 1995, month := 8, day := 2 } = true ∧
+    isUMLakikirjaInForceOn .estoniaMarinePollution1995 { year := 1995, month := 5, day := 28 } = true ∧
+    isUMLakikirjaInForceOn .ukraineDoubleTax1995 { year := 1995, month := 12, day := 27 } = true := by
+  decide
+
+theorem case210_sm_statutebook_112_trial_and_rescue_college :
+    isSMLakikirjaInForceOn .emergencyCentreTrial1995 { year := 1996, month := 1, day := 1 } = true ∧
+    isSMLakikirjaInForceOn .rescueCollege1994 { year := 1995, month := 1, day := 1 } = true ∧
+    isSMLakikirjaInForceOn .stateHelsinkiLandSwap1995 { year := 1996, month := 1, day := 2 } = true := by
+  decide
+
+theorem case211_okm_statutebook_universities_and_eea_copyright :
+    isOKMLakikirjaInForceOn .tkkUniversityDecree1995 { year := 1996, month := 8, day := 1 } = true ∧
+    isOKMLakikirjaInForceOn .tampereUniversityDecree1995 { year := 1996, month := 1, day := 1 } = true ∧
+    isOKMLakikirjaInForceOn .eeaCopyrightDecree1995 { year := 1995, month := 5, day := 1 } = true := by
+  decide
+
+theorem case212_plm_statutebook_mpkk_and_defence_police :
+    isPLMLakikirjaInForceOn .defencePoliceDuties1995 { year := 1995, month := 12, day := 15 } = true ∧
+    isPLMLakikirjaInForceOn .mineClearanceMedal1993 { year := 1993, month := 10, day := 1 } = true ∧
+    isPLMLakikirjaInForceOn .nationalDefenceUniv1992 { year := 1993, month := 1, day := 1 } = true := by
+  decide
+
+theorem case213_vnk_statutebook_presidential_archive_and_dst :
+    isVNKLakikirjaInForceOn .presidentialArchive1995 { year := 1996, month := 1, day := 1 } = true ∧
+    isVNKLakikirjaInForceOn .daylightSaving1995To1997 { year := 1995, month := 1, day := 1 } = true ∧
+    isVNKLakikirjaInForceOn .presidentialOfficeStaff1994 { year := 1994, month := 4, day := 1 } = true := by
+  decide
+
+theorem case214_statutebook_expansion_total_is_2000 :
+    oikeusministerioLakikirjaStatutes.length +
+    tyoJaElinkeinoministerioLakikirjaStatutes.length +
+    maaJaMetsatalousministerioLakikirjaStatutes.length +
+    sosiaaliJaTerveysministerioLakikirjaStatutes.length +
+    valtiovarainministerioLakikirjaStatutes.length +
+    ymparistoministerioLakikirjaStatutes.length +
+    liikenneJaViestintaministerioLakikirjaStatutes.length +
+    ulkoministerioLakikirjaStatutes.length +
+    sisaministerioLakikirjaStatutes.length +
+    opetusJaKulttuuriministerioLakikirjaStatutes.length +
+    puolustusministerioLakikirjaStatutes.length +
+    valtioneuvostoJaEduskuntaLakikirjaStatutes.length = 2000 := by
+  rw [oikeusministerio_lakikirja_rules_and_registry.1,
+      tem_lakikirja_rules_and_registry.1,
+      mmm_lakikirja_rules_and_registry.1,
+      stm_lakikirja_rules_and_registry.1,
+      vm_lakikirja_rules_and_registry.1,
+      ym_lakikirja_rules_and_registry.1,
+      lvm_lakikirja_rules_and_registry.1,
+      um_lakikirja_rules_and_registry.1,
+      sm_lakikirja_rules_and_registry.1,
+      okm_lakikirja_rules_and_registry.1,
+      plm_lakikirja_rules_and_registry.1,
+      vnk_lakikirja_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

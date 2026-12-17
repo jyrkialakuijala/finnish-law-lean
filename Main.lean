@@ -210,6 +210,18 @@ open FinnishLaw.Corpus.SisaministerioKokoelma
 open FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
 open FinnishLaw.Corpus.PuolustusministerioKokoelma
 open FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
+open FinnishLaw.StatuteBook.OikeusministerioLakikirja
+open FinnishLaw.StatuteBook.TyoJaElinkeinoministerioLakikirja
+open FinnishLaw.StatuteBook.MaaJaMetsatalousministerioLakikirja
+open FinnishLaw.StatuteBook.SosiaaliJaTerveysministerioLakikirja
+open FinnishLaw.StatuteBook.ValtiovarainministerioLakikirja
+open FinnishLaw.StatuteBook.YmparistoministerioLakikirja
+open FinnishLaw.StatuteBook.LiikenneJaViestintaministerioLakikirja
+open FinnishLaw.StatuteBook.UlkoministerioLakikirja
+open FinnishLaw.StatuteBook.SisaministerioLakikirja
+open FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
+open FinnishLaw.StatuteBook.PuolustusministerioLakikirja
+open FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1027,7 +1039,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioKokoelmaStatutes ++ ymparistoministerioKokoelmaStatutes ++
   liikenneJaViestintaministerioKokoelmaStatutes ++ ulkoministerioKokoelmaStatutes ++
   sisaministerioKokoelmaStatutes ++ opetusJaKulttuuriministerioKokoelmaStatutes ++
-  puolustusministerioKokoelmaStatutes ++ valtioneuvostoJaEduskuntaKokoelmaStatutes
+  puolustusministerioKokoelmaStatutes ++ valtioneuvostoJaEduskuntaKokoelmaStatutes ++
+  oikeusministerioLakikirjaStatutes ++ tyoJaElinkeinoministerioLakikirjaStatutes ++
+  maaJaMetsatalousministerioLakikirjaStatutes ++ sosiaaliJaTerveysministerioLakikirjaStatutes ++
+  valtiovarainministerioLakikirjaStatutes ++ ymparistoministerioLakikirjaStatutes ++
+  liikenneJaViestintaministerioLakikirjaStatutes ++ ulkoministerioLakikirjaStatutes ++
+  sisaministerioLakikirjaStatutes ++ opetusJaKulttuuriministerioLakikirjaStatutes ++
+  puolustusministerioLakikirjaStatutes ++ valtioneuvostoJaEduskuntaLakikirjaStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1432,6 +1450,20 @@ def main : IO Unit := do
   IO.println s!"193. OKM Kokoelma ({opetusJaKulttuuriministerioKokoelmaStatutes.length} statutes): European FAIR Facility (1185/2011) in force = {isOKMKokoelmaInForceOn .fairResearchFacility2011 refDate2026} | Polytechnic Fees (1230/2009) = {isOKMKokoelmaInForceOn .polytechnicFees2009 refDate2026}"
   IO.println s!"194. PLM Kokoelma ({puolustusministerioKokoelmaStatutes.length} statutes): Military Ranks Decree (1355/2006) in force = {isPLMKokoelmaInForceOn .militaryRanksDecree2006 refDate2026} | US R&D Exchange Act (852/2010) = {isPLMKokoelmaInForceOn .finlandUSRDExchangeAct2010 refDate2026}"
   IO.println s!"195. VNK & Eduskunta Kokoelma ({valtioneuvostoJaEduskuntaKokoelmaStatutes.length} statutes): Ombudsman Rules (209/2002) in force = {isVNKKokoelmaInForceOn .ombudsmanRulesOfProc2002 refDate2026} | TEM Creation Act (971/2007) = {isVNKKokoelmaInForceOn .temFormationTransferAct2007 refDate2026}"
+
+  -- 196–207. Ring 25: 2,000-Statute Classic Statute-Book Expansion (9,780 Finlex Statutes Total!)
+  IO.println s!"196. OM Lakikirja ({oikeusministerioLakikirjaStatutes.length} statutes): Kastelholm Åland Transfer (1623/1995) in force = {isJusticeLakikirjaInForceOn .kastelholmTransferAland1995 refDate2026}"
+  IO.println s!"197. TEM Lakikirja ({tyoJaElinkeinoministerioLakikirjaStatutes.length} statutes): EU Accession State Aid (1595/1994) in force = {isTEMLakikirjaInForceOn .euAccessionStateAid1994 refDate2026} | Metrology (972/1994) = {isTEMLakikirjaInForceOn .metrologyStandards1994 refDate2026}"
+  IO.println s!"198. MMM Lakikirja ({maaJaMetsatalousministerioLakikirjaStatutes.length} statutes): Agri Structural Measures (1259/1995) in force = {isMMMLakikirjaInForceOn .agriStructuralMeasures1995 refDate2026} | Milk Quotas (158/1994) = {isMMMLakikirjaInForceOn .milkQuotas1994 refDate2026}"
+  IO.println s!"199. STM Lakikirja ({sosiaaliJaTerveysministerioLakikirjaStatutes.length} statutes): Medical Devices (1506/1994) in force = {isSTMLakikirjaInForceOn .medicalDevicesDecree1994 refDate2026} | Farmers Relief (1679/1995) = {isSTMLakikirjaInForceOn .farmersReliefDecree1995 refDate2026}"
+  IO.println s!"200. VM Lakikirja ({valtiovarainministerioLakikirjaStatutes.length} statutes): 1996 Tax Scale Act (1388/1995) in force = {isVMLakikirjaInForceOn .taxScale1996Act refDate2026} | Vehicle Tax Act (135/1994) = {isVMLakikirjaInForceOn .vehicleTax1994Act refDate2026}"
+  IO.println s!"201. YM Lakikirja ({ymparistoministerioLakikirjaStatutes.length} statutes): Municipal Water Aid (97/1995) in force = {isYMLakikirjaInForceOn .waterSupplyAid1995 refDate2026} | Mortgage Aid (762/1993) = {isYMLakikirjaInForceOn .distressedMortgageSubsidy1993 refDate2026}"
+  IO.println s!"202. LVM Lakikirja ({liikenneJaViestintaministerioLakikirjaStatutes.length} statutes): EU Accession Transport (1588/1994) in force = {isLVMLakikirjaInForceOn .euAccessionTransport1994 refDate2026} | Vehicle Reg Centre (2/1991) = {isLVMLakikirjaInForceOn .vehicleRegCentre1991 refDate2026}"
+  IO.println s!"203. UM Lakikirja ({ulkoministerioLakikirjaStatutes.length} statutes): Territorial Waters App (993/1995) in force = {isUMLakikirjaInForceOn .territorialWatersApp1995 refDate2026} | Ukraine Tax Treaty (1620/1995) = {isUMLakikirjaInForceOn .ukraineDoubleTax1995 refDate2026}"
+  IO.println s!"204. SM Lakikirja ({sisaministerioLakikirjaStatutes.length} statutes): Emergency Centre Trial (1532/1995) in force = {isSMLakikirjaInForceOn .emergencyCentreTrial1995 refDate2026} | Pelastusopisto (1237/1994) = {isSMLakikirjaInForceOn .rescueCollege1994 refDate2026}"
+  IO.println s!"205. OKM Lakikirja ({opetusJaKulttuuriministerioLakikirjaStatutes.length} statutes): TKK Decree (1420/1995) in force = {isOKMLakikirjaInForceOn .tkkUniversityDecree1995 refDate2026} | EEA Copyright (575/1995) = {isOKMLakikirjaInForceOn .eeaCopyrightDecree1995 refDate2026}"
+  IO.println s!"206. PLM Lakikirja ({puolustusministerioLakikirjaStatutes.length} statutes): MPKK Decree (668/1992) in force = {isPLMLakikirjaInForceOn .nationalDefenceUniv1992 refDate2026} | Defence Police Duties (1344/1995) = {isPLMLakikirjaInForceOn .defencePoliceDuties1995 refDate2026}"
+  IO.println s!"207. VNK & Eduskunta Lakikirja ({valtioneuvostoJaEduskuntaLakikirjaStatutes.length} statutes): Presidential Archive (1521/1995) in force = {isVNKLakikirjaInForceOn .presidentialArchive1995 refDate2026} | DST 1995–97 (1041/1994) = {isVNKLakikirjaInForceOn .daylightSaving1995To1997 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
