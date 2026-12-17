@@ -223,6 +223,18 @@ import FinnishLaw.StatuteBook.SisaministerioLakikirja
 import FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
 import FinnishLaw.StatuteBook.PuolustusministerioLakikirja
 import FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
+import FinnishLaw.Code.OikeusministerioKoodeksi
+import FinnishLaw.Code.TyoJaElinkeinoministerioKoodeksi
+import FinnishLaw.Code.MaaJaMetsatalousministerioKoodeksi
+import FinnishLaw.Code.SosiaaliJaTerveysministerioKoodeksi
+import FinnishLaw.Code.ValtiovarainministerioKoodeksi
+import FinnishLaw.Code.YmparistoministerioKoodeksi
+import FinnishLaw.Code.LiikenneJaViestintaministerioKoodeksi
+import FinnishLaw.Code.UlkoministerioKoodeksi
+import FinnishLaw.Code.SisaministerioKoodeksi
+import FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
+import FinnishLaw.Code.PuolustusministerioKoodeksi
+import FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -366,6 +378,18 @@ open FinnishLaw.StatuteBook.SisaministerioLakikirja
 open FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
 open FinnishLaw.StatuteBook.PuolustusministerioLakikirja
 open FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
+open FinnishLaw.Code.OikeusministerioKoodeksi
+open FinnishLaw.Code.TyoJaElinkeinoministerioKoodeksi
+open FinnishLaw.Code.MaaJaMetsatalousministerioKoodeksi
+open FinnishLaw.Code.SosiaaliJaTerveysministerioKoodeksi
+open FinnishLaw.Code.ValtiovarainministerioKoodeksi
+open FinnishLaw.Code.YmparistoministerioKoodeksi
+open FinnishLaw.Code.LiikenneJaViestintaministerioKoodeksi
+open FinnishLaw.Code.UlkoministerioKoodeksi
+open FinnishLaw.Code.SisaministerioKoodeksi
+open FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
+open FinnishLaw.Code.PuolustusministerioKoodeksi
+open FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2628,5 +2652,104 @@ theorem case214_statutebook_expansion_total_is_2000 :
       okm_lakikirja_rules_and_registry.1,
       plm_lakikirja_rules_and_registry.1,
       vnk_lakikirja_rules_and_registry.1]
+
+/-! ## Cases 215–227: 2,000-Statute Historical Code Expansion (11,780 Finlex Statutes Total!) -/
+
+theorem case215_justice_code_military_penal_and_heuni :
+    isJusticeKoodeksiInForceOn .militaryOffencesPenalAct1983 { year := 1984, month := 1, day := 1 } = true ∧
+    isJusticeKoodeksiInForceOn .unHeuniInstitute1982 { year := 1982, month := 8, day := 8 } = true ∧
+    isJusticeKoodeksiInForceOn .coeMutualAssistanceAct1981 { year := 1981, month := 4, day := 29 } = true := by
+  decide
+
+theorem case216_tem_code_tekes_and_ilo_board :
+    isTEMKoodeksiInForceOn .tekesDecree1983 { year := 1992, month := 9, day := 1 } = true ∧
+    isTEMKoodeksiInForceOn .finnishILOBoard1977 { year := 1993, month := 3, day := 1 } = true ∧
+    isTEMKoodeksiInForceOn .boilerInspectors1978 { year := 1995, month := 11, day := 1 } = true := by
+  decide
+
+theorem case217_mmm_code_fishery_loans_and_seeds :
+    isMMMKoodeksiInForceOn .fisherySubsidyLoansAct1976 { year := 2000, month := 5, day := 1 } = true ∧
+    isMMMKoodeksiInForceOn .seedProductionAct1975 { year := 1991, month := 1, day := 1 } = true ∧
+    isMMMKoodeksiInForceOn .wildOatControl1976 { year := 1994, month := 4, day := 7 } = true := by
+  decide
+
+theorem case218_stm_code_medical_and_dental_practice :
+    isSTMKoodeksiInForceOn .medicalPractice1982 { year := 1983, month := 1, day := 1 } = true ∧
+    isSTMKoodeksiInForceOn .dentalPractice1982 { year := 1983, month := 1, day := 1 } = true ∧
+    isSTMKoodeksiInForceOn .temperanceWork1983 { year := 1984, month := 1, day := 1 } = true := by
+  decide
+
+theorem case219_vm_code_customs_and_state_guarantees :
+    isVMKoodeksiInForceOn .customsDecree1978 { year := 1991, month := 3, day := 1 } = true ∧
+    isVMKoodeksiInForceOn .stateGuaranteeFees1981 { year := 1992, month := 9, day := 23 } = true ∧
+    isVMKoodeksiInForceOn .industryTaxReliefAct1978 { year := 1994, month := 9, day := 1 } = true := by
+  decide
+
+theorem case220_ym_code_urho_kekkonen_park_and_waste :
+    isYMKoodeksiInForceOn .urhoKekkonenParkAct1983 { year := 2023, month := 6, day := 1 } = true ∧
+    isYMKoodeksiInForceOn .wasteManagementDecree1979 { year := 1991, month := 7, day := 1 } = true ∧
+    isYMKoodeksiInForceOn .heatingPlantLoans1982 { year := 1992, month := 12, day := 9 } = true := by
+  decide
+
+theorem case221_lvm_code_yacht_flags_and_hazmat_board :
+    isLVMKoodeksiInForceOn .pleasureCraftFlags1983 { year := 1983, month := 4, day := 1 } = true ∧
+    isLVMKoodeksiInForceOn .dangerousGoodsBoard1974 { year := 1993, month := 6, day := 1 } = true := by
+  decide
+
+theorem case222_um_code_vienna_treaty_convention :
+    isUMKoodeksiInForceOn .viennaTreatyLaw1980 { year := 2001, month := 4, day := 25 } = true ∧
+    isUMKoodeksiInForceOn .treatyPublication1982 { year := 1983, month := 1, day := 1 } = true ∧
+    isUMKoodeksiInForceOn .romePerformersConvention1983 { year := 1994, month := 2, day := 7 } = true := by
+  decide
+
+theorem case223_sm_code_maritime_and_fire_rescue :
+    isSMKoodeksiInForceOn .maritimeRescueService1982 { year := 1982, month := 9, day := 15 } = true ∧
+    isSMKoodeksiInForceOn .fireAndRescue1975 { year := 1976, month := 1, day := 1 } = true ∧
+    isSMKoodeksiInForceOn .municipalMergerGrants1978 { year := 1991, month := 1, day := 1 } = true := by
+  decide
+
+theorem case224_okm_code_sports_and_lapland_university :
+    isOKMKoodeksiInForceOn .sportsDecree1979 { year := 1980, month := 1, day := 1 } = true ∧
+    isOKMKoodeksiInForceOn .laplandUniversity1979 { year := 1990, month := 8, day := 1 } = true ∧
+    isOKMKoodeksiInForceOn .finnishRussianSchool1977 { year := 1977, month := 8, day := 1 } = true := by
+  decide
+
+theorem case225_plm_code_reservists_cross_and_academies :
+    isPLMKoodeksiInForceOn .reservistsCross1982 { year := 1982, month := 10, day := 1 } = true ∧
+    isPLMKoodeksiInForceOn .officersMeritMedal1983 { year := 1991, month := 3, day := 1 } = true ∧
+    isPLMKoodeksiInForceOn .militaryAcademies1974 { year := 1991, month := 7, day := 1 } = true := by
+  decide
+
+theorem case226_vnk_code_national_parks_and_veterans :
+    isVNKKoodeksiInForceOn .nationalParksAct1981 { year := 2023, month := 6, day := 1 } = true ∧
+    isVNKKoodeksiInForceOn .warVeteransPension1982 { year := 1982, month := 7, day := 1 } = true ∧
+    isVNKKoodeksiInForceOn .townPlanningSurvey1982 { year := 1982, month := 7, day := 1 } = true := by
+  decide
+
+theorem case227_code_expansion_total_is_2000 :
+    oikeusministerioKoodeksiStatutes.length +
+    tyoJaElinkeinoministerioKoodeksiStatutes.length +
+    maaJaMetsatalousministerioKoodeksiStatutes.length +
+    sosiaaliJaTerveysministerioKoodeksiStatutes.length +
+    valtiovarainministerioKoodeksiStatutes.length +
+    ymparistoministerioKoodeksiStatutes.length +
+    liikenneJaViestintaministerioKoodeksiStatutes.length +
+    ulkoministerioKoodeksiStatutes.length +
+    sisaministerioKoodeksiStatutes.length +
+    opetusJaKulttuuriministerioKoodeksiStatutes.length +
+    puolustusministerioKoodeksiStatutes.length +
+    valtioneuvostoJaEduskuntaKoodeksiStatutes.length = 2000 := by
+  rw [oikeusministerio_koodeksi_rules_and_registry.1,
+      tem_koodeksi_rules_and_registry.1,
+      mmm_koodeksi_rules_and_registry.1,
+      stm_koodeksi_rules_and_registry.1,
+      vm_koodeksi_rules_and_registry.1,
+      ym_koodeksi_rules_and_registry.1,
+      lvm_koodeksi_rules_and_registry.1,
+      um_koodeksi_rules_and_registry.1,
+      sm_koodeksi_rules_and_registry.1,
+      okm_koodeksi_rules_and_registry.1,
+      plm_koodeksi_rules_and_registry.1,
+      vnk_koodeksi_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

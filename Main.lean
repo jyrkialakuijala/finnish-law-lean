@@ -222,6 +222,18 @@ open FinnishLaw.StatuteBook.SisaministerioLakikirja
 open FinnishLaw.StatuteBook.OpetusJaKulttuuriministerioLakikirja
 open FinnishLaw.StatuteBook.PuolustusministerioLakikirja
 open FinnishLaw.StatuteBook.ValtioneuvostoJaEduskuntaLakikirja
+open FinnishLaw.Code.OikeusministerioKoodeksi
+open FinnishLaw.Code.TyoJaElinkeinoministerioKoodeksi
+open FinnishLaw.Code.MaaJaMetsatalousministerioKoodeksi
+open FinnishLaw.Code.SosiaaliJaTerveysministerioKoodeksi
+open FinnishLaw.Code.ValtiovarainministerioKoodeksi
+open FinnishLaw.Code.YmparistoministerioKoodeksi
+open FinnishLaw.Code.LiikenneJaViestintaministerioKoodeksi
+open FinnishLaw.Code.UlkoministerioKoodeksi
+open FinnishLaw.Code.SisaministerioKoodeksi
+open FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
+open FinnishLaw.Code.PuolustusministerioKoodeksi
+open FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1045,7 +1057,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioLakikirjaStatutes ++ ymparistoministerioLakikirjaStatutes ++
   liikenneJaViestintaministerioLakikirjaStatutes ++ ulkoministerioLakikirjaStatutes ++
   sisaministerioLakikirjaStatutes ++ opetusJaKulttuuriministerioLakikirjaStatutes ++
-  puolustusministerioLakikirjaStatutes ++ valtioneuvostoJaEduskuntaLakikirjaStatutes
+  puolustusministerioLakikirjaStatutes ++ valtioneuvostoJaEduskuntaLakikirjaStatutes ++
+  oikeusministerioKoodeksiStatutes ++ tyoJaElinkeinoministerioKoodeksiStatutes ++
+  maaJaMetsatalousministerioKoodeksiStatutes ++ sosiaaliJaTerveysministerioKoodeksiStatutes ++
+  valtiovarainministerioKoodeksiStatutes ++ ymparistoministerioKoodeksiStatutes ++
+  liikenneJaViestintaministerioKoodeksiStatutes ++ ulkoministerioKoodeksiStatutes ++
+  sisaministerioKoodeksiStatutes ++ opetusJaKulttuuriministerioKoodeksiStatutes ++
+  puolustusministerioKoodeksiStatutes ++ valtioneuvostoJaEduskuntaKoodeksiStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1464,6 +1482,20 @@ def main : IO Unit := do
   IO.println s!"205. OKM Lakikirja ({opetusJaKulttuuriministerioLakikirjaStatutes.length} statutes): TKK Decree (1420/1995) in force = {isOKMLakikirjaInForceOn .tkkUniversityDecree1995 refDate2026} | EEA Copyright (575/1995) = {isOKMLakikirjaInForceOn .eeaCopyrightDecree1995 refDate2026}"
   IO.println s!"206. PLM Lakikirja ({puolustusministerioLakikirjaStatutes.length} statutes): MPKK Decree (668/1992) in force = {isPLMLakikirjaInForceOn .nationalDefenceUniv1992 refDate2026} | Defence Police Duties (1344/1995) = {isPLMLakikirjaInForceOn .defencePoliceDuties1995 refDate2026}"
   IO.println s!"207. VNK & Eduskunta Lakikirja ({valtioneuvostoJaEduskuntaLakikirjaStatutes.length} statutes): Presidential Archive (1521/1995) in force = {isVNKLakikirjaInForceOn .presidentialArchive1995 refDate2026} | DST 1995–97 (1041/1994) = {isVNKLakikirjaInForceOn .daylightSaving1995To1997 refDate2026}"
+
+  -- 208–219. Ring 26: 2,000-Statute Historical Code Expansion (11,780 Finlex Statutes Total!)
+  IO.println s!"208. OM Koodeksi ({oikeusministerioKoodeksiStatutes.length} statutes): Military Penal Act (321/1983) in force = {isJusticeKoodeksiInForceOn .militaryOffencesPenalAct1983 refDate2026} | UN HEUNI (583/1982) = {isJusticeKoodeksiInForceOn .unHeuniInstitute1982 refDate2026}"
+  IO.println s!"209. TEM Koodeksi ({tyoJaElinkeinoministerioKoodeksiStatutes.length} statutes): Tekes Decree (224/1983) in force = {isTEMKoodeksiInForceOn .tekesDecree1983 refDate2026} | Finnish ILO Board (851/1977) = {isTEMKoodeksiInForceOn .finnishILOBoard1977 refDate2026}"
+  IO.println s!"210. MMM Koodeksi ({maaJaMetsatalousministerioKoodeksiStatutes.length} statutes): Fishery Subsidy Loans Act (1/1976) in force = {isMMMKoodeksiInForceOn .fisherySubsidyLoansAct1976 refDate2026} | Seed Act (13/1975) = {isMMMKoodeksiInForceOn .seedProductionAct1975 refDate2026}"
+  IO.println s!"211. STM Koodeksi ({sosiaaliJaTerveysministerioKoodeksiStatutes.length} statutes): Medical Practice (868/1982) in force = {isSTMKoodeksiInForceOn .medicalPractice1982 refDate2026} | Dental Practice (869/1982) = {isSTMKoodeksiInForceOn .dentalPractice1982 refDate2026}"
+  IO.println s!"212. VM Koodeksi ({valtiovarainministerioKoodeksiStatutes.length} statutes): Customs Decree (574/1978) in force = {isVMKoodeksiInForceOn .customsDecree1978 refDate2026} | State Guarantee Fees (927/1981) = {isVMKoodeksiInForceOn .stateGuaranteeFees1981 refDate2026}"
+  IO.println s!"213. YM Koodeksi ({ymparistoministerioKoodeksiStatutes.length} statutes): Urho Kekkonen Park Act (228/1983) in force = {isYMKoodeksiInForceOn .urhoKekkonenParkAct1983 refDate2026} | Waste Decree (307/1979) = {isYMKoodeksiInForceOn .wasteManagementDecree1979 refDate2026}"
+  IO.println s!"214. LVM Koodeksi ({liikenneJaViestintaministerioKoodeksiStatutes.length} statutes): Pleasure Craft Flags (292/1983) in force = {isLVMKoodeksiInForceOn .pleasureCraftFlags1983 refDate2026}"
+  IO.println s!"215. UM Koodeksi ({ulkoministerioKoodeksiStatutes.length} statutes): Vienna Treaty Law Convention (454/1980) in force = {isUMKoodeksiInForceOn .viennaTreatyLaw1980 refDate2026} | Rome Convention (795/1983) = {isUMKoodeksiInForceOn .romePerformersConvention1983 refDate2026}"
+  IO.println s!"216. SM Koodeksi ({sisaministerioKoodeksiStatutes.length} statutes): Maritime Rescue (661/1982) in force = {isSMKoodeksiInForceOn .maritimeRescueService1982 refDate2026} | Fire & Rescue (1089/1975) = {isSMKoodeksiInForceOn .fireAndRescue1975 refDate2026}"
+  IO.println s!"217. OKM Koodeksi ({opetusJaKulttuuriministerioKoodeksiStatutes.length} statutes): Sports Decree (1085/1979) in force = {isOKMKoodeksiInForceOn .sportsDecree1979 refDate2026} | Univ. of Lapland (194/1979) = {isOKMKoodeksiInForceOn .laplandUniversity1979 refDate2026}"
+  IO.println s!"218. PLM Koodeksi ({puolustusministerioKoodeksiStatutes.length} statutes): Reservists Cross (665/1982) in force = {isPLMKoodeksiInForceOn .reservistsCross1982 refDate2026} | Military Academies (479/1974) = {isPLMKoodeksiInForceOn .militaryAcademies1974 refDate2026}"
+  IO.println s!"219. VNK & Historical Code ({valtioneuvostoJaEduskuntaKoodeksiStatutes.length} statutes): National Parks Act (674/1981) in force = {isVNKKoodeksiInForceOn .nationalParksAct1981 refDate2026} | Veterans Early Pension (214/1982) = {isVNKKoodeksiInForceOn .warVeteransPension1982 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
