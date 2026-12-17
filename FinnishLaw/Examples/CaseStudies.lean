@@ -187,6 +187,18 @@ import FinnishLaw.Treaties.SisaministerioSopimukset
 import FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
 import FinnishLaw.Treaties.PuolustusministerioSopimukset
 import FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
+import FinnishLaw.Archive.OikeusministerioArkisto
+import FinnishLaw.Archive.TyoJaElinkeinoministerioArkisto
+import FinnishLaw.Archive.MaaJaMetsatalousministerioArkisto
+import FinnishLaw.Archive.SosiaaliJaTerveysministerioArkisto
+import FinnishLaw.Archive.ValtiovarainministerioArkisto
+import FinnishLaw.Archive.YmparistoministerioArkisto
+import FinnishLaw.Archive.LiikenneJaViestintaministerioArkisto
+import FinnishLaw.Archive.UlkoministerioArkisto
+import FinnishLaw.Archive.SisaministerioArkisto
+import FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
+import FinnishLaw.Archive.PuolustusministerioArkisto
+import FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -294,6 +306,18 @@ open FinnishLaw.Treaties.SisaministerioSopimukset
 open FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
 open FinnishLaw.Treaties.PuolustusministerioSopimukset
 open FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
+open FinnishLaw.Archive.OikeusministerioArkisto
+open FinnishLaw.Archive.TyoJaElinkeinoministerioArkisto
+open FinnishLaw.Archive.MaaJaMetsatalousministerioArkisto
+open FinnishLaw.Archive.SosiaaliJaTerveysministerioArkisto
+open FinnishLaw.Archive.ValtiovarainministerioArkisto
+open FinnishLaw.Archive.YmparistoministerioArkisto
+open FinnishLaw.Archive.LiikenneJaViestintaministerioArkisto
+open FinnishLaw.Archive.UlkoministerioArkisto
+open FinnishLaw.Archive.SisaministerioArkisto
+open FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
+open FinnishLaw.Archive.PuolustusministerioArkisto
+open FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2256,5 +2280,105 @@ theorem case175_treaties_expansion_total_is_1000 :
       okm_sopimukset_rules_and_registry.1,
       (plm_sopimukset_rules_and_registry 0).1,
       vnk_sopimukset_rules_and_registry.1]
+
+/-! ## Cases 176–188: 1,000-Statute Consolidated Archive Expansion (5,780 Finlex Statutes Total!) -/
+
+theorem case176_justice_archive_temporal_validity :
+    isJusticeArchiveInForceOn .municipalElectionPostponement2021 { year := 2021, month := 3, day := 29 } = true ∧
+    isJusticeArchiveInForceOn .municipalElectionPostponement2021 { year := 2021, month := 3, day := 28 } = false ∧
+    (justiceArchiveStatute .guernseyTaxProtocol2022).sdkNumber = "219" := by
+  decide
+
+theorem case177_tem_archive_upc_and_gas_solidarity :
+    isTEMArchiveInForceOn .unifiedPatentCourt2023 { year := 2023, month := 6, day := 1 } = true ∧
+    isTEMArchiveInForceOn .unifiedPatentCourt2023 { year := 2023, month := 5, day := 31 } = false ∧
+    isTEMArchiveInForceOn .estoniaGasSolidarity2023 { year := 2023, month := 11, day := 9 } = true := by
+  decide
+
+theorem case178_mmm_archive_border_river_fisheries :
+    isMMMArchiveInForceOn .tornioRiverProtocol2023 { year := 2023, month := 5, day := 15 } = true ∧
+    isMMMArchiveInForceOn .tenoRiverProtocol2023 { year := 2023, month := 4, day := 6 } = true ∧
+    (mmmArchiveStatute .tenoRiverExtensionAct2022).rank = .actOfParliament := by
+  decide
+
+theorem case179_stm_archive_who_ihr_and_japan_ss :
+    isSTMArchiveInForceOn .whoIHR2023 { year := 2024, month := 5, day := 31 } = true ∧
+    isSTMArchiveInForceOn .whoIHR2023 { year := 2024, month := 5, day := 30 } = false ∧
+    isSTMArchiveInForceOn .japanSocialSecurity2022 { year := 2022, month := 2, day := 1 } = true := by
+  decide
+
+theorem case180_vm_archive_estonia_popreg_and_forestry :
+    isVMArchiveInForceOn .estoniaPopulationReg2023 { year := 2024, month := 5, day := 1 } = true ∧
+    isVMArchiveInForceOn .guernseyTaxProtocolDecree2023 { year := 2023, month := 5, day := 27 } = true ∧
+    isVMArchiveInForceOn .forestryYieldBases1997 { year := 1998, month := 1, day := 1 } = true := by
+  decide
+
+theorem case181_ym_archive_helcom_lrtap_and_antarctic :
+    isYMArchiveInForceOn .helcomAnnexIII2022 { year := 2022, month := 11, day := 1 } = true ∧
+    isYMArchiveInForceOn .lrtapHeavyMetals2022 { year := 2022, month := 2, day := 8 } = true ∧
+    isYMArchiveInForceOn .antarcticAnnexV2022 { year := 2022, month := 11, day := 8 } = true := by
+  decide
+
+theorem case182_lvm_archive_solas_marpol_and_aviation :
+    isLVMArchiveInForceOn .solasLoadLines2023 { year := 2023, month := 12, day := 1 } = true ∧
+    isLVMArchiveInForceOn .marpolAnnexI2023 { year := 2024, month := 1, day := 1 } = true ∧
+    isLVMArchiveInForceOn .euUsAirTransport2022 { year := 2022, month := 5, day := 31 } = true := by
+  decide
+
+theorem case183_um_archive_human_rights_and_classified_info :
+    isUMArchiveInForceOn .unEnforcedDisappearance2023 { year := 2023, month := 4, day := 23 } = true ∧
+    isUMArchiveInForceOn .ukraineClassifiedInfo2023 { year := 2023, month := 6, day := 1 } = true ∧
+    isUMArchiveInForceOn .netherlandsClassifiedInfo2023 { year := 2024, month := 2, day := 1 } = true := by
+  decide
+
+theorem case184_sm_archive_estonia_rescue_and_nz_working_holiday :
+    isSMArchiveInForceOn .estoniaRescueCoop2015 { year := 2015, month := 5, day := 10 } = true ∧
+    isSMArchiveInForceOn .newZealandWorkingHoliday2015 { year := 2015, month := 7, day := 1 } = true ∧
+    isSMArchiveInForceOn .haltikTaskTransfer2015 { year := 2016, month := 1, day := 1 } = true := by
+  decide
+
+theorem case185_okm_archive_unesco_recognition_convention :
+    isOKMArchiveInForceOn .unescoHigherEdRecognition2023 { year := 2024, month := 1, day := 6 } = true ∧
+    isOKMArchiveInForceOn .unescoHigherEdRecognition2023 { year := 2024, month := 1, day := 5 } = false ∧
+    isOKMArchiveInForceOn .stateSchoolsFee2021 { year := 2022, month := 1, day := 1 } = true := by
+  decide
+
+theorem case186_plm_archive_nordic_supply_and_intel_oversight :
+    isPLMArchiveInForceOn .nordicSecurityOfSupply2020 { year := 2020, month := 6, day := 11 } = true ∧
+    isPLMArchiveInForceOn .militaryIntelOversight2019 { year := 2019, month := 10, day := 15 } = true ∧
+    isPLMArchiveInForceOn .finlandUSDefenceProcurement2019 { year := 2019, month := 10, day := 3 } = true := by
+  decide
+
+theorem case187_vnk_archive_itla_nefab_and_nordic_security :
+    isVNKArchiveInForceOn .itlaChildrensFoundation2017 { year := 2018, month := 1, day := 1 } = true ∧
+    isVNKArchiveInForceOn .nordicGeneralSecurity2013 { year := 2013, month := 1, day := 9 } = true ∧
+    isVNKArchiveInForceOn .nefabAirspaceBlock2012 { year := 2012, month := 12, day := 23 } = true := by
+  decide
+
+theorem case188_archive_expansion_total_is_1000 :
+    oikeusministerioArkistoStatutes.length +
+    tyoJaElinkeinoministerioArkistoStatutes.length +
+    maaJaMetsatalousministerioArkistoStatutes.length +
+    sosiaaliJaTerveysministerioArkistoStatutes.length +
+    valtiovarainministerioArkistoStatutes.length +
+    ymparistoministerioArkistoStatutes.length +
+    liikenneJaViestintaministerioArkistoStatutes.length +
+    ulkoministerioArkistoStatutes.length +
+    sisaministerioArkistoStatutes.length +
+    opetusJaKulttuuriministerioArkistoStatutes.length +
+    puolustusministerioArkistoStatutes.length +
+    valtioneuvostoJaEduskuntaArkistoStatutes.length = 1000 := by
+  rw [oikeusministerio_arkisto_rules_and_registry.1,
+      tem_arkisto_rules_and_registry.1,
+      mmm_arkisto_rules_and_registry.1,
+      stm_arkisto_rules_and_registry.1,
+      vm_arkisto_rules_and_registry.1,
+      ym_arkisto_rules_and_registry.1,
+      lvm_arkisto_rules_and_registry.1,
+      um_arkisto_rules_and_registry.1,
+      sm_arkisto_rules_and_registry.1,
+      okm_arkisto_rules_and_registry.1,
+      plm_arkisto_rules_and_registry.1,
+      vnk_arkisto_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

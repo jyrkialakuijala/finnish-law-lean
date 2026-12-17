@@ -1,0 +1,71 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/775/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/775"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/775/ajantasa"/>
+                    <FRBRdate date="2021-08-19" name="dateIssued"/>
+                    <FRBRdate date="2021-08-23" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="775"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/775/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/775/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/775/ajantasa/2021-08-19/fin"/>
+                    <FRBRdate date="2021-08-19" name="dateIssued"/>
+                    <FRBRdate date="2021-08-19" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20210775"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/775/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/775/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/775/ajantasa/2021-08-19/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRdate date="2021-08-23" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2021</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-08-26"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1992/119">119/1992</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>775/2021</docNumber>
+                <docTitle>Valtioneuvoston asetus sijoitusten edistämisestä ja suojelusta Suomen ja &#13;
+Liettuan välillä tehdyn sopimuksen irtisanomisesta tehdystä sopimuksesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

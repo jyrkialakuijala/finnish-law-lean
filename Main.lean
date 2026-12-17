@@ -186,6 +186,18 @@ open FinnishLaw.Treaties.SisaministerioSopimukset
 open FinnishLaw.Treaties.OpetusJaKulttuuriministerioSopimukset
 open FinnishLaw.Treaties.PuolustusministerioSopimukset
 open FinnishLaw.Treaties.ValtioneuvostoJaEduskuntaSopimukset
+open FinnishLaw.Archive.OikeusministerioArkisto
+open FinnishLaw.Archive.TyoJaElinkeinoministerioArkisto
+open FinnishLaw.Archive.MaaJaMetsatalousministerioArkisto
+open FinnishLaw.Archive.SosiaaliJaTerveysministerioArkisto
+open FinnishLaw.Archive.ValtiovarainministerioArkisto
+open FinnishLaw.Archive.YmparistoministerioArkisto
+open FinnishLaw.Archive.LiikenneJaViestintaministerioArkisto
+open FinnishLaw.Archive.UlkoministerioArkisto
+open FinnishLaw.Archive.SisaministerioArkisto
+open FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
+open FinnishLaw.Archive.PuolustusministerioArkisto
+open FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -991,7 +1003,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioSopimuksetStatutes ++ ymparistoministerioSopimuksetStatutes ++
   liikenneJaViestintaministerioSopimuksetStatutes ++ ulkoministerioSopimuksetStatutes ++
   sisaministerioSopimuksetStatutes ++ opetusJaKulttuuriministerioSopimuksetStatutes ++
-  puolustusministerioSopimuksetStatutes ++ valtioneuvostoJaEduskuntaSopimuksetStatutes
+  puolustusministerioSopimuksetStatutes ++ valtioneuvostoJaEduskuntaSopimuksetStatutes ++
+  oikeusministerioArkistoStatutes ++ tyoJaElinkeinoministerioArkistoStatutes ++
+  maaJaMetsatalousministerioArkistoStatutes ++ sosiaaliJaTerveysministerioArkistoStatutes ++
+  valtiovarainministerioArkistoStatutes ++ ymparistoministerioArkistoStatutes ++
+  liikenneJaViestintaministerioArkistoStatutes ++ ulkoministerioArkistoStatutes ++
+  sisaministerioArkistoStatutes ++ opetusJaKulttuuriministerioArkistoStatutes ++
+  puolustusministerioArkistoStatutes ++ valtioneuvostoJaEduskuntaArkistoStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1367,6 +1385,21 @@ def main : IO Unit := do
   IO.println s!"169. OKM Sopimukset ({opetusJaKulttuuriministerioSopimuksetStatutes.length} statutes): apprenticeship daily+family = {formatEuroCents (apprenticeshipDailyBenefitCents true)} | YKI advanced max = {formatEuroCents (ykiMaxFeeDecreeCents .advanced)}"
   IO.println s!"170. PLM Sopimukset ({puolustusministerioSopimuksetStatutes.length} statutes): 30d varusraha = {formatEuroCents (womensMilitaryEquipmentAllowanceCents 30)} | export licence fee = {formatEuroCents defenceExportLicenceDecisionFeeCents}"
   IO.println s!"171. VNK & Eduskunta Sopimukset ({valtioneuvostoJaEduskuntaSopimuksetStatutes.length} statutes): designated <10% associated co = {isStateAssociatedCompany 500 true} | translator exam fee split = {swornTranslatorExamTotalMk} mk"
+
+  -- 172–183. Ring 23: 1,000-Statute Consolidated Archive Expansion (5,780 Finlex Statutes Total!)
+  let refDate2026 : Date := { year := 2026, month := 1, day := 1 }
+  IO.println s!"172. OM Arkisto ({oikeusministerioArkistoStatutes.length} statutes): CoE Access to Official Docs (822/2020) in force 1.1.2026 = {isJusticeArchiveInForceOn .coeAccessOfficialDocs2020 refDate2026}"
+  IO.println s!"173. TEM Arkisto ({tyoJaElinkeinoministerioArkistoStatutes.length} statutes): Unified Patent Court (631/2023) in force 1.6.2023 = {isTEMArchiveInForceOn .unifiedPatentCourt2023 { year := 2023, month := 6, day := 1 }} | Estonia gas solidarity (1003/2023) = {isTEMArchiveInForceOn .estoniaGasSolidarity2023 refDate2026}"
+  IO.println s!"174. MMM Arkisto ({maaJaMetsatalousministerioArkistoStatutes.length} statutes): Tornio River Protocol (821/2023) in force = {isMMMArchiveInForceOn .tornioRiverProtocol2023 refDate2026} | Teno Protocol (645/2023) = {isMMMArchiveInForceOn .tenoRiverProtocol2023 refDate2026}"
+  IO.println s!"175. STM Arkisto ({sosiaaliJaTerveysministerioArkistoStatutes.length} statutes): WHO IHR 2005 Amendments (1039/2023) in force = {isSTMArchiveInForceOn .whoIHR2023 refDate2026} | Japan Social Security (26/2022) = {isSTMArchiveInForceOn .japanSocialSecurity2022 refDate2026}"
+  IO.println s!"176. VM Arkisto ({valtiovarainministerioArkistoStatutes.length} statutes): Estonia Pop Reg Act (1217/2023) in force = {isVMArchiveInForceOn .estoniaPopulationReg2023 refDate2026} | Forestry Yield Bases (1067/1997) = {isVMArchiveInForceOn .forestryYieldBases1997 refDate2026}"
+  IO.println s!"177. YM Arkisto ({ymparistoministerioArkistoStatutes.length} statutes): HELCOM Annex III (872/2022) in force = {isYMArchiveInForceOn .helcomAnnexIII2022 refDate2026} | LRTAP Heavy Metals (92/2022) = {isYMArchiveInForceOn .lrtapHeavyMetals2022 refDate2026}"
+  IO.println s!"178. LVM Arkisto ({liikenneJaViestintaministerioArkistoStatutes.length} statutes): SOLAS/Load Lines (1024/2023) in force = {isLVMArchiveInForceOn .solasLoadLines2023 refDate2026} | MARPOL Annex I (987/2023) = {isLVMArchiveInForceOn .marpolAnnexI2023 refDate2026}"
+  IO.println s!"179. UM Arkisto ({ulkoministerioArkistoStatutes.length} statutes): UN Enforced Disappearance (672/2023) in force = {isUMArchiveInForceOn .unEnforcedDisappearance2023 refDate2026} | Ukraine Classified Info (839/2023) = {isUMArchiveInForceOn .ukraineClassifiedInfo2023 refDate2026}"
+  IO.println s!"180. SM Arkisto ({sisaministerioArkistoStatutes.length} statutes): Estonia Rescue Coop (436/2015) in force = {isSMArchiveInForceOn .estoniaRescueCoop2015 refDate2026} | NZ Working Holiday (821/2015) = {isSMArchiveInForceOn .newZealandWorkingHoliday2015 refDate2026}"
+  IO.println s!"181. OKM Arkisto ({opetusJaKulttuuriministerioArkistoStatutes.length} statutes): UNESCO Global Higher-Ed Convention (1146/2023) in force = {isOKMArchiveInForceOn .unescoHigherEdRecognition2023 refDate2026}"
+  IO.println s!"182. PLM Arkisto ({puolustusministerioArkistoStatutes.length} statutes): Nordic Security of Supply (422/2020) in force = {isPLMArchiveInForceOn .nordicSecurityOfSupply2020 refDate2026} | Military Intel Oversight (1000/2019) = {isPLMArchiveInForceOn .militaryIntelOversight2019 refDate2026}"
+  IO.println s!"183. VNK & Eduskunta Arkisto ({valtioneuvostoJaEduskuntaArkistoStatutes.length} statutes): Itla Foundation Act (1004/2017) in force = {isVNKArchiveInForceOn .itlaChildrensFoundation2017 refDate2026} | NEFAB Airspace (827/2012) = {isVNKArchiveInForceOn .nefabAirspaceBlock2012 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
