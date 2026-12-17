@@ -259,6 +259,18 @@ import FinnishLaw.Digest.SisaministerioHakemisto
 import FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
 import FinnishLaw.Digest.PuolustusministerioHakemisto
 import FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
+import FinnishLaw.Compendium.OikeusministerioKooste
+import FinnishLaw.Compendium.TyoJaElinkeinoministerioKooste
+import FinnishLaw.Compendium.MaaJaMetsatalousministerioKooste
+import FinnishLaw.Compendium.SosiaaliJaTerveysministerioKooste
+import FinnishLaw.Compendium.ValtiovarainministerioKooste
+import FinnishLaw.Compendium.YmparistoministerioKooste
+import FinnishLaw.Compendium.LiikenneJaViestintaministerioKooste
+import FinnishLaw.Compendium.UlkoministerioKooste
+import FinnishLaw.Compendium.SisaministerioKooste
+import FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
+import FinnishLaw.Compendium.PuolustusministerioKooste
+import FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -438,6 +450,18 @@ open FinnishLaw.Digest.SisaministerioHakemisto
 open FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
 open FinnishLaw.Digest.PuolustusministerioHakemisto
 open FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
+open FinnishLaw.Compendium.OikeusministerioKooste
+open FinnishLaw.Compendium.TyoJaElinkeinoministerioKooste
+open FinnishLaw.Compendium.MaaJaMetsatalousministerioKooste
+open FinnishLaw.Compendium.SosiaaliJaTerveysministerioKooste
+open FinnishLaw.Compendium.ValtiovarainministerioKooste
+open FinnishLaw.Compendium.YmparistoministerioKooste
+open FinnishLaw.Compendium.LiikenneJaViestintaministerioKooste
+open FinnishLaw.Compendium.UlkoministerioKooste
+open FinnishLaw.Compendium.SisaministerioKooste
+open FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
+open FinnishLaw.Compendium.PuolustusministerioKooste
+open FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2992,5 +3016,107 @@ theorem case253_digest_expansion_total_is_2000 :
       okm_hakemisto_rules_and_registry.1,
       plm_hakemisto_rules_and_registry.1,
       vnk_hakemisto_rules_and_registry.1]
+
+/-! ## Cases 254–266: 4,000-Statute Historical Compendium Expansion (19,780 Finlex Statutes Total!) -/
+
+theorem case254_justice_compendium_bankruptcy_and_akordilaki :
+    isJusticeKoosteInForceOn .nordicBankruptcy1934 { year := 1983, month := 5, day := 1 } = true ∧
+    isJusticeKoosteInForceOn .compositionAct1932 { year := 1991, month := 1, day := 1 } = true ∧
+    isJusticeKoosteInForceOn .intlFamilyLaw1929 { year := 1993, month := 11, day := 1 } = true ∧
+    isJusticeKoosteInForceOn .presidentialElection1946 { year := 1946, month := 1, day := 1 } = true := by
+  decide
+
+theorem case255_tem_compendium_second_hand_and_mining :
+    isTEMKoosteInForceOn .secondHandGoods1941 { year := 1994, month := 1, day := 1 } = true ∧
+    isTEMKoosteInForceOn .annualLeavePreservation1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isTEMKoosteInForceOn .miningActPriorClaims1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case256_mmm_compendium_1917_agriculture_and_grain :
+    isMMMKoosteInForceOn .boardOfAgriculture1917 { year := 1918, month := 1, day := 1 } = true ∧
+    isMMMKoosteInForceOn .breadGrainSupport1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isMMMKoosteInForceOn .tempFishingRights1945 { year := 1945, month := 1, day := 1 } = true := by
+  decide
+
+theorem case257_stm_compendium_1917_accident_and_pensions :
+    isSTMKoosteInForceOn .workersAccidentInsurance1917 { year := 1918, month := 1, day := 1 } = true ∧
+    isSTMKoosteInForceOn .nationalPensionsExceptions1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isSTMKoosteInForceOn .marineInsuranceRestriction1944 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case258_vm_compendium_lapland_partition_and_capital_levy :
+    isVMKoosteInForceOn .laplandPartitionAct1925 { year := 1970, month := 1, day := 1 } = true ∧
+    isVMKoosteInForceOn .indemnityBondsDecree1943 { year := 1994, month := 1, day := 1 } = true ∧
+    isVMKoosteInForceOn .secondCapitalLevy1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isVMKoosteInForceOn .homeEstablishmentLoan1945 { year := 1945, month := 1, day := 1 } = true := by
+  decide
+
+theorem case259_ym_compendium_1938_nature_reserves_and_housing :
+    isYMKoosteInForceOn .natureReservesAct1938 { year := 2005, month := 2, day := 1 } = true ∧
+    isYMKoosteInForceOn .stateHousingLoans1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isYMKoosteInForceOn .cottagerPlotFencing1937 { year := 1937, month := 1, day := 1 } = true := by
+  decide
+
+theorem case260_lvm_compendium_air_routes_and_transport :
+    isLVMKoosteInForceOn .motorTransportFleet1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isLVMKoosteInForceOn .polandAirRoutes1939 { year := 1939, month := 1, day := 1 } = true ∧
+    isLVMKoosteInForceOn .italyNavigationProtocol1941 { year := 1941, month := 1, day := 1 } = true := by
+  decide
+
+theorem case261_um_compendium_1939_trade_treaties :
+    isUMKoosteInForceOn .foreignMinistryPosts1940 { year := 1940, month := 1, day := 1 } = true ∧
+    isUMKoosteInForceOn .franceTradeAgreement1939 { year := 1939, month := 1, day := 1 } = true ∧
+    isUMKoosteInForceOn .uruguayTradeTreaty1939 { year := 1939, month := 1, day := 1 } = true := by
+  decide
+
+theorem case262_sm_compendium_1917_civil_register_and_fire_fee :
+    isSMKoosteInForceOn .civilRegisterDecree1917 { year := 1918, month := 1, day := 1 } = true ∧
+    isSMKoosteInForceOn .fireProtectionFee1941 { year := 1941, month := 1, day := 1 } = true ∧
+    isSMKoosteInForceOn .evacuatedMunicipalities1944 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case263_okm_compendium_church_fund_and_folk_schools :
+    isOKMKoosteInForceOn .churchCentralFund1944 { year := 2004, month := 1, day := 1 } = true ∧
+    isOKMKoosteInForceOn .folkHighSchoolsAid1944 { year := 1944, month := 1, day := 1 } = true ∧
+    isOKMKoosteInForceOn .workersInstitutesAid1944 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case264_plm_compendium_conscription_and_wartime_loans :
+    isPLMKoosteInForceOn .conscriptsCallUp1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isPLMKoosteInForceOn .conscriptionDeferral1945 { year := 1945, month := 1, day := 1 } = true ∧
+    isPLMKoosteInForceOn .wartimeConscriptLoans1944 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case265_vnk_compendium_1920_ombudsman_and_1917_senate :
+    isVNKKoosteInForceOn .ombudsmanRules1920 { year := 1995, month := 1, day := 1 } = true ∧
+    isVNKKoosteInForceOn .peatBogExpropriation1942 { year := 1978, month := 1, day := 1 } = true ∧
+    isVNKKoosteInForceOn .senateAnnualBudget1917 { year := 1918, month := 1, day := 1 } = true := by
+  decide
+
+theorem case266_compendium_expansion_total_is_4000 :
+    oikeusministerioKoosteStatutes.length +
+    tyoJaElinkeinoministerioKoosteStatutes.length +
+    maaJaMetsatalousministerioKoosteStatutes.length +
+    sosiaaliJaTerveysministerioKoosteStatutes.length +
+    valtiovarainministerioKoosteStatutes.length +
+    ymparistoministerioKoosteStatutes.length +
+    liikenneJaViestintaministerioKoosteStatutes.length +
+    ulkoministerioKoosteStatutes.length +
+    sisaministerioKoosteStatutes.length +
+    opetusJaKulttuuriministerioKoosteStatutes.length +
+    puolustusministerioKoosteStatutes.length +
+    valtioneuvostoJaEduskuntaKoosteStatutes.length = 4000 := by
+  rw [oikeusministerio_kooste_rules_and_registry.1,
+      tem_kooste_rules_and_registry.1,
+      mmm_kooste_rules_and_registry.1,
+      stm_kooste_rules_and_registry.1,
+      vm_kooste_rules_and_registry.1,
+      ym_kooste_rules_and_registry.1,
+      lvm_kooste_rules_and_registry.1,
+      um_kooste_rules_and_registry.1,
+      sm_kooste_rules_and_registry.1,
+      okm_kooste_rules_and_registry.1,
+      plm_kooste_rules_and_registry.1,
+      vnk_kooste_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

@@ -258,6 +258,18 @@ open FinnishLaw.Digest.SisaministerioHakemisto
 open FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
 open FinnishLaw.Digest.PuolustusministerioHakemisto
 open FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
+open FinnishLaw.Compendium.OikeusministerioKooste
+open FinnishLaw.Compendium.TyoJaElinkeinoministerioKooste
+open FinnishLaw.Compendium.MaaJaMetsatalousministerioKooste
+open FinnishLaw.Compendium.SosiaaliJaTerveysministerioKooste
+open FinnishLaw.Compendium.ValtiovarainministerioKooste
+open FinnishLaw.Compendium.YmparistoministerioKooste
+open FinnishLaw.Compendium.LiikenneJaViestintaministerioKooste
+open FinnishLaw.Compendium.UlkoministerioKooste
+open FinnishLaw.Compendium.SisaministerioKooste
+open FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
+open FinnishLaw.Compendium.PuolustusministerioKooste
+open FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1099,7 +1111,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioHakemistoStatutes ++ ymparistoministerioHakemistoStatutes ++
   liikenneJaViestintaministerioHakemistoStatutes ++ ulkoministerioHakemistoStatutes ++
   sisaministerioHakemistoStatutes ++ opetusJaKulttuuriministerioHakemistoStatutes ++
-  puolustusministerioHakemistoStatutes ++ valtioneuvostoJaEduskuntaHakemistoStatutes
+  puolustusministerioHakemistoStatutes ++ valtioneuvostoJaEduskuntaHakemistoStatutes ++
+  oikeusministerioKoosteStatutes ++ tyoJaElinkeinoministerioKoosteStatutes ++
+  maaJaMetsatalousministerioKoosteStatutes ++ sosiaaliJaTerveysministerioKoosteStatutes ++
+  valtiovarainministerioKoosteStatutes ++ ymparistoministerioKoosteStatutes ++
+  liikenneJaViestintaministerioKoosteStatutes ++ ulkoministerioKoosteStatutes ++
+  sisaministerioKoosteStatutes ++ opetusJaKulttuuriministerioKoosteStatutes ++
+  puolustusministerioKoosteStatutes ++ valtioneuvostoJaEduskuntaKoosteStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1561,6 +1579,20 @@ def main : IO Unit := do
   IO.println s!"241. OKM Hakemisto ({opetusJaKulttuuriministerioHakemistoStatutes.length} statutes): Medical Study Loans Abroad Act (284/1960) in force = {isOKMHakemistoInForceOn .medicalStudyLoansAbroad1960 refDate2026} | Tvärminne Station (145/1962) = {isOKMHakemistoInForceOn .tvarminneStation1962 refDate2026}"
   IO.println s!"242. PLM Hakemisto ({puolustusministerioHakemistoStatutes.length} statutes): Military Injuries Extension Act (390/1956) in force = {isPLMHakemistoInForceOn .militaryInjuriesExtension1956 refDate2026}"
   IO.println s!"243. VNK & Historical Digest ({valtioneuvostoJaEduskuntaHakemistoStatutes.length} statutes): Severance Grant Act (409/1952) in force = {isVNKHakemistoInForceOn .severanceGrantAct1952 refDate2026} | Prison Merit Cross (239/1957) = {isVNKHakemistoInForceOn .prisonMeritCross1957 refDate2026}"
+
+  -- 244–255. Ring 29: 4,000-Statute Historical Compendium Expansion (19,780 Finlex Statutes Total!)
+  IO.println s!"244. OM Kooste ({oikeusministerioKoosteStatutes.length} statutes): Nordic Bankruptcy (333/1934) in force = {isJusticeKoosteInForceOn .nordicBankruptcy1934 refDate2026} | Akordilaki (148/1932) = {isJusticeKoosteInForceOn .compositionAct1932 refDate2026}"
+  IO.println s!"245. TEM Kooste ({tyoJaElinkeinoministerioKoosteStatutes.length} statutes): Second-Hand Goods (218/1941) in force = {isTEMKoosteInForceOn .secondHandGoods1941 refDate2026} | Mining Act Claims (274/1943) = {isTEMKoosteInForceOn .miningActPriorClaims1943 refDate2026}"
+  IO.println s!"246. MMM Kooste ({maaJaMetsatalousministerioKoosteStatutes.length} statutes): 1917 Board of Agriculture (110-013/1917) in force = {isMMMKoosteInForceOn .boardOfAgriculture1917 refDate2026} | Bread-Grain Act (1076/1945) = {isMMMKoosteInForceOn .breadGrainSupport1945 refDate2026}"
+  IO.println s!"247. STM Kooste ({sosiaaliJaTerveysministerioKoosteStatutes.length} statutes): 1917 Workers Accident Insurance (64-012/1917) in force = {isSTMKoosteInForceOn .workersAccidentInsurance1917 refDate2026} | National Pensions (279/1945) = {isSTMKoosteInForceOn .nationalPensionsExceptions1945 refDate2026}"
+  IO.println s!"248. VM Kooste ({valtiovarainministerioKoosteStatutes.length} statutes): Lapland Partition Act (157/1925) in force = {isVMKoosteInForceOn .laplandPartitionAct1925 refDate2026} | Home-Establishment Loan (1177/1945) = {isVMKoosteInForceOn .homeEstablishmentLoan1945 refDate2026}"
+  IO.println s!"249. YM Kooste ({ymparistoministerioKoosteStatutes.length} statutes): 1938 Nature Reserves Act (83/1938) in force = {isYMKoosteInForceOn .natureReservesAct1938 refDate2026} | Housing Loans (358/1943) = {isYMKoosteInForceOn .stateHousingLoans1943 refDate2026}"
+  IO.println s!"250. LVM Kooste ({liikenneJaViestintaministerioKoosteStatutes.length} statutes): Finland–Poland Air Routes (161/1939) in force = {isLVMKoosteInForceOn .polandAirRoutes1939 refDate2026} | Motor Transport Act (470/1943) = {isLVMKoosteInForceOn .motorTransportFleet1943 refDate2026}"
+  IO.println s!"251. UM Kooste ({ulkoministerioKoosteStatutes.length} statutes): Foreign Ministry Posts (142/1940) in force = {isUMKoosteInForceOn .foreignMinistryPosts1940 refDate2026} | Finland–Uruguay Treaty (51/1939) = {isUMKoosteInForceOn .uruguayTradeTreaty1939 refDate2026}"
+  IO.println s!"252. SM Kooste ({sisaministerioKoosteStatutes.length} statutes): 1917 Civil Register Decree (115-010/1917) in force = {isSMKoosteInForceOn .civilRegisterDecree1917 refDate2026} | Fire Protection Fee (864/1941) = {isSMKoosteInForceOn .fireProtectionFee1941 refDate2026}"
+  IO.println s!"253. OKM Kooste ({opetusJaKulttuuriministerioKoosteStatutes.length} statutes): Church Central Fund (982/1944) in force = {isOKMKoosteInForceOn .churchCentralFund1944 refDate2026} | Folk High Schools Aid (1041/1944) = {isOKMKoosteInForceOn .folkHighSchoolsAid1944 refDate2026}"
+  IO.println s!"254. PLM Kooste ({puolustusministerioKoosteStatutes.length} statutes): Conscripts Call-Up Act (685/1945) in force = {isPLMKoosteInForceOn .conscriptsCallUp1945 refDate2026} | Wartime Conscript Loans (834/1944) = {isPLMKoosteInForceOn .wartimeConscriptLoans1944 refDate2026}"
+  IO.println s!"255. VNK & Historical Compendium ({valtioneuvostoJaEduskuntaKoosteStatutes.length} statutes): 1920 Ombudsman Rules (2/1920) in force = {isVNKKoosteInForceOn .ombudsmanRules1920 refDate2026} | 1917 Senate Budget (107-001/1917) = {isVNKKoosteInForceOn .senateAnnualBudget1917 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

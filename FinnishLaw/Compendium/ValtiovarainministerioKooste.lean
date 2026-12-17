@@ -1,0 +1,465 @@
+import FinnishLaw.Core.ProvenanceExpandedAE
+import FinnishLaw.Core.ProvenanceExpandedAF
+import FinnishLaw.Core.ProvenanceExpandedAG
+import FinnishLaw.Core.ProvenanceExpandedAH
+import FinnishLaw.Core.ProvenanceExpandedAI
+import FinnishLaw.Core.ProvenanceExpandedAJ
+import FinnishLaw.Core.ProvenanceExpandedAK
+import FinnishLaw.Core.ProvenanceExpandedAL
+import FinnishLaw.Core.Time
+
+/-!
+# Ministry of Finance Historical Compendium Expansion (378 Statutes)
+
+Authoritative Finlex Open Data consolidated legislation archive (`statute-consolidated.zip`, live in-force statutes, decrees & treaties).
+Representative instruments in this ministry module (out of 378 live consolidated statutes):
+- Laki toimituskirjain leimaverovapaudesta eräissä tapauksissa (205/1946): `/akn/fi/act/statute-consolidated/1946/205/fin@`
+- Asetus valtioneuvoston lainanottovaltuuksista (20/1946): `/akn/fi/act/statute-consolidated/1946/20/fin@`
+- Laki toisesta omaisuudenluovutusverosta (394/1945): `/akn/fi/act/statute-consolidated/1945/394/fin@19520462`
+- Laki osakeyhtiöiden toisen omaisuudenluovutusveron suorittamisesta niiden omilla osakkeilla. (395/1945): `/akn/fi/act/statute-consolidated/1945/395/fin@19510263`
+- Kodinperustamislainalaki (1177/1945): `/akn/fi/act/statute-consolidated/1945/1177/fin@`
+- Asetus kodinperustamislainalain toimeenpanosta (1178/1945): `/akn/fi/act/statute-consolidated/1945/1178/fin@19550080`
+- Laki alueluovutuksen ja väestönsiirron aiheuttamista poikkeuksista vuodelta 1944 toimitettavassa tulo- ja omaisuusverotuksessa. (246/1945): `/akn/fi/act/statute-consolidated/1945/246/fin@`
+- Asetus vuonna 1945 toimitettavaa tulo- ja omaisuusverotusta sekä kunnallisverotusta varten annettavien vero- ja tuloilmoitusten antoajan pitentämisestä eräissä tapauksissa (100/1945): `/akn/fi/act/statute-consolidated/1945/100/fin@`
+-/
+
+namespace FinnishLaw.Compendium.ValtiovarainministerioKooste
+
+open FinnishLaw.Core
+
+private def valtiovarainministerioKoosteStatutesPart1 : List StatuteId := [
+  Statutes.toimituskirjain_leimaverovapaudesta,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1946,
+  Statutes.toisesta_omaisuudenluovutusverosta,
+  Statutes.osakeyhtioiden_toisen_omaisuudenluov_1945,
+  Statutes.kodinperustamislainalaki,
+  Statutes.kodinperustamislainalain_toimeenpano,
+  Statutes.alueluovutuksen_vaestonsiirron_aiheu,
+  Statutes.vuonna_toimitettavaa_tulo,
+  Statutes.vaestonsiirron_aiheuttamista_poikkeu,
+  Statutes.suhdanneverolaki_1945,
+  Statutes.ylimaaraisesta_varojen_perusteella,
+  Statutes.korotettujen_tullien_kantamisesta_1945,
+  Statutes.ylimaaraisesta_tuloverosta,
+  Statutes.poliittisista_syista_tuomituille,
+  Statutes.valiaikaisen_tullikamarin_perustamis_1945,
+  Statutes.vuosilta_maksuunpantavan_tulo,
+  Statutes.siirtovaen_verotuspaikasta_vuodelta,
+  Statutes.siirtovaen_verotuspaikasta_vuonna,
+  Statutes.tullilaitoksen_virkojen_toimien,
+  Statutes.vuodelta_maksuunpantavan_tulo,
+  Statutes.omaisuudenluovutusverosta_lain_erais,
+  Statutes.alueluovutuksen_aiheuttamista_poikke,
+  Statutes.hinnantasausrahastosta,
+  Statutes.aluksesta_saadun_tulon,
+  Statutes.pakollisen_vaestonsiirron_aiheuttami,
+  Statutes.aluksesta_saadun_tulon_1944,
+  Statutes.lainanottajien_vapauttamisesta_vasta,
+  Statutes.vuonna_toimitettavaa_kunnallisverotu_1944,
+  Statutes.suhdanneverolaki_1944,
+  Statutes.verojen_erinaisten_valtiolle,
+  Statutes.ylimaaraisesta_varojen_perusteella_1944,
+  Statutes.tullilain_saannoksiin_tehtavista,
+  Statutes.korotettujen_tullien_kantamisesta_1944,
+  Statutes.ylimaaraisesta_tuloverosta_1944,
+  Statutes.kirkonlainasta,
+  Statutes.valtakunnan_yhteyteen_palautetulla,
+  Statutes.saastopankkien_asettamisesta_poikkeu,
+  Statutes.valiaikaisen_tullikamarin_perustamis_1944,
+  Statutes.vuodelta_maksuunpantavan_tulo_1944,
+  Statutes.vuoden_tulojen_perusteella,
+  Statutes.perinto_lahjaverovapaudesta_eraissa,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1944,
+  Statutes.korvausobligatioiden_kayttamisesta_v,
+  Statutes.korvausobligatioiden_kayttamisesta_o,
+  Statutes.tyonantajan_vapauttamisesta_tulo,
+  Statutes.vuodelta_maksuunpantavan_tulo_1943,
+  Statutes.ylimaaraisesta_varojen_perusteella_1943,
+  Statutes.saastopankkien_suoritettavasta_tilap,
+  Statutes.tulo_omaisuusveron_valiaikaisesta,
+  Statutes.ylimaaraisesta_metsaverosta,
+  Statutes.niiden_erinaisten_maksujen,
+  Statutes.tullikamarin_perustamisesta_hangon,
+  Statutes.ruotsin_kanssa_virka_1943,
+  Statutes.valtioneuvoston_oikeudesta_maarata,
+  Statutes.nuoremman_hallitussihteerin_ylitarka,
+  Statutes.ruotsin_kanssa_virka_1943_440,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1943,
+  Statutes.kenttapostirahastosta,
+  Statutes.liikevaihtoverosta,
+  Statutes.alueiden_valtakunnan_yhteyteen,
+  Statutes.korotettujen_tullien_kantamisesta_1942,
+  Statutes.valtiovarainministerion_viroista,
+  Statutes.vuonna_toimitettavaa_tulo_1942,
+  Statutes.peruspalkkaisten_virkojen_perustamis,
+  Statutes.vuonna_maksuunpantavan_tulo,
+  Statutes.ylimaaraisesta_varojen_perusteella_1942,
+  Statutes.saastopankkien_suoritettavasta_tilap_1942,
+  Statutes.ylimaaraisesta_tuloverosta_1942,
+  Statutes.ylimaaraisesta_metsaverosta_1942,
+  Statutes.ylimaaraisesta_tuloverosta_1942_600,
+  Statutes.suhdanneverolaki_1942,
+  Statutes.vuonna_toimitettavaa_tulo_1942_96,
+  Statutes.takaisin_valloitetun_alueen,
+  Statutes.vuonna_toimitettavaa_tulo_1942_3,
+  Statutes.niiden_erinaisten_maksujen_1942,
+  Statutes.vainikkalan_tullikamarin_lakkauttami,
+  Statutes.tammisaaren_tullikamarin_lakkauttami,
+  Statutes.omaisuudenluovutusverosta_lain_nojal,
+  Statutes.esittelijaneuvoksen_viran_perustamis,
+  Statutes.valtiovarainministerion_viroista_toi
+]
+
+private def valtiovarainministerioKoosteStatutesPart2 : List StatuteId := [
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1942,
+  Statutes.verovelvollisuudesta_siirtoseurakunn,
+  Statutes.kauppa_teollisuusrahastosta,
+  Statutes.saastopankkien_lakkauttamisesta_lain,
+  Statutes.eraille_lakanneille_tulo,
+  Statutes.margariinivalmisteista_rehuaineista,
+  Statutes.korotettujen_valmisteverojen_kantami,
+  Statutes.lainajyvastoista_siemenrahastoista_l,
+  Statutes.italialais_albanialaisen_tulliliiton_1941,
+  Statutes.omaisuudenluovutusveron_suorittamise,
+  Statutes.osakeyhtioiden_omaisuudenluovutusver,
+  Statutes.poikkeuksista_asutusrahastoa_siita,
+  Statutes.rahastojen_varojen_siirtamisesta,
+  Statutes.vuodelta_maksuunpantavan_tulo_1941,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1941,
+  Statutes.tullilaitoksen_virkojen_jarjestelyst,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1941_31,
+  Statutes.makeisvalmisteverosta_1941,
+  Statutes.siirtovaen_verovapaudesta,
+  Statutes.suhdanneverolaki_1941,
+  Statutes.margariinivalmisteista_rehuaineista_1940,
+  Statutes.omaisuudenluovutusverosta,
+  Statutes.omakotirahastosta,
+  Statutes.omaisuudenluovutusverolain,
+  Statutes.lainan_takuun_myontamisesta,
+  Statutes.lainausrahastosta,
+  Statutes.karjalan_kannaksen_rahastosta,
+  Statutes.sosialististen_neuvostotasavaltain_l_1940_136,
+  Statutes.italian_valisten_sopimusten,
+  Statutes.sodan_aiheuttamaa_jalleenrakennustyo,
+  Statutes.pankkien_kiinnitysluottopankkien_vap,
+  Statutes.verovelvollisten_vapauttamisesta_ver,
+  Statutes.elinkeinoliikkeen_verotuspaikan_maar,
+  Statutes.elinkeinoliikkeen_verotuspaikan_maar_1940,
+  Statutes.valtiolle_kunnalle_suoritettavien,
+  Statutes.osakeyhtioiden_omaisuudenluovutusver_1940,
+  Statutes.tullikamarien_perustamisesta_vainikk,
+  Statutes.poikkeuksellisten_olosuhteiden_aiheu,
+  Statutes.vuodelta_maksuunpantavan_tulo_1940,
+  Statutes.vuonna_maksuunpantavan_tulo_1940,
+  Statutes.vuoden_verotuksessa_noudatettavasta,
+  Statutes.yhteisojen_verovapaudesta,
+  Statutes.osakerahastosta,
+  Statutes.sokerista_suoritettavasta_valmisteve,
+  Statutes.kahvista_suoritettavasta_verosta,
+  Statutes.margariinivalmisteista_rehuaineista_1939,
+  Statutes.lisavaltuuksien_antamisesta_hallituk,
+  Statutes.unkarille_myonnetyn_vehnajauhojen,
+  Statutes.suhdanneverosta,
+  Statutes.makeisvalmisteverosta_1939,
+  Statutes.suhdannerahaston_varojen_merkitsemis,
+  Statutes.vuodelta_maksuunpantavan_tulo_1939,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1939,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1939_487,
+  Statutes.suhdannerahaston_varojen_kayttamises,
+  Statutes.moottoriajoneuvoverosta_lain_1938,
+  Statutes.maataloustuotannon_edistamisrahastos,
+  Statutes.margariinivalmisteista_rehuaineista_1938,
+  Statutes.metsatulojen_verottamisesta_eraissa,
+  Statutes.unkarille_myonnetyn_vehnajauhojen_1938,
+  Statutes.laivarahaston_hoidosta_kayttamisesta,
+  Statutes.margariinivalmisteista_rehuaineista_1938_387,
+  Statutes.takuun_myontamisesta_osuuskassojen,
+  Statutes.valtiovarainministerion_saastopankki,
+  Statutes.kuudennen_tullikamarin_perustamisest,
+  Statutes.metsatulojen_verottamisesta_eraissa_1938,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1938,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1938_201,
+  Statutes.vakiviinaverosta,
+  Statutes.marjaviiniverosta,
+  Statutes.tullien_kantamisesta_vuonna_1937,
+  Statutes.valtiontakuun_myontamisesta_osuuskas,
+  Statutes.lisayksesta_tullisaantoon,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1937,
+  Statutes.uusien_virkojen_toimien_1937_461,
+  Statutes.viiden_apulaistullitarkastajan_viran,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1937_206,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1937_413,
+  Statutes.tullien_kantamisesta_vuonna_1936,
+  Statutes.osanotosta_asuntohypoteekkipankin_vu
+]
+
+private def valtiovarainministerioKoosteStatutesPart3 : List StatuteId := [
+  Statutes.osanotosta_asuntohypoteekkipankin_vu_1936,
+  Statutes.bilanssin_ulkopuolella_olevien,
+  Statutes.saastopankkientarkastajan_viran_peru,
+  Statutes.moottoriajoneuvoverosta_lain_1936,
+  Statutes.metsatulojen_verottamisesta_eraissa_1936,
+  Statutes.takuun_myontamisesta_osuuskassojen_1936,
+  Statutes.tullilaitoksen_alaisen_maarajavartio,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1936,
+  Statutes.vakijuomayhtion_verottamisesta_sen_1935,
+  Statutes.tullien_kantamisesta_vuonna_1935,
+  Statutes.tullilaitoksen_toimien_uudelleenjarj,
+  Statutes.moottoriajoneuvoverosta_lain_1935,
+  Statutes.metsatulojen_verottamisesta_eraissa_1935,
+  Statutes.ison_britannian_pohjois_1935,
+  Statutes.takuun_myontamisesta_osuuskassojen_1935,
+  Statutes.takuun_myontamisesta_matkailijayhdis,
+  Statutes.kotimaisen_obligatiolainan_ottamises,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1935,
+  Statutes.margariinivalmisteista_rehuaineista_1934,
+  Statutes.margariinivalmisteista_rehuaineista_1934_191,
+  Statutes.tullien_kantamisesta_vuonna_1934,
+  Statutes.margariinivalmisteista_rehuaineista_1934_491,
+  Statutes.erinaisista_vakijuomista_suoritettav,
+  Statutes.margariinivalmisteista_rehuaineista_1934_343,
+  Statutes.osanotosta_osuuskassojen_keskuslaina,
+  Statutes.moottoriajoneuvoverosta_lain_1934,
+  Statutes.metsatulojen_verottamisesta_eraissa_1934,
+  Statutes.hallituksen_oikeuttamisesta_eraissa,
+  Statutes.helpotusten_myontamisesta_erinaisiss,
+  Statutes.yhden_apulaistullitarkastajanviran_p,
+  Statutes.lainan_ottamisesta_kiireellisia,
+  Statutes.takuun_myontamisesta_asuntohypoteekk,
+  Statutes.takuun_myontamisesta_outokumpu,
+  Statutes.lainan_ottamisesta_salakuljetuksen,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1934,
+  Statutes.uuden_palkinto_obligatiolainan,
+  Statutes.porkkalan_tullivartion_lakkauttamise,
+  Statutes.osanotosta_osakeyhtio_maakiinteistop,
+  Statutes.moottoriajoneuvoverosta_1933,
+  Statutes.tullien_kantamisesta_vuonna_1933,
+  Statutes.moottoriajoneuvoverosta_lain_1933,
+  Statutes.maatalouskiinteistosta_saatujen_tulo,
+  Statutes.metsatulojen_verottamisesta_eraissa_1933,
+  Statutes.mallasjuomaverosta,
+  Statutes.sodan_johdosta_vahinkoa,
+  Statutes.tullimaksuja_vastaavan_korvauksen,
+  Statutes.obligatiolainan_ottamisesta_asuntohy,
+  Statutes.eraan_valtiolle_otetun,
+  Statutes.valtionlainain_uudelleen,
+  Statutes.paloviinasta_suoritettavasta_valmist,
+  Statutes.tulitikkuverosta_1933,
+  Statutes.tullien_kantamisesta_vuonna_1932,
+  Statutes.mallasjuomaverosta_1932,
+  Statutes.vakiviinasta_marjaviineista_suoritet,
+  Statutes.argentinan_kesken_tehdyn,
+  Statutes.moottoriajoneuvoverosta_lain_1932,
+  Statutes.metsatulojen_verottamisesta_eraissa_1932,
+  Statutes.fagerholmin_tullivartion_tullilaitok,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1932,
+  Statutes.brasilian_tullisuosituimmuussopimuks,
+  Statutes.paloviinasta_vuonna_suoritettavasta,
+  Statutes.obligatioiden_verovapaudesta,
+  Statutes.tullien_kantamisesta_vuonna_1931,
+  Statutes.moottoriajoneuvoverosta_1931,
+  Statutes.koroitettujen_tullien_kantamisesta,
+  Statutes.verotusta_varten_maaratyn,
+  Statutes.argentinan_kesken_tehdyn_1931,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1931,
+  Statutes.moottoriajoneuvoverosta_lain_1931,
+  Statutes.bensiiniveron_kantamisesta_vuonna,
+  Statutes.brasilian_tullisuosituimmuussopimuks_1931,
+  Statutes.osuuskassojen_keskuslainarahasto_osa,
+  Statutes.tullilaitoksen_toimien_lakkauttamise,
+  Statutes.maataloustuotannon_edistamisrahastos_1930,
+  Statutes.tullien_kantamisesta_vuonna_1930,
+  Statutes.mallasjuomista_suoritettavasta_veros,
+  Statutes.tulo_omaisuus_perinto,
+  Statutes.moottoriajoneuvoverosta_lain_1930,
+  Statutes.belgian_valilla_tehdyn_1930,
+  Statutes.takuun_myontamisesta_postisaastopank
+]
+
+private def valtiovarainministerioKoosteStatutesPart4 : List StatuteId := [
+  Statutes.obligatioiden_luovuttamisesta_asunto,
+  Statutes.valtioneuvoston_lainanottovaltuuksis_1930,
+  Statutes.tullisuosituimmuuden_valiaikaisesta,
+  Statutes.tullisuosituimmuuden_valiaikaisesta_1930,
+  Statutes.virkojen_toimien_jarjestelysta,
+  Statutes.toimien_jarjestelysta_tullilaitokses,
+  Statutes.viidennen_tullikamarin_perustamisest,
+  Statutes.riisijauhojen_ryynien_tullista,
+  Statutes.omistamien_vero_ralssiluontoisten,
+  Statutes.tullien_kantamisesta_vuonna_1929,
+  Statutes.moottoriajoneuvoverosta_1929,
+  Statutes.moottoriajoneuvoverosta_lain_1929,
+  Statutes.moottoriajoneuvoverosta_lain_1929_24,
+  Statutes.maanmittausvirkakunnan_avustusrahast,
+  Statutes.tasavallan_sosialististen_neuvostota_1929,
+  Statutes.takuusta_osuuskassojen_keskuslainara,
+  Statutes.valtiontakuun_myontamisesta_teollisu,
+  Statutes.valtiovarainministerion_nuoremman_ha,
+  Statutes.uusien_virkojen_toimien_1929,
+  Statutes.tullien_kantamisesta_vuonna_1928,
+  Statutes.varojen_kayttamisesta_tullivalvontaa,
+  Statutes.valtiovarainministerion_yhden_nuorem,
+  Statutes.tullilaitoksen_virkojen_toimien_1928,
+  Statutes.uuden_valtiolainan_ottamisesta,
+  Statutes.virkojen_toimien_lakkauttamisesta_1928,
+  Statutes.korotetun_takuun_myontamisesta,
+  Statutes.tullien_kantamisesta_vuonna_1927,
+  Statutes.maksusta_joka_on,
+  Statutes.valtiovarainministerion_yhden_nuorem_1927,
+  Statutes.valtiovarainministerion_yhden_vanhem,
+  Statutes.veroja_maksuja_pakkotoimin,
+  Statutes.osakekirjan_antamisesta_maksettavan,
+  Statutes.tullien_kantamisesta_vuonna_1926,
+  Statutes.lisaykset_vuoden_tulo_1926,
+  Statutes.tullisuosituimmuuden_valiaikaisesta_1926,
+  Statutes.tullilaitoksen_kemistinvirkaan_kuulu,
+  Statutes.ilmalaivojen_lentokoneiden_tullivapa,
+  Statutes.isojaosta_verollepanosta_mailla,
+  Statutes.tanskan_valilla_tehdyn_1925,
+  Statutes.tullien_kantamisesta_vuonna_1925,
+  Statutes.suurbritannian_valisen_laivanvarustu,
+  Statutes.joka_sisaltaa_lisasaannoksen,
+  Statutes.kakisalmen_valiaikaisen_tullitoimitu,
+  Statutes.virkojen_jarjestelysta_tullilaitokse,
+  Statutes.valtionlainain_ottamisesta_ulkomailt,
+  Statutes.tullimaksujen_kantamisesta_vuonna,
+  Statutes.ruplaveron_lakkauttamisesta,
+  Statutes.valtiontakuun_myontamisesta_tornion,
+  Statutes.takuun_myontamisesta_maan,
+  Statutes.toimenpiteista_oulun_laanissa,
+  Statutes.ulkomaisen_obligatsionilainan_ottami,
+  Statutes.yhden_apulaistullitarkastajanviran_u,
+  Statutes.uusien_vakinaisten_virkojen,
+  Statutes.virkojen_uudestaanjarjestamisesta_tu,
+  Statutes.takuun_myontamisesta_kuntain,
+  Statutes.koiviston_tullikamarin_piirista,
+  Statutes.maaverojen_lakkauttamisesta,
+  Statutes.tullimaksujen_kantamisesta_vuonna_1923,
+  Statutes.tanskan_valisen_kopenhaminassa,
+  Statutes.hypoteekkiyhdistykselle_vuoden_oblig,
+  Statutes.tanskan_valisen_tavaranaytteiden,
+  Statutes.joka_sisaltaa_lisayksen,
+  Statutes.valtiotakuun_myontamisesta_osuuskass,
+  Statutes.enintaan_neljan_miljoonan,
+  Statutes.erinaisten_virkojen_lakkauttamisesta_1923,
+  Statutes.yhden_kirjaajanviran_lakkauttamisest,
+  Statutes.tulli_vientimaksujen_kantamisesta,
+  Statutes.saimaan_vesiston_varrella,
+  Statutes.valiaikaisten_tullikamarien_perustam,
+  Statutes.erinaisten_tullikamarien_tullivirkoj,
+  Statutes.tullitariffista_vientimaksusta_vuode,
+  Statutes.jolla_kumotaan_voimassa,
+  Statutes.palkkionkorotuksesta_maaravuosien_pa,
+  Statutes.kahdensadanviidenkymmenen_miljoonan,
+  Statutes.erinaisten_virkojen_perustamisesta_1921,
+  Statutes.perinto_lahjaveron_koroitusta,
+  Statutes.tulli_vientimaksujen_kantamisesta_1921,
+  Statutes.tulitikkuverosta_1921,
+  Statutes.postisaastopankkiin_talletettujen_va,
+  Statutes.postisaastopankkiin_talletettujen_va_1920
+]
+
+private def valtiovarainministerioKoosteStatutesPart5 : List StatuteId := [
+  Statutes.postisaastopankkiin_talletettujen_va_1920_4,
+  Statutes.leimaverolaki,
+  Statutes.erinaisten_verojen_maksujen,
+  Statutes.asutusrahastosta,
+  Statutes.joka_sisaltaa_lisayksen_1920,
+  Statutes.kulkulaitosrahaston_lakkauttamisesta,
+  Statutes.kahden_uuden_vakinaisen_1920,
+  Statutes.majakkasaaren_tullivartion_lakkautta,
+  Statutes.tulojen_suostuntaverosta_vuodelta,
+  Statutes.vientitullin_suorittamisesta_puutava,
+  Statutes.poikkeuksesta_voimassa_olevista,
+  Statutes.s_kulkulaitosrahaston_rahasaanto,
+  Statutes.s_kulkulaitosrahaston_rahasaanto_1919,
+  Statutes.tampereen_hameenlinnan_jyvaskylan,
+  Statutes.postisaastopankkiin_talletettujen_va_1919,
+  Statutes.kiinteistokaupoista_suoritettavasta,
+  Statutes.tulojen_suostuntaverosta_vuodelta_1919,
+  Statutes.tilapaisesta_varallisuusverosta,
+  Statutes.osakkeita_siirrettaessa_suoritettava,
+  Statutes.sellaisten_perunkirjoituskirjain_kii,
+  Statutes.terijoen_tullitoimituksen_ekspeditoo,
+  Statutes.sadankahdenkymmenen_miljoonan_markan,
+  Statutes.verovelvollisuuden_tayttamista_koske,
+  Statutes.yhden_protokollasihteerinviran_lakka,
+  Statutes.kahdensadanmiljoonan_markan_suuruise,
+  Statutes.lappeenrannan_valiaikaisen_tullitoim,
+  Statutes.tullitoimituksen_pietarissa_lakkautt,
+  Statutes.tulojen_suostuntaverosta_vuodelta_1918,
+  Statutes.suurten_tulojen_suostuntaverosta,
+  Statutes.joka_koskee_virka,
+  Statutes.sisaltava_paivana_joulukuuta,
+  Statutes.uuden_toisen_apukamreerinviran,
+  Statutes.sellaisten_velaksiannettujen_rahapaa,
+  Statutes.s_valtiorahaston_ylimaarainen,
+  Statutes.julkisista_naytannoista_huvitilaisuu,
+  Statutes.s_valtiorahaston_vakinainen,
+  Statutes.s_rahasaanto_kulkulaitosrahastolle,
+  Statutes.sodan_aikana_saadun,
+  Statutes.valiaikaisesta_suurten_tulojen,
+  Statutes.siita_verosta_joka,
+  Statutes.sellaisten_velaksiannettujen_rahapaa_1915,
+  Statutes.sellaisten_leima_muiden,
+  Statutes.s_valtiorahaston_ylimaarainen_1915,
+  Statutes.s_suostuntarahaston_tulo,
+  Statutes.s_valtiorahaston_vakinainen_1915,
+  Statutes.s_suostuntarahaston_tulo_1915,
+  Statutes.lisarahasaanto_kulkulaitosrahastolle,
+  Statutes.mallasjuomista_suoritettavasta_veros_1915,
+  Statutes.leimaverosta,
+  Statutes.s_valtiorahaston_ylimaarainen_1914,
+  Statutes.s_valtiorahaston_vakinainen_1914,
+  Statutes.julkisista_naytannoista_huvitilaisuu_1914,
+  Statutes.siita_verosta_joka_1914,
+  Statutes.suostuntaverosta_joka_on,
+  Statutes.kulkulaitosrahaston_budjetti_vuodeks,
+  Statutes.jonka_nojalla_siirrot,
+  Statutes.siita_verosta_joka_1913,
+  Statutes.suostuntaverosta_joka_on_1913
+]
+
+/-- Complete Finlex-grounded statute registry for this Finnish ministry expansion (378 statutes). -/
+def valtiovarainministerioKoosteStatutes : List StatuteId :=
+  valtiovarainministerioKoosteStatutesPart1 ++ valtiovarainministerioKoosteStatutesPart2 ++ valtiovarainministerioKoosteStatutesPart3 ++ valtiovarainministerioKoosteStatutesPart4 ++ valtiovarainministerioKoosteStatutesPart5
+
+private theorem valtiovarainministerioKoosteStatutes_length : valtiovarainministerioKoosteStatutes.length = 378 := by
+  simp only [valtiovarainministerioKoosteStatutes, List.length_append]
+  rfl
+
+/-- Verbatim Finlex entry-into-force & anchor dates for flagship VM instruments:
+    - Lapland Great Partition & Land Assessment Act (157/1925): consolidated eff. 1.1.1970
+    - Indemnity Bonds Payment Decree (622/1943): consolidated eff. 1.1.1994
+    - Second Capital Levy Act (394/1945): Finlex anchor 1.1.1945
+    - Home-Establishment Loan Act (Kodinperustamislainalaki, 1177/1945): Finlex anchor 1.1.1945 -/
+inductive VMKoosteInstrument where
+  | laplandPartitionAct1925
+  | indemnityBondsDecree1943
+  | secondCapitalLevy1945
+  | homeEstablishmentLoan1945
+  deriving DecidableEq, Repr
+
+def vmKoosteStatute : VMKoosteInstrument → StatuteId
+  | .laplandPartitionAct1925 => Statutes.isojaosta_verollepanosta_mailla
+  | .indemnityBondsDecree1943 => Statutes.korvausobligatioiden_kayttamisesta_v
+  | .secondCapitalLevy1945 => Statutes.toisesta_omaisuudenluovutusverosta
+  | .homeEstablishmentLoan1945 => Statutes.kodinperustamislainalaki
+
+def vmKoosteEntryDate : VMKoosteInstrument → Date
+  | .laplandPartitionAct1925 => { year := 1970, month := 1, day := 1 }
+  | .indemnityBondsDecree1943 => { year := 1994, month := 1, day := 1 }
+  | .secondCapitalLevy1945 => { year := 1945, month := 1, day := 1 }
+  | .homeEstablishmentLoan1945 => { year := 1945, month := 1, day := 1 }
+
+def isVMKoosteInForceOn (inst : VMKoosteInstrument) (d : Date) : Bool :=
+  decide (vmKoosteEntryDate inst ≤ d)
+
+theorem vm_kooste_rules_and_registry :
+    valtiovarainministerioKoosteStatutes.length = 378 ∧
+    (vmKoosteStatute .laplandPartitionAct1925).rank = .actOfParliament ∧
+    isVMKoosteInForceOn .laplandPartitionAct1925 { year := 1970, month := 1, day := 1 } = true ∧
+    isVMKoosteInForceOn .indemnityBondsDecree1943 { year := 1993, month := 12, day := 31 } = false := by
+  exact ⟨valtiovarainministerioKoosteStatutes_length, rfl, rfl, rfl⟩
+
+end FinnishLaw.Compendium.ValtiovarainministerioKooste
