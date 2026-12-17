@@ -289,6 +289,18 @@ All theorems compile cleanly on **Lean 4.37.0** with **zero `sorry`s** and zero 
 | Official Annals / Education & Culture (297 statutes) | **Opetustoimen yksikköhinnat (925/1999)**, **Kasettimaksu (1178/1998)**, **Opintotukimäärät (1122/1997)** & 294 more | `FinnishLaw/Annals/OpetusJaKulttuuriministerioVuosikirja.lean` | Finlex `statute-consolidated` (live in-force decisions) |
 | Official Annals / Defence (74 statutes) | **Varusmiespalveluspäivät 2001– (68/1999)**, **Puolustustarvikevienti (192/1997)**, **Aluevalvonta (292/1994)** & 71 more | `FinnishLaw/Annals/PuolustusministerioVuosikirja.lean` | Finlex `statute-consolidated` (live in-force decisions) |
 | Official Annals / PMO, Bank of Finland & General (920 statutes) | **Suomen Pankin setelipäätökset (544/1993, 1341/1991)**, **Valuuttalaki (1089/1993)**, **Valitsijamiespalkkiot (45/1988)** & 916 more | `FinnishLaw/Annals/ValtioneuvostoJaEduskuntaVuosikirja.lean` | Finlex `statute-consolidated` (live in-force decisions) |
+| Chronicle Decisions / Justice (118 statutes) | **Kansanedustajain paikkajako (746/1971)**, **Kunnallisvaalipöytäkirja (649/1972)**, **Loviisan raastuvanoikeus (639/1970)** & 115 more | `FinnishLaw/Chronicle/OikeusministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Economic Affairs & Employment (301 statutes) | **Kaivosten nostolaitokset (372/1969)**, **Alusrekisterialueet (210/1956)**, **Valtion energiansäästö (858/1973)** & 298 more | `FinnishLaw/Chronicle/TyoJaElinkeinoministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Agriculture & Forestry (638 statutes) | **Kalastusalusten tunnukset (786/1972)**, **Viljan laatuvaatimukset (642/1972)**, **Kalastusrajoitukset (314/1972)** & 635 more | `FinnishLaw/Chronicle/MaaJaMetsatalousministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Social Affairs & Health (230 statutes) | **MYEL & YEL 11 § (675/1969)**, **Alkoholituontirajoitus (730/1968)**, **Kansaneläkkeen kuntaryhmitys (794/1972)** & 227 more | `FinnishLaw/Chronicle/SosiaaliJaTerveysministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Finance (427 statutes) | **Vähäisten saatavien perimättä jättäminen (426/1950)**, **Ennakkoveroäyrit (795/1972)**, **Maatilaverotus (390/1972)** & 424 more | `FinnishLaw/Chronicle/ValtiovarainministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Environment (34 statutes) | **Asuntoaluekorkotuki (635/1972)**, **Asunto-osakkeen lunastus (94/1971)**, **Asuntoluottojen korko (502/1966)** & 31 more | `FinnishLaw/Chronicle/YmparistoministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Transport & Communications (130 statutes) | **Yleisten teiden lainat (555/1971)**, **Luotsipiirit (853/1972)**, **Merenkulkupiirit (852/1972)** & 127 more | `FinnishLaw/Chronicle/LiikenneJaViestintaministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Foreign Affairs (5 statutes) | **Markan kansainvälinen perusarvo (436/1967)**, **Degerbyn siirto Inkoon kuntaan (670/1956)**, **Välirauhakorvaus (861/1946)** & 2 more | `FinnishLaw/Chronicle/UlkoministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Interior (563 statutes) | **Huoneenvuokrien sovittelu (236/1972)**, **Valitsijayhdistykset (414/1972)**, **Pohjaslahden siirto (515/1972)** & 560 more | `FinnishLaw/Chronicle/SisaministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Education & Culture (186 statutes) | **Peruskoulun opettajat (168/1972)**, **Tampereen lääketieteellinen tiedekunta (530/1972)**, **Kirjastorakennukset (265/1972)** & 183 more | `FinnishLaw/Chronicle/OpetusJaKulttuuriministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / Defence (89 statutes) | **Asevelvollisten astuminen palvelukseen (602/1972)**, **Sotilasvamman kalleusluokitus (964/1972)**, **Tasoitusraha (135/1971)** & 86 more | `FinnishLaw/Chronicle/PuolustusministerioAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
+| Chronicle Decisions / PMO & General Decisions (1,279 statutes) | **Valuuttalain täytäntöönpano (911–912/1972)**, **Kotimainen sokerintuotanto (167/1973)** & 1,276 more | `FinnishLaw/Chronicle/ValtioneuvostoJaEduskuntaAikakirja.lean` | Finlex `statute-consolidated` (live in-force chronicle) |
 
 ## Core Legal Ontology (`FinnishLaw/Core/`)
 
@@ -334,3 +346,7 @@ lake build
 # Run the verified legal evaluator CLI
 lake exe finnish-law
 ```
+
+## License
+
+This repository's Lean 4 formalizations and tooling are licensed under the **Apache License, Version 2.0** — see [LICENSE](LICENSE). Official Finnish legislative texts and metadata in `sources/finlex/` originate from the Finnish Ministry of Justice's **Finlex Open Data** (public domain under Finnish Copyright Act 9 § / CC0).

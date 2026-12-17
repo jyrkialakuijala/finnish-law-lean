@@ -283,6 +283,18 @@ import FinnishLaw.Annals.SisaministerioVuosikirja
 import FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
 import FinnishLaw.Annals.PuolustusministerioVuosikirja
 import FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
+import FinnishLaw.Chronicle.OikeusministerioAikakirja
+import FinnishLaw.Chronicle.TyoJaElinkeinoministerioAikakirja
+import FinnishLaw.Chronicle.MaaJaMetsatalousministerioAikakirja
+import FinnishLaw.Chronicle.SosiaaliJaTerveysministerioAikakirja
+import FinnishLaw.Chronicle.ValtiovarainministerioAikakirja
+import FinnishLaw.Chronicle.YmparistoministerioAikakirja
+import FinnishLaw.Chronicle.LiikenneJaViestintaministerioAikakirja
+import FinnishLaw.Chronicle.UlkoministerioAikakirja
+import FinnishLaw.Chronicle.SisaministerioAikakirja
+import FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
+import FinnishLaw.Chronicle.PuolustusministerioAikakirja
+import FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -486,6 +498,18 @@ open FinnishLaw.Annals.SisaministerioVuosikirja
 open FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
 open FinnishLaw.Annals.PuolustusministerioVuosikirja
 open FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
+open FinnishLaw.Chronicle.OikeusministerioAikakirja
+open FinnishLaw.Chronicle.TyoJaElinkeinoministerioAikakirja
+open FinnishLaw.Chronicle.MaaJaMetsatalousministerioAikakirja
+open FinnishLaw.Chronicle.SosiaaliJaTerveysministerioAikakirja
+open FinnishLaw.Chronicle.ValtiovarainministerioAikakirja
+open FinnishLaw.Chronicle.YmparistoministerioAikakirja
+open FinnishLaw.Chronicle.LiikenneJaViestintaministerioAikakirja
+open FinnishLaw.Chronicle.UlkoministerioAikakirja
+open FinnishLaw.Chronicle.SisaministerioAikakirja
+open FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
+open FinnishLaw.Chronicle.PuolustusministerioAikakirja
+open FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -3243,5 +3267,105 @@ theorem case279_annals_expansion_total_is_4000 :
       okm_vuosikirja_rules_and_registry.1,
       plm_vuosikirja_rules_and_registry.1,
       vnk_vuosikirja_rules_and_registry.1]
+
+/-! ## Cases 280–292: 4,000-Statute Chronicle Decisions Expansion (27,780 Finlex Statutes Total!) -/
+
+theorem case280_justice_chronicle_seats_and_elections :
+    isJusticeAikakirjaInForceOn .parliamentarySeats1971 { year := 1971, month := 1, day := 1 } = true ∧
+    isJusticeAikakirjaInForceOn .municipalElectionForm1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isJusticeAikakirjaInForceOn .loviisaTownCourt1970 { year := 1970, month := 1, day := 1 } = true := by
+  decide
+
+theorem case281_tem_chronicle_mines_and_energy_crisis :
+    isTEMAikakirjaInForceOn .mineHoistingSafety1969 { year := 1995, month := 11, day := 1 } = true ∧
+    isTEMAikakirjaInForceOn .shipRegisterDistricts1956 { year := 1992, month := 11, day := 1 } = true ∧
+    isTEMAikakirjaInForceOn .stateEnergyConservation1973 { year := 1973, month := 1, day := 1 } = true := by
+  decide
+
+theorem case282_mmm_chronicle_fishing_and_grain :
+    isMMMAikakirjaInForceOn .fishingVesselMarks1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isMMMAikakirjaInForceOn .domesticGrainQuality1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isMMMAikakirjaInForceOn .restrictedWatersFishing1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case283_stm_chronicle_myel_yel_and_alcohol :
+    isSTMAikakirjaInForceOn .myelYelSec11Decision1969 { year := 2005, month := 1, day := 1 } = true ∧
+    isSTMAikakirjaInForceOn .alcoholImportRestrict1968 { year := 1992, month := 6, day := 15 } = true ∧
+    isSTMAikakirjaInForceOn .pensionMunicipalGroup1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case284_vm_chronicle_receivables_and_tax_units :
+    isVMAikakirjaInForceOn .trivialStateReceivables1950 { year := 2002, month := 1, day := 1 } = true ∧
+    isVMAikakirjaInForceOn .advanceTaxUnitRates1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isVMAikakirjaInForceOn .farmTaxValuationBases1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case285_ym_chronicle_housing_interest_and_shares :
+    isYMAikakirjaInForceOn .housingLandInterestRate1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isYMAikakirjaInForceOn .housingShareRedemption1971 { year := 1971, month := 1, day := 1 } = true ∧
+    isYMAikakirjaInForceOn .stateHousingLoansInterest1966 { year := 1966, month := 1, day := 1 } = true := by
+  decide
+
+theorem case286_lvm_chronicle_roads_and_pilotage :
+    isLVMAikakirjaInForceOn .publicRoadsLoans1971 { year := 1971, month := 7, day := 1 } = true ∧
+    isLVMAikakirjaInForceOn .pilotageDistricts1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isLVMAikakirjaInForceOn .maritimeDistricts1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case287_um_chronicle_markka_par_value_and_degerby :
+    isUMAikakirjaInForceOn .markkaIntlParValue1967 { year := 1967, month := 1, day := 1 } = true ∧
+    isUMAikakirjaInForceOn .degerbyTransferInkoo1956 { year := 1956, month := 1, day := 1 } = true ∧
+    isUMAikakirjaInForceOn .armisticeCompensation1946 { year := 1946, month := 1, day := 1 } = true := by
+  decide
+
+theorem case288_sm_chronicle_rent_mediation_and_transfers :
+    isSMAikakirjaInForceOn .helsinkiRentMediation1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isSMAikakirjaInForceOn .constituencyAssoc1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isSMAikakirjaInForceOn .pohjaslahtiTransfer1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case289_okm_chronicle_peruskoulu_and_tampere_med :
+    isOKMAikakirjaInForceOn .peruskouluTeachers1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isOKMAikakirjaInForceOn .tampereMedicineFaculty1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isOKMAikakirjaInForceOn .publicLibraryStandards1972 { year := 1972, month := 1, day := 1 } = true := by
+  decide
+
+theorem case290_plm_chronicle_induction_and_military_pensions :
+    isPLMAikakirjaInForceOn .conscriptsInduction1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isPLMAikakirjaInForceOn .militaryPensionLocality1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isPLMAikakirjaInForceOn .militaryEqualizationGrant1971 { year := 1971, month := 1, day := 1 } = true := by
+  decide
+
+theorem case291_vnk_chronicle_currency_act_and_sugar :
+    isVNKAikakirjaInForceOn .currencyActEnforcement1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isVNKAikakirjaInForceOn .bofCurrencyApplication1972 { year := 1972, month := 1, day := 1 } = true ∧
+    isVNKAikakirjaInForceOn .domesticSugarSecurity1973 { year := 1973, month := 1, day := 1 } = true := by
+  decide
+
+theorem case292_chronicle_expansion_total_is_4000 :
+    oikeusministerioAikakirjaStatutes.length +
+    tyoJaElinkeinoministerioAikakirjaStatutes.length +
+    maaJaMetsatalousministerioAikakirjaStatutes.length +
+    sosiaaliJaTerveysministerioAikakirjaStatutes.length +
+    valtiovarainministerioAikakirjaStatutes.length +
+    ymparistoministerioAikakirjaStatutes.length +
+    liikenneJaViestintaministerioAikakirjaStatutes.length +
+    ulkoministerioAikakirjaStatutes.length +
+    sisaministerioAikakirjaStatutes.length +
+    opetusJaKulttuuriministerioAikakirjaStatutes.length +
+    puolustusministerioAikakirjaStatutes.length +
+    valtioneuvostoJaEduskuntaAikakirjaStatutes.length = 4000 := by
+  rw [oikeusministerio_aikakirja_rules_and_registry.1,
+      tem_aikakirja_rules_and_registry.1,
+      mmm_aikakirja_rules_and_registry.1,
+      stm_aikakirja_rules_and_registry.1,
+      vm_aikakirja_rules_and_registry.1,
+      ym_aikakirja_rules_and_registry.1,
+      lvm_aikakirja_rules_and_registry.1,
+      um_aikakirja_rules_and_registry.1,
+      sm_aikakirja_rules_and_registry.1,
+      okm_aikakirja_rules_and_registry.1,
+      plm_aikakirja_rules_and_registry.1,
+      vnk_aikakirja_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

@@ -282,6 +282,18 @@ open FinnishLaw.Annals.SisaministerioVuosikirja
 open FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
 open FinnishLaw.Annals.PuolustusministerioVuosikirja
 open FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
+open FinnishLaw.Chronicle.OikeusministerioAikakirja
+open FinnishLaw.Chronicle.TyoJaElinkeinoministerioAikakirja
+open FinnishLaw.Chronicle.MaaJaMetsatalousministerioAikakirja
+open FinnishLaw.Chronicle.SosiaaliJaTerveysministerioAikakirja
+open FinnishLaw.Chronicle.ValtiovarainministerioAikakirja
+open FinnishLaw.Chronicle.YmparistoministerioAikakirja
+open FinnishLaw.Chronicle.LiikenneJaViestintaministerioAikakirja
+open FinnishLaw.Chronicle.UlkoministerioAikakirja
+open FinnishLaw.Chronicle.SisaministerioAikakirja
+open FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
+open FinnishLaw.Chronicle.PuolustusministerioAikakirja
+open FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1135,7 +1147,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioVuosikirjaStatutes ++ ymparistoministerioVuosikirjaStatutes ++
   liikenneJaViestintaministerioVuosikirjaStatutes ++ ulkoministerioVuosikirjaStatutes ++
   sisaministerioVuosikirjaStatutes ++ opetusJaKulttuuriministerioVuosikirjaStatutes ++
-  puolustusministerioVuosikirjaStatutes ++ valtioneuvostoJaEduskuntaVuosikirjaStatutes
+  puolustusministerioVuosikirjaStatutes ++ valtioneuvostoJaEduskuntaVuosikirjaStatutes ++
+  oikeusministerioAikakirjaStatutes ++ tyoJaElinkeinoministerioAikakirjaStatutes ++
+  maaJaMetsatalousministerioAikakirjaStatutes ++ sosiaaliJaTerveysministerioAikakirjaStatutes ++
+  valtiovarainministerioAikakirjaStatutes ++ ymparistoministerioAikakirjaStatutes ++
+  liikenneJaViestintaministerioAikakirjaStatutes ++ ulkoministerioAikakirjaStatutes ++
+  sisaministerioAikakirjaStatutes ++ opetusJaKulttuuriministerioAikakirjaStatutes ++
+  puolustusministerioAikakirjaStatutes ++ valtioneuvostoJaEduskuntaAikakirjaStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1625,6 +1643,20 @@ def main : IO Unit := do
   IO.println s!"265. OKM Vuosikirja ({opetusJaKulttuuriministerioVuosikirjaStatutes.length} statutes): Education Unit Prices (925/1999) in force = {isOKMVuosikirjaInForceOn .educationUnitPrices1999 refDate2026} | Blank Media Levy (1178/1998) = {isOKMVuosikirjaInForceOn .blankMediaCopyrightLevy1998 refDate2026}"
   IO.println s!"266. PLM Vuosikirja ({puolustusministerioVuosikirjaStatutes.length} statutes): Conscript Induction 2001– (68/1999) in force = {isPLMVuosikirjaInForceOn .conscriptInduction2001 refDate2026} | Territorial Surveillance (292/1994) = {isPLMVuosikirjaInForceOn .territorialSurveillance1994 refDate2026}"
   IO.println s!"267. VNK & Bank of Finland Annals ({valtioneuvostoJaEduskuntaVuosikirjaStatutes.length} statutes): BoF Banknote Demonetization (544/1993) in force = {isVNKVuosikirjaInForceOn .bofBanknoteDemonetization1993 refDate2026} | Presidential Electors (45/1988) = {isVNKVuosikirjaInForceOn .presidentialElectors1988 refDate2026}"
+
+  -- 268–279. Ring 31: 4,000-Statute Chronicle Decisions Expansion (27,780 Finlex Statutes Total!)
+  IO.println s!"268. OM Aikakirja ({oikeusministerioAikakirjaStatutes.length} statutes): 1971 Parliamentary Seats (746/1971) in force = {isJusticeAikakirjaInForceOn .parliamentarySeats1971 refDate2026} | Municipal Election Form (649/1972) = {isJusticeAikakirjaInForceOn .municipalElectionForm1972 refDate2026}"
+  IO.println s!"269. TEM Aikakirja ({tyoJaElinkeinoministerioAikakirjaStatutes.length} statutes): Mine Hoisting Safety (372/1969) in force = {isTEMAikakirjaInForceOn .mineHoistingSafety1969 refDate2026} | 1973 State Energy Conservation (858/1973) = {isTEMAikakirjaInForceOn .stateEnergyConservation1973 refDate2026}"
+  IO.println s!"270. MMM Aikakirja ({maaJaMetsatalousministerioAikakirjaStatutes.length} statutes): Fishing Vessel Marks (786/1972) in force = {isMMMAikakirjaInForceOn .fishingVesselMarks1972 refDate2026} | Domestic Grain Quality (642/1972) = {isMMMAikakirjaInForceOn .domesticGrainQuality1972 refDate2026}"
+  IO.println s!"271. STM Aikakirja ({sosiaaliJaTerveysministerioAikakirjaStatutes.length} statutes): MYEL/YEL 11 § (675/1969) in force = {isSTMAikakirjaInForceOn .myelYelSec11Decision1969 refDate2026} | Alcohol Import Restrict (730/1968) = {isSTMAikakirjaInForceOn .alcoholImportRestrict1968 refDate2026}"
+  IO.println s!"272. VM Aikakirja ({valtiovarainministerioAikakirjaStatutes.length} statutes): Trivial Receivables (426/1950) in force = {isVMAikakirjaInForceOn .trivialStateReceivables1950 refDate2026} | Advance Tax Units (795/1972) = {isVMAikakirjaInForceOn .advanceTaxUnitRates1972 refDate2026}"
+  IO.println s!"273. YM Aikakirja ({ymparistoministerioAikakirjaStatutes.length} statutes): Housing-Land Interest Rate (635/1972) in force = {isYMAikakirjaInForceOn .housingLandInterestRate1972 refDate2026} | Housing Share Redemption (94/1971) = {isYMAikakirjaInForceOn .housingShareRedemption1971 refDate2026}"
+  IO.println s!"274. LVM Aikakirja ({liikenneJaViestintaministerioAikakirjaStatutes.length} statutes): Public Roads Loans (555/1971) in force = {isLVMAikakirjaInForceOn .publicRoadsLoans1971 refDate2026} | Pilotage Districts (853/1972) = {isLVMAikakirjaInForceOn .pilotageDistricts1972 refDate2026}"
+  IO.println s!"275. UM Aikakirja ({ulkoministerioAikakirjaStatutes.length} statutes): 1967 Markka Par Value (436/1967) in force = {isUMAikakirjaInForceOn .markkaIntlParValue1967 refDate2026} | Degerby Transfer (670/1956) = {isUMAikakirjaInForceOn .degerbyTransferInkoo1956 refDate2026}"
+  IO.println s!"276. SM Aikakirja ({sisaministerioAikakirjaStatutes.length} statutes): Helsinki Rent Mediation (236/1972) in force = {isSMAikakirjaInForceOn .helsinkiRentMediation1972 refDate2026} | Constituency Assoc (414/1972) = {isSMAikakirjaInForceOn .constituencyAssoc1972 refDate2026}"
+  IO.println s!"277. OKM Aikakirja ({opetusJaKulttuuriministerioAikakirjaStatutes.length} statutes): 1972 Peruskoulu Teachers (168/1972) in force = {isOKMAikakirjaInForceOn .peruskouluTeachers1972 refDate2026} | Tampere Medicine (530/1972) = {isOKMAikakirjaInForceOn .tampereMedicineFaculty1972 refDate2026}"
+  IO.println s!"278. PLM Aikakirja ({puolustusministerioAikakirjaStatutes.length} statutes): Conscripts Induction (602/1972) in force = {isPLMAikakirjaInForceOn .conscriptsInduction1972 refDate2026} | Military Pension Locality (964/1972) = {isPLMAikakirjaInForceOn .militaryPensionLocality1972 refDate2026}"
+  IO.println s!"279. VNK & General Chronicle ({valtioneuvostoJaEduskuntaAikakirjaStatutes.length} statutes): 1972 Currency Act (911/1972) in force = {isVNKAikakirjaInForceOn .currencyActEnforcement1972 refDate2026} | Domestic Sugar (167/1973) = {isVNKAikakirjaInForceOn .domesticSugarSecurity1973 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

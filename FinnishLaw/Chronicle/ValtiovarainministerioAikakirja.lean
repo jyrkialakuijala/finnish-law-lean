@@ -1,0 +1,525 @@
+import FinnishLaw.Core.ProvenanceExpandedAU
+import FinnishLaw.Core.ProvenanceExpandedAV
+import FinnishLaw.Core.ProvenanceExpandedAW
+import FinnishLaw.Core.ProvenanceExpandedAX
+import FinnishLaw.Core.ProvenanceExpandedAY
+import FinnishLaw.Core.ProvenanceExpandedAZ
+import FinnishLaw.Core.ProvenanceExpandedBA
+import FinnishLaw.Core.ProvenanceExpandedBB
+import FinnishLaw.Core.Time
+
+/-!
+# Ministry of Finance Chronicle Decisions Expansion (427 Statutes)
+
+Authoritative Finlex Open Data consolidated legislation archive (`statute-consolidated.zip`, live in-force statutes, decrees & decisions).
+Representative instruments in this ministry module (out of 427 live consolidated statutes):
+- Päätös niistä perusteista, joiden mukaan maatilatalouden tuloverolain 12 §:ssä tarkoitettu tulo on verotusta varten arvioitava (390/1972): `/akn/fi/act/statute-consolidated/1972/390/fin@`
+- Päätös ennakkoveroäyrien hinnoista vuonna 1973 (795/1972): `/akn/fi/act/statute-consolidated/1972/795/fin@19720842`
+- Päätös Suomen Tasavallan ja Ison-Britannian ja Pohjois-Irlannin Yhdistyneen Kuningaskunnan sekä Tanskan Kuningaskunnan välisessä kaupassa sovellettavan tullikohtelun väliaikaisesta jatkamisesta (855/1972): `/akn/fi/act/statute-consolidated/1972/855/fin@`
+- Päätös niistä perusteista, joiden mukaan verolautakunta vahvistaa tulo- ja omaisuusverolain 39 §:n 5 momentissa tarkoitettujen arvopapereiden arvon vuodelta 1972 toimitettavaa verotusta varten (683/1972): `/akn/fi/act/statute-consolidated/1972/683/fin@`
+- Päätös niistä perusteista, joiden mukaan rakennuspaikan ja maapohjan käypä arvo sekä rakennusmaa-alueen lisäarvo on tulo- ja omaisuusverotuksessa vuodelta 1972 arvioitava (768/1972): `/akn/fi/act/statute-consolidated/1972/768/fin@`
+- Päätös vuodelta 1972 toimitettavassa tulo- ja omaisuusverotuksessa rakennusten jälleenhankinta-arvon määräämisessä noudatettavista perusteista (769/1972): `/akn/fi/act/statute-consolidated/1972/769/fin@`
+- Päätös niistä perusteista, joiden mukaan maatilaan kuuluvien eräiden etuuksien arvo vuodelta 1972 toimitettavassa verotuksessa määrätään (850/1972): `/akn/fi/act/statute-consolidated/1972/850/fin@`
+- Päätös niistä perusteista, joiden mukaan maatilaan kuuluvien eräiden etuuksien arvo vuodelta 1971 toimitettavassa verotuksessa määrätään (49/1972): `/akn/fi/act/statute-consolidated/1972/49/fin@`
+-/
+
+namespace FinnishLaw.Chronicle.ValtiovarainministerioAikakirja
+
+open FinnishLaw.Core
+
+private def valtiovarainministerioAikakirjaStatutesPart1 : List StatuteId := [
+  Statutes.paatos_niista_perusteista_1972,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1972,
+  Statutes.paatos_tasavallan_ison,
+  Statutes.paatos_niista_perusteista_1972_683,
+  Statutes.paatos_niista_perusteista_1972_768,
+  Statutes.paatos_vuodelta_toimitettavassa_1972,
+  Statutes.paatos_niista_perusteista_1972_850,
+  Statutes.paatos_niista_perusteista_1972_49,
+  Statutes.paatos_niista_perusteista_1972_877,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1972,
+  Statutes.paatos_liikevaihtoveron_palauttamise_1972,
+  Statutes.paatos_ohjeet_apurahojen,
+  Statutes.paatos_niista_perusteista_1971,
+  Statutes.paatos_elintarviketuotteiden_valmist_1971,
+  Statutes.paatos_niista_perusteista_1971_10,
+  Statutes.paatos_niista_perusteista_1971_793,
+  Statutes.paatos_vuodelta_toimitettavassa_1971,
+  Statutes.paatos_niista_perusteista_1971_990,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1971,
+  Statutes.paatos_niista_perusteista_1971_12,
+  Statutes.paatos_investointirahaston_kaytosta_1971,
+  Statutes.paatos_tavaroiden_lukemisesta,
+  Statutes.paatos_metsamaan_puhtaan,
+  Statutes.paatos_metsamaan_puhtaan_1971,
+  Statutes.paatos_tavaroiden_vapauttamisesta_1971,
+  Statutes.paatos_tavaroiden_vapauttamisesta_1971_567,
+  Statutes.paatos_tavaroiden_vapauttamisesta_1971_738,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1971,
+  Statutes.paatos_liikevaihtoveron_palauttamise_1971,
+  Statutes.paatos_vuosina_paattyvien,
+  Statutes.paatos_niista_perusteista_1970,
+  Statutes.paatos_niista_perusteista_1970_44,
+  Statutes.paatos_niista_perusteista_1970_812,
+  Statutes.paatos_vuodelta_toimitettavassa_1970,
+  Statutes.paatos_niista_perusteista_1970_811,
+  Statutes.paatos_niista_perusteista_1970_144,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1970,
+  Statutes.paatos_metsamaan_puhtaan_1970,
+  Statutes.paatos_elintarviketuotteiden_valmist_1970,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1970,
+  Statutes.paatos_liikevaihtoveron_palauttamise_1970,
+  Statutes.paatos_voin_hinnanalennusmaksusta_1970_563,
+  Statutes.paatos_voin_hinnanalennusmaksusta_1970_36,
+  Statutes.paatos_maatilatalouden_tuloverolain,
+  Statutes.paatos_tutkimusten_rahoittamisesta,
+  Statutes.paatos_niista_perusteista_1969,
+  Statutes.paatos_niista_perusteista_1969_924,
+  Statutes.paatos_niista_perusteista_1969_24,
+  Statutes.paatos_niista_perusteista_1969_831,
+  Statutes.paatos_niista_perusteista_1969_233,
+  Statutes.paatos_niista_perusteista_1969_25,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1969,
+  Statutes.paatos_maatilataloutta_harjoittavan,
+  Statutes.paatos_metsamaan_puhtaan_1969,
+  Statutes.paatos_maatilataloutta_harjoittavan_1969,
+  Statutes.paatos_elintarviketuotteiden_valmist_1969,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1969,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1968,
+  Statutes.paatos_obligaatiolainojen_korosta,
+  Statutes.paatos_niista_perusteista_1968,
+  Statutes.paatos_elintarviketuotteiden_valmist_1968,
+  Statutes.paatos_niista_perusteista_1968_39,
+  Statutes.paatos_niista_kursseista,
+  Statutes.paatos_elinkeinotulon_verottamisesta,
+  Statutes.paatos_niista_perusteista_1968_98,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1968_597,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1968_20,
+  Statutes.paatos_virvoitusjuomaverosta_lain,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1968,
+  Statutes.paatos_elintarviketuotteiden_valmist_1967,
+  Statutes.paatos_niista_perusteista_1967,
+  Statutes.paatos_niista_kursseista_1967,
+  Statutes.paatos_niista_perusteista_1967_142,
+  Statutes.paatos_paivana_joulukuuta,
+  Statutes.paatos_auto_moottoripyoraveron,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1967,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1967,
+  Statutes.paatos_maatilatalouden_kehittamisrah,
+  Statutes.paatos_niista_perusteista_1966,
+  Statutes.paatos_niista_perusteista_1966_103
+]
+
+private def valtiovarainministerioAikakirjaStatutesPart2 : List StatuteId := [
+  Statutes.paatos_niista_kursseista_1966,
+  Statutes.paatos_niista_perusteista_1966_218,
+  Statutes.paatos_elintarviketuotteiden_valmist_1966,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1966,
+  Statutes.paatos_makeisvalmisteverosta_lain,
+  Statutes.paatos_virvoitusjuomaverosta_lain_1966,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1966,
+  Statutes.paatos_tupakkavalmisteverosta_lain,
+  Statutes.paatos_leipomotuotteiden_valmistever,
+  Statutes.paatos_virvoitusjuomaverosta_lain_1965,
+  Statutes.paatos_makeisvalmisteverosta_lain_1965,
+  Statutes.paatos_niista_ehdoista,
+  Statutes.paatos_niista_perusteista_1965,
+  Statutes.paatos_niista_kursseista_1965,
+  Statutes.paatos_niista_perusteista_1965_162,
+  Statutes.paatos_ilmoittamisvelvollisuuden_uud_1965,
+  Statutes.paatos_kotimaisessa_lentotoiminnassa,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1965,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1965,
+  Statutes.paatos_niista_perusteista_1964,
+  Statutes.paatos_niista_kursseista_1964,
+  Statutes.paatos_niista_perusteista_1964_115,
+  Statutes.paatos_paivana_joulukuuta_1964,
+  Statutes.paatos_leipomotuotteiden_valmistever_1964,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1964,
+  Statutes.paatos_liikevaihtoverotoimistojen_ni,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1964,
+  Statutes.paatos_elokuvaverolipuista,
+  Statutes.paatos_hinnoista_maksuista,
+  Statutes.paatos_asuntotuotantolaissa_tarkoite,
+  Statutes.paatos_palkintojen_jakamisesta,
+  Statutes.paatos_niista_perusteista_1963,
+  Statutes.paatos_niista_perusteista_1963_229,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1963,
+  Statutes.paatos_ennakkoperintalain_ssa_1962,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1962,
+  Statutes.paatos_niista_perusteista_1962,
+  Statutes.paatos_niista_kursseista_1962,
+  Statutes.paatos_niista_kursseista_1962_52,
+  Statutes.paatos_niista_perusteista_1962_196,
+  Statutes.paatos_veroilmoitusten_antoajan,
+  Statutes.paatos_yhteisojen_vuoden,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1962_53,
+  Statutes.paatos_veroilmoitusten_antoajan_1962,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1962,
+  Statutes.paatos_peruspankki_osakeyhtio,
+  Statutes.paatos_niista_perusteista_1961,
+  Statutes.paatos_niista_kursseista_1961,
+  Statutes.paatos_veroilmoitusten_antoajan_1961,
+  Statutes.paatos_niista_perusteista_1961_101,
+  Statutes.paatos_veroilmoitusten_antoajan_1961_48,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1961,
+  Statutes.paatos_perinto_lahjaveron,
+  Statutes.paatos_veron_maksamisesta,
+  Statutes.paatos_teollisuustullien_ehdoista,
+  Statutes.paatos_niista_perusteista_1960,
+  Statutes.paatos_niista_kursseista_1960,
+  Statutes.paatos_kotimaisen_rukiin_1960_344,
+  Statutes.paatos_kotimaisen_rukiin_1960_127,
+  Statutes.paatos_kotimaisen_rukiin_1960_404,
+  Statutes.paatos_kotimaisen_rukiin_1960_385,
+  Statutes.paatos_vuoden_tulosta,
+  Statutes.paatos_niista_perusteista_1960_63,
+  Statutes.paatos_veroilmoitusten_antoajan_1960,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1960,
+  Statutes.paatos_naudanlihan_maahan,
+  Statutes.paatos_veroilmoitusten_antoajan_1960_89,
+  Statutes.paatos_margariinirasvojen_oljyjen,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1960,
+  Statutes.korotettujen_tullien_kantamisesta_1960,
+  Statutes.korotettujen_tullien_kantamisesta_1960_169,
+  Statutes.paatos_veronkantoviranomaisesta_ahve,
+  Statutes.paatos_korotettujen_tullien,
+  Statutes.paatos_asutusrahastosta,
+  Statutes.paatos_ravintorasvoista_suoritettava,
+  Statutes.paatos_niista_kursseista_1959,
+  Statutes.paatos_kotimaisen_rukiin_1959_157,
+  Statutes.paatos_kotimaisen_rukiin_1959_202,
+  Statutes.paatos_kotimaisen_rukiin_1959_357,
+  Statutes.paatos_kotimaisen_rukiin_1959_374
+]
+
+private def valtiovarainministerioAikakirjaStatutesPart3 : List StatuteId := [
+  Statutes.paatos_kotimaisen_rukiin_1959_297,
+  Statutes.paatos_kotimaisen_rukiin_1959_175,
+  Statutes.paatos_niista_perusteista_1959_393,
+  Statutes.paatos_niista_perusteista_1959_12,
+  Statutes.paatos_eraille_yhteisoille,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1959,
+  Statutes.paatos_moottoripyorista_suoritetun,
+  Statutes.paatos_hiilesta_koksista,
+  Statutes.paatos_asuntotuotannon_veronhuojennu,
+  Statutes.paatos_tulitikkuverosta_lain,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1959,
+  Statutes.paatos_verokuutiometrin_rakenteesta,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1959_449,
+  Statutes.paatos_rukiin_tuomisesta,
+  Statutes.paatos_asuntotuotannon_veronhuojennu_1958,
+  Statutes.paatos_moottoriajoneuvojen_ilma,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1958,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1958,
+  Statutes.paatos_niista_perusteista_1958,
+  Statutes.paatos_kaavojen_vahvistamisesta,
+  Statutes.paatos_niista_perusteista_1958_3,
+  Statutes.paatos_niista_kursseista_1958,
+  Statutes.paatos_kaavan_vahvistamisesta,
+  Statutes.paatos_kotimaisen_rukiin_1958_405,
+  Statutes.paatos_kotimaisen_rukiin_1958_543,
+  Statutes.paatos_kotimaisen_rukiin_1958_106,
+  Statutes.paatos_kotimaisen_rukiin_1958_254,
+  Statutes.paatos_kotimaisen_rukiin_1958_432,
+  Statutes.paatos_niista_perusteista_1958_40,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1958,
+  Statutes.paatos_virvoitusjuomaverosta_lain_1958,
+  Statutes.paatos_kevyista_moottoripyorista,
+  Statutes.paatos_auto_moottoripyoraveron_1958,
+  Statutes.paatos_maan_jakamisesta_1958,
+  Statutes.paatos_liikevaihtoverolain,
+  Statutes.paatos_korotettujen_tullien_1957,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1957,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1957,
+  Statutes.paatos_laivanrakennus_muun,
+  Statutes.paatos_asuinrakennusten_tuotantoon,
+  Statutes.paatos_niista_perusteista_1957,
+  Statutes.paatos_niista_kursseista_1957,
+  Statutes.paatos_niista_perusteista_1957_119,
+  Statutes.paatos_kotimaisen_rukiin_1957_275,
+  Statutes.paatos_kotimaisen_rukiin_1957_63,
+  Statutes.paatos_eraille_yhteisoille_1957,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1957,
+  Statutes.paatos_lahjoitusrahastojen_yhdistami,
+  Statutes.paatos_liikevaihtoveron_palautuksest,
+  Statutes.paatos_liikevaihtoveron_palautuksest_1957,
+  Statutes.paatos_maan_jakamisesta_1957,
+  Statutes.paatos_tulitikkuveron_korottamisesta,
+  Statutes.paatos_korotettujen_tullien_1956,
+  Statutes.paatos_niista_perusteista_1956,
+  Statutes.paatos_niista_kursseista_1956,
+  Statutes.paatos_niista_perusteista_1956_113,
+  Statutes.paatos_kotimaisen_rukiin_1956_396,
+  Statutes.paatos_kotimaisen_rukiin_1956_524,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1956,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1956,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1956,
+  Statutes.paatos_maan_jakamisesta_1956,
+  Statutes.paatos_sokerin_tullin_1956,
+  Statutes.korotettujen_tullien_kantamisesta_1955,
+  Statutes.paatos_maan_jakamisesta_1955,
+  Statutes.paatos_oikeudesta_kayttaa,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1955_566,
+  Statutes.paatos_asuinrakennusten_tuotantoon_1955,
+  Statutes.paatos_tavallisen_lampaan,
+  Statutes.paatos_niista_perusteista_1955,
+  Statutes.paatos_kotimaisen_rukiin_1955_602,
+  Statutes.paatos_niista_perusteista_1955_85,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1955,
+  Statutes.paatos_investointirahastoista_lain,
+  Statutes.paatos_colombialaista_alkuperaa,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1955,
+  Statutes.paatos_pohjois_jalleenrakentajille,
+  Statutes.paatos_korotettujen_tullien_1954,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1954,
+  Statutes.paatos_oikeudesta_kayttaa_1954
+]
+
+private def valtiovarainministerioAikakirjaStatutesPart4 : List StatuteId := [
+  Statutes.paatos_toisessa_korvauslaissa_1954,
+  Statutes.paatos_toisessa_korvauslaissa_1954_203,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1954,
+  Statutes.paatos_niista_perusteista_1954,
+  Statutes.paatos_niista_kursseista_1954,
+  Statutes.paatos_kaavan_vahvistamisesta_1954,
+  Statutes.paatos_niista_perusteista_1954_175,
+  Statutes.paatos_niista_perusteista_1954_123,
+  Statutes.paatos_kotimaisen_rukiin_1954,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1954,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1954_5,
+  Statutes.paatos_liikevaihtoveron_palautuksest_1954,
+  Statutes.paatos_liikevaihtoveron_palautuksest_1954_450,
+  Statutes.paatos_verokuutiometrin_rakenteesta_1954,
+  Statutes.paatos_maan_jakamisesta_1954,
+  Statutes.paatos_kotimaisen_vehnan,
+  Statutes.paatos_asuntotuotannon_veronhuojennu_1953,
+  Statutes.paatos_korotettujen_tullien_1953,
+  Statutes.toimenpiteista_lakkautuspalkalla_ole,
+  Statutes.paatos_niista_perusteista_1953,
+  Statutes.paatos_makeisvalmisteverosta_lain_1953,
+  Statutes.paatos_oikeudesta_kayttaa_1953,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1953,
+  Statutes.paatos_niista_perusteista_1953_151,
+  Statutes.paatos_niista_kursseista_1953,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1953,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1953,
+  Statutes.paatos_maan_jakamisesta_1953,
+  Statutes.paatos_tulo_omaisuusveron,
+  Statutes.korotettujen_tullien_kantamisesta_1952,
+  Statutes.paatos_maan_jakamisesta_1952,
+  Statutes.paatos_oikeudesta_kayttaa_1952,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1952_9,
+  Statutes.paatos_niista_perusteista_1952,
+  Statutes.paatos_rauta_teraslangan,
+  Statutes.paatos_niista_kursseista_1952,
+  Statutes.paatos_niista_perusteista_1952_105,
+  Statutes.paatos_eraille_asuntokiinteistojen,
+  Statutes.paatos_hintojen_alentamisesta,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1952,
+  Statutes.paatos_vuodelta_maksuunpannun,
+  Statutes.paatos_asuntokiinteistojen_omistajie,
+  Statutes.paatos_liikevaihtoveron_palautuksest_1952,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1952,
+  Statutes.paatos_posti_lennatinlaitoksen,
+  Statutes.paatos_oikeudesta_kayttaa_1951,
+  Statutes.paatos_helsingin_olympiakisoihin,
+  Statutes.paatos_kalaverkkolangan_tullin,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1951,
+  Statutes.paatos_niista_perusteista_1951,
+  Statutes.paatos_ulkomaisesta_matkavaluutasta,
+  Statutes.paatos_niista_kursseista_1951,
+  Statutes.paatos_niista_perusteista_1951_167,
+  Statutes.paatos_maanhankintalain_mukaan_1951,
+  Statutes.paatos_hintojen_alentamisesta_1951,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1951,
+  Statutes.paatos_korotettujen_tullien_1951,
+  Statutes.paatos_liikevaihtoveron_palautuksest_1951,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1951,
+  Statutes.paatos_maan_jakamisesta_1951,
+  Statutes.paatos_koksin_tullivapaudesta,
+  Statutes.paatos_kahviverosta,
+  Statutes.paatos_vahaisten_saatavien,
+  Statutes.paatos_valtionrautateiden_uudistusra,
+  Statutes.paatos_kodinperustamislainan_enimmai,
+  Statutes.paatos_oikeudesta_kayttaa_1950,
+  Statutes.paatos_liikevaihtoveron_suorittamise,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1950,
+  Statutes.paatos_niista_perusteista_1950,
+  Statutes.paatos_niista_kursseista_1950,
+  Statutes.paatos_niista_perusteista_1950_134,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1950,
+  Statutes.paatos_verokahvin_vapaan,
+  Statutes.paatos_ulkomaalta_lahjaksi,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1950,
+  Statutes.paatos_kahviverosta_1950,
+  Statutes.paatos_kahviverosta_1950_255,
+  Statutes.paatos_kahviverosta_1950_324,
+  Statutes.paatos_kahviverosta_1950_175,
+  Statutes.paatos_maan_jakamisesta_1950
+]
+
+private def valtiovarainministerioAikakirjaStatutesPart5 : List StatuteId := [
+  Statutes.paatos_korotettujen_tullien_1949,
+  Statutes.paatos_hintojen_maksujen,
+  Statutes.paatos_niista_kursseista_1949,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1949,
+  Statutes.paatos_asuntotuotannon_edistamiseksi,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1949,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1949,
+  Statutes.paatos_maan_jakamisesta_1949,
+  Statutes.paatos_vehnan_tullin,
+  Statutes.paatos_kahviverosta_1949,
+  Statutes.paatos_kahviverosta_1949_573,
+  Statutes.paatos_oikeudesta_kayttaa_1949_890,
+  Statutes.paatos_korotettujen_tullien_1948,
+  Statutes.paatos_turkisten_metsalintujen,
+  Statutes.paatos_oikeudesta_kayttaa_1948,
+  Statutes.paatos_oikeudesta_kayttaa_1948_11,
+  Statutes.paatos_niista_kursseista_1948,
+  Statutes.paatos_niista_perusteista_1948,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1948,
+  Statutes.paatos_polttooljyn_valiaikaisesta,
+  Statutes.paatos_tullimyllyjen_toiminnan,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1948_31,
+  Statutes.paatos_vuodelta_suoritettavan_1948,
+  Statutes.paatos_kotimaassa_tuotetusta,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1948,
+  Statutes.paatos_kahviverosta_lain,
+  Statutes.paatos_kahviverosta_lain_1948,
+  Statutes.paatos_maan_jakamisesta_1948,
+  Statutes.paatos_kahviverosta_1948,
+  Statutes.paatos_omenasoseen_tullin,
+  Statutes.elintarvikkeiden_tullivapaudesta,
+  Statutes.paatos_ilmoittamatta_jatetyn,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1947,
+  Statutes.paatos_niista_kursseista_1947,
+  Statutes.paatos_erailta_yhteisoilta,
+  Statutes.paatos_niista_perusteista_1947_196,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1947,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1947_508,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1947_16,
+  Statutes.paatos_kotimaassa_tuotetusta_1947,
+  Statutes.paatos_tulo_omaisuusveron_1947,
+  Statutes.paatos_maan_jakamisesta_1947,
+  Statutes.paatos_sokerin_tullin_1947,
+  Statutes.paatos_hirvineva_oy,
+  Statutes.paatos_kotimaassa_tuotetusta_1947_653,
+  Statutes.paatos_mallasjuomaveron_korottamises,
+  Statutes.paatos_oikeudesta_kayttaa_1946,
+  Statutes.valtiovarainministerion_paatos_maan,
+  Statutes.paatos_korotettujen_tullien_1946,
+  Statutes.paatos_maaraajasta_jonka,
+  Statutes.paatos_niista_kursseista_1946,
+  Statutes.paatos_vuoden_tulosta_1946,
+  Statutes.paatos_niista_perusteista_1946_227,
+  Statutes.paatos_ennakkoperintalaissa_saadetys_1946,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1946,
+  Statutes.paatos_tulo_omaisuusveron_1946,
+  Statutes.paatos_niista_osakkeista,
+  Statutes.paatos_ennakkoveroayrien_hinnoista_1946,
+  Statutes.paatos_leimaverolain,
+  Statutes.paatos_niista_ehdoista_1945,
+  Statutes.paatos_maan_jakamisesta_1945,
+  Statutes.paatos_toisesta_omaisuudenluovutusve,
+  Statutes.paatos_oikeudesta_kayttaa_1945,
+  Statutes.paatos_korotettujen_tullien_1945,
+  Statutes.paatos_joka_sisaltaa_1945_1132,
+  Statutes.paatos_tulo_omaisuusverotuksen,
+  Statutes.paatos_niista_kursseista_1945,
+  Statutes.paatos_tulo_omaisuusveron_1945,
+  Statutes.paatos_vaestonsiirron_aiheuttamista,
+  Statutes.paatos_niista_perusteista_1945,
+  Statutes.paatos_vuodelta_toimitettavaa,
+  Statutes.paatos_vuodelta_toimitettavaa_1945,
+  Statutes.paatos_ylimaaraisesta_varojen,
+  Statutes.paatos_kotimaassa_tuotetusta_1945,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1945,
+  Statutes.paatos_ylimaaraisesta_tuloverosta,
+  Statutes.paatos_tulo_omaisuusveron_1945_189,
+  Statutes.paatos_kotimaassa_tuotetusta_1945_1208,
+  Statutes.paatos_suhdanneverolain,
+  Statutes.paatos_omaisuudenluovutusveron_kanto
+]
+
+private def valtiovarainministerioAikakirjaStatutesPart6 : List StatuteId := [
+  Statutes.paatos_hinnantasausrahastosta_lain,
+  Statutes.paatos_mallasjuomaveron_korottamises_1945,
+  Statutes.paatos_tulitikkuveron_korottamisesta_1945,
+  Statutes.paatos_verojen_erinaisten,
+  Statutes.paatos_ylimaaraisesta_varojen_1944,
+  Statutes.paatos_ylimaaraisesta_tuloverosta_1944,
+  Statutes.paatos_tupakkavalmisteista_suoritett_1944,
+  Statutes.paatos_maan_jakamisesta_1944_943,
+  Statutes.paatos_oikeudesta_kayttaa_1944,
+  Statutes.paatos_korotettujen_tullien_1944,
+  Statutes.paatos_alueiden_valtakunnan,
+  Statutes.paatos_niista_kursseista_1944,
+  Statutes.paatos_tulo_omaisuusveron_1944,
+  Statutes.paatos_vuoden_tulosta_1944,
+  Statutes.paatos_niista_perusteista_1944,
+  Statutes.paatos_vaestonsiirron_aiheuttamista_1944,
+  Statutes.paatos_veronmaksun_laiminlyomisen,
+  Statutes.paatos_tulo_omaisuusverotuksessa_1944,
+  Statutes.paatos_tulo_omaisuusveron_1944_218,
+  Statutes.paatos_tullimiesten_etsintaoikeuden,
+  Statutes.paatos_kirkonlainasta_lain,
+  Statutes.paatos_tullilain_saannoksiin,
+  Statutes.paatos_hinnantasausrahastosta_lain_1944,
+  Statutes.paatos_omaisuudenluovutusveron_kanto_1944,
+  Statutes.paatos_suhdanneverolain_1944,
+  Statutes.paatos_tuoreen_sillin,
+  Statutes.paatos_koksin_tullivapaudesta_1944
+]
+
+private def valtiovarainministerioAikakirjaStatutesBlock1 : List StatuteId :=
+  valtiovarainministerioAikakirjaStatutesPart1 ++ valtiovarainministerioAikakirjaStatutesPart2 ++ valtiovarainministerioAikakirjaStatutesPart3 ++ valtiovarainministerioAikakirjaStatutesPart4 ++ valtiovarainministerioAikakirjaStatutesPart5
+
+private theorem valtiovarainministerioAikakirjaStatutesBlock1_length : valtiovarainministerioAikakirjaStatutesBlock1.length = 400 := by
+  simp only [valtiovarainministerioAikakirjaStatutesBlock1, List.length_append]
+  rfl
+
+private def valtiovarainministerioAikakirjaStatutesBlock2 : List StatuteId :=
+  valtiovarainministerioAikakirjaStatutesPart6
+
+private theorem valtiovarainministerioAikakirjaStatutesBlock2_length : valtiovarainministerioAikakirjaStatutesBlock2.length = 27 := by
+  rfl
+
+/-- Complete Finlex-grounded statute registry for this Finnish ministry expansion (427 statutes). -/
+def valtiovarainministerioAikakirjaStatutes : List StatuteId :=
+  valtiovarainministerioAikakirjaStatutesBlock1 ++ valtiovarainministerioAikakirjaStatutesBlock2
+
+private theorem valtiovarainministerioAikakirjaStatutes_length : valtiovarainministerioAikakirjaStatutes.length = 427 := by
+  simp only [valtiovarainministerioAikakirjaStatutes, List.length_append, valtiovarainministerioAikakirjaStatutesBlock1_length, valtiovarainministerioAikakirjaStatutesBlock2_length]
+
+/-- Verbatim Finlex entry-into-force & anchor dates for flagship VM decisions:
+    - Trivial State Receivables Non-Collection Decision (426/1950): consolidated eff. 1.1.2002
+    - 1973 Municipal Advance Tax-Unit Rates Decision (795/1972): Finlex anchor 1.1.1972
+    - Agricultural Income Tax 12 § Valuation Bases Decision (390/1972): Finlex anchor 1.1.1972 -/
+inductive VMAikakirjaInstrument where
+  | trivialStateReceivables1950
+  | advanceTaxUnitRates1972
+  | farmTaxValuationBases1972
+  deriving DecidableEq, Repr
+
+def vmAikakirjaStatute : VMAikakirjaInstrument → StatuteId
+  | .trivialStateReceivables1950 => Statutes.paatos_vahaisten_saatavien
+  | .advanceTaxUnitRates1972 => Statutes.paatos_ennakkoveroayrien_hinnoista_1972
+  | .farmTaxValuationBases1972 => Statutes.paatos_niista_perusteista_1972
+
+def vmAikakirjaEntryDate : VMAikakirjaInstrument → Date
+  | .trivialStateReceivables1950 => { year := 2002, month := 1, day := 1 }
+  | .advanceTaxUnitRates1972 => { year := 1972, month := 1, day := 1 }
+  | .farmTaxValuationBases1972 => { year := 1972, month := 1, day := 1 }
+
+def isVMAikakirjaInForceOn (inst : VMAikakirjaInstrument) (d : Date) : Bool :=
+  decide (vmAikakirjaEntryDate inst ≤ d)
+
+theorem vm_aikakirja_rules_and_registry :
+    valtiovarainministerioAikakirjaStatutes.length = 427 ∧
+    (vmAikakirjaStatute .trivialStateReceivables1950).sdkNumber = "426" ∧
+    isVMAikakirjaInForceOn .trivialStateReceivables1950 { year := 2002, month := 1, day := 1 } = true ∧
+    isVMAikakirjaInForceOn .trivialStateReceivables1950 { year := 2001, month := 12, day := 31 } = false := by
+  exact ⟨valtiovarainministerioAikakirjaStatutes_length, rfl, rfl, rfl⟩
+
+end FinnishLaw.Chronicle.ValtiovarainministerioAikakirja
