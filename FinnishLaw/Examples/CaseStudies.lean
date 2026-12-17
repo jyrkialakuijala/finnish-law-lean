@@ -235,6 +235,18 @@ import FinnishLaw.Code.SisaministerioKoodeksi
 import FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
 import FinnishLaw.Code.PuolustusministerioKoodeksi
 import FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
+import FinnishLaw.Registry.OikeusministerioRekisteri
+import FinnishLaw.Registry.TyoJaElinkeinoministerioRekisteri
+import FinnishLaw.Registry.MaaJaMetsatalousministerioRekisteri
+import FinnishLaw.Registry.SosiaaliJaTerveysministerioRekisteri
+import FinnishLaw.Registry.ValtiovarainministerioRekisteri
+import FinnishLaw.Registry.YmparistoministerioRekisteri
+import FinnishLaw.Registry.LiikenneJaViestintaministerioRekisteri
+import FinnishLaw.Registry.UlkoministerioRekisteri
+import FinnishLaw.Registry.SisaministerioRekisteri
+import FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
+import FinnishLaw.Registry.PuolustusministerioRekisteri
+import FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -390,6 +402,18 @@ open FinnishLaw.Code.SisaministerioKoodeksi
 open FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
 open FinnishLaw.Code.PuolustusministerioKoodeksi
 open FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
+open FinnishLaw.Registry.OikeusministerioRekisteri
+open FinnishLaw.Registry.TyoJaElinkeinoministerioRekisteri
+open FinnishLaw.Registry.MaaJaMetsatalousministerioRekisteri
+open FinnishLaw.Registry.SosiaaliJaTerveysministerioRekisteri
+open FinnishLaw.Registry.ValtiovarainministerioRekisteri
+open FinnishLaw.Registry.YmparistoministerioRekisteri
+open FinnishLaw.Registry.LiikenneJaViestintaministerioRekisteri
+open FinnishLaw.Registry.UlkoministerioRekisteri
+open FinnishLaw.Registry.SisaministerioRekisteri
+open FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
+open FinnishLaw.Registry.PuolustusministerioRekisteri
+open FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2751,5 +2775,100 @@ theorem case227_code_expansion_total_is_2000 :
       okm_koodeksi_rules_and_registry.1,
       plm_koodeksi_rules_and_registry.1,
       vnk_koodeksi_rules_and_registry.1]
+
+/-! ## Cases 228–240: 2,000-Statute Historical Registry Expansion (13,780 Finlex Statutes Total!) -/
+
+theorem case228_justice_registry_legal_aid_and_maritime_fees :
+    isJusticeRekisteriInForceOn .generalLegalAid1973 { year := 1973, month := 9, day := 1 } = true ∧
+    isJusticeRekisteriInForceOn .maritimeCodeFees1971 { year := 1992, month := 1, day := 1 } = true := by
+  decide
+
+theorem case229_tem_registry_patent_attorneys_and_osh :
+    isTEMRekisteriInForceOn .patentAttorneys1969 { year := 1996, month := 2, day := 1 } = true ∧
+    isTEMRekisteriInForceOn .oshCouncil1972 { year := 1991, month := 9, day := 1 } = true ∧
+    isTEMRekisteriInForceOn .manpowerAdmin1973 { year := 1993, month := 1, day := 1 } = true := by
+  decide
+
+theorem case230_mmm_registry_hunting_and_carcass_weighing :
+    isMMMRekisteriInForceOn .huntingDecree1962 { year := 1992, month := 8, day := 1 } = true ∧
+    isMMMRekisteriInForceOn .carcassWeighing1967 { year := 1990, month := 6, day := 1 } = true := by
+  decide
+
+theorem case231_stm_registry_medium_beer_and_accident_insurance :
+    isSTMRekisteriInForceOn .mediumBeerDecree1968 { year := 1991, month := 5, day := 15 } = true ∧
+    isSTMRekisteriInForceOn .accidentInsuranceSec57Decree1968 { year := 1969, month := 1, day := 1 } = true ∧
+    isSTMRekisteriInForceOn .hospitalRadiationLeave1967 { year := 1990, month := 12, day := 1 } = true := by
+  decide
+
+theorem case232_vm_registry_ship_tax_and_countercyclical_fund :
+    isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 { year := 2027, month := 1, day := 1 } = true ∧
+    isVMRekisteriInForceOn .stateCounterCyclicalFund1969 { year := 1989, month := 12, day := 31 } = true ∧
+    isVMRekisteriInForceOn .carMotorcycleTaxDecree1967 { year := 1994, month := 3, day := 23 } = true := by
+  decide
+
+theorem case233_ym_registry_karkali_reserve_and_housing :
+    isYMRekisteriInForceOn .karkaliReserveAct1964 { year := 2023, month := 6, day := 1 } = true ∧
+    isYMRekisteriInForceOn .housingProductionDecree1968 { year := 1993, month := 1, day := 1 } = true ∧
+    isYMRekisteriInForceOn .municipalHousingLandSubsidy1972 { year := 1972, month := 4, day := 1 } = true := by
+  decide
+
+theorem case234_lvm_registry_aviation_and_pirate_radio :
+    isLVMRekisteriInForceOn .aviationDecree1968 { year := 1994, month := 6, day := 15 } = true ∧
+    isLVMRekisteriInForceOn .offshorePirateRadioAct1962 { year := 1962, month := 8, day := 1 } = true := by
+  decide
+
+theorem case235_um_registry_refugee_icerd_and_extradition :
+    isUMRekisteriInForceOn .unRefugeeConvention1968 { year := 2004, month := 11, day := 17 } = true ∧
+    isUMRekisteriInForceOn .icerdConvention1970 { year := 1994, month := 11, day := 16 } = true ∧
+    isUMRekisteriInForceOn .euroExtradition1971 { year := 2002, month := 4, day := 24 } = true ∧
+    isUMRekisteriInForceOn .intlConferencePrivilegesAct1973 { year := 1992, month := 1, day := 1 } = true := by
+  decide
+
+theorem case236_sm_registry_public_amusements :
+    isSMRekisteriInForceOn .publicAmusementsDecree1968 { year := 1969, month := 1, day := 1 } = true := by
+  decide
+
+theorem case237_okm_registry_apprenticeship_and_schools :
+    isOKMRekisteriInForceOn .apprenticeshipDecree1967 { year := 1991, month := 1, day := 1 } = true ∧
+    isOKMRekisteriInForceOn .foreignLangSchools1963 { year := 1996, month := 3, day := 6 } = true ∧
+    isOKMRekisteriInForceOn .civicInstitutesAid1963 { year := 1991, month := 2, day := 1 } = true := by
+  decide
+
+theorem case238_plm_registry_defence_working_time_and_emblem :
+    isPLMRekisteriInForceOn .defenceWorkingTimeAct1970 { year := 1970, month := 6, day := 1 } = true ∧
+    isPLMRekisteriInForceOn .frontLineEmblem1969 { year := 1993, month := 2, day := 17 } = true ∧
+    isPLMRekisteriInForceOn .conscriptFitness1971 { year := 1991, month := 3, day := 1 } = true := by
+  decide
+
+theorem case239_vnk_registry_field_reservation_and_civilian_service :
+    isVNKRekisteriInForceOn .fieldReservationAct1969 { year := 1969, month := 4, day := 15 } = true ∧
+    isVNKRekisteriInForceOn .unarmedCivilianService1969 { year := 1991, month := 12, day := 31 } = true := by
+  decide
+
+theorem case240_registry_expansion_total_is_2000 :
+    oikeusministerioRekisteriStatutes.length +
+    tyoJaElinkeinoministerioRekisteriStatutes.length +
+    maaJaMetsatalousministerioRekisteriStatutes.length +
+    sosiaaliJaTerveysministerioRekisteriStatutes.length +
+    valtiovarainministerioRekisteriStatutes.length +
+    ymparistoministerioRekisteriStatutes.length +
+    liikenneJaViestintaministerioRekisteriStatutes.length +
+    ulkoministerioRekisteriStatutes.length +
+    sisaministerioRekisteriStatutes.length +
+    opetusJaKulttuuriministerioRekisteriStatutes.length +
+    puolustusministerioRekisteriStatutes.length +
+    valtioneuvostoJaEduskuntaRekisteriStatutes.length = 2000 := by
+  rw [oikeusministerio_rekisteri_rules_and_registry.1,
+      tem_rekisteri_rules_and_registry.1,
+      mmm_rekisteri_rules_and_registry.1,
+      stm_rekisteri_rules_and_registry.1,
+      vm_rekisteri_rules_and_registry.1,
+      ym_rekisteri_rules_and_registry.1,
+      lvm_rekisteri_rules_and_registry.1,
+      um_rekisteri_rules_and_registry.1,
+      sm_rekisteri_rules_and_registry.1,
+      okm_rekisteri_rules_and_registry.1,
+      plm_rekisteri_rules_and_registry.1,
+      vnk_rekisteri_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

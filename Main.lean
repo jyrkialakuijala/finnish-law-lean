@@ -234,6 +234,18 @@ open FinnishLaw.Code.SisaministerioKoodeksi
 open FinnishLaw.Code.OpetusJaKulttuuriministerioKoodeksi
 open FinnishLaw.Code.PuolustusministerioKoodeksi
 open FinnishLaw.Code.ValtioneuvostoJaEduskuntaKoodeksi
+open FinnishLaw.Registry.OikeusministerioRekisteri
+open FinnishLaw.Registry.TyoJaElinkeinoministerioRekisteri
+open FinnishLaw.Registry.MaaJaMetsatalousministerioRekisteri
+open FinnishLaw.Registry.SosiaaliJaTerveysministerioRekisteri
+open FinnishLaw.Registry.ValtiovarainministerioRekisteri
+open FinnishLaw.Registry.YmparistoministerioRekisteri
+open FinnishLaw.Registry.LiikenneJaViestintaministerioRekisteri
+open FinnishLaw.Registry.UlkoministerioRekisteri
+open FinnishLaw.Registry.SisaministerioRekisteri
+open FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
+open FinnishLaw.Registry.PuolustusministerioRekisteri
+open FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1063,7 +1075,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioKoodeksiStatutes ++ ymparistoministerioKoodeksiStatutes ++
   liikenneJaViestintaministerioKoodeksiStatutes ++ ulkoministerioKoodeksiStatutes ++
   sisaministerioKoodeksiStatutes ++ opetusJaKulttuuriministerioKoodeksiStatutes ++
-  puolustusministerioKoodeksiStatutes ++ valtioneuvostoJaEduskuntaKoodeksiStatutes
+  puolustusministerioKoodeksiStatutes ++ valtioneuvostoJaEduskuntaKoodeksiStatutes ++
+  oikeusministerioRekisteriStatutes ++ tyoJaElinkeinoministerioRekisteriStatutes ++
+  maaJaMetsatalousministerioRekisteriStatutes ++ sosiaaliJaTerveysministerioRekisteriStatutes ++
+  valtiovarainministerioRekisteriStatutes ++ ymparistoministerioRekisteriStatutes ++
+  liikenneJaViestintaministerioRekisteriStatutes ++ ulkoministerioRekisteriStatutes ++
+  sisaministerioRekisteriStatutes ++ opetusJaKulttuuriministerioRekisteriStatutes ++
+  puolustusministerioRekisteriStatutes ++ valtioneuvostoJaEduskuntaRekisteriStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1496,6 +1514,21 @@ def main : IO Unit := do
   IO.println s!"217. OKM Koodeksi ({opetusJaKulttuuriministerioKoodeksiStatutes.length} statutes): Sports Decree (1085/1979) in force = {isOKMKoodeksiInForceOn .sportsDecree1979 refDate2026} | Univ. of Lapland (194/1979) = {isOKMKoodeksiInForceOn .laplandUniversity1979 refDate2026}"
   IO.println s!"218. PLM Koodeksi ({puolustusministerioKoodeksiStatutes.length} statutes): Reservists Cross (665/1982) in force = {isPLMKoodeksiInForceOn .reservistsCross1982 refDate2026} | Military Academies (479/1974) = {isPLMKoodeksiInForceOn .militaryAcademies1974 refDate2026}"
   IO.println s!"219. VNK & Historical Code ({valtioneuvostoJaEduskuntaKoodeksiStatutes.length} statutes): National Parks Act (674/1981) in force = {isVNKKoodeksiInForceOn .nationalParksAct1981 refDate2026} | Veterans Early Pension (214/1982) = {isVNKKoodeksiInForceOn .warVeteransPension1982 refDate2026}"
+
+  -- 220–231. Ring 27: 2,000-Statute Historical Registry Expansion (13,780 Finlex Statutes Total!)
+  let refDate2027 : Date := { year := 2027, month := 1, day := 1 }
+  IO.println s!"220. OM Rekisteri ({oikeusministerioRekisteriStatutes.length} statutes): General Legal Aid (651/1973) in force = {isJusticeRekisteriInForceOn .generalLegalAid1973 refDate2026} | Maritime Code Fees (807/1971) = {isJusticeRekisteriInForceOn .maritimeCodeFees1971 refDate2026}"
+  IO.println s!"221. TEM Rekisteri ({tyoJaElinkeinoministerioRekisteriStatutes.length} statutes): Patent Attorneys (636/1969) in force = {isTEMRekisteriInForceOn .patentAttorneys1969 refDate2026} | OSH Council (692/1972) = {isTEMRekisteriInForceOn .oshCouncil1972 refDate2026}"
+  IO.println s!"222. MMM Rekisteri ({maaJaMetsatalousministerioRekisteriStatutes.length} statutes): Hunting Decree (406/1962) in force = {isMMMRekisteriInForceOn .huntingDecree1962 refDate2026} | Carcass Weighing (80/1967) = {isMMMRekisteriInForceOn .carcassWeighing1967 refDate2026}"
+  IO.println s!"223. STM Rekisteri ({sosiaaliJaTerveysministerioRekisteriStatutes.length} statutes): Medium Beer Decree (645/1968) in force = {isSTMRekisteriInForceOn .mediumBeerDecree1968 refDate2026} | Accident Ins. 57 § (697/1968) = {isSTMRekisteriInForceOn .accidentInsuranceSec57Decree1968 refDate2026}"
+  IO.println s!"224. VM Rekisteri ({valtiovarainministerioRekisteriStatutes.length} statutes): Passenger Ship Duty-Free Act (397/1969) in force 1.1.2027 = {isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 refDate2027} | Counter-Cyclical Fund (891/1969) = {isVMRekisteriInForceOn .stateCounterCyclicalFund1969 refDate2026}"
+  IO.println s!"225. YM Rekisteri ({ymparistoministerioRekisteriStatutes.length} statutes): Karkali Nature Reserve Act (432/1964) in force = {isYMRekisteriInForceOn .karkaliReserveAct1964 refDate2026} | Housing Production (88/1968) = {isYMRekisteriInForceOn .housingProductionDecree1968 refDate2026}"
+  IO.println s!"226. LVM Rekisteri ({liikenneJaViestintaministerioRekisteriStatutes.length} statutes): Aviation Decree (525/1968) in force = {isLVMRekisteriInForceOn .aviationDecree1968 refDate2026} | Pirate Radio Act (400/1962) = {isLVMRekisteriInForceOn .offshorePirateRadioAct1962 refDate2026}"
+  IO.println s!"227. UM Rekisteri ({ulkoministerioRekisteriStatutes.length} statutes): UN Refugee Convention (812/1968) in force = {isUMRekisteriInForceOn .unRefugeeConvention1968 refDate2026} | ICERD (544/1970) = {isUMRekisteriInForceOn .icerdConvention1970 refDate2026} | Euro Extradition (640/1971) = {isUMRekisteriInForceOn .euroExtradition1971 refDate2026}"
+  IO.println s!"228. SM Rekisteri ({sisaministerioRekisteriStatutes.length} statutes): Public Amusements Decree (687/1968) in force = {isSMRekisteriInForceOn .publicAmusementsDecree1968 refDate2026}"
+  IO.println s!"229. OKM Rekisteri ({opetusJaKulttuuriministerioRekisteriStatutes.length} statutes): Apprenticeship Decree (563/1967) in force = {isOKMRekisteriInForceOn .apprenticeshipDecree1967 refDate2026} | Foreign-Lang Schools (460/1963) = {isOKMRekisteriInForceOn .foreignLangSchools1963 refDate2026}"
+  IO.println s!"230. PLM Rekisteri ({puolustusministerioRekisteriStatutes.length} statutes): Defence Working Time Act (218/1970) in force = {isPLMRekisteriInForceOn .defenceWorkingTimeAct1970 refDate2026} | Front-Line Emblem (772/1969) = {isPLMRekisteriInForceOn .frontLineEmblem1969 refDate2026}"
+  IO.println s!"231. VNK & Historical Registry ({valtioneuvostoJaEduskuntaRekisteriStatutes.length} statutes): Field Reservation Act (216/1969) in force = {isVNKRekisteriInForceOn .fieldReservationAct1969 refDate2026} | Unarmed & Civilian Service (182/1969) = {isVNKRekisteriInForceOn .unarmedCivilianService1969 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
