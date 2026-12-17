@@ -57,13 +57,27 @@ inductive RequiredMensRea where
   | negligenceOrIntent
   deriving DecidableEq, Repr, BEq
 
-/-- Check whether actor's culpability satisfies the statutory offence's mens rea requirement. -/
+/-- Check whether actor's culpability satisfies the statutory offence's mens rea requirement
+    (exhaustive 4×3 match with zero wildcards so new constructors trigger compiler checks). -/
 def Culpability.satisfies : Culpability → RequiredMensRea → Bool
-  | .intentional, _                        => true
+  | .intentional,      .intentOnly              => true
+  | .intentional,      .grossNegligenceOrIntent => true
+  | .intentional,      .negligenceOrIntent      => true
+  | .grosslyNegligent, .intentOnly              => false
   | .grosslyNegligent, .grossNegligenceOrIntent => true
-  | .grosslyNegligent, .negligenceOrIntent => true
-  | .negligent, .negligenceOrIntent        => true
-  | _, _                                   => false
+  | .grosslyNegligent, .negligenceOrIntent      => true
+  | .negligent,        .intentOnly              => false
+  | .negligent,        .grossNegligenceOrIntent => false
+  | .negligent,        .negligenceOrIntent      => true
+  | .accidental,       .intentOnly              => false
+  | .accidental,       .grossNegligenceOrIntent => false
+  | .accidental,       .negligenceOrIntent      => false
+
+/-- Explicit exhaustive accountability predicate (RL 3 luku 4 § 2–4 mom.). -/
+def Accountability.isPunishable : Accountability → Bool
+  | .accountable   => true
+  | .diminished    => true
+  | .unaccountable => false
 
 /-- Grounds of justification or excuse under RL Ch. 4 (4–5 §). -/
 inductive DefenceStatus where
@@ -90,13 +104,21 @@ structure CriminalCaseElements where
   defence : DefenceStatus := .none
   deriving DecidableEq, Repr, BEq
 
-/-- Master predicate for criminal liability under RL Ch. 3 & Ch. 4. -/
+/-- Explicit exhaustive defence check (RL 4 luku 4–5 §): true iff no justification or excuse applies. -/
+def DefenceStatus.noDefenceApplies : DefenceStatus → Bool
+  | .none                       => true
+  | .justifiedSelfDefence       => false
+  | .excusableSelfDefenceExcess => false
+  | .justifiedNecessity         => false
+  | .excusableNecessity         => false
+
+/-- Master predicate for criminal liability under RL Ch. 3 & Ch. 4 (zero wildcards). -/
 def isCriminallyLiable (c : CriminalCaseElements) : Bool :=
   c.criminalizedByStatuteAtTime &&
   c.actorAgeAtAct ≥ criminalResponsibilityAge &&
-  c.accountability != .unaccountable &&
+  c.accountability.isPunishable &&
   c.actorCulpability.satisfies c.requiredMensRea &&
-  c.defence == .none
+  c.defence.noDefenceApplies
 
 /-! ## Chapter 2 a, 1–2 § & Government Decree 609/1999: Day-Fines (*Päiväsakko*) -/
 
@@ -164,18 +186,41 @@ inductive LimitationPeriod where
   | years (n : Nat)
   deriving DecidableEq, Repr, BEq
 
+/-- Total ordering on `LimitationPeriod` where `.imprescriptible` is the top element (`∞`). -/
+def LimitationPeriod.le : LimitationPeriod → LimitationPeriod → Prop
+  | _, .imprescriptible          => True
+  | .imprescriptible, .years _   => False
+  | .years a, .years b           => a ≤ b
+
+/-- Maximum (longer) of two limitation periods (`.imprescriptible` absorbs every finite period). -/
+def LimitationPeriod.max : LimitationPeriod → LimitationPeriod → LimitationPeriod
+  | .imprescriptible, _          => .imprescriptible
+  | _, .imprescriptible          => .imprescriptible
+  | .years a, .years b           => .years (Nat.max a b)
+
+/-- Base statutory limitation period determined solely by the offence's maximum penalty
+    (RL 8 luku 1 § 2 mom., exhaustive with zero wildcards). -/
+def baseLimitation : MaxStatutoryPenalty → LimitationPeriod
+  | .fineOrUpTo1Year  => .years 2
+  | .over1UpTo2Years  => .years 5
+  | .over2UpTo8Years  => .years 10
+  | .over8YearsFixed  => .years 20
+  | .lifeImprisonment => .imprescriptible
+
+/-- Minimum special-category limitation floor (RL 8 luku 1 § 1 & 4 mom., exhaustive with zero wildcards).
+    Taking `LimitationPeriod.max` with `baseLimitation` guarantees a special category floor can
+    NEVER shorten a longer base limitation period (e.g., an environmental offence carrying > 8 years
+    imprisonment keeps its 20-year limitation rather than shrinking to 10 years). -/
+def specialLimitationFloor : LimitationCategory → LimitationPeriod
+  | .general               => .years 0
+  | .completedManslaughter => .imprescriptible
+  | .officialOffence       => .years 5
+  | .environmentalOffence  => .years 10
+
 /-- Compute statute of limitations for prosecution under RL 8 luku 1 § (2026 consolidated text). -/
 def prosecutionLimitation (maxPenalty : MaxStatutoryPenalty)
     (category : LimitationCategory := .general) : LimitationPeriod :=
-  match category, maxPenalty with
-  | .completedManslaughter, _ => .imprescriptible
-  | _, .lifeImprisonment      => .imprescriptible
-  | .environmentalOffence, _  => .years 10
-  | .officialOffence, .fineOrUpTo1Year => .years 5
-  | _, .fineOrUpTo1Year       => .years 2
-  | _, .over1UpTo2Years       => .years 5
-  | _, .over2UpTo8Years       => .years 10
-  | _, .over8YearsFixed       => .years 20
+  LimitationPeriod.max (baseLimitation maxPenalty) (specialLimitationFloor category)
 
 /-! ## Formal Criminal Law Theorems -/
 
@@ -244,6 +289,23 @@ theorem life_and_manslaughter_imprescriptible (p : MaxStatutoryPenalty) (cat : L
   constructor
   · cases cat <;> rfl
   · cases p <;> rfl
+
+/-- **RL 8 luku 1 § Floor Non-Shortening Theorem**: For EVERY penalty class and EVERY special
+    offence category, `prosecutionLimitation` is ALWAYS at least as long as `baseLimitation` —
+    a special-category floor (official/environmental offence) can NEVER shorten an offence's
+    base limitation period! -/
+theorem prosecutionLimitation_ge_base (p : MaxStatutoryPenalty) (cat : LimitationCategory) :
+    LimitationPeriod.le (baseLimitation p) (prosecutionLimitation p cat) := by
+  cases p <;> cases cat <;> simp [prosecutionLimitation, baseLimitation, specialLimitationFloor,
+    LimitationPeriod.max, LimitationPeriod.le]
+
+/-- Verified fix for aggravated (> 8 years) environmental offences: retains full 20-year
+    limitation rather than being shortened to the 10-year floor. -/
+theorem environmental_aggravated_retains_20_years :
+    prosecutionLimitation .over8YearsFixed .environmentalOffence = .years 20 ∧
+    prosecutionLimitation .fineOrUpTo1Year .environmentalOffence = .years 10 ∧
+    prosecutionLimitation .fineOrUpTo1Year .officialOffence = .years 5 := by
+  decide
 
 /-- Verified concrete day-fine calculation (Asetus 609/1999):
     Net monthly income 3,255 €, 2 minor children:

@@ -1691,6 +1691,25 @@ def main : IO Unit := do
   IO.println s!"290. PLM Luettelo ({puolustusministerioLuetteloStatutes.length} statutes): Demobilised Severance Pay (748/1944) in force = {isPLMLuetteloInForceOn .demobilisedSeverancePay1944 refDate2026} | Requisitioned Vehicles (935/1943) = {isPLMLuetteloInForceOn .requisitionedVehicles1943 refDate2026}"
   IO.println s!"291. VNK & 1917 Senate Ledger ({valtioneuvostoJaEduskuntaLuetteloStatutes.length} statutes): 1917 Food Board (109-006/1917) in force = {isVNKLuetteloInForceOn .senateFoodBoard1917 refDate2026} | 1917 Sterilised Milk (97-007/1917) = {isVNKLuetteloInForceOn .senateSterilisedMilk1917 refDate2026}"
   IO.println ""
+  IO.println "--- Proof-Carrying Legal Judgments & Temporal/Conflict Evaluations ---"
+  let kkvJ := evaluateKKVMergerJurisdiction
+    { party1FinlandMEur := 200, party2FinlandMEur := 150, fallsUnderEUMergerControl := true }
+  IO.println s!"  * Merger Control [{kkvJ.formatCitations}]: {repr kkvJ.value} — {kkvJ.rationale}"
+  let oylJ := evaluateDistributionDecision
+    { unrestrictedEquityCents := euros 500000, proposedDistributionCents := euros 100000, wouldBeInsolvent := true }
+  IO.println s!"  * Dividend Test  [{oylJ.formatCitations}]: {repr oylJ.value} (open-texture judicial premise = {oylJ.requiresJudicialAssessment})"
+  let ttlJ := evaluateStaggeredAllowanceJudgment (euros 100) (euros 37) 50
+  IO.println s!"  * Unemployment   [{ttlJ.formatCitations}]: day 50 = {formatEuroCents ttlJ.value} — {ttlJ.rationale}"
+  let exactMultiInterest := accrueInterestPeriodsCents (euros 10000)
+    [{ overdueDays := 90, annualRateBps := 1050, daysInYear := 365 },
+     { overdueDays := 90, annualRateBps := 950,  daysInYear := 365 }] .floor
+  IO.println s!"  * Exact Rational Korkolaki (2025 H1 10.5% + H2 9.5%, 10,000 €): {formatEuroCents exactMultiInterest} (zero intermediate rounding drift)"
+  let tslPre := isIndividualTerminationLawfulOn { year := 2025, month := 12, day := 31 }
+    { properReasonEstablished := true, weightyReasonEstablished := false, discriminatory := false, warningGivenOrUnnecessary := true }
+  let tslPost := isIndividualTerminationLawfulOn { year := 2026, month := 1, day := 1 }
+    { properReasonEstablished := true, weightyReasonEstablished := false, discriminatory := false, warningGivenOrUnnecessary := true }
+  IO.println s!"  * Versioned TSL 7:2 § (L 1390/2025): proper-but-not-weighty on 31.12.2025 = {tslPre} -> on 1.1.2026 = {tslPost}"
+  IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
     IO.println s!"  - {p.citation} ({p.ecli}) — {p.topicEN}"

@@ -3,18 +3,20 @@ import FinnishLaw.Core.ProvenanceExpandedB
 import FinnishLaw.Core.Money
 
 /-!
-# Ministry of Justice Consolidated Expansion (141 Statutes)
+# Ministry of Justice Consolidated Catalogue & Selected Rules (141 Catalogued Statutes)
 
-Authoritative Finlex Open Data consolidated legislation archive (`statute-consolidated.zip`, live in-force statutes).
-Flagship statutes formalized in this ministry module (out of 141 live consolidated statutes):
-- Laki yhdistelmärangaistuksen täytäntöönpanosta (801/2017): `/akn/fi/act/statute-consolidated/2017/801/fin@20260882`
-- Laki Oikeuspalveluvirastosta (1133/2023): `/akn/fi/act/statute-consolidated/2023/1133/fin@20260316`
-- Laki kansainvälisestä oikeusavusta sekä tuomioiden tunnustamisesta ja täytäntöönpanosta siviili- ja kauppaoikeuden alalla (426/2015): `/akn/fi/act/statute-consolidated/2015/426/fin@`
-- Ryhmärakennuttamislaki (190/2015): `/akn/fi/act/statute-consolidated/2015/190/fin@20251498`
-- Laki rikosseuraamusalan tutkinnosta (877/2026): `/akn/fi/act/statute-consolidated/2026/877/fin@`
-- Laki omaisuuden tai todistusaineiston jäädyttämistä koskevien päätösten täytäntöönpanosta Euroopan unionissa (540/2005): `/akn/fi/act/statute-consolidated/2005/540/fin@20200897`
-- Laki eurooppalaisista esittämismääräyksistä ja eurooppalaisista säilyttämismääräyksistä sähköisten todisteiden hankkimiseksi rikosoikeudellisissa menettelyissä (436/2026): `/akn/fi/act/statute-consolidated/2026/436/fin@`
-- Laki varallisuuden takaisin hankinnasta vastaavasta toimistosta ja varallisuudenhoitotoimistoista (1069/2026): `/akn/fi/act/statute-consolidated/2026/1069/fin@`
+Authoritative Finlex Open Data consolidated legislation archive (`statute-consolidated.zip`).
+Formalization depth in this module:
+- **Partial statutory rules (3 functions)**: EU Electronic Evidence production/preservation deadlines
+  (436/2026), Asset Recovery Office freeze check (1069/2026), and Legal Services Agency fee rule (1133/2023).
+- **Finlex provenance & ministry classification catalogue (141 statutes)**: ELI URIs, Akoma Ntoso
+  expression identifiers, and `NormRank` metadata for all 141 catalogued Ministry of Justice acts,
+  including:
+  - Laki yhdistelmärangaistuksen täytäntöönpanosta (801/2017): `/akn/fi/act/statute-consolidated/2017/801/fin@20260882`
+  - Laki Oikeuspalveluvirastosta (1133/2023): `/akn/fi/act/statute-consolidated/2023/1133/fin@20260316`
+  - Laki kansainvälisestä oikeusavusta (426/2015), Ryhmärakennuttamislaki (190/2015),
+    Laki eurooppalaisista esittämismääräyksistä (436/2026), Laki varallisuuden takaisin hankinnasta (1069/2026),
+    and 135 additional Ministry of Justice statutes.
 -/
 
 namespace FinnishLaw.Ministries.Oikeusministerio

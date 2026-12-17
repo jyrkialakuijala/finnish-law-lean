@@ -111,4 +111,49 @@ theorem vat_2026_concrete_verification :
     grossFromNetCents (euros 100) .reduced10_0 = 11000 := by
   decide
 
+/-! ## Transaction-Level VAT Engine Wiring AVL 3 § Small-Business Exemption -/
+
+/-- Seller's AVL 3 § turnover profile determining whether supplies are exempt as small business. -/
+structure SellerVATProfile where
+  currentYearTurnoverCents : NatCents
+  previousYearTurnoverCents : NatCents
+  voluntarilyRegistered : Bool := false
+  deriving DecidableEq, Repr, BEq
+
+/-- Complete statutory outcome of a domestic VAT calculation (distinguishing AVL 3 § small-business
+    exemption from zero-rated/exempt supplies and taxable supplies). -/
+inductive VATOutcome where
+  | exemptSmallBusiness (netCents : NatCents)
+  | exemptOrZeroRatedSupply (netCents : NatCents)
+  | taxable (rateBps : BasisPoints) (vatCents : NatCents) (grossCents : NatCents)
+  deriving DecidableEq, Repr, BEq
+
+/-- Extract the VAT amount in Euro cents from a `VATOutcome`. -/
+def VATOutcome.vatCents : VATOutcome → NatCents
+  | .exemptSmallBusiness _     => 0
+  | .exemptOrZeroRatedSupply _ => 0
+  | .taxable _ vat _           => vat
+
+/-- Transaction-level VAT assessment wiring AVL 3 § (`isExemptSmallBusiness`) directly into
+    AVL 84–85 a § rate calculation so small-business exemption cannot be bypassed. -/
+def computeTransactionVAT (seller : SellerVATProfile) (netCents : NatCents)
+    (cat : VATCategory2026) : VATOutcome :=
+  if isExemptSmallBusiness seller.currentYearTurnoverCents seller.previousYearTurnoverCents
+      seller.voluntarilyRegistered then
+    .exemptSmallBusiness netCents
+  else
+    match cat with
+    | .zeroRatedOrExempt => .exemptOrZeroRatedSupply netCents
+    | .standard25_5 | .reduced13_5 | .reduced10_0 =>
+        .taxable (vatRate2026Bps cat) (vatOnNetCents netCents cat) (grossFromNetCents netCents cat)
+
+/-- AVL 3 § wiring invariant: an exempt small business NEVER charges VAT on any supply category. -/
+theorem exempt_small_business_always_zero_vat (seller : SellerVATProfile)
+    (netCents : NatCents) (cat : VATCategory2026)
+    (hex : isExemptSmallBusiness seller.currentYearTurnoverCents
+             seller.previousYearTurnoverCents seller.voluntarilyRegistered = true) :
+    computeTransactionVAT seller netCents cat = .exemptSmallBusiness netCents ∧
+    (computeTransactionVAT seller netCents cat).vatCents = 0 := by
+  simp [computeTransactionVAT, hex, VATOutcome.vatCents]
+
 end FinnishLaw.Tax.Arvonlisaverolaki

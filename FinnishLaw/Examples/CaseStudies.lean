@@ -3492,4 +3492,118 @@ theorem case305_ledger_expansion_total_is_4000 :
       plm_luettelo_rules_and_registry.1,
       vnk_luettelo_rules_and_registry.1]
 
+/-! ## Architectural Integration Cases (306–315): Temporal Versioning, Contextual Deontic Conflicts,
+    Open-Texture Standards, Exact Rational Accrual, and Proof-Carrying Legal Judgments -/
+
+theorem case306_tsl_2026_amendment_impact_and_calendar_trial :
+    let f : IndividualTerminationFactsV2 := {
+      properReasonEstablished := true
+      weightyReasonEstablished := false
+      discriminatory := false
+      warningGivenOrUnnecessary := true
+    }
+    isIndividualTerminationLawfulOn { year := 2025, month := 12, day := 31 } f = false ∧
+    isIndividualTerminationLawfulOn { year := 2026, month := 1, day := 1 } f = true ∧
+    isTrialPeriodValidOn { year := 2026, month := 1, day := 1 }
+      { year := 2026, month := 7, day := 1 } none 0 = true ∧
+    summaryCancellationDeadlineOn { year := 2026, month := 12, day := 10 } =
+      { year := 2026, month := 12, day := 28 } := by
+  decide
+
+theorem case307_pl106_pl107_contextual_conflict_forum_and_severity :
+    let constNorm : ContextualNorm Unit String := {
+      id := "PL-12", source := { statute := Statutes.perustuslaki, sectionNum := "12 §" }
+      validity := { validFrom := { year := 2000, month := 3, day := 1 } }
+      enactedOn := { year := 1999, month := 6, day := 11 }
+      act := "publish", applies := fun _ => true, modality := .permitted
+    }
+    let actNorm : ContextualNorm Unit String := {
+      id := "Act-ban", source := { statute := Statutes.hallintolaki, sectionNum := "1 §" }
+      validity := { validFrom := { year := 2004, month := 1, day := 1 } }
+      enactedOn := { year := 2003, month := 6, day := 6 }
+      act := "publish", applies := fun _ => true, modality := .forbidden
+    }
+    let d : Date := { year := 2026, month := 6, day := 1 }
+    (evaluateConstitutionalConflict constNorm actNorm () d .courtOfLaw .manifest).value =
+      .firstPrevails .pl106ConstitutionalPrimacy ∧
+    (evaluateConstitutionalConflict constNorm actNorm () d .administrativeAuthority .manifest).value =
+      .conformingInterpretationRequired ∧
+    (evaluateConstitutionalConflict constNorm actNorm () d .courtOfLaw .ordinary).value =
+      .conformingInterpretationRequired := by
+  decide
+
+theorem case308_rikoslaki_limitation_floor_and_withdrawal_non_shortening :
+    prosecutionLimitation .over8YearsFixed .environmentalOffence = .years 20 ∧
+    prosecutionLimitation .fineOrUpTo1Year .environmentalOffence = .years 10 ∧
+    (withdrawalDeadline { year := 2026, month := 6, day := 10 } true none ≤
+     withdrawalDeadline { year := 2026, month := 6, day := 10 } false
+       (some { year := 2026, month := 5, day := 1 })) := by
+  refine ⟨by decide, by decide, omission_never_shortens_withdrawal_deadline _ _⟩
+
+theorem case309_korkolaki_consumer_notice_gate_and_rational_interest :
+    defaultInterestStartDateChecked none
+      { year := 2026, month := 3, day := 1 }
+      { year := 2026, month := 3, day := 3 } true none = .blockedMissingConsumerNotice ∧
+    accrueInterestPeriodsCents (euros 10000)
+      [{ overdueDays := 90, annualRateBps := 1050, daysInYear := 365 },
+       { overdueDays := 90, annualRateBps := 950,  daysInYear := 365 }] .floor = 49315 := by
+  decide
+
+theorem case310_tuloverolaki_combined_no_cliff_and_vat_exemption :
+    corporateTaxRateBpsChecked 2013 = none ∧
+    corporateTaxRateBpsChecked 2027 = some 1800 ∧
+    computeTransactionVAT
+      { currentYearTurnoverCents := euros 15000, previousYearTurnoverCents := euros 18000 }
+      (euros 100) .standard25_5 = .exemptSmallBusiness (euros 100) := by
+  decide
+
+theorem case311_perintokaari_general_conservation_and_ositus_symmetry :
+    let deepTree : List DescendantBranch :=
+      [.living 1, .predeceased [.living 21, .predeceased [.living 221, .living 222, .living 223]]]
+    let total := sumShares ((distributeFirstParentela deepTree).map Prod.snd)
+    total.num = total.den ∧
+    (computeOsitusSymmetric
+      { netPropertyCents := euros 200000, isDeceased := true }
+      { netPropertyCents := euros 500000, isDeceased := false }).tasinkoFromBToA = 0 := by
+  refine ⟨distributeFirstParentela_conserves_estate _ (by decide), by decide⟩
+
+theorem case312_oiktl_strong_vs_weak_invalidity_and_kko_2001_27 :
+    checkStructuredValidity
+      { ground := .violentDuress28, causedByThirdParty := true,
+        counterpartyInGoodFaith := true, notifiedTimelyAfterDuress := true } =
+      .invalid "OikTL 28 § (törkeä pakko / strong invalidity)" ∧
+    checkStructuredValidity
+      { ground := .fraud30, causedByThirdParty := true, counterpartyInGoodFaith := true } = .valid ∧
+    kko_2001_27_permitsAdjustment
+      { commercialB2BContract := true, riskExpresslyAllocatedByContract := true,
+        riskMaterializationWasForeseeable := true } = false := by
+  decide
+
+theorem case313_open_texture_tort_and_cover_purchase_guards :
+    assessHarmCompensabilityV2 .pureEconomicLoss {} = .requiresJudicialWeightyReasonsAssessment ∧
+    allocateWorkplaceTortWithReasons .intentional .propertyDamage {} true =
+      .employerPrimary_EmployeeMitigated ∧
+    coverPurchaseDiffChecked (euros 1000) (euros 1400) false true = none := by
+  decide
+
+theorem case314_proof_carrying_judgments_kkv_oyl_ttl :
+    (evaluateKKVMergerJurisdiction
+      { party1FinlandMEur := 200, party2FinlandMEur := 150, fallsUnderEUMergerControl := true }).value =
+      .euExclusiveOneStopShop ∧
+    (evaluateDistributionDecision
+      { unrestrictedEquityCents := euros 500000, proposedDistributionCents := euros 100000,
+        wouldBeInsolvent := true }).value = .unlawfulInsolvencyOnly ∧
+    satisfiesWorkConditionInWindow 12 30 0 = false ∧
+    satisfiesWorkConditionInWindow 12 30 6 = true := by
+  decide
+
+theorem case315_temporal_lifecycle_and_semantic_repeal :
+    isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 { year := 2026, month := 12, day := 31 } = true ∧
+    isShipDutyFree2027AmendmentEffectiveOn { year := 2026, month := 12, day := 31 } = false ∧
+    isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
+      { year := 2026, month := 12, day := 31 } = true ∧
+    isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
+      { year := 2027, month := 1, day := 1 } = false := by
+  decide
+
 end FinnishLaw.Examples.CaseStudies

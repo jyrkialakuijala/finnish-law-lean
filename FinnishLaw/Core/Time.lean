@@ -197,4 +197,207 @@ theorem leap_year_2024_feb29 :
     daysInMonth 2024 2 = 29 ∧ daysInMonth 2026 2 = 28 := by
   decide
 
+/-! ## Order Lemmas, Validated Dates, Temporal Validity Intervals, and Multi-Version Statutes -/
+
+theorem Date.le_refl (d : Date) : d ≤ d := Int.le_refl d.toEpochDays
+
+theorem Date.le_trans {a b c : Date} (h₁ : a ≤ b) (h₂ : b ≤ c) : a ≤ c :=
+  Int.le_trans h₁ h₂
+
+theorem Date.le_of_lt {a b : Date} (h : a < b) : a ≤ b :=
+  Int.le_of_lt h
+
+theorem Date.lt_of_lt_of_le {a b c : Date} (h₁ : a < b) (h₂ : b ≤ c) : a < c :=
+  Int.lt_of_lt_of_le h₁ h₂
+
+theorem Date.lt_of_le_of_lt {a b c : Date} (h₁ : a ≤ b) (h₂ : b < c) : a < c :=
+  Int.lt_of_le_of_lt h₁ h₂
+
+/-- Chronological maximum of two dates. -/
+def Date.max (a b : Date) : Date :=
+  if a ≤ b then b else a
+
+/-- Chronological minimum of two dates. -/
+def Date.min (a b : Date) : Date :=
+  if a ≤ b then a else b
+
+theorem Date.le_max_left (a b : Date) : a ≤ Date.max a b := by
+  unfold Date.max
+  split
+  · assumption
+  · exact Date.le_refl a
+
+theorem Date.le_max_right (a b : Date) : b ≤ Date.max a b := by
+  unfold Date.max
+  split
+  · exact Date.le_refl b
+  · next h =>
+      change b.toEpochDays ≤ a.toEpochDays
+      have h' : ¬ (a.toEpochDays ≤ b.toEpochDays) := h
+      omega
+
+theorem Date.max_le {a b c : Date} (ha : a ≤ c) (hb : b ≤ c) : Date.max a b ≤ c := by
+  unfold Date.max
+  split
+  · exact hb
+  · exact ha
+
+theorem Date.min_le_left (a b : Date) : Date.min a b ≤ a := by
+  unfold Date.min
+  split
+  · exact Date.le_refl a
+  · next h =>
+      change b.toEpochDays ≤ a.toEpochDays
+      have h' : ¬ (a.toEpochDays ≤ b.toEpochDays) := h
+      omega
+
+theorem Date.min_le_right (a b : Date) : Date.min a b ≤ b := by
+  unfold Date.min
+  split
+  · assumption
+  · exact Date.le_refl b
+
+theorem Date.le_min {a b c : Date} (ha : c ≤ a) (hb : c ≤ b) : c ≤ Date.min a b := by
+  unfold Date.min
+  split
+  · exact ha
+  · exact hb
+
+/-- A Gregorian date carrying a proof of calendar validity (`Date.isValid = true`),
+    eliminating invalid-date aliasing (such as `2026-02-29` vs `2026-03-01`). -/
+structure ValidDate where
+  date : Date
+  valid : date.isValid = true
+  deriving DecidableEq, Repr
+
+/-- Checked smart constructor for a `ValidDate`. -/
+def ValidDate.mkChecked (year : Int) (month day : Nat) : Option ValidDate :=
+  let d : Date := { year := year, month := month, day := day }
+  if h : d.isValid = true then some ⟨d, h⟩ else none
+
+/-- Half-open temporal validity interval `[validFrom, validTo)` for a legal norm or statute.
+    `validTo = none` denotes an open-ended in-force norm with no scheduled repeal/sunset date. -/
+structure ValidityInterval where
+  validFrom : Date
+  validTo : Option Date := none
+  deriving DecidableEq, Repr, BEq
+
+/-- Whether `d` falls within the half-open validity interval `[validFrom, validTo)`. -/
+def ValidityInterval.contains (iv : ValidityInterval) (d : Date) : Bool :=
+  decide (iv.validFrom ≤ d) &&
+    match iv.validTo with
+    | none => true
+    | some endD => decide (d < endD)
+
+/-- Well-formedness of a validity interval: if bounded, `validFrom ≤ validTo`. -/
+def ValidityInterval.isWellFormed (iv : ValidityInterval) : Prop :=
+  match iv.validTo with
+  | none => True
+  | some endD => iv.validFrom ≤ endD
+
+theorem ValidityInterval.contains_open_of_le (iv : ValidityInterval) (d : Date)
+    (hopen : iv.validTo = none) (hle : iv.validFrom ≤ d) :
+    iv.contains d = true := by
+  simp [ValidityInterval.contains, hopen, hle]
+
+theorem ValidityInterval.not_contains_before_start (iv : ValidityInterval) (d : Date)
+    (hlt : d < iv.validFrom) :
+    iv.contains d = false := by
+  unfold ValidityInterval.contains
+  have hnot : ¬ (iv.validFrom ≤ d) := by
+    intro hle
+    have h1 : d.toEpochDays < iv.validFrom.toEpochDays := hlt
+    have h2 : iv.validFrom.toEpochDays ≤ d.toEpochDays := hle
+    omega
+  simp [hnot]
+
+theorem ValidityInterval.not_contains_on_or_after_end (iv : ValidityInterval) (d endD : Date)
+    (hend : iv.validTo = some endD) (hle : endD ≤ d) :
+    iv.contains d = false := by
+  unfold ValidityInterval.contains
+  rw [hend]
+  have hnot : ¬ (d < endD) := by
+    intro hlt
+    have h1 : d.toEpochDays < endD.toEpochDays := hlt
+    have h2 : endD.toEpochDays ≤ d.toEpochDays := hle
+    omega
+  simp [hnot]
+
+/-- A dated statutory version (baseline enactment or subsequent amendment). -/
+structure VersionEntry (α : Type) where
+  effectiveFrom : Date
+  amendingStatute : String
+  rule : α
+  deriving Repr
+
+/-- A multi-version statutory rule tracking both the baseline regime and chronologically
+    ordered amendments so historical, transitional, and post-amendment regimes can be
+    compared formally within Lean 4. -/
+structure Versioned (α : Type) where
+  baseline : VersionEntry α
+  amendments : List (VersionEntry α) := []
+  deriving Repr
+
+/-- Select the active `VersionEntry` in force on `asOf`: the latest amendment with
+    `effectiveFrom ≤ asOf`, or `baseline` if none has entered into force yet. -/
+def Versioned.evalOn {α : Type} (v : Versioned α) (asOf : Date) : VersionEntry α :=
+  v.amendments.foldl (fun acc entry =>
+    if decide (entry.effectiveFrom ≤ asOf) then entry else acc) v.baseline
+
+theorem Versioned.evalOn_before_amendment {α : Type}
+    (base amend : VersionEntry α) (asOf : Date)
+    (hlt : asOf < amend.effectiveFrom) :
+    ({ baseline := base, amendments := [amend] : Versioned α }).evalOn asOf = base := by
+  unfold Versioned.evalOn
+  have hnot : ¬ (amend.effectiveFrom ≤ asOf) := by
+    intro hle
+    have h1 : asOf.toEpochDays < amend.effectiveFrom.toEpochDays := hlt
+    have h2 : amend.effectiveFrom.toEpochDays ≤ asOf.toEpochDays := hle
+    omega
+  simp [hnot]
+
+theorem Versioned.evalOn_from_amendment {α : Type}
+    (base amend : VersionEntry α) (asOf : Date)
+    (hle : amend.effectiveFrom ≤ asOf) :
+    ({ baseline := base, amendments := [amend] : Versioned α }).evalOn asOf = amend := by
+  simp [Versioned.evalOn, hle]
+
+/-- Lifecycle metadata separating original enactment, active in-force interval, and
+    the most recent consolidated amendment verified against Finlex. -/
+structure StatuteLifecycle where
+  enactedOn : Date
+  inForce : ValidityInterval
+  lastVerifiedAmendment : Option Date := none
+  deriving DecidableEq, Repr, BEq
+
+/-- Semantic repeal relation: `repealingStatute` repeals `repealedStatute` starting on `effectiveOn`. -/
+structure RepealEdge where
+  repealingStatute : String
+  repealedStatute : String
+  effectiveOn : Date
+  deriving DecidableEq, Repr, BEq
+
+/-- Whether a statute identified by `statuteKey` with lifecycle `life` is active on `asOf`,
+    accounting for both its own `ValidityInterval` and any effective `RepealEdge` targeting it. -/
+def isStatuteActiveOn (statuteKey : String) (life : StatuteLifecycle)
+    (repeals : List RepealEdge) (asOf : Date) : Bool :=
+  life.inForce.contains asOf &&
+    !(repeals.any fun edge =>
+      edge.repealedStatute == statuteKey && decide (edge.effectiveOn ≤ asOf))
+
+/-- Universal repeal theorem: any `RepealEdge` targeting `statuteKey` effective on or before
+    `asOf` unconditionally deactivates that statute on `asOf`. -/
+theorem repeal_deactivates_target (statuteKey : String) (life : StatuteLifecycle)
+    (repeals : List RepealEdge) (edge : RepealEdge) (asOf : Date)
+    (hmem : edge ∈ repeals)
+    (htarget : edge.repealedStatute = statuteKey)
+    (heff : edge.effectiveOn ≤ asOf) :
+    isStatuteActiveOn statuteKey life repeals asOf = false := by
+  unfold isStatuteActiveOn
+  have hany : (repeals.any fun e => e.repealedStatute == statuteKey && decide (e.effectiveOn ≤ asOf)) = true := by
+    rw [List.any_eq_true]
+    refine ⟨edge, hmem, ?_⟩
+    simp [htarget, heff]
+  simp [hany]
+
 end FinnishLaw.Core

@@ -81,6 +81,61 @@ structure ExternalSourceRef where
   url : String
   deriving DecidableEq, Repr, BEq
 
+/-! ## Formalization Depth Tiers, Archive Status, and Proof-Carrying Legal Judgments -/
+
+/-- Explicit depth tier distinguishing substantively formalized rules from provenance metadata. -/
+inductive FormalizationTier where
+  /-- Substantive statutory rules, domain models, and machine-checked legal theorems. -/
+  | substantiveFormalized
+  /-- Partial statutory rules (selected thresholds, deadlines, or predicates) plus metadata. -/
+  | partialRules
+  /-- Finlex ELI/Akoma Ntoso provenance and ministry classification catalogue entry only. -/
+  | provenanceCatalogue
+  deriving DecidableEq, Repr, BEq
+
+/-- Legal lifecycle status of a statute entry (distinguishing live consolidated acts from
+    historical archive decrees or repealed acts). -/
+inductive ArchiveStatus where
+  | consolidatedInForce
+  | repealedOrSuperseded
+  | historicalArchive
+  deriving DecidableEq, Repr, BEq
+
+/-- Epistemic status of a factual or legal premise underlying a `LegalJudgment`. -/
+inductive PremiseStatus where
+  /-- Computed deterministically from statutory parameters and objective inputs. -/
+  | deterministic
+  /-- Requires judicial evaluation of an open-textured legal standard (e.g. good faith,
+      reasonableness, weighty reasons). -/
+  | judicialOpenTexture
+  deriving DecidableEq, Repr, BEq
+
+/-- A proof-carrying legal judgment pairing a typed outcome `value : α` with its exact
+    statutory citations (`SectionRef`), human-readable rationale, and explicit separation
+    of deterministic vs. open-textured judicial premises. -/
+structure LegalJudgment (α : Type) where
+  value : α
+  provisions : List SectionRef
+  rationale : String
+  premises : List (String × PremiseStatus) := []
+  deriving Repr
+
+/-- Format a `LegalJudgment`'s citations using `SectionRef.format`. -/
+def LegalJudgment.formatCitations {α : Type} (j : LegalJudgment α) : String :=
+  String.intercalate "; " (j.provisions.map SectionRef.format)
+
+/-- Whether a `LegalJudgment` depends on any open-textured judicial determination. -/
+def LegalJudgment.requiresJudicialAssessment {α : Type} (j : LegalJudgment α) : Bool :=
+  j.premises.any (fun p => p.2 == .judicialOpenTexture)
+
+/-- Structured catalogue descriptor binding a `StatuteId` to its honest formalization depth
+    and archive status. -/
+structure CatalogEntry where
+  statute : StatuteId
+  tier : FormalizationTier
+  archiveStatus : ArchiveStatus
+  deriving DecidableEq, Repr, BEq
+
 /-! ## Registry of Official Finlex Consolidated Statutes Formalized in this Library -/
 
 namespace Statutes

@@ -168,4 +168,81 @@ theorem rates_2026_verified :
     applicableDefaultRateBps .commercialB2B 250 = 1050 := by
   decide
 
+/-! ## Checked Korkolaki 6 § 2 mom. Consumer Notice Gate & Exact Multi-Period Rational Accrual -/
+
+/-- Outcome of Korkolaki 5–6 § default-interest start date calculation, preventing silent
+    interest accrual on a consumer debt that lacks mandatory statutory default-rate notice
+    (Korkolaki 6 § 2 mom.). -/
+inductive InterestStartOutcome where
+  | startsOn (startDate : Date)
+  | blockedMissingConsumerNotice -- Korkolaki 6 § 2 mom.: no default interest until rate notice given
+  deriving DecidableEq, Repr, BEq
+
+/-- Checked default-interest start date under Korkolaki 5–6 §:
+    for a non-fixed-due-date consumer debt, if the creditor has NOT provided the mandatory
+    statutory notice of default-interest liability and rate (`rateNoticeGivenDate = none`),
+    returns `.blockedMissingConsumerNotice` instead of starting interest! -/
+def defaultInterestStartDateChecked
+    (fixedDueDate : Option Date)
+    (invoiceSentDate : Date)
+    (invoiceReceivedDate : Date)
+    (isConsumerDebt : Bool := false)
+    (rateNoticeGivenDate : Option Date := none) : InterestStartOutcome :=
+  match fixedDueDate with
+  | some due => .startsOn due
+  | none =>
+    let base := invoiceSentDate.addDays 30
+    let afterReceipt := Date.max base invoiceReceivedDate
+    if isConsumerDebt then
+      match rateNoticeGivenDate with
+      | none            => .blockedMissingConsumerNotice
+      | some noticeDate => .startsOn (Date.max afterReceipt noticeDate)
+    else
+      .startsOn afterReceipt
+
+/-- **Korkolaki 6 § 2 mom. Consumer Protection Theorem**: A consumer invoice without a fixed
+    due date NEVER starts accruing default interest if mandatory default-rate notice was omitted. -/
+theorem unnotified_consumer_debt_blocks_default_interest (sent recv : Date) :
+    defaultInterestStartDateChecked none sent recv true none = .blockedMissingConsumerNotice := by
+  rfl
+
+/-- A single day-count sub-period of default interest with a positive year-basis proof
+    (`daysInYearPos : 0 < daysInYear`), making division by zero unrepresentable. -/
+structure InterestPeriod where
+  overdueDays : Nat
+  annualRateBps : BasisPoints
+  daysInYear : Nat := 365
+  daysInYearPos : 0 < daysInYear := by decide
+  deriving Repr
+
+/-- Exact unrounded rational default interest (in Euro cents) accrued during one `InterestPeriod`:
+    `(principal * rateBps * days) / (10000 * daysInYear)`. -/
+def periodInterestRat (principalCents : NatCents) (p : InterestPeriod) : NonNegRat :=
+  NonNegRat.ofFraction
+    (principalCents * p.annualRateBps * p.overdueDays)
+    (10000 * p.daysInYear)
+    (Nat.mul_pos (by decide) p.daysInYearPos)
+
+/-- Exact unrounded rational sum of default interest across arbitrarily many semi-annual
+    reference-rate periods or 180-day consumer cap transitions (zero intermediate truncation!). -/
+def accrueInterestPeriodsRat (principalCents : NatCents) (periods : List InterestPeriod) : NonNegRat :=
+  NonNegRat.sum (periods.map (periodInterestRat principalCents))
+
+/-- Final default interest in integer Euro cents rounded ONCE at the end under `mode`. -/
+def accrueInterestPeriodsCents (principalCents : NatCents) (periods : List InterestPeriod)
+    (mode : RoundingMode := .floor) : NatCents :=
+  (accrueInterestPeriodsRat principalCents periods).toNat mode
+
+/-- Verified 2025 semi-annual transition (H1 10.5% for 90 days + H2 9.5% for 90 days on 10,000 €
+    commercial B2B debt, Act/365):
+    exact total = `1000000 * (1050*90 + 950*90) / 3650000 = 180000000000 / 3650000 = 49315.068...`
+    cents = **493.15 €**, whereas rounding each period separately loses a cent (`25890 + 23424 = 49314`)! -/
+theorem multi_period_rational_avoids_truncation_drift :
+    let pH1 : InterestPeriod := { overdueDays := 90, annualRateBps := 1050, daysInYear := 365 }
+    let pH2 : InterestPeriod := { overdueDays := 90, annualRateBps := 950,  daysInYear := 365 }
+    accrueInterestPeriodsCents (euros 10000) [pH1, pH2] .floor = 49315 ∧
+    accruedInterestCents (euros 10000) 1050 90 365 +
+      accruedInterestCents (euros 10000) 950 90 365 = 49314 := by
+  decide
+
 end FinnishLaw.Civil.Korkolaki

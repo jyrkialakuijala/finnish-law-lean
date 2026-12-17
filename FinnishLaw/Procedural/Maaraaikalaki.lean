@@ -127,4 +127,66 @@ theorem independence_day_2026_extension :
       { year := 2026, month := 12, day := 7 } := by
   decide
 
+/-! ## Epoch-Exact 5 § Monotonicity & Least-Business-Day Theorems -/
+
+/-- Epoch-day version of Määräaikalaki 5 § business-day roll-forward, enabling universal
+    order-theoretic proofs without symbolic Gregorian inversion. -/
+def rollForwardEpoch (z : Int) : Nat → Int
+  | 0 => z
+  | fuel + 1 =>
+    if (Date.ofEpochDays z).isBusinessDayFI then z
+    else rollForwardEpoch (z + 1) fuel
+
+/-- Epoch-level Määräaikalaki 5 § adjustment. -/
+def adjustSection5Epoch (z : Int) : Int :=
+  rollForwardEpoch z 14
+
+/-- Määräaikalaki 5 § NEVER moves a deadline earlier (`z ≤ rollForwardEpoch z fuel`). -/
+theorem rollForwardEpoch_ge (z : Int) (fuel : Nat) :
+    z ≤ rollForwardEpoch z fuel := by
+  induction fuel generalizing z with
+  | zero => exact Int.le_refl z
+  | succ f ih =>
+      unfold rollForwardEpoch
+      split
+      · exact Int.le_refl z
+      · exact Int.le_trans (by omega) (ih (z + 1))
+
+/-- Least-business-day upper bound: for ANY business day `b ≥ z`, rolling forward from `z`
+    never overshoots `b`. -/
+theorem rollForwardEpoch_le_of_business (z b : Int) (fuel : Nat)
+    (hle : z ≤ b) (hb : (Date.ofEpochDays b).isBusinessDayFI = true) :
+    rollForwardEpoch z fuel ≤ b := by
+  induction fuel generalizing z with
+  | zero => exact hle
+  | succ f ih =>
+      unfold rollForwardEpoch
+      split
+      · exact hle
+      · next hnot =>
+          have hne : z ≠ b := by
+            intro heq
+            subst heq
+            exact hnot hb
+          exact ih (z + 1) (by omega)
+
+/-- Universal monotonicity of Määräaikalaki 5 § roll-forward whenever the later deadline
+    lands on a business day. -/
+theorem adjustSection5Epoch_mono {z₁ z₂ : Int} (hle : z₁ ≤ z₂)
+    (hb : (Date.ofEpochDays (adjustSection5Epoch z₂)).isBusinessDayFI = true) :
+    adjustSection5Epoch z₁ ≤ adjustSection5Epoch z₂ := by
+  unfold adjustSection5Epoch at hb ⊢
+  exact rollForwardEpoch_le_of_business z₁ (rollForwardEpoch z₂ 14) 14
+    (Int.le_trans hle (rollForwardEpoch_ge z₂ 14)) hb
+
+/-- Määräaikalaki 5 § never shortens a deadline (`z ≤ adjustSection5Epoch z`). -/
+theorem adjustSection5Epoch_ge (z : Int) : z ≤ adjustSection5Epoch z :=
+  rollForwardEpoch_ge z 14
+
+/-- If an epoch date is already a business day, `adjustSection5Epoch` leaves it unchanged. -/
+theorem adjustSection5Epoch_of_business (z : Int) (hb : (Date.ofEpochDays z).isBusinessDayFI = true) :
+    adjustSection5Epoch z = z := by
+  unfold adjustSection5Epoch rollForwardEpoch
+  simp [hb]
+
 end FinnishLaw.Procedural.Maaraaikalaki

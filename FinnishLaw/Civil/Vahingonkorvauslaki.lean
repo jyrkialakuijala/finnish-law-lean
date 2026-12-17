@@ -1,5 +1,6 @@
 import FinnishLaw.Core.Provenance
 import FinnishLaw.Core.Money
+import FinnishLaw.Core.OpenTexture
 
 /-!
 # Vahingonkorvauslaki (412/1974) — Tort Liability Act (VahL)
@@ -138,5 +139,84 @@ theorem minor_never_automatic_full_adult_liability (age : Nat) (h : age < 18)
   split
   · decide
   · simp
+
+/-! ## Canonical Fault Bijection, Open-Texture VahL 5:1 §, and VahL 4:1 § 2 Escape Hatch -/
+
+/-- Order-preserving bijection between `TortFault` and canonical `Core.FaultDegree`. -/
+def TortFault.toFaultDegree : TortFault → FaultDegree
+  | .none               => .none
+  | .slightNegligence   => .slight
+  | .ordinaryNegligence => .ordinary
+  | .grossNegligence    => .gross
+  | .intentional        => .intentional
+
+def TortFault.ofFaultDegree : FaultDegree → TortFault
+  | .none        => .none
+  | .slight      => .slightNegligence
+  | .ordinary    => .ordinaryNegligence
+  | .gross       => .grossNegligence
+  | .intentional => .intentional
+
+theorem TortFault.faultDegree_roundtrip (f : TortFault) :
+    TortFault.ofFaultDegree f.toFaultDegree = f := by
+  cases f <;> rfl
+
+/-- Open-texture-safe VahL 5 luku 1 § pure economic loss triggers: keeps the vague standard
+    *erittäin painavat syyt* (`especiallyWeightyReasons`) as a three-valued `JudicialFinding`
+    so unassessed cases are never silently coerced to `false`. -/
+structure PureEconomicLossTriggersV2 where
+  causedByCriminalAct : Bool := false
+  causedInExerciseOfPublicAuthority : Bool := false
+  especiallyWeightyReasons : JudicialFinding String := .unassessed
+  deriving DecidableEq, Repr, BEq
+
+inductive PureEconomicLossAssessment where
+  | compensable
+  | barred
+  | requiresJudicialWeightyReasonsAssessment
+  deriving DecidableEq, Repr, BEq
+
+def assessHarmCompensabilityV2 (harm : HarmKind) (t : PureEconomicLossTriggersV2) :
+    PureEconomicLossAssessment :=
+  match harm with
+  | .personalInjury | .propertyDamage => .compensable
+  | .pureEconomicLoss =>
+      if t.causedByCriminalAct || t.causedInExerciseOfPublicAuthority then
+        .compensable
+      else
+        match t.especiallyWeightyReasons with
+        | .established _ => .compensable
+        | .negated       => .barred
+        | .unassessed    => .requiresJudicialWeightyReasonsAssessment
+
+/-- VahL 4 luku 1 § 2 mom. complete workplace tort allocation restoring the statutory
+    *erityisiä syitä* ("special reasons") mitigation escape hatch for intentional employee torts:
+    "Jos vahinko on aiheutettu tahallisesti, on täysi korvaus tuomittava, jollei erityisistä
+    syistä harkita kohtuulliseksi alentaa korvausta." -/
+def allocateWorkplaceTortWithReasons
+    (fault : TortFault) (harm : HarmKind)
+    (triggers : PureEconomicLossTriggers)
+    (specialReasonsForMitigation : Bool := false) : WorkplaceTortAllocation :=
+  if !fault.isFaulty || !isHarmCompensableInTort harm triggers then
+    .noLiability
+  else
+    match fault with
+    | .none => .noLiability
+    | .slightNegligence => .employerOnly_EmployeeExempt
+    | .ordinaryNegligence | .grossNegligence => .employerPrimary_EmployeeMitigated
+    | .intentional =>
+        if specialReasonsForMitigation then
+          .employerPrimary_EmployeeMitigated
+        else
+          .employerAndEmployeeFull
+
+/-- VahL 4 luku 1 § 2 mom. theorem: even for an intentional workplace tort, established
+    *erityisiä syitä* permit mitigation below full liability. -/
+theorem intentional_workplace_tort_mitigable_for_special_reasons
+    (harm : HarmKind) (triggers : PureEconomicLossTriggers)
+    (hcomp : isHarmCompensableInTort harm triggers = true) :
+    allocateWorkplaceTortWithReasons .intentional harm triggers true =
+      .employerPrimary_EmployeeMitigated := by
+  simp [allocateWorkplaceTortWithReasons, TortFault.isFaulty, hcomp]
 
 end FinnishLaw.Civil.Vahingonkorvauslaki

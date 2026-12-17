@@ -154,4 +154,109 @@ theorem two_year_separation_immediate_divorce (sep : Nat) (h : 24 ≤ sep) (s d 
   unfold evaluateDivorceEligibility
   simp [h]
 
+/-! ## Symmetric *Ositus* Model (Equal AL 103 § 2 mom. Privileges for Both Spouses & Explicit Rounding) -/
+
+/-- Symmetric per-spouse marital property profile for *ositus* (AL 35 § & 90–103 §). -/
+structure SpouseEstate where
+  netPropertyCents : NatCents
+  isDeceased : Bool := false
+  isInBankruptcy : Bool := false
+  deriving DecidableEq, Repr, BEq
+
+/-- Whether a wealthier spouse `payer` may invoke an AL 103 § 2 mom. *tasinko* privilege
+    against `recipient`:
+    - Surviving spouse's privilege (*lesken tasinkoprivilegi*): `recipient.isDeceased && !payer.isDeceased`
+    - Bankruptcy privilege: `recipient.isInBankruptcy && !payer.isInBankruptcy`. -/
+def hasTasinkoPrivilege (payer recipient : SpouseEstate) : Bool :=
+  (recipient.isDeceased && !payer.isDeceased) ||
+  (recipient.isInBankruptcy && !payer.isInBankruptcy)
+
+/-- Fully symmetric AL 90–103 § marital property division (*ositus*) with explicit `RoundingMode`:
+    - Treats Spouse A and Spouse B completely symmetrically for both surviving-spouse and
+      bankruptcy privileges (AL 103 § 2 mom.).
+    - Uses explicit `divRound (netWealthier - netPoorer) 2 mode`, making the 1-cent odd-sum
+      rounding policy transparent (`floor` matches `(netA - netB) / 2`; `ceil` matches
+      `netWealthier - (netA + netB) / 2`!). -/
+def computeOsitusSymmetric (a b : SpouseEstate)
+    (excludedByPrenup : Bool := false)
+    (mode : RoundingMode := .floor) : OsitusOutcome :=
+  if excludedByPrenup then
+    { tasinkoFromAToB := 0, tasinkoFromBToA := 0,
+      finalNetA := a.netPropertyCents, finalNetB := b.netPropertyCents }
+  else if a.netPropertyCents > b.netPropertyCents then
+    let rawTasinko := divRound (a.netPropertyCents - b.netPropertyCents) 2 mode
+    let paid := if hasTasinkoPrivilege a b then 0 else rawTasinko
+    { tasinkoFromAToB := paid, tasinkoFromBToA := 0,
+      finalNetA := a.netPropertyCents - paid, finalNetB := b.netPropertyCents + paid }
+  else if b.netPropertyCents > a.netPropertyCents then
+    let rawTasinko := divRound (b.netPropertyCents - a.netPropertyCents) 2 mode
+    let paid := if hasTasinkoPrivilege b a then 0 else rawTasinko
+    { tasinkoFromAToB := 0, tasinkoFromBToA := paid,
+      finalNetA := a.netPropertyCents + paid, finalNetB := b.netPropertyCents - paid }
+  else
+    { tasinkoFromAToB := 0, tasinkoFromBToA := 0,
+      finalNetA := a.netPropertyCents, finalNetB := b.netPropertyCents }
+
+/-- Swap Spouse A and Spouse B in an `OsitusOutcome`. -/
+def OsitusOutcome.swap (o : OsitusOutcome) : OsitusOutcome :=
+  { tasinkoFromAToB := o.tasinkoFromBToA
+    tasinkoFromBToA := o.tasinkoFromAToB
+    finalNetA := o.finalNetB
+    finalNetB := o.finalNetA }
+
+/-- **Full Party-Swap Symmetry Theorem (AL 90–103 §)**:
+    Swapping Spouse A and Spouse B produces the exact swapped `OsitusOutcome` under ALL
+    prenuptial, death, bankruptcy, and rounding configurations! -/
+theorem computeOsitusSymmetric_swap (a b : SpouseEstate) (prenup : Bool) (mode : RoundingMode) :
+    computeOsitusSymmetric b a prenup mode = (computeOsitusSymmetric a b prenup mode).swap := by
+  unfold computeOsitusSymmetric OsitusOutcome.swap
+  cases prenup with
+  | true => simp
+  | false =>
+      simp only [Bool.false_eq_true, ↓reduceIte]
+      by_cases h1 : a.netPropertyCents > b.netPropertyCents
+      · have h2 : ¬ (b.netPropertyCents > a.netPropertyCents) := Nat.not_lt_of_gt h1
+        simp [h1, h2]
+      · by_cases h2 : b.netPropertyCents > a.netPropertyCents
+        · simp [h1, h2]
+        · simp [h1, h2]
+
+/-- **Symmetric Wealth Conservation Theorem**: `computeOsitusSymmetric` conserves total marital
+    wealth (`finalNetA + finalNetB = netA + netB`) for ALL rounding modes (`floor`, `halfUp`, `ceil`). -/
+theorem computeOsitusSymmetric_conserves (a b : SpouseEstate) (prenup : Bool) (mode : RoundingMode) :
+    let res := computeOsitusSymmetric a b prenup mode
+    res.finalNetA + res.finalNetB = a.netPropertyCents + b.netPropertyCents := by
+  unfold computeOsitusSymmetric
+  dsimp only [NatCents]
+  have hdiv_le : ∀ n : Nat, divRound n 2 mode ≤ n := by
+    intro n
+    cases mode <;> simp [divRound] <;> omega
+  split
+  · rfl
+  · split
+    · dsimp only
+      split
+      · simp
+      · have hle : divRound (a.netPropertyCents - b.netPropertyCents) 2 mode ≤
+            a.netPropertyCents - b.netPropertyCents := hdiv_le _
+        omega
+    · split
+      · dsimp only
+        split
+        · simp
+        · have hle : divRound (b.netPropertyCents - a.netPropertyCents) 2 mode ≤
+              b.netPropertyCents - a.netPropertyCents := hdiv_le _
+          omega
+      · rfl
+
+/-- Verified parity check on odd cent sum `(101, 100)`:
+    `floor` transfers 0 cents (final 101 / 100); `ceil` matches `netWealthier - (netA + netB) / 2`
+    transferring 1 cent (final 100 / 101). Both equalize within 1 cent and conserve 201 cents. -/
+theorem ositus_odd_cent_rounding_transparent :
+    let a : SpouseEstate := { netPropertyCents := 101 }
+    let b : SpouseEstate := { netPropertyCents := 100 }
+    (computeOsitusSymmetric a b false .floor).tasinkoFromAToB = 0 ∧
+    (computeOsitusSymmetric a b false .ceil).tasinkoFromAToB = 1 := by
+  decide
+
 end FinnishLaw.Family.Avioliittolaki

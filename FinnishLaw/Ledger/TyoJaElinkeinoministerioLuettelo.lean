@@ -340,4 +340,33 @@ theorem tem_luettelo_rules_and_registry :
     isTEMLuetteloInForceOn .labourCouncilRepeal2026 { year := 2026, month := 12, day := 31 } = false := by
   exact ⟨tyoJaElinkeinoministerioLuetteloStatutes_length, rfl, rfl, rfl⟩
 
+/-- Semantic repeal edge for Act 959/2026 repealing the Labour Council Act (*Laki työneuvostosta
+    ja eräistä työsuojelun poikkeusluvista*, 400/2004) effective `1.1.2027`. -/
+def labourCouncilRepealEdge : RepealEdge := {
+  repealingStatute := "959/2026"
+  repealedStatute := "400/2004"
+  effectiveOn := { year := 2027, month := 1, day := 1 }
+}
+
+/-- Baseline lifecycle of the Labour Council Act (400/2004) before applying repeal edges. -/
+def labourCouncilAct2004Lifecycle : StatuteLifecycle := {
+  enactedOn := { year := 2004, month := 5, day := 19 }
+  inForce := { validFrom := { year := 2004, month := 6, day := 1 }, validTo := none }
+}
+
+/-- Verified semantic repeal: Act 400/2004 is active on `31.12.2026` and deactivated by
+    Act 959/2026's `RepealEdge` starting on `1.1.2027` (and for ALL dates `d ≥ 1.1.2027`). -/
+theorem labourCouncilRepeal2026_deactivates_target :
+    isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
+      { year := 2026, month := 12, day := 31 } = true ∧
+    isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
+      { year := 2027, month := 1, day := 1 } = false := by
+  decide
+
+theorem labourCouncilRepeal2026_deactivates_all_post_2027 (d : Date)
+    (hd : { year := 2027, month := 1, day := 1 : Date } ≤ d) :
+    isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge] d = false :=
+  repeal_deactivates_target "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
+    labourCouncilRepealEdge d (by simp) rfl hd
+
 end FinnishLaw.Ledger.TyoJaElinkeinoministerioLuettelo

@@ -107,4 +107,46 @@ theorem tyel_accrual_monotone_and_example (e₁ e₂ : Nat) (age : Nat) (h : e�
   · exact Nat.le_refl 0
   · exact applyBpsFloor_mono_amount tyelAccrualRateBps h
 
+/-! ## Wiring the 28-Month Work-Condition Window (TTL 5:3 §) & Proof-Carrying Judgments -/
+
+/-- Maximum statutory extension of the 28-month reference period for acceptable reasons
+    (studies, illness, parental leave, military service, etc. under TTL 5 luku 3 § 3 mom.):
+    7 years = 84 months. -/
+def maxWorkConditionExtensionMonths : Nat := 84
+
+/-- Complete TTL 5 luku 3 § employment-condition check wiring `workConditionWindowMonths` (28 mo):
+    requires ≥ 12 accumulated credit months within the 28-month reference window (extended by
+    at most 84 months of acceptable statutory extension grounds). -/
+def satisfiesWorkConditionInWindow
+    (accumulatedCreditMonths : Nat)
+    (spanMonthsRequiredToAccumulate : Nat)
+    (acceptableExtensionMonths : Nat := 0) : Bool :=
+  let cappedExt := min acceptableExtensionMonths maxWorkConditionExtensionMonths
+  accumulatedCreditMonths ≥ workConditionMonthsRequired &&
+  spanMonthsRequiredToAccumulate ≤ workConditionWindowMonths + cappedExt
+
+/-- TTL 5 luku 3 § window enforcement theorem: without an acceptable extension, credit months
+    spread over more than 28 months do NOT satisfy the statutory work condition. -/
+theorem work_condition_exceeding_28_months_fails (credits span : Nat) (h : 28 < span) :
+    satisfiesWorkConditionInWindow credits span 0 = false := by
+  unfold satisfiesWorkConditionInWindow workConditionWindowMonths maxWorkConditionExtensionMonths
+  simp only [Nat.min_eq_left (by decide : 0 ≤ 84), Nat.add_zero]
+  have hnot : ¬ (span ≤ 28) := by omega
+  simp [hnot]
+
+/-- Proof-carrying judgment for TTL 6 luku 3 a § staggered daily unemployment allowance,
+    bound directly to `Statutes.tyottomyysturvalaki` (1290/2002). -/
+def evaluateStaggeredAllowanceJudgment
+    (fullDailyCents basicDailyFloorCents : NatCents)
+    (paidDayNumber : Nat) : LegalJudgment NatCents :=
+  let daily := staggeredDailyAllowanceCents fullDailyCents basicDailyFloorCents paidDayNumber
+  let tierDesc :=
+    if paidDayNumber ≤ 40 then "Tier 1 (days 1–40): 100% of earnings-related allowance"
+    else if paidDayNumber ≤ 170 then "Tier 2 (days 41–170): 80% staggered rate (floored at basic allowance)"
+    else "Tier 3 (days 171+): 75% staggered rate (floored at basic allowance)"
+  { value := daily
+    provisions := [{ statute := Statutes.tyottomyysturvalaki, chapter := some "6 luku", sectionNum := "3 a §" }]
+    rationale := tierDesc
+    premises := [("Paid unemployment day counter & basic allowance floor", .deterministic)] }
+
 end FinnishLaw.Social.TyottomyysJaElake

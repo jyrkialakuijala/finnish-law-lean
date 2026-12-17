@@ -134,4 +134,51 @@ theorem grocery_30_pct_statutory_dominance (share : BasisPoints) (h : 3000 ≤ s
   unfold isDominantInFinnishGroceryMarket groceryDominanceThresholdBps
   simp [h]
 
+/-! ## Proof-Carrying Algebraic Decisions (Eliminating Boolean Blindness on KilpL 22 §) -/
+
+/-- Algebraic merger-control jurisdiction outcome under Kilpailulaki (948/2011) 22 §,
+    distinguishing EU one-stop-shop preemption (mandatory EU filing) from sub-threshold exemption! -/
+inductive MergerJurisdiction where
+  | euExclusiveOneStopShop -- KilpL 22 § 3 mom.: EU Commission exclusive jurisdiction (mandatory EU filing!)
+  | kkvMandatoryFiling     -- KilpL 22 § 1 mom.: Mandatory filing to Finnish Competition & Consumer Authority
+  | exemptBelowThresholds  -- Below both EU and Finnish KilpL 22 § thresholds
+  deriving DecidableEq, Repr, BEq
+
+/-- Proof-carrying merger-control jurisdiction judgment bound to `Statutes.kilpailulaki` (948/2011) 22 §. -/
+def evaluateKKVMergerJurisdiction (m : MergerTurnoverMEur) : LegalJudgment MergerJurisdiction :=
+  if m.fallsUnderEUMergerControl then
+    { value := .euExclusiveOneStopShop
+      provisions := [{ statute := Statutes.kilpailulaki, sectionNum := "22 §", subsection := some 3 }]
+      rationale := "Exclusive EU Merger Regulation one-stop-shop jurisdiction preempts national KKV filing"
+      premises := [("EU Merger Regulation turnover threshold status", .deterministic)] }
+  else if m.combinedFinlandMEur > 100 && m.party1FinlandMEur > 10 && m.party2FinlandMEur > 10 then
+    { value := .kkvMandatoryFiling
+      provisions := [{ statute := Statutes.kilpailulaki, sectionNum := "22 §", subsection := some 1 }]
+      rationale := "Exceeds Finnish thresholds (>100 M€ combined & ≥2 parties >10 M€): mandatory KKV filing"
+      premises := [("Finnish turnover thresholds (>100 M€ and 2× >10 M€)", .deterministic)] }
+  else
+    { value := .exemptBelowThresholds
+      provisions := [{ statute := Statutes.kilpailulaki, sectionNum := "22 §", subsection := some 1 }]
+      rationale := "Below Finnish Kilpailulaki 22 § merger-control thresholds; no national filing required"
+      premises := [("Finnish turnover thresholds (>100 M€ and 2× >10 M€)", .deterministic)] }
+
+/-- **Anti-Boolean-Blindness Theorem (KilpL 22 §)**: EU-preempted mergers ALWAYS yield
+    `.euExclusiveOneStopShop` and are NEVER confused with `.exemptBelowThresholds`! -/
+theorem merger_jurisdiction_distinguishes_eu_from_exempt (m : MergerTurnoverMEur)
+    (heu : m.fallsUnderEUMergerControl = true) :
+    (evaluateKKVMergerJurisdiction m).value = .euExclusiveOneStopShop ∧
+    (evaluateKKVMergerJurisdiction m).value ≠ .exemptBelowThresholds := by
+  simp [evaluateKKVMergerJurisdiction, heu]
+
+/-- Coherence between the algebraic jurisdiction judgment and `requiresKKVMergerNotification`. -/
+theorem merger_jurisdiction_coherent_with_kkv_flag (m : MergerTurnoverMEur) :
+    requiresKKVMergerNotification m = true ↔
+      (evaluateKKVMergerJurisdiction m).value = .kkvMandatoryFiling := by
+  unfold requiresKKVMergerNotification evaluateKKVMergerJurisdiction
+  cases heu : m.fallsUnderEUMergerControl with
+  | true => simp
+  | false =>
+      simp only [Bool.not_false, Bool.true_and, Bool.false_eq_true, ↓reduceIte]
+      split <;> simp_all
+
 end FinnishLaw.Public.HankintaJaKilpailu

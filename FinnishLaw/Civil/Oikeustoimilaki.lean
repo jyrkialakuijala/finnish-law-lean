@@ -1,5 +1,6 @@
 import FinnishLaw.Core.Provenance
 import FinnishLaw.Core.Time
+import FinnishLaw.Core.OpenTexture
 
 /-!
 # Laki varallisuusoikeudellisista oikeustoimista (228/1929) — Oikeustoimilaki
@@ -305,5 +306,112 @@ theorem violent_duress_invalidates (f : InvalidityFacts)
     checkValidity f = .invalid "OikTL 28 § (törkeä pakko / violent duress)" := by
   unfold checkValidity
   simp [h1, h2]
+
+/-! ## Structured Strong vs. Weak Invalidity (OikTL 28–33 §) & Open-Texture 36 § Balancing -/
+
+/-- Underlying factual defect in an OikTL Ch. 3 invalidity claim, separated from counterparty
+    good faith so strong invalidity (28 §) and weak invalidity (29–33 §) can be proved formally. -/
+inductive InvalidityGround where
+  | violentDuress28      -- 28 §: strong invalidity (survives counterparty good faith!)
+  | lesserDuress29       -- 29 §: weak invalidity (defeated by third-party + counterparty good faith)
+  | fraud30              -- 30 §: weak invalidity
+  | usury31              -- 31 §: weak invalidity
+  | expressionMistake32  -- 32 § 1 mom.: weak invalidity
+  | dishonorable33       -- 33 §: requires counterparty presumed knowledge
+  deriving DecidableEq, Repr, BEq
+
+/-- Structured facts cleanly separating the factual defect from third-party authorship and
+    counterparty good faith (*vilpitön mieli*). -/
+structure StructuredInvalidityFacts where
+  ground : InvalidityGround
+  causedByThirdParty : Bool
+  counterpartyInGoodFaith : Bool
+  /-- 28 § 2 mom.: Victim notified good-faith counterparty without undue delay after duress ceased. -/
+  notifiedTimelyAfterDuress : Bool := true
+  deriving DecidableEq, Repr, BEq
+
+/-- Structured OikTL 28–33 § validity check distinguishing strong (28 §) from weak (29–33 §)
+    invalidity. -/
+def checkStructuredValidity (f : StructuredInvalidityFacts) : ValidityStatus :=
+  match f.ground with
+  | .violentDuress28 =>
+      if f.causedByThirdParty && f.counterpartyInGoodFaith && !f.notifiedTimelyAfterDuress then
+        .valid
+      else
+        .invalid "OikTL 28 § (törkeä pakko / strong invalidity)"
+  | .lesserDuress29 =>
+      if f.causedByThirdParty && f.counterpartyInGoodFaith then .valid
+      else .invalid "OikTL 29 § (lievä pakko)"
+  | .fraud30 =>
+      if f.causedByThirdParty && f.counterpartyInGoodFaith then .valid
+      else .invalid "OikTL 30 § (petollinen viettely)"
+  | .usury31 =>
+      if f.causedByThirdParty && f.counterpartyInGoodFaith then .valid
+      else .invalid "OikTL 31 § (kiskominen)"
+  | .expressionMistake32 =>
+      if f.counterpartyInGoodFaith then .valid
+      else .invalid "OikTL 32 § 1 mom. (erehdys)"
+  | .dishonorable33 =>
+      if f.counterpartyInGoodFaith then .valid
+      else .invalid "OikTL 33 § (kunnianvastainen ja arvoton menettely)"
+
+/-- **Strong vs. Weak Invalidity Theorem (OikTL 28 § vs. 29–33 §)**:
+    When a third party causes the defect and the counterparty acts in good faith:
+    - OikTL 28 § violent duress STILL invalidates the act (given timely post-duress notice).
+    - OikTL 29–32 § weak invalidity grounds are DEFEATED by the counterparty's good faith! -/
+theorem goodFaith_defeats_weak_invalidity_not_violent_duress :
+    checkStructuredValidity { ground := .violentDuress28, causedByThirdParty := true,
+                              counterpartyInGoodFaith := true, notifiedTimelyAfterDuress := true } =
+      .invalid "OikTL 28 § (törkeä pakko / strong invalidity)" ∧
+    checkStructuredValidity { ground := .lesserDuress29, causedByThirdParty := true,
+                              counterpartyInGoodFaith := true } = .valid ∧
+    checkStructuredValidity { ground := .fraud30, causedByThirdParty := true,
+                              counterpartyInGoodFaith := true } = .valid ∧
+    checkStructuredValidity { ground := .usury31, causedByThirdParty := true,
+                              counterpartyInGoodFaith := true } = .valid ∧
+    checkStructuredValidity { ground := .expressionMistake32, causedByThirdParty := true,
+                              counterpartyInGoodFaith := true } = .valid := by
+  decide
+
+/-- Structured balancing factors required by OikTL 36 § 1 mom. (*kokonaisharkinta*):
+    entire content of contract, relative positions of the parties, circumstances at and after
+    conclusion, and whether the contract is a consumer contract (36 § 3–4 mom.). -/
+structure Section36Context where
+  isConsumerContract : Bool
+  significantBargainingAsymmetry : Bool
+  unforeseenPostContractChange : Bool
+  allocatedCommercialRiskMaterialized : Bool
+  restUnreasonableIfTermAdjusted : Bool := false
+  /-- Explicit judicial finding on whether enforcement of the term leads to unreasonableness
+      (*kohtuuttomuus*), keeping the open-textured evaluation visibly separated. -/
+  judicialUnreasonableness : JudicialFinding String := .unassessed
+  deriving DecidableEq, Repr, BEq
+
+/-- Outcome of OikTL 36 § evaluation preserving unassessed open-textured judicial questions. -/
+inductive Section36Outcome where
+  | enforceAsWritten
+  | adjustOrDisregardTerm
+  | adjustOtherTermsOrTerminate
+  | requiresJudicialAssessment (factorsSummary : String)
+  deriving DecidableEq, Repr, BEq
+
+/-- Evaluate OikTL 36 § separating deterministic KKO 2001:27 / judicial-finding rules from
+    unassessed open-textured balancing. -/
+def evaluateSection36Structured (ctx : Section36Context) : Section36Outcome :=
+  match ctx.judicialUnreasonableness with
+  | .negated => .enforceAsWritten
+  | .established _ =>
+      if ctx.restUnreasonableIfTermAdjusted then .adjustOtherTermsOrTerminate
+      else .adjustOrDisregardTerm
+  | .unassessed =>
+      .requiresJudicialAssessment
+        "OikTL 36 § 1 mom. overall balancing (entire contract, party positions, circumstances)"
+
+/-- Parametric open-texture theorem: for ANY abstract judicial predicate `IsUnreasonable`,
+    a non-unreasonable contract is enforced as written. -/
+theorem section36_respects_judicial_negation (ctx : Section36Context)
+    (hneg : ctx.judicialUnreasonableness = .negated) :
+    evaluateSection36Structured ctx = .enforceAsWritten := by
+  simp [evaluateSection36Structured, hneg]
 
 end FinnishLaw.Civil.Oikeustoimilaki

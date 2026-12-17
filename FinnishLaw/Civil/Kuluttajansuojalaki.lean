@@ -75,6 +75,24 @@ def defectPresumedExistingAtDelivery
       defect violates health/property safety rules OR renders the goods dangerous. -/
 def consumerNoticeSafeHarborDays : Nat := 60
 
+/-- KSL 5 luku 2 § (*Pakottavuus*): Structured consumer sale clause kinds to check whether
+    a contractual term derogates from mandatory Chapter 5/6 consumer protections. -/
+inductive ConsumerSaleClause where
+  | defectPresumptionMonths (months : Nat)   -- Mandatory floor: ≥ 12 months (5:15 § 4 mom.)
+  | noticeSafeHarborDays (days : Nat)        -- Mandatory floor: ≥ 60 days / 2 months (5:16 a §)
+  | withdrawalPeriodDays (days : Nat)        -- Mandatory floor: ≥ 14 days (6:14 §)
+  | excludesStatutoryRemedies                -- Void under 5:2 §
+  | expandsConsumerRights                    -- Always valid (one-sided mandatory protection)
+  deriving DecidableEq, Repr, BEq
+
+/-- Evaluate whether a structured consumer clause complies with KSL mandatory floors (5:2 § / 6:5 §). -/
+def isConsumerClauseValid : ConsumerSaleClause → Bool
+  | .defectPresumptionMonths m => decide (12 ≤ m)
+  | .noticeSafeHarborDays d    => decide (consumerNoticeSafeHarborDays ≤ d)
+  | .withdrawalPeriodDays d    => decide (14 ≤ d)
+  | .excludesStatutoryRemedies => false
+  | .expandsConsumerRights     => true
+
 structure ConsumerNoticeFacts where
   daysFromDiscoveryToNotice : Nat
   reasonableTimeUnderCircumstances : Bool := false
@@ -97,23 +115,26 @@ def isConsumerDefectNoticeValid (f : ConsumerNoticeFacts) : Bool :=
     - If trader omitted mandatory withdrawal info (6 luku 9 § 1 mom. 10 kohta):
       - If trader never cured it: 12 months AFTER the end of the initial 14-day period!
       - If trader cured it on `infoLaterGivenDate` within that 12-month window:
-        14 days from `infoLaterGivenDate`! -/
+        14 days from `infoLaterGivenDate` (clamped from below by the standard 14-day
+        deadline so a pre-delivery or erroneous date can NEVER shorten the consumer's period). -/
 def withdrawalDeadline
     (startDate : Date)
     (traderProvidedWithdrawalInfo : Bool)
     (infoLaterGivenDate : Option Date := none) : Date :=
   let standardRaw := rawForwardDeadline startDate (.days 14)
+  let standardAdj := adjustSection5 standardRaw
   if traderProvidedWithdrawalInfo then
-    adjustSection5 standardRaw
+    standardAdj
   else
     let extendedRaw := rawForwardDeadline standardRaw (.months 12)
+    let extendedAdj := Date.max standardAdj (adjustSection5 extendedRaw)
     match infoLaterGivenDate with
-    | none => adjustSection5 extendedRaw
+    | none => extendedAdj
     | some curedDate =>
       if curedDate ≤ extendedRaw then
-        statutoryDeadline curedDate (.days 14)
+        Date.max standardAdj (statutoryDeadline curedDate (.days 14))
       else
-        adjustSection5 extendedRaw
+        extendedAdj
 
 /-! ## Laki kaupallisten sopimusten maksuehdoista (30/2013) §§ 4, 5, 8 -/
 
@@ -159,8 +180,8 @@ def isCommercialInterestTermEffective (t : CommercialInterestTerm) : Bool :=
   else
     match t.debtor, t.agreedDefaultRateBps with
     | .publicContractingAuthority, some rate =>
-      -- 8 § 2 mom.: cannot be lower than Korkolaki 4 a § 1 mom. (ref + 800 bps)
-      rate ≥ t.statutoryRefRateBps + commercialDefaultMarginBps
+      -- 8 § 2 mom.: cannot be lower than Korkolaki 4 a § 1 mom. (wired to Korkolaki)
+      rate ≥ applicableDefaultRateBps .commercialB2B t.statutoryRefRateBps
     | _, _ => true
 
 /-! ## Formal Consumer & Commercial Payment Law Theorems -/
@@ -211,5 +232,36 @@ theorem ksl_withdrawal_example_2026 :
     withdrawalDeadline recv true none = { year := 2026, month := 6, day := 24 } ∧
     withdrawalDeadline recv false none = { year := 2027, month := 6, day := 24 } := by
   decide
+
+/-- **Universal Consumer Protection Invariant (KSL 6 luku 14 §)**: For EVERY start date and
+    EVERY cure date (including erroneous pre-delivery dates), a trader's omission of mandatory
+    withdrawal information NEVER shortens the consumer's withdrawal deadline below the standard
+    14-day period! -/
+theorem omission_never_shortens_withdrawal_deadline
+    (startDate : Date) (curedDate : Option Date) :
+    withdrawalDeadline startDate true none ≤
+    withdrawalDeadline startDate false curedDate := by
+  unfold withdrawalDeadline
+  dsimp only
+  simp only [↓reduceIte, Bool.false_eq_true]
+  generalize adjustSection5 (rawForwardDeadline startDate (.days 14)) = std
+  cases curedDate with
+  | none => exact Date.le_max_left std _
+  | some cd =>
+      by_cases h : cd ≤ rawForwardDeadline (rawForwardDeadline startDate (.days 14)) (.months 12)
+      · simp only [h, ↓reduceIte]
+        exact Date.le_max_left std _
+      · simp only [h, ↓reduceIte]
+        exact Date.le_max_left std _
+
+/-- KSL 5:2 § structured clause theorem: shortening the 12-month defect presumption or 60-day
+    notice safe harbor is always void. -/
+theorem shortened_consumer_floors_void (m d : Nat) (hm : m < 12) (hd : d < 60) :
+    isConsumerClauseValid (.defectPresumptionMonths m) = false ∧
+    isConsumerClauseValid (.noticeSafeHarborDays d) = false := by
+  unfold isConsumerClauseValid consumerNoticeSafeHarborDays
+  have h1 : ¬ (12 ≤ m) := by omega
+  have h2 : ¬ (60 ≤ d) := by omega
+  simp [h1, h2]
 
 end FinnishLaw.Civil.Kuluttajansuojalaki

@@ -283,4 +283,214 @@ theorem per_stirpes_three_branches_exact :
     total.num = total.den := by
   decide
 
+/-! ## Unified Estate Distribution, Bounded Shares, and General Per-Stirpes Conservation Theorem -/
+
+/-- A refined estate share carrying a proof that `share.num ≤ share.den` (share ≤ 100%). -/
+structure ValidShare where
+  share : Share
+  leOne : share.num ≤ share.den
+  deriving Repr
+
+/-- Unconditional forced-share ceiling for any `ValidShare`: `lakiosa ≤ estate / 2`. -/
+theorem ValidShare.lakiosa_le_half (estateCents : NatCents) (vs : ValidShare) :
+    lakiosaCents estateCents vs.share ≤ estateCents / 2 :=
+  lakiosa_le_half_estate estateCents vs.share vs.leOne
+
+/-- Unified outcome of intestate estate distribution (PK Ch. 2, 3, 5):
+    either non-empty per-stirpes shares in the 1st parentela OR fallback to the next statutory
+    heir class (surviving spouse, 2nd/3rd parentela, or State of Finland). Eliminates the
+    possibility of silently dropping an estate to `[]` or desynchronizing `hasDirectDescendants`. -/
+inductive EstateDistribution where
+  | directDescendants (shares : List (Nat × Share))
+  | fallbackClass (heirClass : IntestateHeirClass)
+  deriving Repr
+
+/-- Unified intestate estate distribution deriving `hasDirectDescendants` directly from
+    `countActiveBranches descendants > 0`. -/
+def distributeEstate
+    (descendants : List DescendantBranch)
+    (hasSurvivingSpouse : Bool)
+    (spouseHasSuitableOwnHome : Bool := false)
+    (hasParentsOrSiblings : Bool := false)
+    (hasGrandparentsOrAuntsUncles : Bool := false) : EstateDistribution :=
+  if countActiveBranches descendants > 0 then
+    .directDescendants (distributeFirstParentela descendants)
+  else
+    let fam : FamilyStructure := {
+      hasDirectDescendants := false
+      hasSurvivingSpouse := hasSurvivingSpouse
+      spouseHasSuitableOwnHome := spouseHasSuitableOwnHome
+      hasParentsOrSiblings := hasParentsOrSiblings
+      hasGrandparentsOrAuntsUncles := hasGrandparentsOrAuntsUncles
+    }
+    .fallbackClass (determineIntestateClass fam)
+
+/-- Multiply a fractional share by a natural number `n`. -/
+def Share.mulNat (s : Share) (n : Nat) : Share :=
+  ⟨n * s.num, s.den, s.denPos⟩
+
+theorem Share.equiv_refl (x : Share) : x.equiv x := rfl
+
+theorem Share.equiv_symm {x y : Share} (h : x.equiv y) : y.equiv x := h.symm
+
+theorem Share.equiv_trans {x y z : Share} (hxy : x.equiv y) (hyz : y.equiv z) : x.equiv z := by
+  unfold Share.equiv at *
+  have h1 : x.num * z.den * y.den = x.num * y.den * z.den := by
+    rw [Nat.mul_assoc, Nat.mul_comm z.den y.den, ← Nat.mul_assoc]
+  have h2 : z.num * x.den * y.den = z.num * y.den * x.den := by
+    rw [Nat.mul_assoc, Nat.mul_comm x.den y.den, ← Nat.mul_assoc]
+  have h3 : x.num * y.den * z.den = y.num * x.den * z.den := by rw [hxy]
+  have h4 : y.num * x.den * z.den = y.num * z.den * x.den := by
+    rw [Nat.mul_assoc, Nat.mul_comm x.den z.den, ← Nat.mul_assoc]
+  have h5 : y.num * z.den * x.den = z.num * y.den * x.den := by rw [hyz]
+  have heq : x.num * z.den * y.den = z.num * x.den * y.den := by
+    calc
+      x.num * z.den * y.den = x.num * y.den * z.den := h1
+      _ = y.num * x.den * z.den := h3
+      _ = y.num * z.den * x.den := h4
+      _ = z.num * y.den * x.den := h5
+      _ = z.num * x.den * y.den := h2.symm
+  exact Nat.eq_of_mul_eq_mul_right y.denPos heq
+
+theorem Share.add_compat {x₁ x₂ y₁ y₂ : Share} (hx : x₁.equiv x₂) (hy : y₁.equiv y₂) :
+    (x₁.add y₁).equiv (x₂.add y₂) := by
+  unfold Share.equiv Share.add at *
+  dsimp only
+  rw [Nat.add_mul, Nat.add_mul]
+  have h1 : x₁.num * y₁.den * (x₂.den * y₂.den) = x₂.num * y₂.den * (x₁.den * y₁.den) := by
+    calc
+      x₁.num * y₁.den * (x₂.den * y₂.den)
+          = (x₁.num * x₂.den) * (y₁.den * y₂.den) := by
+              rw [Nat.mul_assoc, ← Nat.mul_assoc y₁.den, Nat.mul_comm y₁.den x₂.den,
+                  Nat.mul_assoc x₂.den, ← Nat.mul_assoc]
+      _ = (x₂.num * x₁.den) * (y₁.den * y₂.den) := by rw [hx]
+      _ = x₂.num * y₂.den * (x₁.den * y₁.den) := by
+              rw [Nat.mul_assoc, Nat.mul_comm y₁.den y₂.den, ← Nat.mul_assoc x₁.den,
+                  Nat.mul_comm x₁.den y₂.den, Nat.mul_assoc y₂.den, ← Nat.mul_assoc]
+  have h2 : y₁.num * x₁.den * (x₂.den * y₂.den) = y₂.num * x₂.den * (x₁.den * y₁.den) := by
+    calc
+      y₁.num * x₁.den * (x₂.den * y₂.den)
+          = (y₁.num * y₂.den) * (x₁.den * x₂.den) := by
+              rw [Nat.mul_assoc, Nat.mul_comm x₂.den y₂.den, ← Nat.mul_assoc x₁.den,
+                  Nat.mul_comm x₁.den y₂.den, Nat.mul_assoc y₂.den, ← Nat.mul_assoc]
+      _ = (y₂.num * y₁.den) * (x₁.den * x₂.den) := by rw [hy]
+      _ = y₂.num * x₂.den * (x₁.den * y₁.den) := by
+              rw [Nat.mul_assoc, Nat.mul_comm x₁.den x₂.den, ← Nat.mul_assoc y₁.den,
+                  Nat.mul_comm y₁.den x₂.den, Nat.mul_assoc x₂.den, ← Nat.mul_assoc,
+                  Nat.mul_comm y₁.den x₁.den]
+  rw [h1, h2]
+
+theorem Share.add_zero_right_equiv (x : Share) : (x.add Share.zero).equiv x := by
+  simp [Share.equiv, Share.add, Share.zero]
+
+theorem Share.add_assoc_equiv (a b c : Share) :
+    ((a.add b).add c).equiv (a.add (b.add c)) := by
+  unfold Share.equiv Share.add
+  dsimp only
+  have hden : a.den * b.den * c.den = a.den * (b.den * c.den) := Nat.mul_assoc _ _ _
+  rw [hden]
+  congr 1
+  rw [Nat.add_mul, Nat.add_mul, Nat.add_assoc]
+  congr 1
+  · rw [Nat.mul_assoc]
+  · congr 1
+    · rw [Nat.mul_assoc, Nat.mul_assoc, Nat.mul_comm a.den c.den]
+    · rw [Nat.mul_comm a.den b.den, ← Nat.mul_assoc]
+
+theorem sumShares_append_equiv (xs ys : List Share) :
+    (sumShares (xs ++ ys)).equiv ((sumShares xs).add (sumShares ys)) := by
+  induction xs with
+  | nil =>
+      simp [sumShares, Share.equiv, Share.add, Share.zero]
+  | cons x rest ih =>
+      simp only [List.cons_append, sumShares]
+      have h1 : (x.add (sumShares (rest ++ ys))).equiv (x.add ((sumShares rest).add (sumShares ys))) :=
+        Share.add_compat (Share.equiv_refl x) ih
+      exact Share.equiv_trans h1 (Share.equiv_symm (Share.add_assoc_equiv x (sumShares rest) (sumShares ys)))
+
+theorem Share.add_mulNat_equiv (p : Share) (n : Nat) :
+    (p.add (p.mulNat n)).equiv (p.mulNat (1 + n)) := by
+  unfold Share.equiv Share.add Share.mulNat
+  dsimp only
+  rw [Nat.add_mul, Nat.add_mul, Nat.one_mul, Nat.add_mul, Nat.mul_assoc, Nat.mul_assoc, Nat.mul_assoc]
+
+theorem Share.divNat_mulNat_equiv (p : Share) (k : Nat) (hk : 0 < k) :
+    ((p.divNat k hk).mulNat k).equiv p := by
+  unfold Share.equiv Share.divNat Share.mulNat
+  dsimp only
+  rw [Nat.mul_comm k p.num, Nat.mul_assoc, Nat.mul_comm k p.den, ← Nat.mul_assoc]
+
+theorem hasLivingHeirList_iff_countActive_pos (bs : List DescendantBranch) :
+    hasLivingHeirList bs = true ↔ 0 < countActiveBranches bs := by
+  induction bs with
+  | nil => simp [hasLivingHeirList, countActiveBranches]
+  | cons b rest ih =>
+      simp only [hasLivingHeirList, countActiveBranches]
+      cases h : b.hasLivingHeir with
+      | true =>
+          simp only [Bool.true_or, ↓reduceIte, true_iff]
+          omega
+      | false => simp [ih]
+
+mutual
+theorem distributeBranch_conserves (p : Share) (b : DescendantBranch)
+    (hb : b.hasLivingHeir = true) :
+    (sumShares ((distributeBranch p b).map Prod.snd)).equiv p := by
+  match b with
+  | .living id =>
+      simp only [distributeBranch, List.map, sumShares]
+      exact Share.add_zero_right_equiv p
+  | .predeceased subs =>
+      have hpos : 0 < countActiveBranches subs :=
+        (hasLivingHeirList_iff_countActive_pos subs).mp hb
+      unfold distributeBranch
+      cases hcnt : countActiveBranches subs with
+      | zero => exact absurd hcnt (Nat.ne_of_gt hpos)
+      | succ k =>
+          dsimp only
+          have hsub := distributeBranchList_conserves (p.divNat (k + 1) (Nat.succ_pos k)) subs
+          rw [hcnt] at hsub
+          exact Share.equiv_trans hsub (Share.divNat_mulNat_equiv p (k + 1) (Nat.succ_pos k))
+
+theorem distributeBranchList_conserves (p : Share) (bs : List DescendantBranch) :
+    (sumShares ((distributeBranchList p bs).map Prod.snd)).equiv
+      (p.mulNat (countActiveBranches bs)) := by
+  match bs with
+  | [] =>
+      simp [distributeBranchList, countActiveBranches, sumShares, Share.equiv, Share.zero, Share.mulNat]
+  | b :: rest =>
+      simp only [distributeBranchList, countActiveBranches, List.map_append]
+      have hrest := distributeBranchList_conserves p rest
+      cases hb : b.hasLivingHeir with
+      | false =>
+          simp only [Bool.false_eq_true, ↓reduceIte, List.map_nil, List.nil_append, Nat.zero_add]
+          exact hrest
+      | true =>
+          simp only [↓reduceIte]
+          have hhead := distributeBranch_conserves p b hb
+          have happ := sumShares_append_equiv ((distributeBranch p b).map Prod.snd)
+            ((distributeBranchList p rest).map Prod.snd)
+          have hcomb := Share.add_compat hhead hrest
+          exact Share.equiv_trans (Share.equiv_trans happ hcomb)
+            (Share.add_mulNat_equiv p (countActiveBranches rest))
+end
+
+/-- **Universal Per-Stirpes Estate Conservation Theorem (PK 2 luku 1 §)**:
+    For EVERY arbitrary multi-generational `DescendantBranch` tree containing at least one living
+    heir, the exact fractional shares produced by `distributeFirstParentela` sum to EXACTLY 1
+    (`total.num = total.den`) — zero wealth is ever lost or double-counted! -/
+theorem distributeFirstParentela_conserves_estate (children : List DescendantBranch)
+    (hactive : 0 < countActiveBranches children) :
+    let total := sumShares ((distributeFirstParentela children).map Prod.snd)
+    total.num = total.den := by
+  unfold distributeFirstParentela
+  cases hcnt : countActiveBranches children with
+  | zero => exact absurd hcnt (Nat.ne_of_gt hactive)
+  | succ k =>
+      dsimp only
+      have hlist := distributeBranchList_conserves (Share.one.divNat (k + 1) (Nat.succ_pos k)) children
+      rw [hcnt] at hlist
+      have heq := Share.equiv_trans hlist (Share.divNat_mulNat_equiv Share.one (k + 1) (Nat.succ_pos k))
+      simpa [Share.equiv, Share.one] using heq
+
 end FinnishLaw.Civil.Perintokaari

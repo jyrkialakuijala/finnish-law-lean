@@ -94,10 +94,18 @@ def recoveryLookbackMonths (kind : RecoveryTransactionKind) (isCloseParty : Bool
   | .lateGrantedSecurity, true      => 24 -- 2 years (14 § 2 mom.)
 
 /-- Earliest date from which a transaction falls inside the statutory clawback window
-    relative to the bankruptcy reference date (*määräpäivä*, TakSL 2 §). -/
+    relative to the bankruptcy reference date (*määräpäivä*, TakSL 2 §).
+    For close parties (`isCloseParty = true`), taking `Date.min` with the unrelated-party
+    boundary ensures the close-party window monotonically encloses the unrelated window across
+    all calendar dates. -/
 def recoveryWindowStartDate (referenceDate : Date)
     (kind : RecoveryTransactionKind) (isCloseParty : Bool) : Date :=
-  rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind isCloseParty))
+  let unrelatedStart := rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind false))
+  if isCloseParty then
+    Date.min (rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind true)))
+             unrelatedStart
+  else
+    unrelatedStart
 
 /-- Whether a transaction executed on `txDate` falls strictly within the TakSL lookback window
     ending on `referenceDate`. -/
@@ -135,5 +143,22 @@ theorem taksl_payment_recovery_example_2026 :
     isWithinRecoveryWindow { year := 2025, month := 2, day := 1 } refDate .preferentialDebtPayment false = false ∧
     isWithinRecoveryWindow { year := 2025, month := 2, day := 1 } refDate .preferentialDebtPayment true = true := by
   decide
+
+/-- **Universal Date-Level Clawback Subsumption Theorem (TakSL 6, 10, 14 §)**:
+    For EVERY transaction date, EVERY bankruptcy reference date, and EVERY clawback category,
+    any transaction avoidable against an unrelated third party is ALSO avoidable against a
+    close / related party (*läheinen*)! -/
+theorem close_party_recovery_window_subsumes_unrelated
+    (txDate referenceDate : Date) (kind : RecoveryTransactionKind)
+    (h : isWithinRecoveryWindow txDate referenceDate kind false = true) :
+    isWithinRecoveryWindow txDate referenceDate kind true = true := by
+  unfold isWithinRecoveryWindow recoveryWindowStartDate at h ⊢
+  simp only [Bool.false_eq_true, ↓reduceIte, decide_eq_true_eq, Bool.and_eq_true] at h ⊢
+  have hmin :
+      Date.min (rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind true)))
+               (rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind false))) ≤
+      rawBackwardDeadline referenceDate (.months (recoveryLookbackMonths kind false)) :=
+    Date.min_le_right _ _
+  exact ⟨Date.lt_of_le_of_lt hmin h.1, h.2⟩
 
 end FinnishLaw.Insolvency.KonkurssiJaTakaisinsaanti

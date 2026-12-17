@@ -259,4 +259,86 @@ theorem parliament_eligibility_implies_voting_right (p : PersonProfile)
   simp only [Bool.and_eq_true] at h
   exact h.1.1
 
+/-! ## Wiring PL 106 § & 107 § to `Core.Deontic.ContextualNorm` and Proof-Carrying Judgments -/
+
+/-- Statutory reference to Suomen perustuslaki (731/1999) 106 §. -/
+def pl106SectionRef : SectionRef :=
+  { statute := Statutes.perustuslaki, sectionNum := "106 §" }
+
+/-- Statutory reference to Suomen perustuslaki (731/1999) 107 §. -/
+def pl107SectionRef : SectionRef :=
+  { statute := Statutes.perustuslaki, sectionNum := "107 §" }
+
+/-- Proof-carrying constitutional norm-conflict judgment wiring `Perustuslaki` directly to
+    `Core.Deontic.resolveContextualConflict`, recording both the forum/severity outcome and
+    the exact PL 106 § / 107 § statutory citation plus open-texture premise status. -/
+def evaluateConstitutionalConflict {Ctx Act : Type} [DecidableEq Act]
+    (constNorm otherNorm : ContextualNorm Ctx Act)
+    (ctx : Ctx) (asOf : Date)
+    (forum : ConflictForum) (severity : ConflictSeverity) :
+    LegalJudgment ContextualConflictOutcome :=
+  let outcome := resolveContextualConflict constNorm otherNorm ctx asOf forum severity
+  let ref :=
+    if otherNorm.source.statute.rank.isSubordinate then pl107SectionRef else pl106SectionRef
+  let rationale :=
+    match outcome with
+    | .compatible => "No active normative conflict in context"
+    | .firstPrevails .pl106ConstitutionalPrimacy =>
+        "PL 106 §: Court gives primacy to Constitution over Act in manifest conflict"
+    | .firstPrevails .pl107SubordinateDisapplication =>
+        "PL 107 §: Conflicting subordinate decree/regulation disapplied"
+    | .conformingInterpretationRequired =>
+        "PL 106 § limit: non-court forum or non-manifest conflict requires conforming interpretation"
+    | _ => "Resolved under general Finnish norm-hierarchy rules"
+  { value := outcome
+    provisions := [ref, constNorm.source, otherNorm.source]
+    rationale := rationale
+    premises := [
+      ("Normative rank hierarchy (PL 106-107 §)", .deterministic),
+      ("Manifestness of constitutional conflict (ilmeinen ristiriita)", .judicialOpenTexture)
+    ] }
+
+/-- **Cross-Module PL 106 § Theorem**: Wired to `Core.Deontic.resolveContextualConflict`,
+    the Constitution prevails over a conflicting Act of Parliament in a court of law when
+    the conflict is manifest, and requires constitution-conforming interpretation otherwise. -/
+theorem perustuslaki_106_wired_to_deontic {Ctx Act : Type} [DecidableEq Act]
+    (c a : ContextualNorm Ctx Act) (ctx : Ctx) (asOf : Date)
+    (hact : c.act = a.act)
+    (hvc : c.validity.contains asOf = true) (hva : a.validity.contains asOf = true)
+    (hac : c.applies ctx = true) (haa : a.applies ctx = true)
+    (hconf : c.modality.conflicts a.modality = true)
+    (hrc : c.source.statute.rank = .constitution)
+    (hra : a.source.statute.rank = .actOfParliament) :
+    (evaluateConstitutionalConflict c a ctx asOf .courtOfLaw .manifest).value =
+      .firstPrevails .pl106ConstitutionalPrimacy ∧
+    (evaluateConstitutionalConflict c a ctx asOf .administrativeAuthority .manifest).value =
+      .conformingInterpretationRequired ∧
+    (evaluateConstitutionalConflict c a ctx asOf .courtOfLaw .ordinary).value =
+      .conformingInterpretationRequired := by
+  refine ⟨?_, ?_, ?_⟩
+  · exact resolveContextualConflict_pl106_court_manifest c a ctx asOf false false
+      hact hvc hva hac haa hconf hrc hra
+  · exact resolveContextualConflict_pl106_non_court_or_ordinary c a ctx asOf
+      .administrativeAuthority .manifest false false hact hvc hva hac haa hconf hrc hra
+      (Or.inl (by decide))
+  · exact resolveContextualConflict_pl106_non_court_or_ordinary c a ctx asOf
+      .courtOfLaw .ordinary false false hact hvc hva hac haa hconf hrc hra
+      (Or.inr (by decide))
+
+/-- **Cross-Module PL 107 § Theorem**: A subordinate decree conflicting with the Constitution
+    is disapplied in EVERY forum (both courts and administrative authorities). -/
+theorem perustuslaki_107_wired_to_deontic {Ctx Act : Type} [DecidableEq Act]
+    (c sub : ContextualNorm Ctx Act) (ctx : Ctx) (asOf : Date)
+    (forum : ConflictForum) (severity : ConflictSeverity)
+    (hact : c.act = sub.act)
+    (hvc : c.validity.contains asOf = true) (hvs : sub.validity.contains asOf = true)
+    (hac : c.applies ctx = true) (has : sub.applies ctx = true)
+    (hconf : c.modality.conflicts sub.modality = true)
+    (hrc : c.source.statute.rank = .constitution)
+    (hrsub : sub.source.statute.rank.isSubordinate = true) :
+    (evaluateConstitutionalConflict c sub ctx asOf forum severity).value =
+      .firstPrevails .pl107SubordinateDisapplication :=
+  resolveContextualConflict_pl107_any_forum c sub ctx asOf forum severity false false
+    hact hvc hvs hac has hconf (Or.inl hrc) hrsub
+
 end FinnishLaw.Constitutional.Perustuslaki

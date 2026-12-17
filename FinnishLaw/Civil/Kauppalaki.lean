@@ -1,5 +1,6 @@
 import FinnishLaw.Core.Provenance
 import FinnishLaw.Core.Money
+import FinnishLaw.Core.OpenTexture
 
 /-!
 # Kauppalaki (355/1987) — Sale of Goods Act
@@ -221,5 +222,76 @@ theorem as_is_does_not_shield_substantially_worse_goods (f : AsIsDefectFacts)
     hasAsIsDefect f = true := by
   unfold hasAsIsDefect
   simp [h]
+
+/-! ## Canonical Fault Bridge, Explicit Double Force Majeure (KL 27 § 2 mom.), & Checked KL 68 § -/
+
+/-- Map canonical `Core.FaultDegree` and `DishonorableConduct` into `Kauppalaki.SellerConduct`. -/
+def SellerConduct.ofFaultDegree (f : FaultDegree) (d : DishonorableConduct := .none) : SellerConduct :=
+  if f.isAtLeastGross || d == .contraryToHonorAndGoodFaith || d == .fraudulentDeception then
+    .grossNegligenceOrBadFaith
+  else if f == .none then
+    .blameless
+  else
+    .ordinaryNegligence
+
+/-- Embed `SellerConduct` into the canonical `Core.FaultDegree` scale. -/
+def SellerConduct.toFaultDegree : SellerConduct → FaultDegree
+  | .blameless                 => .none
+  | .ordinaryNegligence        => .ordinary
+  | .grossNegligenceOrBadFaith => .gross
+
+/-- Core three force-majeure elements under KL 27 § 1 mom. & 40 § 1 mom. -/
+structure ForceMajeureElements where
+  beyondControl : Bool
+  unforeseeableAtContracting : Bool
+  unavoidableAndInsurmountable : Bool
+  deriving DecidableEq, Repr, BEq
+
+def ForceMajeureElements.isSatisfied (fm : ForceMajeureElements) : Bool :=
+  fm.beyondControl && fm.unforeseeableAtContracting && fm.unavoidableAndInsurmountable
+
+/-- Structured KL 27 § 1–2 mom. control-liability excuse eliminating silent default bias:
+    - `subcontractorImpediment = none`: impediment did not originate from a helper/subcontractor.
+    - `subcontractorImpediment = some subFM`: helper/subcontractor caused the impediment AND must
+      independently satisfy all three force-majeure elements (double force majeure). -/
+structure ControlLiabilityExcuseV2 where
+  sellerImpediment : ForceMajeureElements
+  subcontractorImpediment : Option ForceMajeureElements
+  deriving DecidableEq, Repr, BEq
+
+def ControlLiabilityExcuseV2.isExempt (e : ControlLiabilityExcuseV2) : Bool :=
+  e.sellerImpediment.isSatisfied &&
+    match e.subcontractorImpediment with
+    | none       => true
+    | some subFM => subFM.isSatisfied
+
+/-- KL 27 § 2 mom. double force-majeure theorem: if an impediment originates from a subcontractor
+    who fails any force-majeure element, the seller is NOT exempt from control liability. -/
+theorem subcontractor_failure_defeats_control_excuse
+    (sellerFM subFM : ForceMajeureElements)
+    (hfail : subFM.isSatisfied = false) :
+    ControlLiabilityExcuseV2.isExempt { sellerImpediment := sellerFM,
+                                        subcontractorImpediment := some subFM } = false := by
+  simp [ControlLiabilityExcuseV2.isExempt, hfail]
+
+/-- Checked KL 68 § cover purchase price difference (*kateosto*), explicitly enforcing the
+    statutory preconditions that the cover transaction was executed with due care (*huolellisesti*)
+    and within a reasonable time (*kohtuullisessa ajassa*) after cancellation. -/
+def coverPurchaseDiffChecked
+    (contractPriceCents coverPriceCents : NatCents)
+    (executedWithDueCare : Bool)
+    (withinReasonableTime : Bool) : Option NatCents :=
+  if executedWithDueCare && withinReasonableTime then
+    some (coverPriceCents - contractPriceCents)
+  else
+    none
+
+theorem imprudent_or_untimely_cover_purchase_disallowed
+    (cPrice covPrice : NatCents) (care timely : Bool)
+    (h : care = false ∨ timely = false) :
+    coverPurchaseDiffChecked cPrice covPrice care timely = none := by
+  rcases h with hc | ht
+  · simp [coverPurchaseDiffChecked, hc]
+  · simp [coverPurchaseDiffChecked, ht]
 
 end FinnishLaw.Civil.Kauppalaki

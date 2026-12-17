@@ -151,4 +151,63 @@ theorem negative_equity_cannot_remove_registration
     omega
   exact ⟨h1, decide_eq_false h2⟩
 
+/-! ## Proof-Carrying Algebraic Corporate Distribution Decision (OYL 13 luku 2 § & 5 §) -/
+
+/-- Algebraic corporate distribution decision separating OYL 13:2 § solvency failure from
+    OYL 13:5 § balance-sheet distributable-equity shortfall. -/
+inductive DistributionDecision where
+  | lawful (headroomCents : EuroCents)
+  | unlawfulInsolvencyOnly
+  | unlawfulExceedsBalanceSheetOnly (shortfallCents : EuroCents)
+  | unlawfulBothSolvencyAndBalanceSheet (shortfallCents : EuroCents)
+  deriving DecidableEq, Repr, BEq
+
+/-- Proof-carrying distribution judgment bound directly to `Statutes.osakeyhtiolaki` (624/2006). -/
+def evaluateDistributionDecision (c : DistributionCheck) : LegalJudgment DistributionDecision :=
+  let maxDist := maxDistributableEquityCents c
+  let proposed := Int.ofNat c.proposedDistributionCents
+  let balancePasses := decide (proposed ≤ maxDist)
+  if !c.wouldBeInsolvent && balancePasses then
+    { value := .lawful (maxDist - proposed)
+      provisions := [
+        { statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "2 §" },
+        { statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "5 §" }
+      ]
+      rationale := "Distribution satisfies both OYL 13:2 § solvency test and 13:5 § balance-sheet test"
+      premises := [
+        ("Balance-sheet unrestricted equity cap (OYL 13:5 §)", .deterministic),
+        ("Solvency assessment (OYL 13:2 § maksukykyisyystesti)", .judicialOpenTexture)
+      ] }
+  else if c.wouldBeInsolvent && balancePasses then
+    { value := .unlawfulInsolvencyOnly
+      provisions := [{ statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "2 §" }]
+      rationale := "Blocked by OYL 13:2 § solvency test despite sufficient balance-sheet equity"
+      premises := [("Solvency assessment (OYL 13:2 § maksukykyisyystesti)", .judicialOpenTexture)] }
+  else if !c.wouldBeInsolvent && !balancePasses then
+    { value := .unlawfulExceedsBalanceSheetOnly (proposed - maxDist)
+      provisions := [{ statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "5 §" }]
+      rationale := "Blocked by OYL 13:5 §: proposed distribution exceeds distributable unrestricted equity"
+      premises := [("Balance-sheet unrestricted equity cap (OYL 13:5 §)", .deterministic)] }
+  else
+    { value := .unlawfulBothSolvencyAndBalanceSheet (proposed - maxDist)
+      provisions := [
+        { statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "2 §" },
+        { statute := Statutes.osakeyhtiolaki, chapter := some "13 luku", sectionNum := "5 §" }
+      ]
+      rationale := "Blocked by BOTH OYL 13:2 § solvency test and OYL 13:5 § balance-sheet test"
+      premises := [
+        ("Balance-sheet unrestricted equity cap (OYL 13:5 §)", .deterministic),
+        ("Solvency assessment (OYL 13:2 § maksukykyisyystesti)", .judicialOpenTexture)
+      ] }
+
+/-- Coherence between `evaluateDistributionDecision` and `isDistributionLawful`. -/
+theorem distribution_decision_lawful_iff (c : DistributionCheck) :
+    isDistributionLawful c = true ↔
+      ∃ headroom, (evaluateDistributionDecision c).value = .lawful headroom := by
+  unfold isDistributionLawful evaluateDistributionDecision
+  dsimp only
+  cases h1 : c.wouldBeInsolvent <;>
+  cases h2 : decide (Int.ofNat c.proposedDistributionCents ≤ maxDistributableEquityCents c) <;>
+  simp
+
 end FinnishLaw.Corporate.Osakeyhtiolaki

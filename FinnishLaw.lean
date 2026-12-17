@@ -63,6 +63,7 @@ import FinnishLaw.Core.ProvenanceExpandedBI
 import FinnishLaw.Core.ProvenanceExpandedBJ
 import FinnishLaw.Core.Time
 import FinnishLaw.Core.Money
+import FinnishLaw.Core.OpenTexture
 import FinnishLaw.Core.Deontic
 import FinnishLaw.Procedural.Maaraaikalaki
 import FinnishLaw.Procedural.Valimiesmenettelylaki

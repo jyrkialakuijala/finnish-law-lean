@@ -1,6 +1,8 @@
 import FinnishLaw.Core.Provenance
 import FinnishLaw.Core.Money
+import FinnishLaw.Core.OpenTexture
 import FinnishLaw.Civil.Oikeustoimilaki
+import FinnishLaw.Civil.Kauppalaki
 
 /-!
 # Finnish Supreme Court (*Korkein oikeus*, KKO) Contract Law Precedents & Doctrines
@@ -353,5 +355,63 @@ theorem kko_2018_37_reasonable_notice_lawful (given req : Nat) (h : req ≤ give
     evaluateContinuingTermination false given req = .lawfulNoDamages := by
   unfold evaluateContinuingTermination
   simp [h]
+
+/-! ## 8. High Threshold for OikTL 36 § Adjustment on Allocated Risks (KKO 2001:27) & Cross-Doctrine Coherence -/
+
+/-- Structured factual criteria for **KKO 2001:27** (*OikTL 36 § kohtuullistamiskynnys*):
+    commercial parties who explicitly allocate a foreseeable risk (such as construction/delivery
+    delay penalties) cannot obtain OikTL 36 § adjustment merely because that risk materializes,
+    absent extraordinary unforeseeable imbalance or bad-faith exploitation. -/
+structure KKO2001_27_Facts where
+  commercialB2BContract : Bool
+  riskExpresslyAllocatedByContract : Bool
+  riskMaterializationWasForeseeable : Bool
+  extraordinaryUnforeseeableImbalance : Bool := false
+  counterpartyBadFaithExploitation : Bool := false
+  deriving DecidableEq, Repr, BEq
+
+/-- Evaluate whether KKO 2001:27 permits OikTL 36 § adjustment of an allocated commercial penalty/risk. -/
+def kko_2001_27_permitsAdjustment (f : KKO2001_27_Facts) : Bool :=
+  if f.commercialB2BContract && f.riskExpresslyAllocatedByContract && f.riskMaterializationWasForeseeable then
+    f.extraordinaryUnforeseeableImbalance || f.counterpartyBadFaithExploitation
+  else
+    true
+
+/-- **KKO 2001:27 Theorem**: In a commercial B2B contract, materialization of an expressly
+    allocated foreseeable risk does NOT justify OikTL 36 § adjustment absent extraordinary
+    unforeseeable imbalance or bad-faith exploitation. -/
+theorem kko_2001_27_allocated_risk_blocks_adjustment (f : KKO2001_27_Facts)
+    (hb2b : f.commercialB2BContract = true)
+    (halloc : f.riskExpresslyAllocatedByContract = true)
+    (hfore : f.riskMaterializationWasForeseeable = true)
+    (hnoext : f.extraordinaryUnforeseeableImbalance = false)
+    (hnobad : f.counterpartyBadFaithExploitation = false) :
+    kko_2001_27_permitsAdjustment f = false := by
+  simp [kko_2001_27_permitsAdjustment, hb2b, halloc, hfore, hnoext, hnobad]
+
+/-- Map a KKO 2025:3 `GrossNegligenceAssessment` onto the canonical `Core.FaultDegree` scale. -/
+def GrossNegligenceAssessment.toFaultDegree (a : GrossNegligenceAssessment) : FaultDegree :=
+  if a.intentionalBreach then .intentional
+  else if a.consciousDisregardOfCare || a.manifestSubstantialDepartureFromProStandard then .gross
+  else .ordinary
+
+/-- **Cross-Doctrine Gross Negligence Coherence Theorem (KKO 2025:3 ↔ KL 33 §)**:
+    Any breach meeting KKO 2025:3's intent/gross-negligence threshold simultaneously:
+    1. Maps to `FaultDegree.gross` or `.intentional` (`isAtLeastGross = true`),
+    2. Pierces contractual liability caps (`damagesWithLiabilityCapCents = actualLoss`), AND
+    3. Overrides late notice of defect under `Kauppalaki` 33 § (`mayInvokeDefect = true`)! -/
+theorem cross_doctrine_gross_negligence_coherence
+    (a : GrossNegligenceAssessment) (loss cap : NatCents) (timely : Bool)
+    (hgross : isIntentionalOrGrosslyNegligent a = true) :
+    a.toFaultDegree.isAtLeastGross = true ∧
+    damagesWithLiabilityCapCents loss cap a = loss ∧
+    Kauppalaki.mayInvokeDefect timely (Kauppalaki.SellerConduct.ofFaultDegree a.toFaultDegree) = true := by
+  have hdeg : a.toFaultDegree.isAtLeastGross = true := by
+    cases a with
+    | mk i c m =>
+        cases i <;> cases c <;> cases m <;> revert hgross <;> decide
+  refine ⟨hdeg, kko_2025_3_gross_negligence_pierces_cap loss cap a hgross, ?_⟩
+  simp only [Kauppalaki.SellerConduct.ofFaultDegree, hdeg, Bool.true_or, ↓reduceIte]
+  exact Kauppalaki.section33_gross_negligence_overrides_late_notice timely
 
 end FinnishLaw.Civil.ContractCaseLaw

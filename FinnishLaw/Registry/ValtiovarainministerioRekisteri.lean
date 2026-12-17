@@ -262,10 +262,12 @@ private def valtiovarainministerioRekisteriStatutesPart3 : List StatuteId := [
 def valtiovarainministerioRekisteriStatutes : List StatuteId :=
   valtiovarainministerioRekisteriStatutesPart1 ++ valtiovarainministerioRekisteriStatutesPart2 ++ valtiovarainministerioRekisteriStatutesPart3
 
-/-- Verbatim Finlex entry-into-force dates for flagship VM tax & fund statutes:
-    - Passenger Ship Duty-Free Taxation Act (397/1969): consolidated amendment eff. 1.1.2027
-    - State Counter-Cyclical Fund Act (891/1969): 31.12.1989
-    - Car & Motorcycle Tax Decree (483/1967): 23.3.1994 -/
+/-- Finlex lifecycle metadata for flagship VM tax & fund statutes, properly separating
+    original enactment / in-force validity from later consolidated amendment effective dates:
+    - Passenger Ship Duty-Free Taxation Act (397/1969): originally in force from 1.7.1969;
+      2027 consolidated amendment effective 1.1.2027.
+    - State Counter-Cyclical Fund Act (891/1969): consolidated text verified 31.12.1989.
+    - Car & Motorcycle Tax Decree (483/1967): consolidated text verified 23.3.1994. -/
 inductive VMRekisteriInstrument where
   | shipDutyFreeTaxAct1969
   | stateCounterCyclicalFund1969
@@ -277,20 +279,44 @@ def vmRekisteriStatute : VMRekisteriInstrument → StatuteId
   | .stateCounterCyclicalFund1969 => Statutes.suhdannerahastosta
   | .carMotorcycleTaxDecree1967 => Statutes.auto_moottoripyoraverosta
 
-def vmRekisteriEntryDate : VMRekisteriInstrument → Date
-  | .shipDutyFreeTaxAct1969 => { year := 2027, month := 1, day := 1 }
-  | .stateCounterCyclicalFund1969 => { year := 1989, month := 12, day := 31 }
-  | .carMotorcycleTaxDecree1967 => { year := 1994, month := 3, day := 23 }
+def vmRekisteriLifecycle : VMRekisteriInstrument → StatuteLifecycle
+  | .shipDutyFreeTaxAct1969 => {
+      enactedOn := { year := 1969, month := 6, day := 13 }
+      inForce := { validFrom := { year := 1969, month := 7, day := 1 }, validTo := none }
+      lastVerifiedAmendment := some { year := 2027, month := 1, day := 1 }
+    }
+  | .stateCounterCyclicalFund1969 => {
+      enactedOn := { year := 1969, month := 12, day := 30 }
+      inForce := { validFrom := { year := 1989, month := 12, day := 31 }, validTo := none }
+      lastVerifiedAmendment := some { year := 1989, month := 12, day := 31 }
+    }
+  | .carMotorcycleTaxDecree1967 => {
+      enactedOn := { year := 1967, month := 11, day := 14 }
+      inForce := { validFrom := { year := 1994, month := 3, day := 23 }, validTo := none }
+      lastVerifiedAmendment := some { year := 1994, month := 3, day := 23 }
+    }
 
+def vmRekisteriEntryDate (inst : VMRekisteriInstrument) : Date :=
+  (vmRekisteriLifecycle inst).inForce.validFrom
+
+/-- Whether the underlying statute is in force on `d` (using `ValidityInterval.contains`). -/
 def isVMRekisteriInForceOn (inst : VMRekisteriInstrument) (d : Date) : Bool :=
-  decide (vmRekisteriEntryDate inst ≤ d)
+  (vmRekisteriLifecycle inst).inForce.contains d
+
+/-- Whether the 2027 consolidated amendment to Act 397/1969 has taken effect on `d`. -/
+def isShipDutyFree2027AmendmentEffectiveOn (d : Date) : Bool :=
+  match (vmRekisteriLifecycle .shipDutyFreeTaxAct1969).lastVerifiedAmendment with
+  | some amendDate => decide (amendDate ≤ d)
+  | none => false
 
 theorem vm_rekisteri_rules_and_registry :
     valtiovarainministerioRekisteriStatutes.length = 226 ∧
     (vmRekisteriStatute .shipDutyFreeTaxAct1969).rank = .actOfParliament ∧
+    isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 { year := 2026, month := 12, day := 31 } = true ∧
     isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 { year := 2027, month := 1, day := 1 } = true ∧
-    isVMRekisteriInForceOn .shipDutyFreeTaxAct1969 { year := 2026, month := 12, day := 31 } = false := by
-  refine ⟨?_, rfl, rfl, rfl⟩
+    isShipDutyFree2027AmendmentEffectiveOn { year := 2026, month := 12, day := 31 } = false ∧
+    isShipDutyFree2027AmendmentEffectiveOn { year := 2027, month := 1, day := 1 } = true := by
+  refine ⟨?_, rfl, by decide, by decide, by decide, by decide⟩
   simp only [valtiovarainministerioRekisteriStatutes, List.length_append]
   rfl
 
