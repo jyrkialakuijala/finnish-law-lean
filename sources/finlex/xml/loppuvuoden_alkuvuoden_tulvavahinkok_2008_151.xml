@@ -1,0 +1,71 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/151/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/151"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/151/ajantasa"/>
+                    <FRBRdate date="2008-03-12" name="dateIssued"/>
+                    <FRBRdate date="2008-03-17" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="151"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/151/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/151/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/151/ajantasa/2008-03-12/fin"/>
+                    <FRBRdate date="2008-03-12" name="dateIssued"/>
+                    <FRBRdate date="2008-03-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20080151"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/151/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/151/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/151/ajantasa/2008-03-12/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRdate date="2008-03-17" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2008-03-19"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>kumoutunut ks. L 1001/2011</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1983/284">284/1983</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>151/2008</docNumber>
+                <docTitle>Maa- ja metsätalousministeriön asetus loppuvuoden 2006 ja alkuvuoden 2007 tulvavahinkokorvausten maksamisesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

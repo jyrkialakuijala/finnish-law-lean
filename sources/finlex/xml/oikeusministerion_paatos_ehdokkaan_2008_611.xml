@@ -1,0 +1,90 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/611/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/611"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/611/ajantasa"/>
+                    <FRBRdate date="2008-09-23" name="dateIssued"/>
+                    <FRBRdate date="2008-09-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="611"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/611/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/611/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/611/ajantasa/2008-09-23/fin"/>
+                    <FRBRdate date="2008-09-23" name="dateIssued"/>
+                    <FRBRdate date="2008-09-23" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20080611"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2008/611/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2008/611/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2008/611/ajantasa/2008-09-23/fin/xml"/>
+                    <FRBRdate date="2026-10-17" name="dateProduced"/>
+                    <FRBRdate date="2008-09-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2008</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:noteEditorial>sis. liite</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/414">414/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>611/2008</docNumber>
+                <docTitle>Oikeusministeriön päätös ehdokkaan vaalirahoituksen ilmoittamisessa vuoden 2008 kunnallisvaaleissa käytettävän lomakkeen kaavan vahvistamisesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteTextWrapper">
+                <content>
+                    <tblock>
+                        <p>
+                            Oikeusministeriö on ehdokkaan vaalirahoituksen ilmoittamisesta annetun lain 
+                            <ref href="/akn/fi/act/statute-consolidated/2000/414#sec_4">(414/2000) 4 §:n</ref>
+                             2 momentin nojalla 23 päivänä syyskuuta 2008 vahvistanut kaavan ilmoituslomakkeelle, jota voidaan käyttää ehdokkaan vaalirahoituksen ilmoittamiseen vuoden 2008 kunnallisvaaleissa, ja Suomen säädöskokoelmasta annetun lain 
+                            <ref href="/akn/fi/act/statute-consolidated/2000/188#sec_6">(188/2000) 6 §:n</ref>
+                             2 momentin nojalla päättänyt tämän vahvistamispäätöksen ja vahvistetun kaavan mukaisen lomakkeen julkaisemisesta Suomen säädöskokoelmassa.
+                        </p>
+                        <p>Vahvistettu kaava on tämän päätöksen liitteenä.</p>
+                    </tblock>
+                </content>
+            </hcontainer>
+            <hcontainer name="attachments">
+                <hcontainer eId="attachment_1" name="attachment">
+                    <content>
+                        <p>
+                            <a href="media/5570.pdf">Liite PDF-tiedostona.</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

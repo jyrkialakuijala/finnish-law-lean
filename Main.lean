@@ -198,6 +198,18 @@ open FinnishLaw.Archive.SisaministerioArkisto
 open FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
 open FinnishLaw.Archive.PuolustusministerioArkisto
 open FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
+open FinnishLaw.Corpus.OikeusministerioKokoelma
+open FinnishLaw.Corpus.TyoJaElinkeinoministerioKokoelma
+open FinnishLaw.Corpus.MaaJaMetsatalousministerioKokoelma
+open FinnishLaw.Corpus.SosiaaliJaTerveysministerioKokoelma
+open FinnishLaw.Corpus.ValtiovarainministerioKokoelma
+open FinnishLaw.Corpus.YmparistoministerioKokoelma
+open FinnishLaw.Corpus.LiikenneJaViestintaministerioKokoelma
+open FinnishLaw.Corpus.UlkoministerioKokoelma
+open FinnishLaw.Corpus.SisaministerioKokoelma
+open FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
+open FinnishLaw.Corpus.PuolustusministerioKokoelma
+open FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1009,7 +1021,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioArkistoStatutes ++ ymparistoministerioArkistoStatutes ++
   liikenneJaViestintaministerioArkistoStatutes ++ ulkoministerioArkistoStatutes ++
   sisaministerioArkistoStatutes ++ opetusJaKulttuuriministerioArkistoStatutes ++
-  puolustusministerioArkistoStatutes ++ valtioneuvostoJaEduskuntaArkistoStatutes
+  puolustusministerioArkistoStatutes ++ valtioneuvostoJaEduskuntaArkistoStatutes ++
+  oikeusministerioKokoelmaStatutes ++ tyoJaElinkeinoministerioKokoelmaStatutes ++
+  maaJaMetsatalousministerioKokoelmaStatutes ++ sosiaaliJaTerveysministerioKokoelmaStatutes ++
+  valtiovarainministerioKokoelmaStatutes ++ ymparistoministerioKokoelmaStatutes ++
+  liikenneJaViestintaministerioKokoelmaStatutes ++ ulkoministerioKokoelmaStatutes ++
+  sisaministerioKokoelmaStatutes ++ opetusJaKulttuuriministerioKokoelmaStatutes ++
+  puolustusministerioKokoelmaStatutes ++ valtioneuvostoJaEduskuntaKokoelmaStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1400,6 +1418,20 @@ def main : IO Unit := do
   IO.println s!"181. OKM Arkisto ({opetusJaKulttuuriministerioArkistoStatutes.length} statutes): UNESCO Global Higher-Ed Convention (1146/2023) in force = {isOKMArchiveInForceOn .unescoHigherEdRecognition2023 refDate2026}"
   IO.println s!"182. PLM Arkisto ({puolustusministerioArkistoStatutes.length} statutes): Nordic Security of Supply (422/2020) in force = {isPLMArchiveInForceOn .nordicSecurityOfSupply2020 refDate2026} | Military Intel Oversight (1000/2019) = {isPLMArchiveInForceOn .militaryIntelOversight2019 refDate2026}"
   IO.println s!"183. VNK & Eduskunta Arkisto ({valtioneuvostoJaEduskuntaArkistoStatutes.length} statutes): Itla Foundation Act (1004/2017) in force = {isVNKArchiveInForceOn .itlaChildrensFoundation2017 refDate2026} | NEFAB Airspace (827/2012) = {isVNKArchiveInForceOn .nefabAirspaceBlock2012 refDate2026}"
+
+  -- 184–195. Ring 24: 2,000-Statute Consolidated Corpus Expansion (7,780 Finlex Statutes Total!)
+  IO.println s!"184. OM Kokoelma ({oikeusministerioKokoelmaStatutes.length} statutes): Cybercrime Protocol Act (510/2011) in force = {isJusticeKokoelmaInForceOn .coeCybercrimeProtocolAct2011 refDate2026} | Hague Adults (62/2011) = {isJusticeKokoelmaInForceOn .hagueAdultsProtection2011 refDate2026}"
+  IO.println s!"185. TEM Kokoelma ({tyoJaElinkeinoministerioKokoelmaStatutes.length} statutes): EPC London Agreement (1095/2011) in force = {isTEMKokoelmaInForceOn .epcLondonAgreement2011 refDate2026} | Toy Chemical Safety (1352/2011) = {isTEMKokoelmaInForceOn .toyChemicalSafety2011 refDate2026}"
+  IO.println s!"186. MMM Kokoelma ({maaJaMetsatalousministerioKokoelmaStatutes.length} statutes): Food-Contact Plastics (106/2011) in force = {isMMMKokoelmaInForceOn .foodContactPlastics2011 refDate2026} | Processing Aids (1020/2011) = {isMMMKokoelmaInForceOn .foodProcessingAids2011 refDate2026}"
+  IO.println s!"187. STM Kokoelma ({sosiaaliJaTerveysministerioKokoelmaStatutes.length} statutes): Northern Dim. Health (1055/2012) in force = {isSTMKokoelmaInForceOn .northernDimensionHealth2012 refDate2026} | 2013 Pension Index Act (709/2012) = {isSTMKokoelmaInForceOn .earlyPensionIndexAct2012 refDate2026}"
+  IO.println s!"188. VM Kokoelma ({valtiovarainministerioKokoelmaStatutes.length} statutes): Local Self-Gov Protocol (103/2012) in force = {isVMKokoelmaInForceOn .euroLocalSelfGovProtocol2012 refDate2026} | Cook Islands TIEA (76/2012) = {isVMKokoelmaInForceOn .cookIslandsTIEA2012 refDate2026}"
+  IO.println s!"189. YM Kokoelma ({ymparistoministerioKokoelmaStatutes.length} statutes): Antarctic Annex II Act (1018/2010) in force = {isYMKokoelmaInForceOn .antarcticAnnexIIAct2010 refDate2026} | Annex V (1121/2011) = {isYMKokoelmaInForceOn .antarcticAnnexV2011 refDate2026}"
+  IO.println s!"190. LVM Kokoelma ({liikenneJaViestintaministerioKokoelmaStatutes.length} statutes): Saimaa Canal Lease Act (104/2011) in force = {isLVMKokoelmaInForceOn .saimaaCanalLeaseAct2011 refDate2026} | Sweden ATS Delegation (587/2012) = {isLVMKokoelmaInForceOn .swedenATSDelegation2012 refDate2026}"
+  IO.println s!"191. UM Kokoelma ({ulkoministerioKokoelmaStatutes.length} statutes): EU–Serbia SAA Act (1061/2011) in force = {isUMKokoelmaInForceOn .euSerbiaSAA2011 refDate2026} | Nepal BIT (54/2011) = {isUMKokoelmaInForceOn .nepalInvestmentProtection2011 refDate2026}"
+  IO.println s!"192. SM Kokoelma ({sisaministerioKokoelmaStatutes.length} statutes): UN Firearms Protocol Act (128/2011) in force = {isSMKokoelmaInForceOn .unFirearmsProtocolAct2011 refDate2026} | Prüm Act (277/2007) = {isSMKokoelmaInForceOn .prumTreatyAct2007 refDate2026}"
+  IO.println s!"193. OKM Kokoelma ({opetusJaKulttuuriministerioKokoelmaStatutes.length} statutes): European FAIR Facility (1185/2011) in force = {isOKMKokoelmaInForceOn .fairResearchFacility2011 refDate2026} | Polytechnic Fees (1230/2009) = {isOKMKokoelmaInForceOn .polytechnicFees2009 refDate2026}"
+  IO.println s!"194. PLM Kokoelma ({puolustusministerioKokoelmaStatutes.length} statutes): Military Ranks Decree (1355/2006) in force = {isPLMKokoelmaInForceOn .militaryRanksDecree2006 refDate2026} | US R&D Exchange Act (852/2010) = {isPLMKokoelmaInForceOn .finlandUSRDExchangeAct2010 refDate2026}"
+  IO.println s!"195. VNK & Eduskunta Kokoelma ({valtioneuvostoJaEduskuntaKokoelmaStatutes.length} statutes): Ombudsman Rules (209/2002) in force = {isVNKKokoelmaInForceOn .ombudsmanRulesOfProc2002 refDate2026} | TEM Creation Act (971/2007) = {isVNKKokoelmaInForceOn .temFormationTransferAct2007 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

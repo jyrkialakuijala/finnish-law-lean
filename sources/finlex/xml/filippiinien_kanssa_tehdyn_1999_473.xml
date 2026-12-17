@@ -1,0 +1,67 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/473/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/473"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/473/ajantasa"/>
+                    <FRBRdate date="1999-03-12" name="dateIssued"/>
+                    <FRBRdate date="1999-04-12" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="473"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/473/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/473/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/473/ajantasa/1999-03-12/fin"/>
+                    <FRBRdate date="1999-03-12" name="dateIssued"/>
+                    <FRBRdate date="1999-03-12" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19990473"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1999/473/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1999/473/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1999/473/ajantasa/1999-03-12/fin/xml"/>
+                    <FRBRdate date="2026-05-20" name="dateProduced"/>
+                    <FRBRdate date="1999-04-12" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1999</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1999-04-16"/>
+                    <finlex:noteEditorial>ks. A 474/1999</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:noteEditorial>SopS 52/1999</finlex:noteEditorial>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>473/1999</docNumber>
+                <docTitle>Laki Filippiinien kanssa tehdyn sijoitusten edistämistä ja suojaamista koskevan sopimuksen eräiden määräysten hyväksymisestä</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

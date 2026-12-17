@@ -199,6 +199,18 @@ import FinnishLaw.Archive.SisaministerioArkisto
 import FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
 import FinnishLaw.Archive.PuolustusministerioArkisto
 import FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
+import FinnishLaw.Corpus.OikeusministerioKokoelma
+import FinnishLaw.Corpus.TyoJaElinkeinoministerioKokoelma
+import FinnishLaw.Corpus.MaaJaMetsatalousministerioKokoelma
+import FinnishLaw.Corpus.SosiaaliJaTerveysministerioKokoelma
+import FinnishLaw.Corpus.ValtiovarainministerioKokoelma
+import FinnishLaw.Corpus.YmparistoministerioKokoelma
+import FinnishLaw.Corpus.LiikenneJaViestintaministerioKokoelma
+import FinnishLaw.Corpus.UlkoministerioKokoelma
+import FinnishLaw.Corpus.SisaministerioKokoelma
+import FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
+import FinnishLaw.Corpus.PuolustusministerioKokoelma
+import FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -318,6 +330,18 @@ open FinnishLaw.Archive.SisaministerioArkisto
 open FinnishLaw.Archive.OpetusJaKulttuuriministerioArkisto
 open FinnishLaw.Archive.PuolustusministerioArkisto
 open FinnishLaw.Archive.ValtioneuvostoJaEduskuntaArkisto
+open FinnishLaw.Corpus.OikeusministerioKokoelma
+open FinnishLaw.Corpus.TyoJaElinkeinoministerioKokoelma
+open FinnishLaw.Corpus.MaaJaMetsatalousministerioKokoelma
+open FinnishLaw.Corpus.SosiaaliJaTerveysministerioKokoelma
+open FinnishLaw.Corpus.ValtiovarainministerioKokoelma
+open FinnishLaw.Corpus.YmparistoministerioKokoelma
+open FinnishLaw.Corpus.LiikenneJaViestintaministerioKokoelma
+open FinnishLaw.Corpus.UlkoministerioKokoelma
+open FinnishLaw.Corpus.SisaministerioKokoelma
+open FinnishLaw.Corpus.OpetusJaKulttuuriministerioKokoelma
+open FinnishLaw.Corpus.PuolustusministerioKokoelma
+open FinnishLaw.Corpus.ValtioneuvostoJaEduskuntaKokoelma
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2380,5 +2404,105 @@ theorem case188_archive_expansion_total_is_1000 :
       okm_arkisto_rules_and_registry.1,
       plm_arkisto_rules_and_registry.1,
       vnk_arkisto_rules_and_registry.1]
+
+/-! ## Cases 189–201: 2,000-Statute Consolidated Corpus Expansion (7,780 Finlex Statutes Total!) -/
+
+theorem case189_justice_corpus_cybercrime_and_hague :
+    isJusticeKokoelmaInForceOn .coeCybercrimeProtocolAct2011 { year := 2011, month := 9, day := 1 } = true ∧
+    isJusticeKokoelmaInForceOn .coeCybercrimeProtocolAct2011 { year := 2011, month := 8, day := 31 } = false ∧
+    isJusticeKokoelmaInForceOn .hagueAdultsProtection2011 { year := 2011, month := 3, day := 1 } = true := by
+  decide
+
+theorem case190_tem_corpus_epc_london_and_toys :
+    isTEMKokoelmaInForceOn .epcLondonAgreement2011 { year := 2011, month := 11, day := 1 } = true ∧
+    isTEMKokoelmaInForceOn .toyChemicalSafety2011 { year := 2013, month := 7, day := 20 } = true ∧
+    isTEMKokoelmaInForceOn .mineHoisting2011 { year := 2012, month := 1, day := 1 } = true := by
+  decide
+
+theorem case191_mmm_corpus_food_contact_and_tornio :
+    isMMMKokoelmaInForceOn .foodContactPlastics2011 { year := 2011, month := 2, day := 15 } = true ∧
+    isMMMKokoelmaInForceOn .foodProcessingAids2011 { year := 2011, month := 9, day := 15 } = true ∧
+    isMMMKokoelmaInForceOn .tornioRiverProtocol2012 { year := 2012, month := 5, day := 10 } = true := by
+  decide
+
+theorem case192_stm_corpus_health_partnership_and_pensions :
+    isSTMKokoelmaInForceOn .northernDimensionHealth2012 { year := 2012, month := 12, day := 31 } = true ∧
+    isSTMKokoelmaInForceOn .earlyPensionIndexAct2012 { year := 2013, month := 1, day := 1 } = true ∧
+    isSTMKokoelmaInForceOn .yelRates2012Decree { year := 2012, month := 1, day := 1 } = true := by
+  decide
+
+theorem case193_vm_corpus_local_charter_and_tiea :
+    isVMKokoelmaInForceOn .euroLocalSelfGovProtocol2012 { year := 2012, month := 6, day := 1 } = true ∧
+    isVMKokoelmaInForceOn .cookIslandsTIEA2012 { year := 2012, month := 2, day := 27 } = true ∧
+    isVMKokoelmaInForceOn .nordicNatureCoins2012 { year := 2012, month := 9, day := 3 } = true := by
+  decide
+
+theorem case194_ym_corpus_antarctic_protocol_and_infra :
+    isYMKokoelmaInForceOn .antarcticAnnexIIAct2010 { year := 2017, month := 1, day := 5 } = true ∧
+    isYMKokoelmaInForceOn .antarcticAnnexV2011 { year := 2011, month := 11, day := 10 } = true ∧
+    isYMKokoelmaInForceOn .residentialInfraGrants2009 { year := 2010, month := 1, day := 1 } = true := by
+  decide
+
+theorem case195_lvm_corpus_saimaa_canal_and_solas :
+    isLVMKokoelmaInForceOn .saimaaCanalLeaseAct2011 { year := 2012, month := 2, day := 17 } = true ∧
+    isLVMKokoelmaInForceOn .swedenATSDelegation2012 { year := 2012, month := 11, day := 4 } = true ∧
+    isLVMKokoelmaInForceOn .solasAmendments2012 { year := 2013, month := 1, day := 1 } = true := by
+  decide
+
+theorem case196_um_corpus_eu_serbia_and_nepal_bit :
+    isUMKokoelmaInForceOn .euSerbiaSAA2011 { year := 2013, month := 9, day := 1 } = true ∧
+    isUMKokoelmaInForceOn .nepalInvestmentProtection2011 { year := 2011, month := 1, day := 28 } = true ∧
+    isUMKokoelmaInForceOn .auMediationSupport2012 { year := 2012, month := 12, day := 5 } = true := by
+  decide
+
+theorem case197_sm_corpus_palermo_prum_and_sar :
+    isSMKokoelmaInForceOn .unFirearmsProtocolAct2011 { year := 2011, month := 6, day := 16 } = true ∧
+    isSMKokoelmaInForceOn .prumTreatyAct2007 { year := 2007, month := 6, day := 17 } = true ∧
+    isSMKokoelmaInForceOn .maritimeSARAmendmentsAct2009 { year := 2010, month := 1, day := 1 } = true := by
+  decide
+
+theorem case198_okm_corpus_fair_facility_and_fees :
+    isOKMKokoelmaInForceOn .fairResearchFacility2011 { year := 2011, month := 12, day := 1 } = true ∧
+    isOKMKokoelmaInForceOn .polytechnicFees2009 { year := 2010, month := 1, day := 1 } = true ∧
+    isOKMKokoelmaInForceOn .educationUnitPrices2012 { year := 2012, month := 1, day := 1 } = true := by
+  decide
+
+theorem case199_plm_corpus_ranks_and_defence_rd :
+    isPLMKokoelmaInForceOn .militaryRanksDecree2006 { year := 2007, month := 1, day := 1 } = true ∧
+    isPLMKokoelmaInForceOn .finlandUSRDExchangeAct2010 { year := 2010, month := 10, day := 13 } = true ∧
+    isPLMKokoelmaInForceOn .occarEssorAct2008 { year := 2008, month := 12, day := 10 } = true := by
+  decide
+
+theorem case200_vnk_corpus_ombudsman_kela_and_tem_act :
+    isVNKKokoelmaInForceOn .ombudsmanRulesOfProc2002 { year := 2002, month := 4, day := 1 } = true ∧
+    isVNKKokoelmaInForceOn .kelaTrusteesRules2002 { year := 2002, month := 8, day := 1 } = true ∧
+    isVNKKokoelmaInForceOn .temFormationTransferAct2007 { year := 2008, month := 1, day := 1 } = true := by
+  decide
+
+theorem case201_corpus_expansion_total_is_2000 :
+    oikeusministerioKokoelmaStatutes.length +
+    tyoJaElinkeinoministerioKokoelmaStatutes.length +
+    maaJaMetsatalousministerioKokoelmaStatutes.length +
+    sosiaaliJaTerveysministerioKokoelmaStatutes.length +
+    valtiovarainministerioKokoelmaStatutes.length +
+    ymparistoministerioKokoelmaStatutes.length +
+    liikenneJaViestintaministerioKokoelmaStatutes.length +
+    ulkoministerioKokoelmaStatutes.length +
+    sisaministerioKokoelmaStatutes.length +
+    opetusJaKulttuuriministerioKokoelmaStatutes.length +
+    puolustusministerioKokoelmaStatutes.length +
+    valtioneuvostoJaEduskuntaKokoelmaStatutes.length = 2000 := by
+  rw [oikeusministerio_kokoelma_rules_and_registry.1,
+      tem_kokoelma_rules_and_registry.1,
+      mmm_kokoelma_rules_and_registry.1,
+      stm_kokoelma_rules_and_registry.1,
+      vm_kokoelma_rules_and_registry.1,
+      ym_kokoelma_rules_and_registry.1,
+      lvm_kokoelma_rules_and_registry.1,
+      um_kokoelma_rules_and_registry.1,
+      sm_kokoelma_rules_and_registry.1,
+      okm_kokoelma_rules_and_registry.1,
+      plm_kokoelma_rules_and_registry.1,
+      vnk_kokoelma_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies
