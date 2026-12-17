@@ -295,6 +295,18 @@ import FinnishLaw.Chronicle.SisaministerioAikakirja
 import FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
 import FinnishLaw.Chronicle.PuolustusministerioAikakirja
 import FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
+import FinnishLaw.Ledger.OikeusministerioLuettelo
+import FinnishLaw.Ledger.TyoJaElinkeinoministerioLuettelo
+import FinnishLaw.Ledger.MaaJaMetsatalousministerioLuettelo
+import FinnishLaw.Ledger.SosiaaliJaTerveysministerioLuettelo
+import FinnishLaw.Ledger.ValtiovarainministerioLuettelo
+import FinnishLaw.Ledger.YmparistoministerioLuettelo
+import FinnishLaw.Ledger.LiikenneJaViestintaministerioLuettelo
+import FinnishLaw.Ledger.UlkoministerioLuettelo
+import FinnishLaw.Ledger.SisaministerioLuettelo
+import FinnishLaw.Ledger.OpetusJaKulttuuriministerioLuettelo
+import FinnishLaw.Ledger.PuolustusministerioLuettelo
+import FinnishLaw.Ledger.ValtioneuvostoJaEduskuntaLuettelo
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -510,6 +522,18 @@ open FinnishLaw.Chronicle.SisaministerioAikakirja
 open FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
 open FinnishLaw.Chronicle.PuolustusministerioAikakirja
 open FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
+open FinnishLaw.Ledger.OikeusministerioLuettelo
+open FinnishLaw.Ledger.TyoJaElinkeinoministerioLuettelo
+open FinnishLaw.Ledger.MaaJaMetsatalousministerioLuettelo
+open FinnishLaw.Ledger.SosiaaliJaTerveysministerioLuettelo
+open FinnishLaw.Ledger.ValtiovarainministerioLuettelo
+open FinnishLaw.Ledger.YmparistoministerioLuettelo
+open FinnishLaw.Ledger.LiikenneJaViestintaministerioLuettelo
+open FinnishLaw.Ledger.UlkoministerioLuettelo
+open FinnishLaw.Ledger.SisaministerioLuettelo
+open FinnishLaw.Ledger.OpetusJaKulttuuriministerioLuettelo
+open FinnishLaw.Ledger.PuolustusministerioLuettelo
+open FinnishLaw.Ledger.ValtioneuvostoJaEduskuntaLuettelo
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -3367,5 +3391,105 @@ theorem case292_chronicle_expansion_total_is_4000 :
       okm_aikakirja_rules_and_registry.1,
       plm_aikakirja_rules_and_registry.1,
       vnk_aikakirja_rules_and_registry.1]
+
+/-! ## Cases 293–305: 4,000-Statute Ledger Expansion (31,780 Finlex Statutes Total!) -/
+
+theorem case293_justice_ledger_lahti_and_rovaniemi :
+    isJusticeLuetteloInForceOn .lahtiTownCourt1944 { year := 1944, month := 1, day := 1 } = true ∧
+    isJusticeLuetteloInForceOn .rovaniemiDistrict1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isJusticeLuetteloInForceOn .prisonerPardon1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case294_tem_ledger_2026_repeals_and_paper_standards :
+    isTEMLuetteloInForceOn .labourCouncilRepeal2026 { year := 2027, month := 1, day := 1 } = true ∧
+    isTEMLuetteloInForceOn .cooperationOmbudsmanRepeal2026 { year := 2027, month := 1, day := 1 } = true ∧
+    isTEMLuetteloInForceOn .paperStandardSizes1942 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case295_mmm_ledger_2026_asf_and_1917_grain :
+    isMMMLuetteloInForceOn .foodAuthASFZoneOct2026 { year := 2026, month := 10, day := 29 } = true ∧
+    isMMMLuetteloInForceOn .foodAuthASFZoneAug2026 { year := 2026, month := 8, day := 13 } = true ∧
+    isMMMLuetteloInForceOn .senateGrainRegulation1917 { year := 1917, month := 10, day := 24 } = true := by
+  decide
+
+theorem case296_stm_ledger_1917_alcohol_and_maternity :
+    isSTMLuetteloInForceOn .senateAlcoholOrder1917 { year := 1917, month := 10, day := 4 } = true ∧
+    isSTMLuetteloInForceOn .maternityGrantCeiling1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isSTMLuetteloInForceOn .nationalPensionsExcept1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case297_vm_ledger_2026_russia_tax_termination :
+    isVMLuetteloInForceOn .russiaTaxTreatyTermination2026 { year := 2026, month := 7, day := 1 } = true ∧
+    isVMLuetteloInForceOn .taxPrepaymentDecision1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isVMLuetteloInForceOn .indemnityBondsTax1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case298_ym_ledger_town_plans_and_housing_loans :
+    isYMLuetteloInForceOn .townPlanSymbols1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isYMLuetteloInForceOn .buildingAdminDistricts1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isYMLuetteloInForceOn .familyHousingLoans1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case299_lvm_ledger_2026_hns_maritime_liability :
+    isLVMLuetteloInForceOn .hnsMaritimeLiability2026 { year := 2027, month := 11, day := 29 } = true ∧
+    isLVMLuetteloInForceOn .stateMotorTransport1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isLVMLuetteloInForceOn .railwayTimberOffice1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case300_um_ledger_1917_export_and_industrial_property :
+    isUMLuetteloInForceOn .senateExportControl1917 { year := 1917, month := 10, day := 26 } = true ∧
+    isUMLuetteloInForceOn .industrialPropertyUnion1942 { year := 1942, month := 1, day := 1 } = true ∧
+    isUMLuetteloInForceOn .foreignCurrencyRates1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case301_sm_ledger_1944_municipal_transfers :
+    isSMLuetteloInForceOn .lietoMaariaDistricts1944 { year := 1944, month := 1, day := 1 } = true ∧
+    isSMLuetteloInForceOn .messukylaTampere1944 { year := 1944, month := 1, day := 1 } = true ∧
+    isSMLuetteloInForceOn .tuusulaKerava1944 { year := 1944, month := 1, day := 1 } = true := by
+  decide
+
+theorem case302_okm_ledger_teachers_and_religious_communities :
+    isOKMLuetteloInForceOn .ruralSchoolTeachers1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isOKMLuetteloInForceOn .adventistChurchReg1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isOKMLuetteloInForceOn .parishClergyAllowance1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case303_plm_ledger_demobilisation_and_requisition :
+    isPLMLuetteloInForceOn .demobilisedSeverancePay1944 { year := 1944, month := 1, day := 1 } = true ∧
+    isPLMLuetteloInForceOn .requisitionedVehicles1943 { year := 1943, month := 1, day := 1 } = true ∧
+    isPLMLuetteloInForceOn .wartimeStatePosts1943 { year := 1943, month := 1, day := 1 } = true := by
+  decide
+
+theorem case304_vnk_ledger_1917_senate_decisions :
+    isVNKLuetteloInForceOn .senateFoodBoard1917 { year := 1917, month := 12, day := 1 } = true ∧
+    isVNKLuetteloInForceOn .senateSterilisedMilk1917 { year := 1917, month := 11, day := 8 } = true ∧
+    isVNKLuetteloInForceOn .senateJyvaskylaPay1917 { year := 1917, month := 1, day := 1 } = true := by
+  decide
+
+theorem case305_ledger_expansion_total_is_4000 :
+    oikeusministerioLuetteloStatutes.length +
+    tyoJaElinkeinoministerioLuetteloStatutes.length +
+    maaJaMetsatalousministerioLuetteloStatutes.length +
+    sosiaaliJaTerveysministerioLuetteloStatutes.length +
+    valtiovarainministerioLuetteloStatutes.length +
+    ymparistoministerioLuetteloStatutes.length +
+    liikenneJaViestintaministerioLuetteloStatutes.length +
+    ulkoministerioLuetteloStatutes.length +
+    sisaministerioLuetteloStatutes.length +
+    opetusJaKulttuuriministerioLuetteloStatutes.length +
+    puolustusministerioLuetteloStatutes.length +
+    valtioneuvostoJaEduskuntaLuetteloStatutes.length = 4000 := by
+  rw [oikeusministerio_luettelo_rules_and_registry.1,
+      tem_luettelo_rules_and_registry.1,
+      mmm_luettelo_rules_and_registry.1,
+      stm_luettelo_rules_and_registry.1,
+      vm_luettelo_rules_and_registry.1,
+      ym_luettelo_rules_and_registry.1,
+      lvm_luettelo_rules_and_registry.1,
+      um_luettelo_rules_and_registry.1,
+      sm_luettelo_rules_and_registry.1,
+      okm_luettelo_rules_and_registry.1,
+      plm_luettelo_rules_and_registry.1,
+      vnk_luettelo_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

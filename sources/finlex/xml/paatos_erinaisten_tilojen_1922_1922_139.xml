@@ -1,0 +1,57 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1922/139/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1922/139"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1922/139/ajantasa"/>
+                    <FRBRdate date="1922-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="139"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1922/139/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1922/139/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1922/139/ajantasa//fin"/>
+                    <FRBRdate date="1922-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19220139"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1922/139/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1922/139/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1922/139/ajantasa//fin/xml"/>
+                    <FRBRdate date="2026-05-20" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1922</finlex:documentYear>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>139/1922</docNumber>
+                <docTitle>Päätös erinäisten tilojen siirtämisestä kirkollisessa ja kameraalisessa suhteessa Kerimäen kunnasta Punkaharjun seurakuntaan</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

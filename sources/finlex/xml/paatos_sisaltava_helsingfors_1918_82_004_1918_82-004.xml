@@ -1,0 +1,57 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1918/82-004/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1918/82-004"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1918/82-004/ajantasa"/>
+                    <FRBRdate date="1918-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="82-004"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1918/82-004/fin@19180082/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1918/82-004/fin@19180082"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1918/82-004/ajantasa//fin"/>
+                    <FRBRdate date="1918-01-01" name="dateIssuedGenerated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="19180082"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1918/82-004/fin@19180082/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1918/82-004/fin@19180082.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1918/82-004/ajantasa//fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1918</finlex:documentYear>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>82/1918</docNumber>
+                <docTitle>Päätös sisältävä Helsingfors Aktiebank, Helsingin Osakepankki nimisen osakeyhtiön voimassaolevan yhtiöjärjestyksen 4,5,7,11,24 ja 29 §:n muutetun sanamuodon</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

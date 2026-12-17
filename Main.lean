@@ -294,6 +294,18 @@ open FinnishLaw.Chronicle.SisaministerioAikakirja
 open FinnishLaw.Chronicle.OpetusJaKulttuuriministerioAikakirja
 open FinnishLaw.Chronicle.PuolustusministerioAikakirja
 open FinnishLaw.Chronicle.ValtioneuvostoJaEduskuntaAikakirja
+open FinnishLaw.Ledger.OikeusministerioLuettelo
+open FinnishLaw.Ledger.TyoJaElinkeinoministerioLuettelo
+open FinnishLaw.Ledger.MaaJaMetsatalousministerioLuettelo
+open FinnishLaw.Ledger.SosiaaliJaTerveysministerioLuettelo
+open FinnishLaw.Ledger.ValtiovarainministerioLuettelo
+open FinnishLaw.Ledger.YmparistoministerioLuettelo
+open FinnishLaw.Ledger.LiikenneJaViestintaministerioLuettelo
+open FinnishLaw.Ledger.UlkoministerioLuettelo
+open FinnishLaw.Ledger.SisaministerioLuettelo
+open FinnishLaw.Ledger.OpetusJaKulttuuriministerioLuettelo
+open FinnishLaw.Ledger.PuolustusministerioLuettelo
+open FinnishLaw.Ledger.ValtioneuvostoJaEduskuntaLuettelo
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1153,7 +1165,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioAikakirjaStatutes ++ ymparistoministerioAikakirjaStatutes ++
   liikenneJaViestintaministerioAikakirjaStatutes ++ ulkoministerioAikakirjaStatutes ++
   sisaministerioAikakirjaStatutes ++ opetusJaKulttuuriministerioAikakirjaStatutes ++
-  puolustusministerioAikakirjaStatutes ++ valtioneuvostoJaEduskuntaAikakirjaStatutes
+  puolustusministerioAikakirjaStatutes ++ valtioneuvostoJaEduskuntaAikakirjaStatutes ++
+  oikeusministerioLuetteloStatutes ++ tyoJaElinkeinoministerioLuetteloStatutes ++
+  maaJaMetsatalousministerioLuetteloStatutes ++ sosiaaliJaTerveysministerioLuetteloStatutes ++
+  valtiovarainministerioLuetteloStatutes ++ ymparistoministerioLuetteloStatutes ++
+  liikenneJaViestintaministerioLuetteloStatutes ++ ulkoministerioLuetteloStatutes ++
+  sisaministerioLuetteloStatutes ++ opetusJaKulttuuriministerioLuetteloStatutes ++
+  puolustusministerioLuetteloStatutes ++ valtioneuvostoJaEduskuntaLuetteloStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1657,6 +1675,21 @@ def main : IO Unit := do
   IO.println s!"277. OKM Aikakirja ({opetusJaKulttuuriministerioAikakirjaStatutes.length} statutes): 1972 Peruskoulu Teachers (168/1972) in force = {isOKMAikakirjaInForceOn .peruskouluTeachers1972 refDate2026} | Tampere Medicine (530/1972) = {isOKMAikakirjaInForceOn .tampereMedicineFaculty1972 refDate2026}"
   IO.println s!"278. PLM Aikakirja ({puolustusministerioAikakirjaStatutes.length} statutes): Conscripts Induction (602/1972) in force = {isPLMAikakirjaInForceOn .conscriptsInduction1972 refDate2026} | Military Pension Locality (964/1972) = {isPLMAikakirjaInForceOn .militaryPensionLocality1972 refDate2026}"
   IO.println s!"279. VNK & General Chronicle ({valtioneuvostoJaEduskuntaAikakirjaStatutes.length} statutes): 1972 Currency Act (911/1972) in force = {isVNKAikakirjaInForceOn .currencyActEnforcement1972 refDate2026} | Domestic Sugar (167/1973) = {isVNKAikakirjaInForceOn .domesticSugarSecurity1973 refDate2026}"
+
+  -- 280–291. Ring 32: 4,000-Statute Historical & 2026 Ledger Expansion (31,780 Finlex Statutes Total!)
+  let refDateLate2027 : Date := { year := 2027, month := 12, day := 1 }
+  IO.println s!"280. OM Luettelo ({oikeusministerioLuetteloStatutes.length} statutes): Lahti Town Court (572/1944) in force = {isJusticeLuetteloInForceOn .lahtiTownCourt1944 refDate2026} | Rovaniemi District (56/1943) = {isJusticeLuetteloInForceOn .rovaniemiDistrict1943 refDate2026}"
+  IO.println s!"281. TEM Luettelo ({tyoJaElinkeinoministerioLuetteloStatutes.length} statutes): Labour Council Repeal (959/2026) eff. 1.1.2027 = {isTEMLuetteloInForceOn .labourCouncilRepeal2026 refDate2027} | Paper Sizes (1116/1942) = {isTEMLuetteloInForceOn .paperStandardSizes1942 refDate2026}"
+  IO.println s!"282. MMM Luettelo ({maaJaMetsatalousministerioLuetteloStatutes.length} statutes): Food Authority ASF Zone (948/2026) eff. 29.10.2026 = {isMMMLuetteloInForceOn .foodAuthASFZoneOct2026 { year := 2026, month := 10, day := 29 }} | 1917 Senate Grain (56-001/1917) = {isMMMLuetteloInForceOn .senateGrainRegulation1917 refDate2026}"
+  IO.println s!"283. STM Luettelo ({sosiaaliJaTerveysministerioLuetteloStatutes.length} statutes): 1917 Senate Alcohol (79-000/1917) in force = {isSTMLuetteloInForceOn .senateAlcoholOrder1917 refDate2026} | Maternity Grant Ceiling (954/1943) = {isSTMLuetteloInForceOn .maternityGrantCeiling1943 refDate2026}"
+  IO.println s!"284. VM Luettelo ({valtiovarainministerioLuetteloStatutes.length} statutes): Russia Tax Treaty Termination (458/2026) eff. 1.7.2026 = {isVMLuetteloInForceOn .russiaTaxTreatyTermination2026 { year := 2026, month := 7, day := 1 }} | Tax Prepayment (906/1943) = {isVMLuetteloInForceOn .taxPrepaymentDecision1943 refDate2026}"
+  IO.println s!"285. YM Luettelo ({ymparistoministerioLuetteloStatutes.length} statutes): Town-Plan Symbols (553/1943) in force = {isYMLuetteloInForceOn .townPlanSymbols1943 refDate2026} | Building Districts (64/1943) = {isYMLuetteloInForceOn .buildingAdminDistricts1943 refDate2026}"
+  IO.println s!"286. LVM Luettelo ({liikenneJaViestintaministerioLuetteloStatutes.length} statutes): HNS Maritime Liability (1132/2026) eff. 29.11.2027 = {isLVMLuetteloInForceOn .hnsMaritimeLiability2026 refDateLate2027} | State Motor Transport (936/1943) = {isLVMLuetteloInForceOn .stateMotorTransport1943 refDate2026}"
+  IO.println s!"287. UM Luettelo ({ulkoministerioLuetteloStatutes.length} statutes): 1917 Senate Export Control (87-004/1917) in force = {isUMLuetteloInForceOn .senateExportControl1917 refDate2026} | Industrial Property Union (957/1942) = {isUMLuetteloInForceOn .industrialPropertyUnion1942 refDate2026}"
+  IO.println s!"288. SM Luettelo ({sisaministerioLuetteloStatutes.length} statutes): Lieto–Maaria Districts (47/1944) in force = {isSMLuetteloInForceOn .lietoMaariaDistricts1944 refDate2026} | Messukylä–Tampere (428/1944) = {isSMLuetteloInForceOn .messukylaTampere1944 refDate2026}"
+  IO.println s!"289. OKM Luettelo ({opetusJaKulttuuriministerioLuetteloStatutes.length} statutes): Rural Teachers (550/1943) in force = {isOKMLuetteloInForceOn .ruralSchoolTeachers1943 refDate2026} | Adventist Church Reg (523/1943) = {isOKMLuetteloInForceOn .adventistChurchReg1943 refDate2026}"
+  IO.println s!"290. PLM Luettelo ({puolustusministerioLuetteloStatutes.length} statutes): Demobilised Severance Pay (748/1944) in force = {isPLMLuetteloInForceOn .demobilisedSeverancePay1944 refDate2026} | Requisitioned Vehicles (935/1943) = {isPLMLuetteloInForceOn .requisitionedVehicles1943 refDate2026}"
+  IO.println s!"291. VNK & 1917 Senate Ledger ({valtioneuvostoJaEduskuntaLuetteloStatutes.length} statutes): 1917 Food Board (109-006/1917) in force = {isVNKLuetteloInForceOn .senateFoodBoard1917 refDate2026} | 1917 Sterilised Milk (97-007/1917) = {isVNKLuetteloInForceOn .senateSterilisedMilk1917 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

@@ -1,0 +1,526 @@
+import FinnishLaw.Core.ProvenanceExpandedBC
+import FinnishLaw.Core.ProvenanceExpandedBD
+import FinnishLaw.Core.ProvenanceExpandedBE
+import FinnishLaw.Core.ProvenanceExpandedBF
+import FinnishLaw.Core.ProvenanceExpandedBG
+import FinnishLaw.Core.ProvenanceExpandedBH
+import FinnishLaw.Core.ProvenanceExpandedBI
+import FinnishLaw.Core.ProvenanceExpandedBJ
+import FinnishLaw.Core.Time
+
+/-!
+# Ministry of Agriculture & Forestry Ledger Expansion (428 Statutes)
+
+Authoritative Finlex Open Data consolidated legislation archive (`statute-consolidated.zip`, live in-force statutes, decrees & decisions).
+Representative instruments in this ministry module (out of 428 live consolidated statutes):
+- Päätös vuonna 1943 tuotetusta kotimaisesta viljasta ja perunasta maksettavista hinnoista (526/1943): `/akn/fi/act/statute-consolidated/1943/526/fin@19430853`
+- Päätös leipäviljan perusluovutusvelvollisuudesta vuoden 1944 sadosta. (584/1943): `/akn/fi/act/statute-consolidated/1943/584/fin@19440679`
+- Päätös leipäviljan ja perunan luovutusvelvollisuudesta vuonna 1943 alkavana satokautena. (258/1943): `/akn/fi/act/statute-consolidated/1943/258/fin@`
+- Päätös joka sisältää tarkempia määräyksiä leipäviljan ja perunan luovutusvelvollisuudesta vuonna 1943 alkavana satokautena annetun valtioneuvoston päätöksen soveltamisesta ja täytäntöönpanosta (824/1943): `/akn/fi/act/statute-consolidated/1943/824/fin@19440294`
+- Päätös kotimaassa tuotetun timotein, puna-apilan ja nurmipuntarpään siemenen ylimmistä myyntihinnoista. (578/1943): `/akn/fi/act/statute-consolidated/1943/578/fin@19450699`
+- Päätös erinäisistä maataloustuotannon edistämistä tarkoittavista toimenpiteistä valtakunnan yhteyteen palautetulla sekä Suomesta vuokrattuna olleella alueella (271/1943): `/akn/fi/act/statute-consolidated/1943/271/fin@`
+- Päätös metsätyönantajain ilmoitusvelvollisuudesta (76/1943): `/akn/fi/act/statute-consolidated/1943/76/fin@`
+- Päätös ravintorasvojen väliaikaisesta jakelusta maitokorttia vastaan eräissä kunnissa (302/1943): `/akn/fi/act/statute-consolidated/1943/302/fin@`
+-/
+
+namespace FinnishLaw.Ledger.MaaJaMetsatalousministerioLuettelo
+
+open FinnishLaw.Core
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart1 : List StatuteId := [
+  Statutes.paatos_vuonna_tuotetusta_1943,
+  Statutes.paatos_leipaviljan_perusluovutusvelv,
+  Statutes.paatos_leipaviljan_perunan_1943,
+  Statutes.paatos_joka_sisaltaa_1943_824,
+  Statutes.paatos_kotimaassa_tuotetun_1943,
+  Statutes.paatos_erinaisista_maataloustuotanno,
+  Statutes.paatos_metsatyonantajain_ilmoitusvel,
+  Statutes.paatos_ravintorasvojen_valiaikaisest_1943,
+  Statutes.paatos_valtioneuvoston_vuonna_1943,
+  Statutes.paatos_valtakunnan_yhteyteen,
+  Statutes.paatos_vuonna_tuotetuista,
+  Statutes.paatos_vuonna_tuotettujen_1943,
+  Statutes.paatos_vuonna_tuotetuista_1943,
+  Statutes.paatos_leipaviljan_tuotannon_1943,
+  Statutes.paatos_leipaviljan_perunan_1943_1111,
+  Statutes.paatos_liimalappujen_krominahkalastu,
+  Statutes.paatos_vuonna_tuotetun_1943,
+  Statutes.paatos_siita_korvauksesta,
+  Statutes.paatos_suolatun_savustetun,
+  Statutes.paatos_kalaa_ulkoapain,
+  Statutes.paatos_vakirehun_jakelusta,
+  Statutes.paatos_ravintorasvojen_valiaikaisest_1943_475,
+  Statutes.paatos_palkkanormien_vahvistamisesta_1943,
+  Statutes.paatos_palkkanormien_vahvistamisesta_1943_689,
+  Statutes.paatos_erinaisista_maataloustuotanno_1943,
+  Statutes.paatos_tornionjoen_kalastusalueen_1943,
+  Statutes.paatos_valtiolle_maksettavan_1943,
+  Statutes.paatos_joka_sisaltaa_1943_381,
+  Statutes.paatos_valtakunnan_yhteyteen_1943_524,
+  Statutes.paatos_metsatyonantajain_ilmoitusvel_1943,
+  Statutes.paatos_nautakarjan_hevosten_1943,
+  Statutes.paatos_nautakarjan_hevosten_1943_29,
+  Statutes.paatos_viljelijoiden_talouttaan,
+  Statutes.paatos_viljan_laatusiemenen,
+  Statutes.paatos_rehusellupitoisten_rehuainese,
+  Statutes.paatos_valiaikaisen_kalastusoikeuden_1943,
+  Statutes.paatos_imettavaisten_elainten,
+  Statutes.paatos_rehuselluloosapitoisten_rehua_1943,
+  Statutes.paatos_tyosopimusten_jatkumisesta_1943,
+  Statutes.paatos_teurastettujen_elainten,
+  Statutes.paatos_kotimaisten_siementen_1943,
+  Statutes.paatos_oravan_karpan_1943,
+  Statutes.paatos_kotielainten_luetteloinnista_1943,
+  Statutes.paatos_oljykasvien_siementen_1943,
+  Statutes.paatos_keski_pohjois,
+  Statutes.paatos_tilojen_siirtamisesta_1943_422,
+  Statutes.paatos_palkkanormien_maaraamisesta_1943_1092,
+  Statutes.paatos_palkkanormien_maaraamisesta_1943_583,
+  Statutes.paatos_palkkanormien_maaraamisesta_1943_581,
+  Statutes.paatos_sallituista_viljatuotteista_1942,
+  Statutes.paatos_vuonna_tuotetusta_1942,
+  Statutes.paatos_valtakunnan_yhteyteen_1942,
+  Statutes.paatos_palkkanormien_maaraamisesta_1942,
+  Statutes.paatos_palkkanormien_vahvistamisesta_1942,
+  Statutes.paatos_erinaisista_maataloustuotanno_1942,
+  Statutes.paatos_joka_sisaltaa_1942_118,
+  Statutes.paatos_hoidotta_jaaneiden,
+  Statutes.paatos_viljelijoiden_talouttaan_1942,
+  Statutes.paatos_valtakunnan_yhteyteen_1942_818,
+  Statutes.paatos_valtakunnan_yhteyteen_1942_745,
+  Statutes.paatos_poronlihan_porontaljojen_1942,
+  Statutes.paatos_valtioneuvoston_vuonna_1942,
+  Statutes.paatos_tornionjoen_kalastusalueen_1942,
+  Statutes.paatos_valiaikaisen_kalastusoikeuden_1942,
+  Statutes.paatos_lisamaan_hankinnan,
+  Statutes.paatos_peltoalan_sen,
+  Statutes.paatos_kotielainten_hankkimisesta,
+  Statutes.paatos_joka_sisaltaa_1942_510,
+  Statutes.paatos_ravintorasvojen_valiaikaisest_1942,
+  Statutes.paatos_korsirehun_luovuttamisesta,
+  Statutes.paatos_joka_sisaltaa_1942_359,
+  Statutes.paatos_ravintorasvojen_valiaikaisest_1942_897,
+  Statutes.paatos_suolatun_merikalan,
+  Statutes.paatos_jolla_kielletaan,
+  Statutes.paatos_poikkeuksellisesta_oikeudesta,
+  Statutes.paatos_poikkeuksellisesta_oikeudesta_1942,
+  Statutes.paatos_vilja_viljatuotevarastojen_1942,
+  Statutes.paatos_vuonna_tuotetun_1942_416,
+  Statutes.paatos_korsirehuvarastojen_luovuttam,
+  Statutes.paatos_oravan_metsastyksesta
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart2 : List StatuteId := [
+  Statutes.paatos_leipaviljan_kauran_1942,
+  Statutes.paatos_metsatyonantajain_velvollisuu,
+  Statutes.paatos_valtiolle_maksettavan_1942,
+  Statutes.paatos_tilojen_siirtamisesta_1942_309,
+  Statutes.paatos_eraan_tilan_1942,
+  Statutes.paatos_karjan_luetteloinnista,
+  Statutes.paatos_heinan_kevat,
+  Statutes.paatos_viljatuotteiden_ylimmista,
+  Statutes.paatos_sillinkalastuksesta_sulku,
+  Statutes.paatos_tilojen_siirtamisesta_1941,
+  Statutes.paatos_viljan_hinnoista,
+  Statutes.paatos_vuoden_sadosta,
+  Statutes.paatos_vuonna_tuotetun_1941,
+  Statutes.paatos_viljan_viljatuotteiden_1941,
+  Statutes.paatos_metsatieteellisen_tutkimuslai,
+  Statutes.paatos_rehuselluloosan_jateselluloos,
+  Statutes.paatos_poronlihan_porontaljojen_1941,
+  Statutes.paatos_oikeudesta_hakata,
+  Statutes.paatos_valtiolle_maksettavan_1941,
+  Statutes.paatos_avustusten_jakamisesta_1941,
+  Statutes.paatos_ison_rysan,
+  Statutes.paatos_nautakarjan_hevosten_1941,
+  Statutes.paatos_tilojen_siirtamisesta_1941_795,
+  Statutes.paatos_tilojen_siirtamisesta_1941_437,
+  Statutes.paatos_lehdeksien_kotielainten,
+  Statutes.paatos_lihan_luovutusvelvollisuudest_1941_707,
+  Statutes.paatos_rehuselluloosan_hankkimisesta,
+  Statutes.paatos_korkeimmista_sallituista_1941,
+  Statutes.paatos_viljan_viljatuotteiden_1941_650,
+  Statutes.paatos_haavilla_eli,
+  Statutes.paatos_riistan_rauhoittamisesta,
+  Statutes.paatos_kuivatun_turskan,
+  Statutes.paatos_valiaikaisen_kalastusoikeuden_1941,
+  Statutes.paatos_viljan_viljatuotteiden_1941_175,
+  Statutes.paatos_nokikanan_silkkiuikun,
+  Statutes.paatos_tyosopimusten_jatkamisesta,
+  Statutes.paatos_tyosopimusten_jatkamisesta_1941,
+  Statutes.paatos_naarashaahkan_haahkanpoikasen,
+  Statutes.paatos_oravan_karpan_1941,
+  Statutes.paatos_oravan_metsastyksesta_1941,
+  Statutes.paatos_oravan_metsastyksesta_1941_19,
+  Statutes.paatos_siirtovaen_pika,
+  Statutes.paatos_viljan_viljatuotteiden_1940,
+  Statutes.paatos_joka_sisaltaa_1940_540,
+  Statutes.paatos_niista_perusteista_1940,
+  Statutes.paatos_metsatieteellisen_tutkimuslai_1940,
+  Statutes.paatos_maitotaloustuotteita_saannost,
+  Statutes.paatos_valtiolle_maksettavan_1940,
+  Statutes.paatos_heinan_kevatviljan,
+  Statutes.paatos_kuluvana_vuonna,
+  Statutes.paatos_nautakarjan_hevosten_1940,
+  Statutes.paatos_joka_sisaltaa_1940_673,
+  Statutes.paatos_kuluvana_vuonna_1940,
+  Statutes.paatos_joka_sisaltaa_1940_219,
+  Statutes.paatos_korkeimmista_sallituista_1940,
+  Statutes.paatos_rukiin_vehnan_1940,
+  Statutes.paatos_viljatuotteiden_ylimmista_1940,
+  Statutes.paatos_ettei_kalanviennista,
+  Statutes.paatos_oravan_karpan_1940,
+  Statutes.paatos_kotielainhoidon_tuotteiden,
+  Statutes.paatos_lapin_suojametsaalueesta,
+  Statutes.vnp_kotimaisen_vehnan,
+  Statutes.vnp_kotimaisen_rukiin,
+  Statutes.paatos_kuntien_maatalouskassalainoje,
+  Statutes.paatos_kuhan_siiankalastuksesta,
+  Statutes.paatos_siiankalastuksesta_pohjanlahd,
+  Statutes.paatos_valtiolle_maksettavan_1939,
+  Statutes.paatos_kanojen_muun,
+  Statutes.paatos_joka_sisaltaa_1939_241,
+  Statutes.paatos_tilojen_siirtamisesta_1939_43,
+  Statutes.paatos_vientipalkkion_suorittamisest,
+  Statutes.paatos_metsapirtin_kunnan,
+  Statutes.paatos_kotielainhoidon_tuotteiden_1938,
+  Statutes.paatos_valtioneuvoston_oikeuttamises,
+  Statutes.paatos_siiankalastuksesta_janisjarve,
+  Statutes.paatos_niista_maksuista,
+  Statutes.paatos_valtiolle_maksettavan_1938,
+  Statutes.kotimaisen_suurimokauran_kayttoprose,
+  Statutes.paatos_oravan_metsastyksesta_1938,
+  Statutes.paatos_oravan_metsastyksesta_1938_45
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart3 : List StatuteId := [
+  Statutes.paatos_asutustarkastajapiireista,
+  Statutes.paatos_maanmittaushallituksen_kamree,
+  Statutes.paatos_kylien_siirtamisesta_1938,
+  Statutes.paatos_eraan_tilan_1938_142,
+  Statutes.paatos_vientipalkkion_suorittamisest_1938,
+  Statutes.paatos_joka_sisaltaa_1937,
+  Statutes.paatos_kotielainhoidon_tuotteiden_1937,
+  Statutes.paatos_siementavarain_tarkastustulos,
+  Statutes.paatos_valtiokonttorin_oikeuttamises,
+  Statutes.paatos_valtiolle_maksettavan_1937,
+  Statutes.paatos_siemenkaupan_harjoittajien,
+  Statutes.paatos_syotavan_metsanriistan,
+  Statutes.paatos_erinaisten_tilojen_1937_317,
+  Statutes.paatos_eraan_tilan_1937,
+  Statutes.paatos_vientipalkkion_suorittamisest_1937,
+  Statutes.paatos_kotielainhoidon_tuotteiden_1936,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1936,
+  Statutes.paatos_valtiolle_maksettavan_1936,
+  Statutes.paatos_asutustilallisten_vuotuismaks,
+  Statutes.paatos_vientipalkkion_suorittamisest_1936,
+  Statutes.paatos_metsahallinnon_metsataloudent,
+  Statutes.paatos_siiankalastuksesta_inarin,
+  Statutes.paatos_kotielainhoidon_tuotteiden_1935,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1935,
+  Statutes.paatos_valtiolle_maksettavan_1935,
+  Statutes.paatos_ajasta_jolloin_1935_434,
+  Statutes.paatos_erinaisten_tilojen_1935,
+  Statutes.paatos_tilojen_siirtamisesta_1935,
+  Statutes.paatos_viljakkalan_kunnan,
+  Statutes.paatos_erinaisten_tilojen_1935_235,
+  Statutes.paatos_taivassalon_kunnan,
+  Statutes.paatos_vientipalkkion_suorittamisest_1935,
+  Statutes.paatos_kotielaintenhoidon_tuotteiden,
+  Statutes.paatos_erikoisasutustoiminnasta_tamm,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1934,
+  Statutes.paatos_kuhan_siiankalastuksesta_1934,
+  Statutes.paatos_kuhankalastuksesta_laatokassa,
+  Statutes.paatos_valtiolle_maksettavan_1934,
+  Statutes.paatos_asutustilallisten_vuotuismaks_1934,
+  Statutes.paatos_sisaltava_sortavalan,
+  Statutes.paatos_siementavaran_varustamisesta,
+  Statutes.paatos_erikoisasutustoimikunnan_vali,
+  Statutes.paatos_ajasta_jolloin_1934,
+  Statutes.paatos_erinaisten_tilojen_1934,
+  Statutes.paatos_erinaisten_tilojen_1934_282,
+  Statutes.paatos_erinaisten_tilojen_1934_98,
+  Statutes.paatos_vientipalkkion_suorittamisest_1934,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1933,
+  Statutes.paatos_poronhoitoyhdistysten_saannoi,
+  Statutes.paatos_maitotaloustuotteiden_hintoje,
+  Statutes.paatos_elainten_ruokinnassa,
+  Statutes.paatos_ruis_vehnajauhoteollisuuden,
+  Statutes.paatos_siementavarain_maahantuonnin,
+  Statutes.paatos_siipikarjatuberkulosin_vastus,
+  Statutes.paatos_metsahallinnon_metsatyonjohta,
+  Statutes.paatos_erinaisten_tilojen_1933_226,
+  Statutes.paatos_erinaisten_tilojen_1933_157,
+  Statutes.paatos_siiankalastuksesta_inarin_1933,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1932,
+  Statutes.paatos_asutustilallisten_taloudellis,
+  Statutes.paatos_elainten_ruokinnassa_1932,
+  Statutes.paatos_kaakaopavuista_valmistettujen,
+  Statutes.paatos_viikinsaari_lehtisaari,
+  Statutes.paatos_orneborg_nimisen,
+  Statutes.paatos_erinaisten_tilojen_1932_326,
+  Statutes.paatos_erinaisten_tilojen_1932_18,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1931,
+  Statutes.paatos_ajasta_jolloin_1931,
+  Statutes.paatos_erinaisten_tilojen_1931_225,
+  Statutes.paatos_joka_sisaltaa_1930_211,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1930,
+  Statutes.paatos_yksityisille_maatalousoppilai,
+  Statutes.paatos_yksityisille_maatalousoppilai_1930,
+  Statutes.paatos_vihkimisoikeuden_myontamisest_1930,
+  Statutes.paatos_eraanlaisten_kauraryyni,
+  Statutes.paatos_metsakiinnitysluetteloiden_pi,
+  Statutes.paatos_metsahallinnon_suonkuivausmet,
+  Statutes.paatos_erinaisten_tilojen_1930_296,
+  Statutes.paatos_erinaisten_tilojen_1930_314,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1929
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart4 : List StatuteId := [
+  Statutes.paatos_katomaararahasta_myonnettavis,
+  Statutes.paatos_jolla_vahvistetaan_1929,
+  Statutes.paatos_katomaararahasta_myonnettavis_1929,
+  Statutes.paatos_joka_sisaltaa_1929_129,
+  Statutes.paatos_ajasta_jolloin_1929_360,
+  Statutes.paatos_jolla_yksityismetsalain,
+  Statutes.paatos_metsatieteellisen_tutkimuslai_1929,
+  Statutes.paatos_erinaisten_tilojen_1929,
+  Statutes.paatos_maatalousjarjestojen_yhteytee,
+  Statutes.paatos_tilojen_siirtamisesta_1929,
+  Statutes.paatos_sisaltava_maanmittaushallinno,
+  Statutes.paatos_keskusmetsaseuroista,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1928,
+  Statutes.paatos_laaninmetsalautakuntien_toimi,
+  Statutes.paatos_eraanlaisten_kauraryyni_1928,
+  Statutes.paatos_karjaan_kauppalan,
+  Statutes.paatos_karjalan_kannaksen,
+  Statutes.paatos_sortavalan_kreikkalais,
+  Statutes.paatos_siementavarain_maahantuonnin_1928,
+  Statutes.paatos_vapaakirjeoikeudesta_viljavar,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1927,
+  Statutes.paatos_eraanlaisten_sekotettujen,
+  Statutes.paatos_pilaantuneiden_vakirehuseoste,
+  Statutes.paatos_timoteinsiementen_maahantuonn,
+  Statutes.paatos_siiankalastuksesta_inarin_1927,
+  Statutes.paatos_ajasta_jolloin_1927_258,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1927_40,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1926_86,
+  Statutes.paatos_eraanlaisten_vakirehujen,
+  Statutes.paatos_talojen_n,
+  Statutes.paatos_tilojen_siirtamisesta_1926,
+  Statutes.paatos_tuusniemen_kunnan,
+  Statutes.paatos_pohjois_pirkkalan,
+  Statutes.paatos_ajasta_jolloin_1926_200,
+  Statutes.paatos_tilojen_siirtamisesta_1926_167,
+  Statutes.paatos_yksityisen_kreikkalais,
+  Statutes.paatos_ajasta_jolloin_1926_328,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1925,
+  Statutes.paatos_rantasalmen_kunnan_1925,
+  Statutes.paatos_pohjois_pirkkalan_1925,
+  Statutes.paatos_parikkalan_kuntaan,
+  Statutes.paatos_kylien_tilojen_1925,
+  Statutes.paatos_lainojen_myontamisesta_1925,
+  Statutes.paatos_maataloustuotteiden_hankinnoi,
+  Statutes.paatos_joka_sisaltaa_1924_123,
+  Statutes.paatos_laatokalla_venajan,
+  Statutes.paatos_siementavarain_maahantuonnin_1924,
+  Statutes.paatos_ajasta_jolloin_1924_55,
+  Statutes.paatos_hameenkyron_pitajan,
+  Statutes.paatos_jolla_kielletaan_1924,
+  Statutes.paatos_valtiokonttorin_oikeuttamises_1924,
+  Statutes.paatos_vapaakirjeoikeudesta_valtionr,
+  Statutes.paatos_kalajoen_jokisuun,
+  Statutes.paatos_pohjoisella_jaamerella,
+  Statutes.paatos_kartoittajien_vanhempien,
+  Statutes.paatos_lainojen_myontamisesta_1923,
+  Statutes.paatos_vesilahden_pitajaan,
+  Statutes.paatos_vapaakirjeoikeudesta_maatalou,
+  Statutes.paatos_maanmittausopetuksen_valiaika,
+  Statutes.paatos_sisaltava_metsahallinnon,
+  Statutes.paatos_siementavaroiden_maahantuonni,
+  Statutes.paatos_jolla_huhtikuun,
+  Statutes.paatos_paivana_toukokuuta,
+  Statutes.paatos_jolla_huhtikuun_1922,
+  Statutes.paatos_kuulutuksesta_vihkimisesta,
+  Statutes.paatos_ajasta_jolloin_1922,
+  Statutes.paatos_mantyharjun_pitajan,
+  Statutes.paatos_lainojen_myontamisesta_1922,
+  Statutes.paatos_viljakonttorista,
+  Statutes.paatos_siiankalastuksesta_inarin_1921,
+  Statutes.paatos_metsatieteellisen_koelaitokse_1921,
+  Statutes.paatos_kreikkalaiskatolisen_kirkon,
+  Statutes.paatos_viljakonttorista_1921,
+  Statutes.paatos_viljan_jauhojen,
+  Statutes.paatos_jolla_kumotaan,
+  Statutes.paatos_saraisniemen_pitajan,
+  Statutes.paatos_jolla_elintarveministerio,
+  Statutes.paatos_vapaakirjeoikeudesta_kannukse,
+  Statutes.paatos_viljatavaran_kuljetuksesta,
+  Statutes.paatos_omavarais_muiden
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart5 : List StatuteId := [
+  Statutes.paatos_jolla_paivana,
+  Statutes.paatos_joka_koskee_1919_65_001,
+  Statutes.paatos_vuoden_viljasadon,
+  Statutes.paatos_niiden_kalakauppaa,
+  Statutes.paatos_vapaakirjeoikeudesta_sortaval,
+  Statutes.paatos_kaarniemen_yksinaisen,
+  Statutes.paatos_siita_mita_1919,
+  Statutes.paatos_niista_viljamaarista,
+  Statutes.paatos_messukylan_pirkkalan,
+  Statutes.paatos_postirahanvapaudesta_maatalou_1919,
+  Statutes.paatos_postirahanvapaudesta_siementa,
+  Statutes.paatos_sisaltava_taksan_1919,
+  Statutes.paatos_vapaakirjeoikeudesta_ita,
+  Statutes.paatos_omavarais_muiden_1919,
+  Statutes.paatos_tyoaikalautakunnan_asettamise,
+  Statutes.paatos_karjanomistajien_velvollisuud,
+  Statutes.paatos_senaattiin_jatetyn,
+  Statutes.paatos_liha_karjakaupan,
+  Statutes.paatos_jolla_maarataan_1918,
+  Statutes.paatos_viljan_kulutuksen,
+  Statutes.paatos_jolla_paivana_1918,
+  Statutes.paatos_jolla_velvoitetaan,
+  Statutes.paatos_ahvenanmaan_laanin,
+  Statutes.paatos_kaupunkien_muitten,
+  Statutes.paatos_erikoisista_toimenpiteista,
+  Statutes.paatos_viljavarastojen_herneiden,
+  Statutes.paatos_vapaakirjeoikeudesta_asutusha,
+  Statutes.paatos_maataloushallituksen_vakinais,
+  Statutes.paatos_asutushallituksen_sen_1918,
+  Statutes.paatos_viljakonttorin_perustamisesta,
+  Statutes.paatos_siemeneksi_varatun_1918,
+  Statutes.paatos_postirahanvapaudesta_metsatie,
+  Statutes.paatos_omavarais_muiden_1918,
+  Statutes.paatos_asioiden_kasittelysta,
+  Statutes.paatos_viljantuotannon_lisaamisen,
+  Statutes.paatos_vuoden_viljasadon_1918,
+  Statutes.paatos_vuoden_viljasadon_1918_99_001,
+  Statutes.paatos_vuoden_viljasadon_1918_83_000,
+  Statutes.paatos_erinaisten_siemenviljain,
+  Statutes.paatos_vakirehuvarastojen_takavariko,
+  Statutes.paatos_siemenviljan_hinnasta,
+  Statutes.senaatin_paatos_vuoden,
+  Statutes.senaatin_paatos_viljakaupasta,
+  Statutes.senaatin_paatos_siemenviljan,
+  Statutes.senaatin_paatos_kieltoa,
+  Statutes.senaatin_paatos_kalan,
+  Statutes.senaatin_paatos_liha,
+  Statutes.senaatin_paatos_jolla_1917,
+  Statutes.senaatin_paatos_joka_1917,
+  Statutes.senaatin_paatos_joka_1917_106_009,
+  Statutes.senaatin_paatos_joka_1917_105_000,
+  Statutes.senaatin_paatos_kieltoa_1917,
+  Statutes.senaatin_paatos_joka_1917_106_012,
+  Statutes.senaatin_paatos_kotielainten,
+  Statutes.senaatin_paatos_leipaviljan,
+  Statutes.senaatin_paatos_maanmittaushallituks,
+  Statutes.keisarillisen_senaatin_paatos_1917_1_002,
+  Statutes.keisarillisen_senaatin_paatos_1917_4_004,
+  Statutes.keisarillisen_senaatin_paatos_1917_10_000,
+  Statutes.paatos_maanmittaustoimituksissa_noud,
+  Statutes.paatos_maidon_maitotuotteiden,
+  Statutes.paatos_jolla_kielletaan_1916,
+  Statutes.paatos_postirahanvapaudesta_erityisi,
+  Statutes.paatos_joka_koskee_1916_9_003,
+  Statutes.paatos_haapalan_saaramaan,
+  Statutes.paatos_hevos_karjakaupan,
+  Statutes.paatos_sisaltava_maatalous_1916,
+  Statutes.paatos_postirahanvapaudesta_asutusta,
+  Statutes.paatos_joka_koskee_1915_2_002,
+  Statutes.paatos_joka_koskee_1915_37_004,
+  Statutes.paatos_kuvernoorille_annettua,
+  Statutes.paatos_joka_koskee_1915_69_005,
+  Statutes.paatos_lihan_teuraskarjan,
+  Statutes.paatos_sisaltava_savo_1915,
+  Statutes.paatos_kalaoljyn_suomesta,
+  Statutes.paatos_viljan_kuljetuksen,
+  Statutes.paatos_metsahallituksen_puutavarain,
+  Statutes.paatos_joka_koskee_1913,
+  Statutes.paatos_maan_ylimetsanhoitajille,
+  Statutes.paatos_joka_koskee_1912_24_002
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesPart6 : List StatuteId := [
+  Statutes.paatos_isonkyron_pitajan,
+  Statutes.paatos_joka_koskee_1911_26_004,
+  Statutes.paatos_joka_koskee_1910_36_001,
+  Statutes.paatos_kymin_pitajan,
+  Statutes.paatos_metsahallituksen_puutavarain_1909,
+  Statutes.paatos_sisaltava_johtosaannon_1909_29_001,
+  Statutes.m_palvelukseen_asetettujen,
+  Statutes.m_waasan_kuopion,
+  Statutes.paatos_maataloustilastollisten_selon,
+  Statutes.paatos_kalastustentarkastajalle_myon,
+  Statutes.paatos_uutta_metsahallituksen,
+  Statutes.paatos_jolla_kumotaan_1907,
+  Statutes.m_luotsi_majakkalaitoksen,
+  Statutes.paatos_joka_koskee_1906,
+  Statutes.paatos_asiasta_joka,
+  Statutes.paatos_tuberkuloosiin_sairastuneiden,
+  Statutes.paatos_joka_sisaltaa_1905,
+  Statutes.paatos_reisjarven_pitajan,
+  Statutes.paatos_myonnytysta_karjalankosken,
+  Statutes.paatos_aikaa_jolloin_1904,
+  Statutes.paatos_kieltoa_kreikkalais,
+  Statutes.ruokaviraston_paatos_afrikkalaisen,
+  Statutes.ruokaviraston_paatos_afrikkalaisen_2026,
+  Statutes.ruokaviraston_paatos_afrikkalaisen_2026_848,
+  Statutes.ruokaviraston_paatos_afrikkalaisen_2026_905,
+  Statutes.ruokaviraston_paatos_afrikkalaisen_2026_769,
+  Statutes.ruokaviraston_paatos_afrikkalaisen_2026_768,
+  Statutes.ruokaviraston_paatos_paatoksen
+]
+
+private def maaJaMetsatalousministerioLuetteloStatutesBlock1 : List StatuteId :=
+  maaJaMetsatalousministerioLuetteloStatutesPart1 ++ maaJaMetsatalousministerioLuetteloStatutesPart2 ++ maaJaMetsatalousministerioLuetteloStatutesPart3 ++ maaJaMetsatalousministerioLuetteloStatutesPart4 ++ maaJaMetsatalousministerioLuetteloStatutesPart5
+
+private theorem maaJaMetsatalousministerioLuetteloStatutesBlock1_length : maaJaMetsatalousministerioLuetteloStatutesBlock1.length = 400 := by
+  simp only [maaJaMetsatalousministerioLuetteloStatutesBlock1, List.length_append]
+  rfl
+
+private def maaJaMetsatalousministerioLuetteloStatutesBlock2 : List StatuteId :=
+  maaJaMetsatalousministerioLuetteloStatutesPart6
+
+private theorem maaJaMetsatalousministerioLuetteloStatutesBlock2_length : maaJaMetsatalousministerioLuetteloStatutesBlock2.length = 28 := by
+  rfl
+
+/-- Complete Finlex-grounded statute registry for this Finnish ministry expansion (428 statutes). -/
+def maaJaMetsatalousministerioLuetteloStatutes : List StatuteId :=
+  maaJaMetsatalousministerioLuetteloStatutesBlock1 ++ maaJaMetsatalousministerioLuetteloStatutesBlock2
+
+private theorem maaJaMetsatalousministerioLuetteloStatutes_length : maaJaMetsatalousministerioLuetteloStatutes.length = 428 := by
+  simp only [maaJaMetsatalousministerioLuetteloStatutes, List.length_append, maaJaMetsatalousministerioLuetteloStatutesBlock1_length, maaJaMetsatalousministerioLuetteloStatutesBlock2_length]
+
+/-- Verbatim Finlex entry-into-force dates for flagship MMM & Food Authority decisions:
+    - Food Authority African Swine Fever Zone Decision (948/2026): 29.10.2026
+    - Food Authority ASF Zone Replacement Decision (758/2026): 13.8.2026
+    - 1917 Senate Grain Harvest & Bread-Grain Regulation Decision (56-001/1917): 24.10.1917 -/
+inductive MMMLuetteloInstrument where
+  | foodAuthASFZoneOct2026
+  | foodAuthASFZoneAug2026
+  | senateGrainRegulation1917
+  deriving DecidableEq, Repr
+
+def mmmLuetteloStatute : MMMLuetteloInstrument → StatuteId
+  | .foodAuthASFZoneOct2026 => Statutes.ruokaviraston_paatos_afrikkalaisen
+  | .foodAuthASFZoneAug2026 => Statutes.ruokaviraston_paatos_paatoksen
+  | .senateGrainRegulation1917 => Statutes.senaatin_paatos_vuoden
+
+def mmmLuetteloEntryDate : MMMLuetteloInstrument → Date
+  | .foodAuthASFZoneOct2026 => { year := 2026, month := 10, day := 29 }
+  | .foodAuthASFZoneAug2026 => { year := 2026, month := 8, day := 13 }
+  | .senateGrainRegulation1917 => { year := 1917, month := 10, day := 24 }
+
+def isMMMLuetteloInForceOn (inst : MMMLuetteloInstrument) (d : Date) : Bool :=
+  decide (mmmLuetteloEntryDate inst ≤ d)
+
+theorem mmm_luettelo_rules_and_registry :
+    maaJaMetsatalousministerioLuetteloStatutes.length = 428 ∧
+    (mmmLuetteloStatute .foodAuthASFZoneOct2026).rank = .authorityRegulation ∧
+    isMMMLuetteloInForceOn .senateGrainRegulation1917 { year := 1917, month := 10, day := 24 } = true ∧
+    isMMMLuetteloInForceOn .foodAuthASFZoneOct2026 { year := 2026, month := 10, day := 28 } = false := by
+  exact ⟨maaJaMetsatalousministerioLuetteloStatutes_length, rfl, rfl, rfl⟩
+
+end FinnishLaw.Ledger.MaaJaMetsatalousministerioLuettelo
