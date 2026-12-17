@@ -271,6 +271,18 @@ import FinnishLaw.Compendium.SisaministerioKooste
 import FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
 import FinnishLaw.Compendium.PuolustusministerioKooste
 import FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
+import FinnishLaw.Annals.OikeusministerioVuosikirja
+import FinnishLaw.Annals.TyoJaElinkeinoministerioVuosikirja
+import FinnishLaw.Annals.MaaJaMetsatalousministerioVuosikirja
+import FinnishLaw.Annals.SosiaaliJaTerveysministerioVuosikirja
+import FinnishLaw.Annals.ValtiovarainministerioVuosikirja
+import FinnishLaw.Annals.YmparistoministerioVuosikirja
+import FinnishLaw.Annals.LiikenneJaViestintaministerioVuosikirja
+import FinnishLaw.Annals.UlkoministerioVuosikirja
+import FinnishLaw.Annals.SisaministerioVuosikirja
+import FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
+import FinnishLaw.Annals.PuolustusministerioVuosikirja
+import FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -462,6 +474,18 @@ open FinnishLaw.Compendium.SisaministerioKooste
 open FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
 open FinnishLaw.Compendium.PuolustusministerioKooste
 open FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
+open FinnishLaw.Annals.OikeusministerioVuosikirja
+open FinnishLaw.Annals.TyoJaElinkeinoministerioVuosikirja
+open FinnishLaw.Annals.MaaJaMetsatalousministerioVuosikirja
+open FinnishLaw.Annals.SosiaaliJaTerveysministerioVuosikirja
+open FinnishLaw.Annals.ValtiovarainministerioVuosikirja
+open FinnishLaw.Annals.YmparistoministerioVuosikirja
+open FinnishLaw.Annals.LiikenneJaViestintaministerioVuosikirja
+open FinnishLaw.Annals.UlkoministerioVuosikirja
+open FinnishLaw.Annals.SisaministerioVuosikirja
+open FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
+open FinnishLaw.Annals.PuolustusministerioVuosikirja
+open FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -3118,5 +3142,106 @@ theorem case266_compendium_expansion_total_is_4000 :
       okm_kooste_rules_and_registry.1,
       plm_kooste_rules_and_registry.1,
       vnk_kooste_rules_and_registry.1]
+
+/-! ## Cases 267–279: 4,000-Statute Official Decisions & Annals Expansion (23,780 Finlex Statutes Total!) -/
+
+theorem case267_justice_annals_supreme_court_and_seats :
+    isJusticeVuosikirjaInForceOn .supremeCourtRules1994 { year := 1994, month := 9, day := 1 } = true ∧
+    isJusticeVuosikirjaInForceOn .parliamentarySeats1998 { year := 1998, month := 11, day := 1 } = true ∧
+    isJusticeVuosikirjaInForceOn .countyAdminCourts1997 { year := 1997, month := 9, day := 1 } = true := by
+  decide
+
+theorem case268_tem_annals_energy_label_and_stockpile :
+    isTEMVuosikirjaInForceOn .applianceEnergyLabel1998 { year := 1998, month := 12, day := 28 } = true ∧
+    isTEMVuosikirjaInForceOn .stockpileProgramme1999 { year := 1999, month := 2, day := 3 } = true ∧
+    isTEMVuosikirjaInForceOn .hazardousChemicalsStation1998 { year := 1998, month := 7, day := 1 } = true := by
+  decide
+
+theorem case269_mmm_annals_reindeer_and_handicap_support :
+    isMMMVuosikirjaInForceOn .reindeerSupport1999 { year := 1999, month := 5, day := 5 } = true ∧
+    isMMMVuosikirjaInForceOn .naturalHandicapSupport1999 { year := 1999, month := 11, day := 17 } = true ∧
+    isMMMVuosikirjaInForceOn .beekeepingSupport1999 { year := 1999, month := 11, day := 10 } = true := by
+  decide
+
+theorem case270_stm_annals_myel_and_pharmacy_fees :
+    isSTMVuosikirjaInForceOn .myelBaseRate1999 { year := 2000, month := 1, day := 1 } = true ∧
+    isSTMVuosikirjaInForceOn .pharmacyFeeBrackets1999 { year := 1999, month := 2, day := 1 } = true ∧
+    isSTMVuosikirjaInForceOn .telPensionSolvency1998 { year := 1999, month := 1, day := 1 } = true := by
+  decide
+
+theorem case271_vm_annals_eu_coins_and_property_tax :
+    isVMVuosikirjaInForceOn .euPresidencyCoins1999 { year := 1999, month := 6, day := 1 } = true ∧
+    isVMVuosikirjaInForceOn .compensatoryFinesCap1999 { year := 2000, month := 1, day := 1 } = true ∧
+    isVMVuosikirjaInForceOn .propertyTaxDueDates1999 { year := 1999, month := 3, day := 15 } = true := by
+  decide
+
+theorem case272_ym_annals_housing_and_golden_eagle :
+    isYMVuosikirjaInForceOn .housingAllowanceBases1999 { year := 2000, month := 1, day := 1 } = true ∧
+    isYMVuosikirjaInForceOn .goldenEagleDamage1999 { year := 1999, month := 4, day := 1 } = true ∧
+    isYMVuosikirjaInForceOn .wasteShipmentsPlan1998 { year := 1998, month := 8, day := 1 } = true ∧
+    isYMVuosikirjaInForceOn .shootingRangeNoise1997 { year := 1997, month := 3, day := 1 } = true := by
+  decide
+
+theorem case273_lvm_annals_telecom_and_tv_fees :
+    isLVMVuosikirjaInForceOn .televisionFees1999 { year := 2000, month := 7, day := 1 } = true ∧
+    isLVMVuosikirjaInForceOn .telecomInterconnection1997 { year := 1998, month := 1, day := 1 } = true ∧
+    isLVMVuosikirjaInForceOn .aviationAuthorityFees1993 { year := 1993, month := 3, day := 15 } = true := by
+  decide
+
+theorem case274_um_annals_chemical_weapons_and_eea :
+    isUMVuosikirjaInForceOn .chemicalWeapons1997 { year := 1997, month := 12, day := 15 } = true ∧
+    isUMVuosikirjaInForceOn .missionDecisionAuthority1997 { year := 1997, month := 3, day := 1 } = true ∧
+    isUMVuosikirjaInForceOn .eeaAgreementAnnexes1994 { year := 1994, month := 12, day := 1 } = true := by
+  decide
+
+theorem case275_sm_annals_police_orders_and_provinces :
+    isSMVuosikirjaInForceOn .policeMovementOrder1999 { year := 1999, month := 4, day := 1 } = true ∧
+    isSMVuosikirjaInForceOn .mikkeliAnttolaMerger1999 { year := 2001, month := 1, day := 1 } = true ∧
+    isSMVuosikirjaInForceOn .provincesReform1997 { year := 1997, month := 9, day := 1 } = true := by
+  decide
+
+theorem case276_okm_annals_unit_prices_and_copyright_levy :
+    isOKMVuosikirjaInForceOn .educationUnitPrices1999 { year := 2000, month := 1, day := 1 } = true ∧
+    isOKMVuosikirjaInForceOn .blankMediaCopyrightLevy1998 { year := 1999, month := 1, day := 1 } = true ∧
+    isOKMVuosikirjaInForceOn .studentAidAmounts1997 { year := 1998, month := 1, day := 1 } = true := by
+  decide
+
+theorem case277_plm_annals_induction_and_defence_exports :
+    isPLMVuosikirjaInForceOn .conscriptInduction2001 { year := 1999, month := 2, day := 15 } = true ∧
+    isPLMVuosikirjaInForceOn .defenceExportTransit1997 { year := 1997, month := 3, day := 15 } = true ∧
+    isPLMVuosikirjaInForceOn .territorialSurveillance1994 { year := 1994, month := 5, day := 1 } = true := by
+  decide
+
+theorem case278_vnk_annals_bank_of_finland_and_electors :
+    isVNKVuosikirjaInForceOn .bofBanknoteDemonetization1993 { year := 1994, month := 1, day := 1 } = true ∧
+    isVNKVuosikirjaInForceOn .bofCurrencyAct1993 { year := 1994, month := 1, day := 1 } = true ∧
+    isVNKVuosikirjaInForceOn .presidentialElectors1988 { year := 1988, month := 2, day := 1 } = true := by
+  decide
+
+theorem case279_annals_expansion_total_is_4000 :
+    oikeusministerioVuosikirjaStatutes.length +
+    tyoJaElinkeinoministerioVuosikirjaStatutes.length +
+    maaJaMetsatalousministerioVuosikirjaStatutes.length +
+    sosiaaliJaTerveysministerioVuosikirjaStatutes.length +
+    valtiovarainministerioVuosikirjaStatutes.length +
+    ymparistoministerioVuosikirjaStatutes.length +
+    liikenneJaViestintaministerioVuosikirjaStatutes.length +
+    ulkoministerioVuosikirjaStatutes.length +
+    sisaministerioVuosikirjaStatutes.length +
+    opetusJaKulttuuriministerioVuosikirjaStatutes.length +
+    puolustusministerioVuosikirjaStatutes.length +
+    valtioneuvostoJaEduskuntaVuosikirjaStatutes.length = 4000 := by
+  rw [oikeusministerio_vuosikirja_rules_and_registry.1,
+      tem_vuosikirja_rules_and_registry.1,
+      mmm_vuosikirja_rules_and_registry.1,
+      stm_vuosikirja_rules_and_registry.1,
+      vm_vuosikirja_rules_and_registry.1,
+      ym_vuosikirja_rules_and_registry.1,
+      lvm_vuosikirja_rules_and_registry.1,
+      um_vuosikirja_rules_and_registry.1,
+      sm_vuosikirja_rules_and_registry.1,
+      okm_vuosikirja_rules_and_registry.1,
+      plm_vuosikirja_rules_and_registry.1,
+      vnk_vuosikirja_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

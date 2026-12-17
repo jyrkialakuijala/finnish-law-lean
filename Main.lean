@@ -270,6 +270,18 @@ open FinnishLaw.Compendium.SisaministerioKooste
 open FinnishLaw.Compendium.OpetusJaKulttuuriministerioKooste
 open FinnishLaw.Compendium.PuolustusministerioKooste
 open FinnishLaw.Compendium.ValtioneuvostoJaEduskuntaKooste
+open FinnishLaw.Annals.OikeusministerioVuosikirja
+open FinnishLaw.Annals.TyoJaElinkeinoministerioVuosikirja
+open FinnishLaw.Annals.MaaJaMetsatalousministerioVuosikirja
+open FinnishLaw.Annals.SosiaaliJaTerveysministerioVuosikirja
+open FinnishLaw.Annals.ValtiovarainministerioVuosikirja
+open FinnishLaw.Annals.YmparistoministerioVuosikirja
+open FinnishLaw.Annals.LiikenneJaViestintaministerioVuosikirja
+open FinnishLaw.Annals.UlkoministerioVuosikirja
+open FinnishLaw.Annals.SisaministerioVuosikirja
+open FinnishLaw.Annals.OpetusJaKulttuuriministerioVuosikirja
+open FinnishLaw.Annals.PuolustusministerioVuosikirja
+open FinnishLaw.Annals.ValtioneuvostoJaEduskuntaVuosikirja
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1117,7 +1129,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioKoosteStatutes ++ ymparistoministerioKoosteStatutes ++
   liikenneJaViestintaministerioKoosteStatutes ++ ulkoministerioKoosteStatutes ++
   sisaministerioKoosteStatutes ++ opetusJaKulttuuriministerioKoosteStatutes ++
-  puolustusministerioKoosteStatutes ++ valtioneuvostoJaEduskuntaKoosteStatutes
+  puolustusministerioKoosteStatutes ++ valtioneuvostoJaEduskuntaKoosteStatutes ++
+  oikeusministerioVuosikirjaStatutes ++ tyoJaElinkeinoministerioVuosikirjaStatutes ++
+  maaJaMetsatalousministerioVuosikirjaStatutes ++ sosiaaliJaTerveysministerioVuosikirjaStatutes ++
+  valtiovarainministerioVuosikirjaStatutes ++ ymparistoministerioVuosikirjaStatutes ++
+  liikenneJaViestintaministerioVuosikirjaStatutes ++ ulkoministerioVuosikirjaStatutes ++
+  sisaministerioVuosikirjaStatutes ++ opetusJaKulttuuriministerioVuosikirjaStatutes ++
+  puolustusministerioVuosikirjaStatutes ++ valtioneuvostoJaEduskuntaVuosikirjaStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1593,6 +1611,20 @@ def main : IO Unit := do
   IO.println s!"253. OKM Kooste ({opetusJaKulttuuriministerioKoosteStatutes.length} statutes): Church Central Fund (982/1944) in force = {isOKMKoosteInForceOn .churchCentralFund1944 refDate2026} | Folk High Schools Aid (1041/1944) = {isOKMKoosteInForceOn .folkHighSchoolsAid1944 refDate2026}"
   IO.println s!"254. PLM Kooste ({puolustusministerioKoosteStatutes.length} statutes): Conscripts Call-Up Act (685/1945) in force = {isPLMKoosteInForceOn .conscriptsCallUp1945 refDate2026} | Wartime Conscript Loans (834/1944) = {isPLMKoosteInForceOn .wartimeConscriptLoans1944 refDate2026}"
   IO.println s!"255. VNK & Historical Compendium ({valtioneuvostoJaEduskuntaKoosteStatutes.length} statutes): 1920 Ombudsman Rules (2/1920) in force = {isVNKKoosteInForceOn .ombudsmanRules1920 refDate2026} | 1917 Senate Budget (107-001/1917) = {isVNKKoosteInForceOn .senateAnnualBudget1917 refDate2026}"
+
+  -- 256–267. Ring 30: 4,000-Statute Official Decisions & Annals Expansion (23,780 Finlex Statutes Total!)
+  IO.println s!"256. OM Vuosikirja ({oikeusministerioVuosikirjaStatutes.length} statutes): Supreme Court Rules (787/1994) in force = {isJusticeVuosikirjaInForceOn .supremeCourtRules1994 refDate2026} | Parliamentary Seats (756/1998) = {isJusticeVuosikirjaInForceOn .parliamentarySeats1998 refDate2026}"
+  IO.println s!"257. TEM Vuosikirja ({tyoJaElinkeinoministerioVuosikirjaStatutes.length} statutes): Appliance Energy Label (1038/1998) in force = {isTEMVuosikirjaInForceOn .applianceEnergyLabel1998 refDate2026} | Stockpile Programme (65/1999) = {isTEMVuosikirjaInForceOn .stockpileProgramme1999 refDate2026}"
+  IO.println s!"258. MMM Vuosikirja ({maaJaMetsatalousministerioVuosikirjaStatutes.length} statutes): Reindeer Support (541/1999) in force = {isMMMVuosikirjaInForceOn .reindeerSupport1999 refDate2026} | Natural Handicap Support (1041/1999) = {isMMMVuosikirjaInForceOn .naturalHandicapSupport1999 refDate2026}"
+  IO.println s!"259. STM Vuosikirja ({sosiaaliJaTerveysministerioVuosikirjaStatutes.length} statutes): MYEL Base Rate (1285/1999) in force = {isSTMVuosikirjaInForceOn .myelBaseRate1999 refDate2026} | Pharmacy Fee Brackets (38/1999) = {isSTMVuosikirjaInForceOn .pharmacyFeeBrackets1999 refDate2026}"
+  IO.println s!"260. VM Vuosikirja ({valtiovarainministerioVuosikirjaStatutes.length} statutes): 1999 EU Presidency Coins (705/1999) in force = {isVMVuosikirjaInForceOn .euPresidencyCoins1999 refDate2026} | Compensatory Fines Cap (1227/1999) = {isVMVuosikirjaInForceOn .compensatoryFinesCap1999 refDate2026}"
+  IO.println s!"261. YM Vuosikirja ({ymparistoministerioVuosikirjaStatutes.length} statutes): Housing Allowance Bases (1247/1999) in force = {isYMVuosikirjaInForceOn .housingAllowanceBases1999 refDate2026} | Golden Eagle Damage (374/1999) = {isYMVuosikirjaInForceOn .goldenEagleDamage1999 refDate2026}"
+  IO.println s!"262. LVM Vuosikirja ({liikenneJaViestintaministerioVuosikirjaStatutes.length} statutes): Telecom Interconnection (1393/1997) in force = {isLVMVuosikirjaInForceOn .telecomInterconnection1997 refDate2026} | TV Fees (1091/1999) = {isLVMVuosikirjaInForceOn .televisionFees1999 refDate2026}"
+  IO.println s!"263. UM Vuosikirja ({ulkoministerioVuosikirjaStatutes.length} statutes): Chemical Weapons Decision (1216/1997) in force = {isUMVuosikirjaInForceOn .chemicalWeapons1997 refDate2026} | EEA Annexes (1077/1994) = {isUMVuosikirjaInForceOn .eeaAgreementAnnexes1994 refDate2026}"
+  IO.println s!"264. SM Vuosikirja ({sisaministerioVuosikirjaStatutes.length} statutes): Police Movement Order (440/1999) in force = {isSMVuosikirjaInForceOn .policeMovementOrder1999 refDate2026} | 1997 Provinces Reform (121/1997) = {isSMVuosikirjaInForceOn .provincesReform1997 refDate2026}"
+  IO.println s!"265. OKM Vuosikirja ({opetusJaKulttuuriministerioVuosikirjaStatutes.length} statutes): Education Unit Prices (925/1999) in force = {isOKMVuosikirjaInForceOn .educationUnitPrices1999 refDate2026} | Blank Media Levy (1178/1998) = {isOKMVuosikirjaInForceOn .blankMediaCopyrightLevy1998 refDate2026}"
+  IO.println s!"266. PLM Vuosikirja ({puolustusministerioVuosikirjaStatutes.length} statutes): Conscript Induction 2001– (68/1999) in force = {isPLMVuosikirjaInForceOn .conscriptInduction2001 refDate2026} | Territorial Surveillance (292/1994) = {isPLMVuosikirjaInForceOn .territorialSurveillance1994 refDate2026}"
+  IO.println s!"267. VNK & Bank of Finland Annals ({valtioneuvostoJaEduskuntaVuosikirjaStatutes.length} statutes): BoF Banknote Demonetization (544/1993) in force = {isVNKVuosikirjaInForceOn .bofBanknoteDemonetization1993 refDate2026} | Presidential Electors (45/1988) = {isVNKVuosikirjaInForceOn .presidentialElectors1988 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do

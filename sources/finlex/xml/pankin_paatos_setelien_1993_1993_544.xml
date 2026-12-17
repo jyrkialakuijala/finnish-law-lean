@@ -1,0 +1,80 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/544/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/544"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/544/ajantasa"/>
+                    <FRBRdate date="1993-06-15" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="544"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/544/fin@20011028/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/544/fin@20011028"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/544/ajantasa/1993-06-15/fin"/>
+                    <FRBRdate date="1993-06-15" name="dateIssued"/>
+                    <FRBRdate date="2001-11-07" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20011028"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1993/544/fin@20011028/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1993/544/fin@20011028.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1993/544/ajantasa/1993-06-15/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.bank-of-finland" href="/akn/ontology/organization/fi.bank-of-finland" showAs="Suomen Pankki"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1993</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.bank-of-finland"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1994-01-01"/>
+                </finlex:inForce>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1993/358">358/1993</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1925/365">365/1925</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2001/1028">1028/2001</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2002-01-01">1.1.2002</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. 2 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>544/1993</docNumber>
+                <docTitle>Suomen Pankin päätös eräiden setelien lakkauttamisesta laillisina maksuvälineinä</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>
