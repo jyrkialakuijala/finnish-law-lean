@@ -247,6 +247,18 @@ import FinnishLaw.Registry.SisaministerioRekisteri
 import FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
 import FinnishLaw.Registry.PuolustusministerioRekisteri
 import FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
+import FinnishLaw.Digest.OikeusministerioHakemisto
+import FinnishLaw.Digest.TyoJaElinkeinoministerioHakemisto
+import FinnishLaw.Digest.MaaJaMetsatalousministerioHakemisto
+import FinnishLaw.Digest.SosiaaliJaTerveysministerioHakemisto
+import FinnishLaw.Digest.ValtiovarainministerioHakemisto
+import FinnishLaw.Digest.YmparistoministerioHakemisto
+import FinnishLaw.Digest.LiikenneJaViestintaministerioHakemisto
+import FinnishLaw.Digest.UlkoministerioHakemisto
+import FinnishLaw.Digest.SisaministerioHakemisto
+import FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
+import FinnishLaw.Digest.PuolustusministerioHakemisto
+import FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -414,6 +426,18 @@ open FinnishLaw.Registry.SisaministerioRekisteri
 open FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
 open FinnishLaw.Registry.PuolustusministerioRekisteri
 open FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
+open FinnishLaw.Digest.OikeusministerioHakemisto
+open FinnishLaw.Digest.TyoJaElinkeinoministerioHakemisto
+open FinnishLaw.Digest.MaaJaMetsatalousministerioHakemisto
+open FinnishLaw.Digest.SosiaaliJaTerveysministerioHakemisto
+open FinnishLaw.Digest.ValtiovarainministerioHakemisto
+open FinnishLaw.Digest.YmparistoministerioHakemisto
+open FinnishLaw.Digest.LiikenneJaViestintaministerioHakemisto
+open FinnishLaw.Digest.UlkoministerioHakemisto
+open FinnishLaw.Digest.SisaministerioHakemisto
+open FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
+open FinnishLaw.Digest.PuolustusministerioHakemisto
+open FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -2870,5 +2894,103 @@ theorem case240_registry_expansion_total_is_2000 :
       okm_rekisteri_rules_and_registry.1,
       plm_rekisteri_rules_and_registry.1,
       vnk_rekisteri_rules_and_registry.1]
+
+/-! ## Cases 241–253: 2,000-Statute Historical Digest Expansion (15,780 Finlex Statutes Total!) -/
+
+theorem case241_justice_digest_mortgage_register_and_secrecy :
+    isJusticeHakemistoInForceOn .mortgageRegister1955 { year := 1956, month := 1, day := 1 } = true ∧
+    isJusticeHakemistoInForceOn .encumbranceCerts1955 { year := 1956, month := 1, day := 1 } = true ∧
+    isJusticeHakemistoInForceOn .publicDocsSecrecy1951 { year := 1952, month := 1, day := 1 } = true := by
+  decide
+
+theorem case242_tem_digest_economic_defence_and_employment :
+    isTEMHakemistoInForceOn .economicDefenceBoard1960 { year := 1997, month := 5, day := 26 } = true ∧
+    isTEMHakemistoInForceOn .employmentExchange1959 { year := 1991, month := 6, day := 10 } = true := by
+  decide
+
+theorem case243_mmm_digest_land_division_and_meat_inspection :
+    isMMMHakemistoInForceOn .planningLandDivision1960 { year := 1991, month := 5, day := 1 } = true ∧
+    isMMMHakemistoInForceOn .meatInspection1960 { year := 1994, month := 1, day := 1 } = true ∧
+    isMMMHakemistoInForceOn .forestryAssociations1951 { year := 1991, month := 3, day := 1 } = true := by
+  decide
+
+theorem case244_stm_digest_border_healthcare_and_pension_foundations :
+    isSTMHakemistoInForceOn .borderHealthcareAct1961 { year := 1992, month := 12, day := 1 } = true ∧
+    isSTMHakemistoInForceOn .opticiansDecree1961 { year := 1992, month := 12, day := 1 } = true ∧
+    isSTMHakemistoInForceOn .pensionFoundations1955 { year := 1991, month := 4, day := 1 } = true ∧
+    isSTMHakemistoInForceOn .childBenefitDecree1948 { year := 1991, month := 3, day := 1 } = true := by
+  decide
+
+theorem case245_vm_digest_match_tax_and_car_tax :
+    isVMHakemistoInForceOn .matchTaxAct1962 { year := 1962, month := 1, day := 1 } = true ∧
+    isVMHakemistoInForceOn .carMotorcycleTaxAct1961 { year := 1961, month := 1, day := 1 } = true ∧
+    isVMHakemistoInForceOn .stateBondTaxRelief1962 { year := 1962, month := 1, day := 1 } = true := by
+  decide
+
+theorem case246_ym_digest_state_nature_reserves_1956 :
+    isYMHakemistoInForceOn .stateNatureReservesAct1956 { year := 2026, month := 1, day := 1 } = true := by
+  decide
+
+theorem case247_lvm_digest_postal_conventions_and_motor_liability :
+    isLVMHakemistoInForceOn .universalPostal1960 { year := 1960, month := 1, day := 1 } = true ∧
+    isLVMHakemistoInForceOn .nordicPostalUnion1960 { year := 1960, month := 1, day := 1 } = true ∧
+    isLVMHakemistoInForceOn .canalTariff1952 { year := 1952, month := 1, day := 1 } = true ∧
+    isLVMHakemistoInForceOn .motorLiabilityLimitsAct1951 { year := 1951, month := 1, day := 1 } = true := by
+  decide
+
+theorem case248_um_digest_genocide_convention_and_india_tax :
+    isUMHakemistoInForceOn .unGenocideConvention1960 { year := 1998, month := 1, day := 5 } = true ∧
+    isUMHakemistoInForceOn .indiaDoubleTaxAct1961 { year := 1961, month := 1, day := 1 } = true ∧
+    isUMHakemistoInForceOn .worldBankIDA1961 { year := 1961, month := 1, day := 1 } = true ∧
+    isUMHakemistoInForceOn .icaoAmendment1962 { year := 1962, month := 1, day := 1 } = true := by
+  decide
+
+theorem case249_sm_digest_border_guard_and_police_posts :
+    isSMHakemistoInForceOn .borderGuardPostsAct1952 { year := 1952, month := 1, day := 1 } = true ∧
+    isSMHakemistoInForceOn .kuusamoSallaAct1952 { year := 1952, month := 1, day := 1 } = true ∧
+    isSMHakemistoInForceOn .policePostsDecree1962 { year := 1962, month := 1, day := 1 } = true := by
+  decide
+
+theorem case250_okm_digest_medical_loans_and_tvarminne :
+    isOKMHakemistoInForceOn .medicalStudyLoansAbroad1960 { year := 1960, month := 1, day := 1 } = true ∧
+    isOKMHakemistoInForceOn .ouluMedicalTeaching1962 { year := 1962, month := 1, day := 1 } = true ∧
+    isOKMHakemistoInForceOn .tvarminneStation1962 { year := 1962, month := 1, day := 1 } = true := by
+  decide
+
+theorem case251_plm_digest_military_injuries_extension :
+    isPLMHakemistoInForceOn .militaryInjuriesExtension1956 { year := 1956, month := 7, day := 1 } = true := by
+  decide
+
+theorem case252_vnk_digest_severance_and_prison_merit_cross :
+    isVNKHakemistoInForceOn .severanceGrantAct1952 { year := 1954, month := 1, day := 1 } = true ∧
+    isVNKHakemistoInForceOn .civilServantTransferAct1947 { year := 1947, month := 12, day := 31 } = true ∧
+    isVNKHakemistoInForceOn .prisonMeritCross1957 { year := 2001, month := 8, day := 1 } = true := by
+  decide
+
+theorem case253_digest_expansion_total_is_2000 :
+    oikeusministerioHakemistoStatutes.length +
+    tyoJaElinkeinoministerioHakemistoStatutes.length +
+    maaJaMetsatalousministerioHakemistoStatutes.length +
+    sosiaaliJaTerveysministerioHakemistoStatutes.length +
+    valtiovarainministerioHakemistoStatutes.length +
+    ymparistoministerioHakemistoStatutes.length +
+    liikenneJaViestintaministerioHakemistoStatutes.length +
+    ulkoministerioHakemistoStatutes.length +
+    sisaministerioHakemistoStatutes.length +
+    opetusJaKulttuuriministerioHakemistoStatutes.length +
+    puolustusministerioHakemistoStatutes.length +
+    valtioneuvostoJaEduskuntaHakemistoStatutes.length = 2000 := by
+  rw [oikeusministerio_hakemisto_rules_and_registry.1,
+      tem_hakemisto_rules_and_registry.1,
+      mmm_hakemisto_rules_and_registry.1,
+      stm_hakemisto_rules_and_registry.1,
+      vm_hakemisto_rules_and_registry.1,
+      ym_hakemisto_rules_and_registry.1,
+      lvm_hakemisto_rules_and_registry.1,
+      um_hakemisto_rules_and_registry.1,
+      sm_hakemisto_rules_and_registry.1,
+      okm_hakemisto_rules_and_registry.1,
+      plm_hakemisto_rules_and_registry.1,
+      vnk_hakemisto_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

@@ -25,6 +25,10 @@ import FinnishLaw.Core.ProvenanceExpandedW
 import FinnishLaw.Core.ProvenanceExpandedX
 import FinnishLaw.Core.ProvenanceExpandedY
 import FinnishLaw.Core.ProvenanceExpandedZ
+import FinnishLaw.Core.ProvenanceExpandedAA
+import FinnishLaw.Core.ProvenanceExpandedAB
+import FinnishLaw.Core.ProvenanceExpandedAC
+import FinnishLaw.Core.ProvenanceExpandedAD
 import FinnishLaw.Core.Time
 import FinnishLaw.Core.Money
 import FinnishLaw.Core.Deontic
@@ -273,4 +277,16 @@ import FinnishLaw.Registry.SisaministerioRekisteri
 import FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
 import FinnishLaw.Registry.PuolustusministerioRekisteri
 import FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
+import FinnishLaw.Digest.OikeusministerioHakemisto
+import FinnishLaw.Digest.TyoJaElinkeinoministerioHakemisto
+import FinnishLaw.Digest.MaaJaMetsatalousministerioHakemisto
+import FinnishLaw.Digest.SosiaaliJaTerveysministerioHakemisto
+import FinnishLaw.Digest.ValtiovarainministerioHakemisto
+import FinnishLaw.Digest.YmparistoministerioHakemisto
+import FinnishLaw.Digest.LiikenneJaViestintaministerioHakemisto
+import FinnishLaw.Digest.UlkoministerioHakemisto
+import FinnishLaw.Digest.SisaministerioHakemisto
+import FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
+import FinnishLaw.Digest.PuolustusministerioHakemisto
+import FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
 import FinnishLaw.Examples.CaseStudies

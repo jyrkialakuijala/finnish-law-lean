@@ -246,6 +246,18 @@ open FinnishLaw.Registry.SisaministerioRekisteri
 open FinnishLaw.Registry.OpetusJaKulttuuriministerioRekisteri
 open FinnishLaw.Registry.PuolustusministerioRekisteri
 open FinnishLaw.Registry.ValtioneuvostoJaEduskuntaRekisteri
+open FinnishLaw.Digest.OikeusministerioHakemisto
+open FinnishLaw.Digest.TyoJaElinkeinoministerioHakemisto
+open FinnishLaw.Digest.MaaJaMetsatalousministerioHakemisto
+open FinnishLaw.Digest.SosiaaliJaTerveysministerioHakemisto
+open FinnishLaw.Digest.ValtiovarainministerioHakemisto
+open FinnishLaw.Digest.YmparistoministerioHakemisto
+open FinnishLaw.Digest.LiikenneJaViestintaministerioHakemisto
+open FinnishLaw.Digest.UlkoministerioHakemisto
+open FinnishLaw.Digest.SisaministerioHakemisto
+open FinnishLaw.Digest.OpetusJaKulttuuriministerioHakemisto
+open FinnishLaw.Digest.PuolustusministerioHakemisto
+open FinnishLaw.Digest.ValtioneuvostoJaEduskuntaHakemisto
 
 def allFormalizedStatutes : List StatuteId := [
   Statutes.perustuslaki,
@@ -1081,7 +1093,13 @@ def allFormalizedStatutes : List StatuteId := [
   valtiovarainministerioRekisteriStatutes ++ ymparistoministerioRekisteriStatutes ++
   liikenneJaViestintaministerioRekisteriStatutes ++ ulkoministerioRekisteriStatutes ++
   sisaministerioRekisteriStatutes ++ opetusJaKulttuuriministerioRekisteriStatutes ++
-  puolustusministerioRekisteriStatutes ++ valtioneuvostoJaEduskuntaRekisteriStatutes
+  puolustusministerioRekisteriStatutes ++ valtioneuvostoJaEduskuntaRekisteriStatutes ++
+  oikeusministerioHakemistoStatutes ++ tyoJaElinkeinoministerioHakemistoStatutes ++
+  maaJaMetsatalousministerioHakemistoStatutes ++ sosiaaliJaTerveysministerioHakemistoStatutes ++
+  valtiovarainministerioHakemistoStatutes ++ ymparistoministerioHakemistoStatutes ++
+  liikenneJaViestintaministerioHakemistoStatutes ++ ulkoministerioHakemistoStatutes ++
+  sisaministerioHakemistoStatutes ++ opetusJaKulttuuriministerioHakemistoStatutes ++
+  puolustusministerioHakemistoStatutes ++ valtioneuvostoJaEduskuntaHakemistoStatutes
 
 def main : IO Unit := do
   IO.println "========================================================================"
@@ -1529,6 +1547,20 @@ def main : IO Unit := do
   IO.println s!"229. OKM Rekisteri ({opetusJaKulttuuriministerioRekisteriStatutes.length} statutes): Apprenticeship Decree (563/1967) in force = {isOKMRekisteriInForceOn .apprenticeshipDecree1967 refDate2026} | Foreign-Lang Schools (460/1963) = {isOKMRekisteriInForceOn .foreignLangSchools1963 refDate2026}"
   IO.println s!"230. PLM Rekisteri ({puolustusministerioRekisteriStatutes.length} statutes): Defence Working Time Act (218/1970) in force = {isPLMRekisteriInForceOn .defenceWorkingTimeAct1970 refDate2026} | Front-Line Emblem (772/1969) = {isPLMRekisteriInForceOn .frontLineEmblem1969 refDate2026}"
   IO.println s!"231. VNK & Historical Registry ({valtioneuvostoJaEduskuntaRekisteriStatutes.length} statutes): Field Reservation Act (216/1969) in force = {isVNKRekisteriInForceOn .fieldReservationAct1969 refDate2026} | Unarmed & Civilian Service (182/1969) = {isVNKRekisteriInForceOn .unarmedCivilianService1969 refDate2026}"
+
+  -- 232–243. Ring 28: 2,000-Statute Historical Digest Expansion (15,780 Finlex Statutes Total!)
+  IO.println s!"232. OM Hakemisto ({oikeusministerioHakemistoStatutes.length} statutes): Mortgage Register (37/1955) in force = {isJusticeHakemistoInForceOn .mortgageRegister1955 refDate2026} | Public Docs Secrecy (650/1951) = {isJusticeHakemistoInForceOn .publicDocsSecrecy1951 refDate2026}"
+  IO.println s!"233. TEM Hakemisto ({tyoJaElinkeinoministerioHakemistoStatutes.length} statutes): Economic Defence Board (239/1960) in force = {isTEMHakemistoInForceOn .economicDefenceBoard1960 refDate2026} | Employment Exchange (247/1959) = {isTEMHakemistoInForceOn .employmentExchange1959 refDate2026}"
+  IO.println s!"234. MMM Hakemisto ({maaJaMetsatalousministerioHakemistoStatutes.length} statutes): Planning Land-Division (353/1960) in force = {isMMMHakemistoInForceOn .planningLandDivision1960 refDate2026} | Meat Inspection (219/1960) = {isMMMHakemistoInForceOn .meatInspection1960 refDate2026}"
+  IO.println s!"235. STM Hakemisto ({sosiaaliJaTerveysministerioHakemistoStatutes.length} statutes): Border Healthcare Act (307/1961) in force = {isSTMHakemistoInForceOn .borderHealthcareAct1961 refDate2026} | Pension Foundations (509/1955) = {isSTMHakemistoInForceOn .pensionFoundations1955 refDate2026}"
+  IO.println s!"236. VM Hakemisto ({valtiovarainministerioHakemistoStatutes.length} statutes): Match Tax Act (598/1962) in force = {isVMHakemistoInForceOn .matchTaxAct1962 refDate2026} | Car & Motorcycle Tax Act (563/1961) = {isVMHakemistoInForceOn .carMotorcycleTaxAct1961 refDate2026}"
+  IO.println s!"237. YM Hakemisto ({ymparistoministerioHakemistoStatutes.length} statutes): State Nature Reserves Act (634/1956, 2026 consol.) in force = {isYMHakemistoInForceOn .stateNatureReservesAct1956 refDate2026}"
+  IO.println s!"238. LVM Hakemisto ({liikenneJaViestintaministerioHakemistoStatutes.length} statutes): Universal Postal Convention (431/1960) in force = {isLVMHakemistoInForceOn .universalPostal1960 refDate2026} | Motor Liability Act (339/1951) = {isLVMHakemistoInForceOn .motorLiabilityLimitsAct1951 refDate2026}"
+  IO.println s!"239. UM Hakemisto ({ulkoministerioHakemistoStatutes.length} statutes): UN Genocide Convention (76/1960) in force = {isUMHakemistoInForceOn .unGenocideConvention1960 refDate2026} | Finland–India Tax Act (571/1961) = {isUMHakemistoInForceOn .indiaDoubleTaxAct1961 refDate2026}"
+  IO.println s!"240. SM Hakemisto ({sisaministerioHakemistoStatutes.length} statutes): Border Guard Posts Act (335/1952) in force = {isSMHakemistoInForceOn .borderGuardPostsAct1952 refDate2026} | Kuusamo & Salla Act (390/1952) = {isSMHakemistoInForceOn .kuusamoSallaAct1952 refDate2026}"
+  IO.println s!"241. OKM Hakemisto ({opetusJaKulttuuriministerioHakemistoStatutes.length} statutes): Medical Study Loans Abroad Act (284/1960) in force = {isOKMHakemistoInForceOn .medicalStudyLoansAbroad1960 refDate2026} | Tvärminne Station (145/1962) = {isOKMHakemistoInForceOn .tvarminneStation1962 refDate2026}"
+  IO.println s!"242. PLM Hakemisto ({puolustusministerioHakemistoStatutes.length} statutes): Military Injuries Extension Act (390/1956) in force = {isPLMHakemistoInForceOn .militaryInjuriesExtension1956 refDate2026}"
+  IO.println s!"243. VNK & Historical Digest ({valtioneuvostoJaEduskuntaHakemistoStatutes.length} statutes): Severance Grant Act (409/1952) in force = {isVNKHakemistoInForceOn .severanceGrantAct1952 refDate2026} | Prison Merit Cross (239/1957) = {isVNKHakemistoInForceOn .prisonMeritCross1957 refDate2026}"
   IO.println ""
   IO.println s!"Formalized Finnish Supreme Court (KKO) Contract Precedents ({Precedents.allContractPrecedents.length}):"
   for p in Precedents.allContractPrecedents do
