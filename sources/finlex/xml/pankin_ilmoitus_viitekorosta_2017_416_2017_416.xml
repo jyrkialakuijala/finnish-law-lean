@@ -1,0 +1,67 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/416/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/416"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/416/ajantasa"/>
+                    <FRBRdate date="2017-06-27" name="dateIssued"/>
+                    <FRBRdate date="2017-06-29" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="416"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/416/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/416/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/416/ajantasa/2017-06-27/fin"/>
+                    <FRBRdate date="2017-06-27" name="dateIssued"/>
+                    <FRBRdate date="2017-06-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20170416"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2017/416/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2017/416/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2017/416/ajantasa/2017-06-27/fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRdate date="2017-06-29" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.bank-of-finland" href="/akn/ontology/organization/fi.bank-of-finland" showAs="Suomen Pankki"/>
+                <TLCConcept eId="announcement" href="/akn/ontology/concept/statute/type-statute.announcement" showAs="Ilmoitus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2017</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.bank-of-finland"/>
+                <finlex:typeStatute refersTo="#announcement"/>
+                <finlex:isInForce value="true"/>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1982/633">633/1982</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>416/2017</docNumber>
+                <docTitle>Suomen Pankin ilmoitus viitekorosta ja viivästyskoroista</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

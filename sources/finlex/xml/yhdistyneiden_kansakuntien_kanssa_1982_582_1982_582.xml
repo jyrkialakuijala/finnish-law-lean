@@ -1,0 +1,240 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1982/582/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1982/582"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1982/582/ajantasa"/>
+                    <FRBRdate date="1982-07-09" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="582"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1982/582/fin@20220900/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1982/582/fin@20220900"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1982/582/ajantasa/2022-11-11/fin"/>
+                    <FRBRdate date="1982-07-09" name="dateIssued"/>
+                    <FRBRdate date="2022-11-11" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20220900"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/1982/582/fin@20220900/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/1982/582/fin@20220900.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/1982/582/ajantasa/2022-11-11/fin/xml"/>
+                    <FRBRdate date="2026-10-15" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-justice" href="/akn/ontology/organization/fi.ministry-of-justice" showAs="Oikeusministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>1982</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-justice"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="1982-08-08"/>
+                    <finlex:noteEditorial>ks. A 583/1982</finlex:noteEditorial>
+                </finlex:inForce>
+                <finlex:noteEditorial>suomenkielinen nimike muutettu L:lla 710/1987</finlex:noteEditorial>
+                <finlex:amendedBy>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/2022/900">900/2022</finlex:ref>
+                        <finlex:inForce>
+                            <finlex:dateEntryIntoForce date="2023-01-01">1.1.2023</finlex:dateEntryIntoForce>
+                        </finlex:inForce>
+                        <finlex:noteEditorial>muutt. ruotsinkielinen nimike sekä 2–6 §</finlex:noteEditorial>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute/1987/710">710/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:amendedBy>
+                <finlex:issuedUnderAmendmentsOfThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1987/711">711/1987</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderAmendmentsOfThisAct>
+                <finlex:issuedUnderThisAct>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2022/1016">1016/2022</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1982/630">630/1982</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderThisAct>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>582/1982</docNumber>
+                <docTitle>Laki Yhdistyneiden Kansakuntien kanssa Yhdistyneiden Kansakuntien yhteydessä toimivan Helsingin kriminaalipoliittisen instituutin perustamisesta tehdyn sopimuksen ja sen muuttamisesta tehdyn pöytäkirjan eräiden määräysten hyväksymisestä sekä sopimuksen soveltamisesta</docTitle>
+            </p>
+            <block eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+                Nimike on muutettu L:lla 
+                <ref href="/akn/fi/act/statute/1987/710">710/1987</ref>.
+            </block>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Eduskunnan päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1v19870710" finlex:originalVersion="@19870710" finlex:originalVersionLabel="7.8.1987/710">
+                    <num>1 §</num>
+                    <subsection eId="sec_1v19870710__subsec_1v19870710">
+                        <content>
+                            <p>New Yorkissa 23 päivänä joulukuuta 1981 Suomen hallituksen ja Yhdistyneiden Kansakuntien välillä Yhdistyneiden Kansakuntien yhteydessä toimivan Helsingin kriminaalipoliittisen instituutin perustamisesta tehdyn sopimuksen ja sen muuttamisesta New Yorkissa 14 päivänä huhtikuuta 1987 tehdyn pöytäkirjan määräykset ovat, mikäli ne kuuluvat lainsäädännön alaan, voimassa niin kuin siitä on sovittu.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2v20220900" finlex:originalVersion="@20220900" finlex:originalVersionLabel="11.11.2022/900">
+                    <num>2 §</num>
+                    <subsection eId="sec_2v20220900__subsec_1v20220900">
+                        <content>
+                            <p>Yhdistyneiden Kansakuntien yhteydessä toimiva Euroopan kriminaalipolitiikan instituutti toimii oikeusministeriön hallinnonalalla. Instituutin tavoitteista ja tehtävistä määrätään Yhdistyneiden Kansakuntien yhteydessä toimivan Helsingin kriminaalipoliittisen instituutin perustamisesta Yhdistyneiden Kansakuntien kanssa tehdyssä sopimuksessa (SopS 41 ja 42/1982). Tässä toiminnassaan instituutti on itsenäinen ja riippumaton.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_3v20220900" finlex:originalVersion="@20220900" finlex:originalVersionLabel="11.11.2022/900">
+                    <num>3 § </num>
+                    <subsection eId="sec_3v20220900__subsec_1v20220900">
+                        <intro eId="sec_3v20220900__subsec_1v20220900__introv20220900">
+                            <p>Instituutilla on neuvottelukunta, johon kuuluvat:</p>
+                        </intro>
+                        <paragraph eId="sec_3v20220900__subsec_1v20220900__para_1v20220900">
+                            <num>1)</num>
+                            <content>
+                                <p>Yhdistyneiden Kansakuntien pääsihteerin määräämät puheenjohtaja ja neljä jäsentä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20220900__subsec_1v20220900__para_2v20220900">
+                            <num>2)</num>
+                            <content>
+                                <p>kolme valtioneuvoston määräämää kansainväliseen kriminaalipoliittiseen yhteistyöhön perehtynyttä jäsentä;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20220900__subsec_1v20220900__para_3v20220900">
+                            <num>3)</num>
+                            <content>
+                                <p>virkansa perusteella instituutin johtaja;</p>
+                            </content>
+                        </paragraph>
+                        <paragraph eId="sec_3v20220900__subsec_1v20220900__para_4v20220900">
+                            <num>4)</num>
+                            <content>
+                                <p>ilman äänioikeutta Yhdistyneiden Kansakuntien huumeiden ja rikollisuuden torjunnasta vastaavan toimiston edustaja.</p>
+                            </content>
+                        </paragraph>
+                    </subsection>
+                </section>
+                <section eId="sec_4v20220900" finlex:originalVersion="@20220900" finlex:originalVersionLabel="11.11.2022/900">
+                    <num>4 §</num>
+                    <subsection eId="sec_4v20220900__subsec_1v20220900">
+                        <content>
+                            <p>Instituutissa on johtaja, sen tehtävänalaan perehtyneitä virkamiehiä sekä tarvittaessa muuta henkilöstöä.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_5v20220900" finlex:originalVersion="@20220900" finlex:originalVersionLabel="11.11.2022/900">
+                    <num>5 §</num>
+                    <subsection eId="sec_5v20220900__subsec_1v20220900">
+                        <content>
+                            <p>Instituutin johtajan nimittää valtioneuvosto enintään viideksi vuodeksi kerrallaan neuvoteltuaan Yhdistyneiden Kansakuntien pääsihteerin kanssa. Oikeusministeriö nimittää vakinaiset virkamiehet ja ottaa työntekijät toistaiseksi voimassa olevaan työsopimussuhteeseen neuvoteltuaan instituutin johtajan kanssa.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_6v20220900" finlex:originalVersion="@20220900" finlex:originalVersionLabel="11.11.2022/900">
+                    <num>6 §</num>
+                    <subsection eId="sec_6v20220900__subsec_1v20220900">
+                        <content>
+                            <p>Tarkemmat säännökset henkilöstöstä, virkamiesten erityisistä kelpoisuusvaatimuksista, nimittämisestä virkaan tai virkasuhteeseen, johtajan tehtävistä ja sijaisista, avustuksista, neuvottelukunnan toiminnasta ja neuvottelukunnan jäsenille suoritettavista korvauksista sekä eräiden asiakirjojen toimittamisesta Yhdistyneille Kansakunnille annetaan valtioneuvoston asetuksella.</p>
+                        </content>
+                    </subsection>
+                    <subsection eId="sec_6v20220900__subsec_2v20220900">
+                        <content>
+                            <p>Instituutin työjärjestyksen antaa instituutin johtaja. Työjärjestyksessä määrätään johtamisesta, sisäisestä organisaatiosta ja työnjaosta, virkamiesten tehtävistä ja niiden järjestämisestä, asioiden valmistelusta ja ratkaisemisesta sekä sijaisista. Työjärjestyksessä voidaan määrätä myös muista instituutin hallintoon kuuluvista ja toiminnan järjestämiseksi tarpeellisista asioista.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_7v19870710" finlex:entryIntoForce="true" finlex:originalVersion="@19870710" finlex:originalVersionLabel="7.8.1987/710" finlex:vsId="582/1982">
+                    <num>7 §</num>
+                    <subsection eId="sec_7v19870710__subsec_1v19870710">
+                        <content>
+                            <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana.</p>
+                        </content>
+                    </subsection>
+                </section>
+                <hcontainer eId="note_2" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L 
+                            <ref href="/akn/fi/act/statute/1987/710">710/1987</ref>
+                             tuli voimaan 14.9.1987 A:lla 
+                            <ref href="/akn/fi/act/statute/1987/711">711/1987</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="note_3" finlex:outline="huomautus" name="noteAuthorial">
+                    <content>
+                        <p>
+                            L 
+                            <ref href="/akn/fi/act/statute-consolidated/1982/582">582/1982</ref>
+                             tuli voimaan 8.8.1982 A:lla 
+                            <ref href="/akn/fi/act/statute/1982/583">583/1982</ref>.
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Esityöt" name="preliminaryWork">
+                    <content>
+                        <p>Hallituksen esitys 62/82</p>
+                        <p>Ulkoasiainvaliok. miet. 15/82</p>
+                        <p>Suuren valiok. miet. 94/82</p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+            <hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+                <heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+                <hcontainer eId="entryIntoForce_19870710" name="entryIntoForce">
+                    <heading>7.8.1987/710:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan asetuksella säädettävänä ajankohtana. Sen 4 ja 5§ tulevat kuitenkin voimaan 1 päivänä tammikuuta 1988.</p>
+                        <block eId="note_4" finlex:outline="huomautus" name="noteAuthorial">
+                            L 
+                            <ref href="/akn/fi/act/statute/1987/710">710/1987</ref>
+                             tuli voimaan 14.9.1987 A:lla 
+                            <ref href="/akn/fi/act/statute/1987/711">711/1987</ref>.
+                        </block>
+                        <p>Hallituksen esitys 10/87, Ulkoasiainvaloik. miet. 4/87, Suuren valoik. miet. 9/87</p>
+                    </content>
+                </hcontainer>
+                <hcontainer eId="entryIntoForce_20220900" name="entryIntoForce">
+                    <heading>11.11.2022/900:</heading>
+                    <content>
+                        <p>Tämä laki tulee voimaan 1 päivänä tammikuuta 2023.</p>
+                        <p>
+                            <ref href="/akn/fi/doc/government-proposal/2022/97">HE 97/2022</ref>, LaVM 12/2022, 
+                            <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+117/2022">EV 117/2022</a>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

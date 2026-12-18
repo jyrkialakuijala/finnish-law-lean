@@ -307,6 +307,18 @@ import FinnishLaw.Ledger.SisaministerioLuettelo
 import FinnishLaw.Ledger.OpetusJaKulttuuriministerioLuettelo
 import FinnishLaw.Ledger.PuolustusministerioLuettelo
 import FinnishLaw.Ledger.ValtioneuvostoJaEduskuntaLuettelo
+import FinnishLaw.Roll.OikeusministerioRulla
+import FinnishLaw.Roll.TyoJaElinkeinoministerioRulla
+import FinnishLaw.Roll.MaaJaMetsatalousministerioRulla
+import FinnishLaw.Roll.SosiaaliJaTerveysministerioRulla
+import FinnishLaw.Roll.ValtiovarainministerioRulla
+import FinnishLaw.Roll.YmparistoministerioRulla
+import FinnishLaw.Roll.LiikenneJaViestintaministerioRulla
+import FinnishLaw.Roll.UlkoministerioRulla
+import FinnishLaw.Roll.SisaministerioRulla
+import FinnishLaw.Roll.OpetusJaKulttuuriministerioRulla
+import FinnishLaw.Roll.PuolustusministerioRulla
+import FinnishLaw.Roll.ValtioneuvostoJaEduskuntaRulla
 
 /-!
 # Integrated Cross-Statutory Finnish Legal Case Studies
@@ -534,6 +546,18 @@ open FinnishLaw.Ledger.SisaministerioLuettelo
 open FinnishLaw.Ledger.OpetusJaKulttuuriministerioLuettelo
 open FinnishLaw.Ledger.PuolustusministerioLuettelo
 open FinnishLaw.Ledger.ValtioneuvostoJaEduskuntaLuettelo
+open FinnishLaw.Roll.OikeusministerioRulla
+open FinnishLaw.Roll.TyoJaElinkeinoministerioRulla
+open FinnishLaw.Roll.MaaJaMetsatalousministerioRulla
+open FinnishLaw.Roll.SosiaaliJaTerveysministerioRulla
+open FinnishLaw.Roll.ValtiovarainministerioRulla
+open FinnishLaw.Roll.YmparistoministerioRulla
+open FinnishLaw.Roll.LiikenneJaViestintaministerioRulla
+open FinnishLaw.Roll.UlkoministerioRulla
+open FinnishLaw.Roll.SisaministerioRulla
+open FinnishLaw.Roll.OpetusJaKulttuuriministerioRulla
+open FinnishLaw.Roll.PuolustusministerioRulla
+open FinnishLaw.Roll.ValtioneuvostoJaEduskuntaRulla
 open FinnishLaw.Administrative.Hallintolaki
 open FinnishLaw.Administrative.ValtioneuvostoTalousJaHallinto
 open FinnishLaw.Public.HankintaJaKilpailu
@@ -3605,5 +3629,127 @@ theorem case315_temporal_lifecycle_and_semantic_repeal :
     isStatuteActiveOn "400/2004" labourCouncilAct2004Lifecycle [labourCouncilRepealEdge]
       { year := 2027, month := 1, day := 1 } = false := by
   decide
+
+/-! ## Ring 33 (Cases 316–328): 4,000-Statute Statutory Roll & Modern Repeal Expansion (31,780 → 35,780) -/
+
+theorem case316_om_roll_parliamentary_library_and_poland_treaty :
+    isJusticeRullaInForceOn .parliamentaryLibraryRepeal2021 { year := 2022, month := 1, day := 1 } = true ∧
+    isJusticeRullaInForceOn .polandLegalAssistance2021 { year := 2021, month := 10, day := 16 } = true ∧
+    isJusticeRullaInForceOn .publicAnnouncementsRepeal2019 { year := 2020, month := 1, day := 1 } = true := by
+  decide
+
+theorem case317_tem_roll_training_comp_and_tyokanava_repeal_edge :
+    let tyokanavaLife : StatuteLifecycle := {
+      enactedOn := { year := 2022, month := 4, day := 1 }
+      inForce := { validFrom := { year := 2022, month := 7, day := 1 }, validTo := none }
+    }
+    isTEMRullaInForceOn .trainingCompensationRepeal2025 { year := 2026, month := 1, day := 1 } = true ∧
+    isStatuteActiveOn "242/2022" tyokanavaLife [tyokanavaRepealEdge] { year := 2024, month := 12, day := 31 } = true ∧
+    isStatuteActiveOn "242/2022" tyokanavaLife [tyokanavaRepealEdge] { year := 2025, month := 1, day := 1 } = false := by
+  decide
+
+theorem case318_mmm_roll_hunting_and_agricultural_repeals :
+    isMMMRullaInForceOn .huntingSec43Repeal2020 { year := 2020, month := 5, day := 15 } = true ∧
+    isMMMRullaInForceOn .greenhouseCessationRepeal2019 { year := 2019, month := 1, day := 23 } = true ∧
+    isMMMRullaInForceOn .grainLoanFundsRepeal2018 { year := 2019, month := 1, day := 1 } = true := by
+  decide
+
+theorem case319_stm_roll_2024_adult_edu_and_job_alternation_repeals :
+    let adultEduLife : StatuteLifecycle := {
+      enactedOn := { year := 2000, month := 12, day := 28 }
+      inForce := { validFrom := { year := 2001, month := 8, day := 1 }, validTo := none }
+    }
+    let jobAltLife : StatuteLifecycle := {
+      enactedOn := { year := 2002, month := 12, day := 30 }
+      inForce := { validFrom := { year := 2003, month := 1, day := 1 }, validTo := none }
+    }
+    isStatuteActiveOn "1276/2000" adultEduLife stm2024RepealEdges { year := 2024, month := 5, day := 31 } = true ∧
+    isStatuteActiveOn "1276/2000" adultEduLife stm2024RepealEdges { year := 2024, month := 6, day := 1 } = false ∧
+    isStatuteActiveOn "1305/2002" jobAltLife stm2024RepealEdges { year := 2024, month := 7, day := 31 } = true ∧
+    isStatuteActiveOn "1305/2002" jobAltLife stm2024RepealEdges { year := 2024, month := 8, day := 1 } = false := by
+  decide
+
+theorem case320_vm_roll_2027_tax_relief_repeals_and_emu_compact :
+    isVMRullaInForceOn .maritimeTaxReliefRepeal2026 { year := 2027, month := 1, day := 1 } = true ∧
+    isVMRullaInForceOn .investmentReserveRepeal2026 { year := 2027, month := 1, day := 1 } = true ∧
+    isVMRullaInForceOn .emuFiscalCompact2025 { year := 2026, month := 1, day := 1 } = true := by
+  decide
+
+theorem case321_ym_roll_ara_and_housing_fund_repeal_edge :
+    let araLife : StatuteLifecycle := {
+      enactedOn := { year := 2007, month := 1, day := 26 }
+      inForce := { validFrom := { year := 2008, month := 1, day := 1 }, validTo := none }
+    }
+    isYMRullaInForceOn .stateHousingFundRepeal2025 { year := 2026, month := 1, day := 1 } = true ∧
+    isStatuteActiveOn "71/2007" araLife [araRepealEdge] { year := 2025, month := 2, day := 28 } = true ∧
+    isStatuteActiveOn "71/2007" araLife [araRepealEdge] { year := 2025, month := 3, day := 1 } = false := by
+  decide
+
+theorem case322_lvm_roll_road_info_light_cars_and_rail_tax :
+    isLVMRullaInForceOn .roadNetworkInfoRepeal2025 { year := 2026, month := 1, day := 1 } = true ∧
+    isLVMRullaInForceOn .lightCarActsRepeal2020 { year := 2020, month := 11, day := 1 } = true ∧
+    isLVMRullaInForceOn .railwayTaxRepeal2018 { year := 2019, month := 1, day := 1 } = true := by
+  decide
+
+theorem case323_um_roll_ottawa_mines_nato_and_echr_protocol15 :
+    isUMRullaInForceOn .ottawaMinesWithdrawal2025 { year := 2026, month := 1, day := 10 } = true ∧
+    isUMRullaInForceOn .natoClassifiedInfo2023 { year := 2023, month := 8, day := 23 } = true ∧
+    isUMRullaInForceOn .echrProtocol15Act2015 { year := 2021, month := 8, day := 1 } = true := by
+  decide
+
+theorem case324_sm_roll_police_oil_and_prum_cooperation :
+    isSMRullaInForceOn .policeAssistanceRepeal2022 { year := 2023, month := 1, day := 1 } = true ∧
+    isSMRullaInForceOn .oilPollutionRepeal2018 { year := 2019, month := 1, day := 1 } = true ∧
+    isSMRullaInForceOn .prumCrossBorderCoop2018 { year := 2020, month := 6, day := 1 } = true := by
+  decide
+
+theorem case325_okm_roll_universities_church_and_institute :
+    isOKMRullaInForceOn .universitiesImpl2017 { year := 2017, month := 12, day := 27 } = true ∧
+    isOKMRullaInForceOn .churchLabourInstRepeal2015 { year := 2016, month := 1, day := 1 } = true ∧
+    isOKMRullaInForceOn .eastEuropeInstitute2012 { year := 2013, month := 1, day := 1 } = true := by
+  decide
+
+theorem case326_plm_roll_nordic_us_defence_and_jw_repeal_edge :
+    let jwLife : StatuteLifecycle := {
+      enactedOn := { year := 1985, month := 7, day := 12 }
+      inForce := { validFrom := { year := 1987, month := 1, day := 1 }, validTo := none }
+    }
+    isPLMRullaInForceOn .nordicDefenceMaterial2022 { year := 2022, month := 7, day := 30 } = true ∧
+    isPLMRullaInForceOn .usReciprocalDefenceProc2019 { year := 2019, month := 10, day := 3 } = true ∧
+    isStatuteActiveOn "645/1985" jwLife [jehovahWitnessExemptionRepealEdge] { year := 2019, month := 3, day := 31 } = true ∧
+    isStatuteActiveOn "645/1985" jwLife [jehovahWitnessExemptionRepealEdge] { year := 2019, month := 4, day := 1 } = false := by
+  decide
+
+theorem case327_vnk_roll_reports_and_parliament_act_repeal :
+    isVNKRullaInForceOn .socialHealthReportRepeal2014 { year := 2014, month := 2, day := 1 } = true ∧
+    isVNKRullaInForceOn .devCoopReportRepeal2014 { year := 2014, month := 2, day := 1 } = true ∧
+    isVNKRullaInForceOn .parliamentActSec61Repeal1994 { year := 1994, month := 8, day := 1 } = true := by
+  decide
+
+theorem case328_roll_expansion_total_is_4000 :
+    oikeusministerioRullaStatutes.length +
+    tyoJaElinkeinoministerioRullaStatutes.length +
+    maaJaMetsatalousministerioRullaStatutes.length +
+    sosiaaliJaTerveysministerioRullaStatutes.length +
+    valtiovarainministerioRullaStatutes.length +
+    ymparistoministerioRullaStatutes.length +
+    liikenneJaViestintaministerioRullaStatutes.length +
+    ulkoministerioRullaStatutes.length +
+    sisaministerioRullaStatutes.length +
+    opetusJaKulttuuriministerioRullaStatutes.length +
+    puolustusministerioRullaStatutes.length +
+    valtioneuvostoJaEduskuntaRullaStatutes.length = 4000 := by
+  rw [oikeusministerio_rulla_rules_and_registry.1,
+      tem_rulla_rules_and_registry.1,
+      mmm_rulla_rules_and_registry.1,
+      stm_rulla_rules_and_registry.1,
+      vm_rulla_rules_and_registry.1,
+      ym_rulla_rules_and_registry.1,
+      lvm_rulla_rules_and_registry.1,
+      um_rulla_rules_and_registry.1,
+      sm_rulla_rules_and_registry.1,
+      okm_rulla_rules_and_registry.1,
+      plm_rulla_rules_and_registry.1,
+      vnk_rulla_rules_and_registry.1]
 
 end FinnishLaw.Examples.CaseStudies

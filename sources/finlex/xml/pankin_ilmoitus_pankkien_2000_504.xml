@@ -1,0 +1,77 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/504/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/504"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/504/ajantasa"/>
+                    <FRBRdate date="2000-05-31" name="dateIssued"/>
+                    <FRBRdate date="2000-06-07" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="504"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/504/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/504/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/504/ajantasa/2000-05-31/fin"/>
+                    <FRBRdate date="2000-05-31" name="dateIssued"/>
+                    <FRBRdate date="2000-05-31" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20000504"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/504/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/504/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/504/ajantasa/2000-05-31/fin/xml"/>
+                    <FRBRdate date="2026-05-21" name="dateProduced"/>
+                    <FRBRdate date="2000-06-07" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.bank-of-finland" href="/akn/ontology/organization/fi.bank-of-finland" showAs="Suomen Pankki"/>
+                <TLCConcept eId="announcement" href="/akn/ontology/concept/statute/type-statute.announcement" showAs="Ilmoitus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2000</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.bank-of-finland"/>
+                <finlex:typeStatute refersTo="#announcement"/>
+                <finlex:isInForce value="true"/>
+                <finlex:noteEditorial>ann. 31.5.2000</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1978/423">423/1978</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1994/79">79/1994</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1947/622">622/1947</finlex:ref>
+                    </finlex:statuteReference>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/1970/320">320/1970</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>504/2000</docNumber>
+                <docTitle>Suomen Pankin ilmoitus pankkien maksujärjestelmien suljettuina pitämisestä 31.12.2001</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

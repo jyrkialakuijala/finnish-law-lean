@@ -1,0 +1,95 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/356/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/356"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/356/ajantasa"/>
+                    <FRBRdate date="2021-04-27" name="dateIssued"/>
+                    <FRBRdate date="2021-04-27" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="356"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/356/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/356/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/356/ajantasa/2021-04-27/fin"/>
+                    <FRBRdate date="2021-04-27" name="dateIssued"/>
+                    <FRBRdate date="2021-04-27" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20210356"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2021/356/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2021/356/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2021/356/ajantasa/2021-04-27/fin/xml"/>
+                    <FRBRdate date="2026-10-18" name="dateProduced"/>
+                    <FRBRdate date="2021-04-27" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.prime-ministers-office" href="/akn/ontology/organization/fi.prime-ministers-office" showAs="Valtioneuvoston kanslia"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2021</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.prime-ministers-office"/>
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2021-04-27"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2021/186">186/2021</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>356/2021</docNumber>
+                <docTitle>Valtioneuvoston asetus valmiuslain 106 §:n 1 momentissa ja 107 §:ssä säädettyjen toimivaltuuksien käyttöönotosta annetun valtioneuvoston asetuksen kumoamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula eId="enactingClause" name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti säädetään:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section eId="sec_1">
+                    <num>1 §</num>
+                    <subsection eId="sec_1__subsec_1">
+                        <content>
+                            <p>
+                                Tällä asetuksella kumotaan valmiuslain 106 §:n 1 momentissa ja 107 §:ssä säädettyjen toimivaltuuksien käyttöönotosta annettu valtioneuvoston asetus 
+                                <ref href="/akn/fi/act/statute-consolidated/2021/186">(186/2021)</ref>.
+                            </p>
+                        </content>
+                    </subsection>
+                </section>
+                <section eId="sec_2" finlex:entryIntoForce="true" finlex:vsId="356/2021">
+                    <num>2 §</num>
+                    <subsection eId="sec_2__subsec_1">
+                        <content>
+                            <p>Tämä asetus tulee voimaan 27 päivänä huhtikuuta 2021.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

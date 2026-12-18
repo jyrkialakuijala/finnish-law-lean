@@ -1,0 +1,106 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/744/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/744"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/744/ajantasa"/>
+                    <FRBRdate date="2000-08-09" name="dateIssued"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="744"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/744/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/744/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/744/ajantasa/2000-08-09/fin"/>
+                    <FRBRdate date="2000-08-09" name="dateIssued"/>
+                    <FRBRdate date="2000-08-09" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20000744"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2000/744/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2000/744/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2000/744/ajantasa/2000-08-09/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-the-interior" href="/akn/ontology/organization/fi.ministry-of-the-interior" showAs="Sisäministeriö"/>
+                <TLCConcept eId="announcement" href="/akn/ontology/concept/statute/type-statute.announcement" showAs="Ilmoitus"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2000</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-the-interior"/>
+                <finlex:typeStatute refersTo="#announcement"/>
+                <finlex:isInForce value="true"/>
+                <finlex:noteEditorial>SM:n määräyskokoelmassa julk. SM-1999-967/Tu-33 V:1.9.2000</finlex:noteEditorial>
+                <finlex:issuedUnderActs>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2000/188">188/2000</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:issuedUnderActs>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>744/2000</docNumber>
+                <docTitle>Sisäasiainministeriön ilmoitus sisäasiainministeriön asetuksesta automaattisista sammutuslaitteistoista</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Sisäasiainministeriö ilmoittaa Suomen säädöskokoelmasta 25 päivänä helmikuuta 2000 annetun lain (188/2000) 4 §:n nojalla:</p>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteTextWrapper">
+                <content>
+                    <p>Sisäasiainministeriö on antanut seuraavan asetuksen:</p>
+                    <table>
+                        <tr>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>Asetuksen nimike</p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>Sm:n määräys kokoelman n:o</p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>antopäivä</p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>voimaantulopäivä</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>Sisäasiainministeriön asetus automaattisista sammutuslaitteistoista </p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p> SM-1999-967/Tu-33</p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>8.8.2000</p>
+                            </td>
+                            <td class="align-left colsep-0 rowsep-0 valign-TOP">
+                                <p>1.9.2000</p>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Asetus on julkaistu sisäasiainministeriön pelastusosaston julkaisusarjassa tunnuksella A:65. Julkaisu on saatavissa Oy Edita Ab:stä, PL 800, 00043 Edita, puh. (09) 566 0266.</p>
+                </content>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

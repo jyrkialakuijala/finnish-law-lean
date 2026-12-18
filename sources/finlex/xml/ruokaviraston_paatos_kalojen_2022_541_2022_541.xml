@@ -1,0 +1,68 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/541/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/541"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/541/ajantasa"/>
+                    <FRBRdate date="2022-07-05" name="dateIssued"/>
+                    <FRBRdate date="2022-07-07" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="541"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/541/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/541/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/541/ajantasa/2022-07-05/fin"/>
+                    <FRBRdate date="2022-07-05" name="dateIssued"/>
+                    <FRBRdate date="2022-07-05" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20220541"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2022/541/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2022/541/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2022/541/ajantasa/2022-07-05/fin/xml"/>
+                    <FRBRdate date="2026-05-23" name="dateProduced"/>
+                    <FRBRdate date="2022-07-07" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-of-agriculture-and-forestry" href="/akn/ontology/organization/fi.ministry-of-agriculture-and-forestry" showAs="Maa- ja metsätalousministeriö"/>
+                <TLCConcept eId="decision" href="/akn/ontology/concept/statute/type-statute.decision" showAs="Päätös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2022</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-of-agriculture-and-forestry"/>
+                <finlex:typeStatute refersTo="#decision"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2022-07-05"/>
+                </finlex:inForce>
+                <finlex:noteEditorial>sis. liitteet 1–3; ks. myös P 27/2022</finlex:noteEditorial>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>541/2022</docNumber>
+                <docTitle>Ruokaviraston päätös kalojen tarttuvan verta muodostavan kuolion (IHN) &#13;
+vuoksi annetun rajoitusvyöhykepäätöksen luetteloituja lajeja koskevan &#13;
+liitteen muuttamisesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>

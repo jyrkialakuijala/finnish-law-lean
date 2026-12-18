@@ -1,0 +1,82 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="multipleVersions" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/44/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/44"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/44/ajantasa"/>
+                    <FRBRdate date="2020-01-17" name="dateIssued"/>
+                    <FRBRdate date="2020-01-24" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute-consolidated"/>
+                    <FRBRnumber value="44"/>
+                    <FRBRprescriptive value="false"/>
+                    <FRBRauthoritative value="false"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/44/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/44/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/44/ajantasa/2020-01-17/fin"/>
+                    <FRBRdate date="2020-01-17" name="dateIssued"/>
+                    <FRBRdate date="2020-01-17" name="dateConsolidated"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
+                    <FRBRversionNumber value="20200044"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute-consolidated/2020/44/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute-consolidated/2020/44/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2020/44/ajantasa/2020-01-17/fin/xml"/>
+                    <FRBRdate date="2026-05-22" name="dateProduced"/>
+                    <FRBRdate date="2020-01-24" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCOrganization eId="fi.ministry-for-foreign-affairs" href="/akn/ontology/organization/fi.ministry-for-foreign-affairs" showAs="Ulkoministeriö"/>
+                <TLCConcept eId="act" href="/akn/ontology/concept/statute/type-statute.act" showAs="Laki"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:documentYear>2020</finlex:documentYear>
+                <finlex:administrativeBranch refersTo="#fi.ministry-for-foreign-affairs"/>
+                <finlex:typeStatute refersTo="#act"/>
+                <finlex:isInForce value="true"/>
+                <finlex:inForce>
+                    <finlex:dateEntryIntoForce date="2020-02-01"/>
+                </finlex:inForce>
+                <finlex:repeals>
+                    <finlex:statuteReference>
+                        <finlex:ref href="/akn/fi/act/statute-consolidated/2009/328">328/2009</finlex:ref>
+                    </finlex:statuteReference>
+                </finlex:repeals>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>44/2020</docNumber>
+                <docTitle>Laki Tšekin tasavallan, Viron tasavallan, Kyproksen tasavallan, &#13;
+Latvian tasavallan, Liettuan tasavallan, Unkarin tasavallan, &#13;
+Maltan tasavallan, Itävallan tasavallan, Puolan tasavallan, &#13;
+Slovenian tasavallan, Slovakian tasavallan, Suomen tasavallan ja &#13;
+Ruotsin kuningaskunnan Euroopan unioniin liittymisestä johtuvia &#13;
+muutoksia ja tarvittavia korvaavia mukautuksia koskevien, Amerikan &#13;
+Yhdysvaltojen, Argentiinan, Australian, Brasilian, Ecuadorin, &#13;
+Filippiinien, Hongkongin (Kiina), Intian, Japanin, Kanadan, &#13;
+Kiinan, Kolumbian, Korean tasavallan, Kuuban, Sveitsin, Taiwanin, &#13;
+Penghun, Kinmenin ja Matsun erillisen tullialueen (Kiinan Taipei) &#13;
+ja Uuden-Seelannin kanssa GATS-sopimuksen XXI artiklan perusteella &#13;
+tehtyjen sopimusten lainsäädännön alaan kuuluvien määräysten &#13;
+voimaansaattamisesta annetun lain kumoamisesta</docTitle>
+            </p>
+        </preface>
+        <body>
+            <hcontainer name="contentAbsent"/>
+        </body>
+    </act>
+</akomaNtoso>
